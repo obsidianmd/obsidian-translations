@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=De standaard weergave waarin een nieuw tabblad geopend wordt.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Bewerkingsweergave
+original=Edit
+translation=Bewerken
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Leesweergave
+original=Read
+translation=Lezen
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Bronmodus
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=Altijd de focus leggen op nieuwe tabbladen
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Wanneer je een link in een nieuw tabblad opent, schakel er dan onmiddellijk naar over.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Standaard bewerkingsmodus
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=De standaard bewerkingsmodus waarin een nieuw venster begint.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Bronmodus
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Live-voorbeeld
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=Map om nieuwe notities in te maken
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=Nieuwe notities verschijnen in deze map. Plugin-instellingen zullen dit overschrijven.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Standaardsjabloon voor nieuwe notities
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Dit sjabloon wordt gebruikt als je een lege notitie maakt, bijvoorbeeld via ‘Nieuwe notitie’, de verkenner, Canvas of koppelingen naar notities die nog niet bestaan. Dagelijkse notities en unieke notities gebruiken hun eigen sjablonen.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Sjabloonbestand ‘{{template}}’ niet gevonden.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=Systeemmenu's
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Appmenu's worden aangepast aan het besturingssysteem. Ze worden niet aangepast door het thema dat je selecteert.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Systeeminterface
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Gebruik de knoppen, menu’s en zoekvelden van iOS. Je thema heeft hier geen invloed op.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Gebruik de balken, menu’s en dialoogvensters van Android in de kleuren van je thema.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Open de themamap
@@ -1014,6 +1026,14 @@ translation=Toegewezen
 original=Assigned by me
 translation=Door mij toegewezen
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Filter
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Filteren op sneltoets
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=Geen resultaten gevonden.
@@ -1270,6 +1290,50 @@ translation=Taal
 original=Change the display language.
 translation=Wijzig de weergavetaal.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Datumnotatie
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Kies hoe datums in de hele app worden weergegeven.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Standaard (op basis van landinstellingen)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Eerste dag van de week
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Kies op welke dag de week in kalenders begint.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Standaard ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24-uursnotatie
+
+[setting.about.option-digits]
+original=Digits
+translation=Cijfers
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Kies welke cijfers worden gebruikt in namen van dagelijkse notities, in sjablonen en in andere opgemaakte datums.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Standaard ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Notaties
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Ontvang insider-builds
@@ -1325,6 +1389,10 @@ translation=Valideren...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Licentie ongeldig: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Licentie kan niet worden geverifieerd: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=Doorzoek geïnstalleerde plug-ins...
 original=Show installed only
 translation=Toon alleen geïnstalleerde
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Filter
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Geen plug-ins geïnstalleerd.
@@ -2014,6 +2086,70 @@ translation=Ga naar de laatste regel
 original=Toggle keyboard
 translation=Schakel toetsenbord aan/uit
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Opmaaktoetsenbord
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Bloktoetsenbord
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Systeemtoetsenbord
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Enter
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Backspace
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Selecteren
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Blok selecteren
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Selectie opheffen
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Gekopieerd
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Markeerkleur
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Taal van het codeblok
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Platte tekst
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Meer talen
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation={{count}} foto toevoegen
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation={{count}} foto’s toevoegen
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Alle foto’s
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Cofigureer mobiele werkbalk
@@ -2034,9 +2170,101 @@ translation=Bijlage invoegen
 original=Take photo
 translation=Foto maken
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Bestand kiezen
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Camera
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Foto’s
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Bestanden
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Tekening
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Scannen
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Pen
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Markeerstift
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Gum
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Dun
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Gemiddeld
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Dik
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Kleur
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Zwart
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Opslaan als PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=De tekening kon niet worden opgeslagen
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=De scan kon niet worden opgeslagen
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=De scanner kon niet worden geopend
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Deze tekening weggooien?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Weggooien
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Opslaan als afbeelding
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Opslaan als afbeeldingen
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Van camera wisselen
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Er is geen camera beschikbaar.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Geef in Instellingen toegang tot de camera om een foto te maken.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=Afbeeldingsgrootte: {{size}}px breed
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Nieuwe voetnoot...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Voetnoot
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=Uitbreiden
 original=Collapse
 translation=Inklappen
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Linkerzijbalk uitvouwen
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Linkerzijbalk inklappen
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Rechterzijbalk uitvouwen
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Rechterzijbalk inklappen
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=Bestand opslaan mislukt "{{filepath}}". {{message}}.
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=Sleep om te herschikken
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Standaard weergavemodus ingesteld op leesmodus.
+original=Switched default view for new tabs to Read.
+translation=Standaardweergave voor nieuwe tabbladen ingesteld op Lezen.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Standaard weergavemodus ingesteld op editor.
+original=Switched default view for new tabs to Edit.
+translation=Standaardweergave voor nieuwe tabbladen ingesteld op Bewerken.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Nieuwe tabbladen openen nu standaard in de bronmodus.
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=Beheer
 [interface.label-new-tab]
 original=New tab
 translation=Nieuw tabblad
+
+[interface.label-menu]
+original=Menu
+translation=Menu
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=Vormgeving verwijderen
 original=Quote
 translation=Citaat
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Datum kiezen
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Tijd kiezen
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Vorige maand
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Volgende maand
+
+[interface.date-picker.button-today]
+original=Today
+translation=Vandaag
+
+[interface.date-picker.button-now]
+original=Now
+translation=Nu
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Wissen
+
 [interface.empty-state.empty]
 original=Empty
 translation=Leeg
@@ -2650,6 +2934,14 @@ translation=Vinden...
 original=Replace...
 translation=Vervangen...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Kopiëren als Markdown
+
+[interface.menu.file]
+original=File
+translation=Bestand
+
 [interface.menu.edit]
 original=Edit
 translation=Bewerken
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=Linken met tabblad...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Bronweergave
+original=Source
+translation=Bron
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Leesweergave
+original=Read
+translation=Lezen
 
 [interface.menu.add-property]
 original=Add file property
 translation=Voeg bestandseigenschap toe
+
+[interface.menu.add-property-short]
+original=Property
+translation=Eigenschap
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=Kies een naam voor je geweldige kluis.
 original=Location
 translation=Locatie
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Selecteer een plek voor je nieuwe kluis.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Standaardinstellingen
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Je nieuwe kluis zal geplaatst worden in: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Instellingen uit een kluis
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Begin met de standaardinstellingen, zonder plug-ins of thema’s.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Instellingen, plug-ins, thema’s, snippets en sneltoetsen worden gekopieerd. Open tabbladen en bladwijzers worden niet overgenomen.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Sommige instellingen konden niet uit de andere kluis worden gekopieerd. Deze kluis is geopend met de instellingen die wel konden worden gekopieerd.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=Verbinden
 original=Create
 translation=Aanmaken
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Kluis aanmaken
+
 [interface.start-screen.button-back]
 original=Back
 translation=Terug
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Naam van de kluis mag niet leeg zijn.
+original=Enter a name for the vault.
+translation=Voer een naam in voor de kluis.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=De kluisnaam mag niet eindigen met een punt.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=Op deze locatie bestaat al een map met deze naam.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Kies alstublieft een geldige map.
+original=Choose a folder for the vault.
+translation=Kies een map voor de kluis.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=Kluis openen
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=Kluis openen in beperkte modus
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Openstaande actie
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Openstaande actie voor {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Actie laten vervallen
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Deze koppeling verwijst naar de kluis ‘{{vault}}’, die niet op dit apparaat staat.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=Inline titel
 original=Line numbers
 translation=Regelnummers
 
+[menu-items.properties]
+original=Properties
+translation=Eigenschappen
+
+[menu-items.backlinks]
+original=Backlinks
+translation=Teruglinks
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=Ongenummerde lijst
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=Minder invouwen
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Bronweergave
+original=Source
+translation=Bron
 
 [menu-items.reading-view]
-original=Reading View
-translation=Leesweergave
+original=Read
+translation=Lezen
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=Nieuwe map
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Sorteervolgorde aanpassen
+original=Sort
+translation=Sorteren
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=Open terugverwijzingen naar het huidige bestand
 original=Toggle backlinks in document
 translation=Terugverwijzingen in het document aan-/uitzetten
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Teruglinks in document
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Gelinkte vermeldingen
@@ -5550,13 +5886,109 @@ translation=Aantal vermeldingen (laag naar hoog)
 original=Show nested tags
 translation=Toon ingebedde labels
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Alles inklappen
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Tags samenvoegen
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Alles uitklappen
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} bestaat al. {{oldTag}} wordt met deze tag samengevoegd.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Deze geneste tags worden ook samengevoegd:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Deze geneste tags bestaan al en worden samengevoegd:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=en nog {{count}}
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation={{count}} notitie wordt gewijzigd.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation={{count}} notities worden gewijzigd.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Samenvoegen
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Namen van tags wijzigen… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Naam gewijzigd in {{count}} notitie
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Naam gewijzigd in {{count}} notities
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Samengevoegd in {{count}} notitie
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Samengevoegd in {{count}} notities
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} geneste tag
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} geneste tags
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Kan de naam van de tag niet wijzigen: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Kan {{count}} notitie niet wijzigen:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Kan {{count}} notities niet wijzigen:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Een tag kan niet onder zichzelf worden geplaatst.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Verplaatsen naar…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Typ een tag om naartoe te verplaatsen
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=om naar een nieuwe tag te verplaatsen
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Hoofdniveau
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Geen overeenkomende tags.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Onder {{tag}} plaatsen
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Naar het hoofdniveau verplaatsen
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=Bestandseigenschappen openen
 original=Open daily note
 translation=Dagelijkse notitie openen
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Tonen in de lijst met eigenschappen
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Paginavoorbeeld
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Voetnoot {{id}} niet gevonden. Klik om te maken.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Editor
+original=Edit and Source
+translation=Bewerken en Bron
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Voorbeschouwing
+original=Read
+translation=Lezen
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=Voeg vaak gebruikte bestanden en zoekopdrachten toe als bladwijzers.
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Toon bladwijzers
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Alles inklappen
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Voegt een statusbalkonderdeel toe om de huidige editormodus te tonen en veranderen.
 
 [plugins.editor-status.read]
-original=Reading
+original=Read
 translation=Lezen
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Bronweergave
+original=Source
+translation=Bron
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Live-voorbeeld
+original=Edit
+translation=Bewerken
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=Nieuwe kluis aanmaken
 original=Sync log
 translation=Synchronisatieverslag
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Filter
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Alle
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=Conflicterende bestandssynchronisatiesoftware gedetecteerd
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Waarschuwing: Het lijkt erop dat uw kluis {{service}} gebruikt als synchronisatieservice. Als u Obsidian Sync gebruikt voor deze kluis kan dat leiden tot conflicten, corrupte bestanden of gegevensverlies.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Het lijkt erop dat deze map door {{service}} wordt gesynchroniseerd. Als u voor deze map ook Obsidian Sync gebruikt, kan dat leiden tot conflicten of gegevensverlies.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Als u iCloud Drive gebruikt worden uw documenten en mappen misschien door iCloud gesynchroniseerd. Dit kan tot conflicten met Obsidian Sync leiden.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive synchroniseert mogelijk uw mappen Documenten en Bureaublad. Dit kan tot conflicten met Obsidian Sync leiden.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=Notitiesamensteller
 original=Merge two notes or split one into two.
 translation=Splits, refactor en voeg notities samen.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Samenvoegen van bestanden bevestigen
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Vraag voordat twee bestanden worden samengevoegd.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=Tekst na extractie
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=Huidige bestand met een ander bestand samenvoegen...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Volledig bestand samenvoegen met...
+original=Merge file with...
+translation=Bestand samenvoegen met...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=bovenaan samenvoegen
 original=Select file to merge into...
 translation=Selecteer bestand om het huidige in te voegen...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Bestand samenvoegen
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation={{count}} notities samenvoegen
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Weet u zeker dat u "{{file}}" in "{{destination}}" wilt voegen? "{{file}}" zal worden verwijderd.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Notities samenvoegen
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation={{count}} ander item wordt overgeslagen.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation={{count}} andere items worden overgeslagen.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Samenvoegen gestopt bij ‘{{file}}’. {{count}} van de {{total}} notities zijn samengevoegd in ‘{{destination}}’.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=De inhoud van ‘{{source}}’ toevoegen aan ‘{{destination}}’?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=De inhoud van {{count}} notities toevoegen aan ‘{{destination}}’?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Als je ‘Samenvoegen’ kiest, wordt de bronnotitie naar de prullenbak van je systeem verplaatst.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Als je ‘Samenvoegen’ kiest, worden de bronnotities naar de prullenbak van je systeem verplaatst.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Als je ‘Samenvoegen’ kiest, wordt de bronnotitie naar de map ‘.trash’ in je kluis verplaatst.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Als je ‘Samenvoegen’ kiest, worden de bronnotities naar de map ‘.trash’ in je kluis verplaatst.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Als je ‘Samenvoegen’ kiest, wordt de bronnotitie definitief verwijderd.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Als je ‘Samenvoegen’ kiest, worden de bronnotities definitief verwijderd.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Samenvoegen
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=In nieuwe notitie
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=Rij verwijderen
 original=Delete column
 translation=Kolom verwijderen
 
+[table.action-delete-table]
+original=Delete table
+translation=Tabel verwijderen
+
 [table.action-align-left]
 original=Align left
 translation=Links uitlijnen
@@ -10185,6 +10665,10 @@ translation=Centraal uitlijnen
 [table.action-align-right]
 original=Align right
 translation=Rechts uitlijnen
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Kolomuitlijning terugzetten op standaard
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=Tabel: {{command}}
 original=Callout type
 translation=Berichttype
 
+[callout.type.note]
+original=Note
+translation=Notitie
+
+[callout.type.summary]
+original=Summary
+translation=Samenvatting
+
 [callout.type.info]
 original=Info
 translation=Informatie
-
-[callout.type.important]
-original=Important
-translation=Belangrijk
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=Vraag
 [callout.type.warning]
 original=Warning
 translation=Waarschuwing
+
+[callout.type.failure]
+original=Failure
+translation=Mislukking
+
+[callout.type.danger]
+original=Danger
+translation=Gevaar
 
 [callout.type.quote]
 original=Quote

@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=Вид за замовчуванням для нової Markdown вкладки
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Режим редагування
+original=Edit
+translation=Редагування
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Режим читання
+original=Read
+translation=Читання
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Джерельний режим
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=Завжди фокусувати нові вкладки
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Коли ви відкриваєте посиланя в новій вкладці, одразу переходьте на неї.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Режим редагування за замовчуванням
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=За замовчуванням редактор відкриється в обраному режимі.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Джерельний режим
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Динамічне відображення
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=Тека для нових нотаток
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=Нові нотатки будуть створюватися в цій теці. Налаштування додатків можуть змінювати це.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Шаблон за замовчуванням для нових нотаток
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Застосовується щоразу, коли ви створюєте порожню нотатку, наприклад за допомогою команди «Нова нотатка», у провіднику файлів, на полотні або за посиланням на ще не створену нотатку. Щоденні й унікальні нотатки використовують власні шаблони.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Не вдалося знайти файл шаблону «{{template}}».
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=Нативні меню
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Меню в усьому застосунку будуть відповідати вашій операційній системі. Ваша тема на них не впливатиме.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Системний інтерфейс
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Використовувати кнопки, меню та поля пошуку iOS. Тема оформлення не впливатиме на їхній вигляд.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Використовувати панелі, меню та діалогові вікна Android у кольорах вибраної теми.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Відкрити теку з темами
@@ -1014,6 +1026,14 @@ translation=Призначені
 original=Assigned by me
 translation=Призначені мною
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Фільтр
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Фільтрувати за сполученням клавіш
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=Результатів не знайдено.
@@ -1270,6 +1290,50 @@ translation=Мова
 original=Change the display language.
 translation=Змінює мову інтерфейсу.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Формат дати
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Виберіть, як відображатимуться дати в застосунку.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=За замовчуванням (за регіональними налаштуваннями)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Перший день тижня
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Виберіть, з якого дня починатиметься тиждень у календарях.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=За замовчуванням ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24-годинний формат часу
+
+[setting.about.option-digits]
+original=Digits
+translation=Цифри
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Виберіть, які цифри використовуватимуться в назвах щоденних нотаток, у шаблонах та в інших форматованих датах.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=За замовчуванням ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Формати
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Отримувати ранні збірки
@@ -1325,6 +1389,10 @@ translation=Перевірка...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Ліцензія недійсна: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Не вдалося перевірити ліцензію: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=Пошук встановлених додатків...
 original=Show installed only
 translation=Показати тільки встановлені
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Фільтр
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Додатків не встановлено.
@@ -2014,6 +2086,70 @@ translation=Перейти до останнього рядка
 original=Toggle keyboard
 translation=Клавіатура
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Клавіатура форматування
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Клавіатура для роботи з блоками
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Системна клавіатура
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Ввід
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Видалити символ ліворуч
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Вибрати
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Вибрати блок
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Скасувати вибір усіх елементів
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Скопійовано
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Колір виділення
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Мова блоку коду
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Звичайний текст
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Інші мови
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Додати {{count}} фото
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Додати {{count}} фото
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Усі фото
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Налаштувати тулбар
@@ -2034,9 +2170,101 @@ translation=Прикріплення
 original=Take photo
 translation=Зробити фото
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Вибрати файл
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Камера
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Фото
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Файли
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Малюнок
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Сканувати
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Перо
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Маркер
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Гумка
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Тонка
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Середня
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Товста
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Колір
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Чорний
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Зберегти як PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Не вдалося зберегти малюнок
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Не вдалося зберегти скан
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Не вдалося відкрити сканер
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Відкинути цей малюнок?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Відкинути
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Зберегти як зображення
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Зберегти як окремі зображення
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Перемкнути камеру
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Немає доступної камери.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Дозвольте доступ до камери в налаштуваннях, щоб зробити фото.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=Розмір: {{size}}px шириною
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Нова виноска...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Виноска
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=Розгорнути
 original=Collapse
 translation=Згорнути
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Розгорнути ліву бічну панель
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Згорнути ліву бічну панель
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Розгорнути праву бічну панель
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Згорнути праву бічну панель
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=Не вдалося зберегти файл "{{filepath}}". {{message}}.
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=Перетягніть, щоб змінити порядок
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Режим читання встановлено за замовчуванням.
+original=Switched default view for new tabs to Read.
+translation=Для нових вкладок за замовчуванням встановлено режим «Читання».
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Режим редагування встановлено за замовчуванням.
+original=Switched default view for new tabs to Edit.
+translation=Для нових вкладок за замовчуванням встановлено режим «Редагування».
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Для нових вкладок установлено джерельний режим за замовчуванням.
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=Керування
 [interface.label-new-tab]
 original=New tab
 translation=Нова вкладка
+
+[interface.label-menu]
+original=Menu
+translation=Меню
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=Скинути форматування
 original=Quote
 translation=Цитата
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Вибрати дату
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Вибрати час
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Попередній місяць
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Наступний місяць
+
+[interface.date-picker.button-today]
+original=Today
+translation=Сьогодні
+
+[interface.date-picker.button-now]
+original=Now
+translation=Зараз
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Очистити
+
 [interface.empty-state.empty]
 original=Empty
 translation=Порожньо
@@ -2650,6 +2934,14 @@ translation=Знайти...
 original=Replace...
 translation=Замінити...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Копіювати як Markdown
+
+[interface.menu.file]
+original=File
+translation=Файл
+
 [interface.menu.edit]
 original=Edit
 translation=Редагувати
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=Зв'язати з вкладкою...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Джерельний режим
+original=Source
+translation=Джерело
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Режим читання
+original=Read
+translation=Читання
 
 [interface.menu.add-property]
 original=Add file property
 translation=Додати властивість файлу
+
+[interface.menu.add-property-short]
+original=Property
+translation=Властивість
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=Виберіть назву для свого чудового сх�
 original=Location
 translation=Розташування
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Виберіть місце для розміщення нового сховища.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Налаштування за замовчуванням
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Ваше нове сховище буде розміщено в: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Налаштування зі сховища
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Сховище буде створено з налаштуваннями за замовчуванням, без додатків і тем.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Налаштування, додатки, теми, сніпети та сполучення клавіш буде скопійовано. Відкриті вкладки й закладки залишаться у вихідному сховищі.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Не вдалося скопіювати деякі налаштування з іншого сховища. Це сховище відкрито з тими налаштуваннями, які вдалося скопіювати.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=Підключення
 original=Create
 translation=Створити
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Створити сховище
+
 [interface.start-screen.button-back]
 original=Back
 translation=Назад
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Назва сховища не може бути порожньою.
+original=Enter a name for the vault.
+translation=Введіть назву сховища.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Ім'я сховища не може закінчуватися крапкою.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=У цьому розташуванні вже є тека з такою назвою.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Будь ласка, виберіть дійсну теку.
+original=Choose a folder for the vault.
+translation=Виберіть теку для сховища.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=Відкрити сховище
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=Відкрити сховище в обмеженому режимі
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Дія очікує на виконання
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Дія для сховища «{{vault}}» очікує на виконання
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Відкинути дію
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Це посилання веде до сховища «{{vault}}», якого немає на цьому пристрої.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=Вбудований заголовок
 original=Line numbers
 translation=Номери рядків
 
+[menu-items.properties]
+original=Properties
+translation=Властивості
+
+[menu-items.backlinks]
+original=Backlinks
+translation=Зворотні посилання
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=Маркований список
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=Згорнути менше
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Джерельний режим
+original=Source
+translation=Джерело
 
 [menu-items.reading-view]
-original=Reading View
-translation=Режим читання
+original=Read
+translation=Читання
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=Нова тека
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Спосіб сортування
+original=Sort
+translation=Сортувати
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=Показати зворотні посилання для пото
 original=Toggle backlinks in document
 translation=Змінити показ зворотних посилань в документі
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Зворотні посилання в документі
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Згадки з посиланням
@@ -5550,13 +5886,109 @@ translation=За частотою (рідко → часто)
 original=Show nested tags
 translation=Показ вкладених міток
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Згорнути всі
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Об’єднати мітки
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Розгорнути всі
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation=Мітка {{newTag}} вже існує. Мітку {{oldTag}} буде об’єднано з нею.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Ці вкладені мітки також буде об’єднано:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Ці вкладені мітки вже існують, і їх буде об’єднано:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=і ще {{count}}
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=Буде змінено {{count}} нотатку.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=Нотаток буде змінено: {{count}}.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Об’єднати
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Перейменування міток… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Перейменовано в {{count}} нотатці
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Перейменовано в {{count}} нотатках
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Об’єднано в {{count}} нотатці
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Об’єднано в {{count}} нотатках
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} вкладена мітка
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} вкладених міток
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Не вдалося перейменувати мітку: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Не вдалося змінити {{count}} нотатку:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Не вдалося змінити {{count}} нотаток:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Не можна перемістити мітку в саму себе.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Перемістити до…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Введіть мітку, до якої потрібно перемістити
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=щоб перемістити до нової мітки
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Верхній рівень
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Відповідних міток не знайдено.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Перемістити до {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Перемістити на верхній рівень
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=Відкрити властивості файлу
 original=Open daily note
 translation=Відкрити щоденну нотатку
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Показати у списку властивостей
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Попередній перегляд
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Виноску {{id}} не знайдено. Натисніть, щоб створити.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Редактор
+original=Edit and Source
+translation=Редагування та джерело
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Перегляд
+original=Read
+translation=Читання
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=Додавайте до закладок часто використ
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Показати закладки
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Згорнути всі
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Додає до рядка стану перемикач режимів редактора.
 
 [plugins.editor-status.read]
-original=Reading
+original=Read
 translation=Читання
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Джерельний режим
+original=Source
+translation=Джерело
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Динамічне відображення
+original=Edit
+translation=Редагування
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=Створити нове сховище
 original=Sync log
 translation=Журнал синхронізації
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Фільтр
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Усе
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=Виявлено конфліктний сторонній сервіс синхронізації
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Увага: Схоже, що ваше сховище послуговується {{service}} як стороннім сервісу синхронізації. Якщо використаєте Obsidian Sync з цим сховищем, можете пошкодити файли або втратити дані.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Схоже, ця тека синхронізується через {{service}}. Якщо також використовувати для цієї теки Obsidian Sync, це може призвести до конфліктів або втрати даних.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Якщо ви використовуєте iCloud Drive, ваші Документи та Робочий стіл можуть бути синхронізовані через iCloud. Це може призвести до конфліктів з Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive може синхронізувати теки «Документи» та «Робочий стіл», що може призвести до конфліктів з Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=Компонувальник нотаток
 original=Merge two notes or split one into two.
 translation=Об'єднуй, розділяй та змінюй нотатки.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Підтвердити об'єднання файлів
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Питати перед об'єднанням двох файлів.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=Текст після витягування
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=Об'єднати поточний файл з іншим файлом...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Об'єднати весь файл з...
+original=Merge file with...
+translation=Об’єднати файл з...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=об'єднати зверху
 original=Select file to merge into...
 translation=Оберіть файл для об'єднання...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Об'єднати файл
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Об’єднати нотатки ({{count}})
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Ви впевнені, що хочете об'єднати "{{file}}" з "{{destination}}"? "{{file}}" буде видалено.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Об’єднати нотатки
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=Буде пропущено ще {{count}} елемент.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=Буде пропущено ще кілька елементів ({{count}}).
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Об’єднання зупинено на файлі «{{file}}». До «{{destination}}» додано вміст {{count}} із {{total}} нотаток.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Додати вміст «{{source}}» до «{{destination}}»?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Додати до «{{destination}}» вміст вибраних нотаток ({{count}})?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Якщо вибрати «Об’єднати», вихідну нотатку буде переміщено до системного кошика.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Якщо вибрати «Об’єднати», вихідні нотатки буде переміщено до системного кошика.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Якщо вибрати «Об’єднати», вихідну нотатку буде переміщено до теки «.trash» у вашому сховищі.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Якщо вибрати «Об’єднати», вихідні нотатки буде переміщено до теки «.trash» у вашому сховищі.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Якщо вибрати «Об’єднати», вихідну нотатку буде видалено назавжди.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Якщо вибрати «Об’єднати», вихідні нотатки буде видалено назавжди.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Об'єднати
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=У нову нотатку
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=Видалити рядок
 original=Delete column
 translation=Видалити стовпець
 
+[table.action-delete-table]
+original=Delete table
+translation=Видалити таблицю
+
 [table.action-align-left]
 original=Align left
 translation=Вирівняти зліва
@@ -10185,6 +10665,10 @@ translation=Відцентрувати
 [table.action-align-right]
 original=Align right
 translation=Вирівняти справа
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Скинути вирівнювання стовпця
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=Таблиця: {{command}}
 original=Callout type
 translation=Тип виноски
 
+[callout.type.note]
+original=Note
+translation=Нотатка
+
+[callout.type.summary]
+original=Summary
+translation=Підсумок
+
 [callout.type.info]
 original=Info
 translation=Довідка
-
-[callout.type.important]
-original=Important
-translation=Важливо
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=Запитання
 [callout.type.warning]
 original=Warning
 translation=Увага
+
+[callout.type.failure]
+original=Failure
+translation=Невдача
+
+[callout.type.danger]
+original=Danger
+translation=Небезпека
 
 [callout.type.quote]
 original=Quote

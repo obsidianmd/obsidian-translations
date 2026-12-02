@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=Pamja parazgjedhur në të cilën hapet një skedë e re Markdown.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Pamja e redaktimit
+original=Edit
+translation=Redakto
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Pamja e leximit
+original=Read
+translation=Lexo
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Burimi
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=Gjithmonë fokuso skedat e reja
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Kur hapni një lidhje në një skedë të re, kaloni menjëherë te ajo.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Modaliteti parazgjedhur i redaktimit
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=The default editing mode a new pane will start with.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Modaliteti i burimit
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Parapamje e drejtpërdrejtë
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=Dosja për faqet e reja
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=Faqet e reja të shënimeve do ruhen në këtë dosje. Opsionet e shtojcave mund t'i mbivendosen kësaj përzgjedhjeje.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Shablloni i parazgjedhur për shënimet e reja
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Përdoret sa herë që krijon një shënim bosh, për shembull me komandën «Shënim i ri», nga shfletuesi i skedarëve, nga Canvas ose përmes lidhjeve drejt shënimeve që nuk ekzistojnë ende. Shënimet ditore dhe shënimet unike përdorin shabllonet e tyre.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Skedari i shabllonit “{{template}}” nuk u gjet.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=Menu vendase
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Menutë në të gjithë aplikacionin do të përputhen me sistemin operativ. Ato nuk do të ndikohen nga tema jote.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Ndërfaqja e sistemit
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Përdor butonat, menytë dhe fushat e kërkimit të iOS. Tema jote nuk ndikon në pamjen e tyre.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Përdor shiritat, menytë dhe kutitë e dialogut të Android me ngjyrat e temës sate.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Hap dosjen e motifeve
@@ -1014,6 +1026,14 @@ translation=Të caktuara
 original=Assigned by me
 translation=Të caktuara nga unë
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Filtër
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Filtro sipas shkurtores së tastierës
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=Nuk u gjetën rezultate.
@@ -1270,6 +1290,50 @@ translation=Gjuha
 original=Change the display language.
 translation=Ndrysho gjuhën e aplikacionit.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Formati i datës
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Zgjidh si të shfaqen datat në të gjithë aplikacionin.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=I parazgjedhur (sipas cilësimeve rajonale)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Dita e parë e javës
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Zgjidh se në cilën ditë fillon java në kalendarë.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=E parazgjedhur ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=Formati 24-orësh
+
+[setting.about.option-digits]
+original=Digits
+translation=Shifrat
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Zgjidh shifrat që përdoren në emrat e shënimeve ditore, në shabllone dhe në data të tjera të formatuara.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Të parazgjedhura ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Formatet
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Receive insider builds
@@ -1325,6 +1389,10 @@ translation=Duke verifikuar...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Licensa nuk është e vlefshme: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Licenca nuk mund të verifikohej: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=Kërko në shtojcat e instaluara...
 original=Show installed only
 translation=Shfaq vetëm të instaluarat
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Filtër
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Nuk ka shtojca të instaluara.
@@ -2014,6 +2086,70 @@ translation=Shko në rreshtin e fundit
 original=Toggle keyboard
 translation=Shfaq/fshih tastierën
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Tastiera e formatimit
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Tastiera e blloqeve
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Tastiera e sistemit
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Rresht i ri
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Fshi prapa
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Zgjidh
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Zgjidh bllokun
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Hiq të gjitha përzgjedhjet
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=U kopjua
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Ngjyra e theksimit
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Gjuha e bllokut të kodit
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Tekst i thjeshtë
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Më shumë gjuhë
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Shto {{count}} foto
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Shto {{count}} foto
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Të gjitha fotot
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Konfiguro panelin mobile
@@ -2034,9 +2170,101 @@ translation=Bashkangjit një material
 original=Take photo
 translation=Bëj fotografi
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Zgjidh skedarin
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Kamera
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Fotot
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Skedarët
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Vizatim
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Skano
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Stilolaps
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Marker
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Gomë
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=E hollë
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Mesatare
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=E trashë
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Ngjyra
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=E zezë
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Ruaj si PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Vizatimi nuk mund të ruhej
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Skanimi nuk mund të ruhej
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Skaneri nuk mund të hapej
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Ta hedhësh poshtë këtë vizatim?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Hidh poshtë
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Ruaj si imazh
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Ruaj si imazhe
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Ndërro kamerën
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Nuk ka asnjë kamerë të disponueshme.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Për të bërë një foto, lejo qasjen te kamera në Cilësimet.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=Madhësia e imazhit: {{size}}px gjerësi
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Shënim i ri poshtë faqes...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Shënim poshtë faqes
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=Shpalos
 original=Collapse
 translation=Palos
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Zgjero shiritin anësor të majtë
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Ngushto shiritin anësor të majtë
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Zgjero shiritin anësor të djathtë
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Ngushto shiritin anësor të djathtë
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=Ruajtja e dokumentit me shënime "{{filepath}}" dështoi. {{message}}.
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=Tërhiq për të riorganizuar
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Modaliteti parazgjedhur i pamjes u ndryshua në pamja e leximit.
+original=Switched default view for new tabs to Read.
+translation=Pamja e parazgjedhur për skedat e reja u ndryshua në «Lexo».
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Pamja standarde u ndryshua në pamjen e përpunimit të tekstit.
+original=Switched default view for new tabs to Edit.
+translation=Pamja e parazgjedhur për skedat e reja u ndryshua në «Redakto».
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Modaliteti i burimit u caktua si pamja e parazgjedhur për skedat e reja.
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=Menaxho
 [interface.label-new-tab]
 original=New tab
 translation=Skedë e re
+
+[interface.label-menu]
+original=Menu
+translation=Menu
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=Pastro formatimin
 original=Quote
 translation=Citat
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Zgjidh datën
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Zgjidh orën
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Muaji i mëparshëm
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Muaji tjetër
+
+[interface.date-picker.button-today]
+original=Today
+translation=Sot
+
+[interface.date-picker.button-now]
+original=Now
+translation=Tani
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Pastro
+
 [interface.empty-state.empty]
 original=Empty
 translation=Bosh
@@ -2650,6 +2934,14 @@ translation=Gjej...
 original=Replace...
 translation=Zëvendëso...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Kopjo si Markdown
+
+[interface.menu.file]
+original=File
+translation=Skedar
+
 [interface.menu.edit]
 original=Edit
 translation=Përpuno
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=Lidh me skedën...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Modaliteti i burimit
+original=Source
+translation=Burimi
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Pamja e leximit
+original=Read
+translation=Lexo
 
 [interface.menu.add-property]
 original=Add file property
 translation=Shto veti skedari
+
+[interface.menu.add-property-short]
+original=Property
+translation=Veti
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=Zgjidh një emër për dosjen tënde fantastike.
 original=Location
 translation=Vendndodhja
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Zgjidh një vendndodhje për kasafortën tënde të re.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Cilësimet e parazgjedhura
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Kasaforta juaj e re do të vendoset në: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Cilësimet nga një kasafortë
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Nis me cilësimet e parazgjedhura, pa shtojca ose tema.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Kopjon cilësimet, shtojcat, temat, copëzat dhe shkurtoret e tastierës. Skedat e hapura dhe faqerojtësit nuk kopjohen.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Disa cilësime nuk mund të kopjoheshin nga kasaforta tjetër. Kjo kasafortë u hap me cilësimet që u kopjuan.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=Lidhu
 original=Create
 translation=Krijo
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Krijo kasafortë
+
 [interface.start-screen.button-back]
 original=Back
 translation=Mbrapsht
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Emri i kasafortës nuk mund të jetë bosh.
+original=Enter a name for the vault.
+translation=Vendos një emër për kasafortën.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Emri i kasafortës nuk mund të përfundojë me pikë.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=Në këtë vendndodhje ekziston tashmë një dosje me këtë emër.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Ju lutemi, zgjidhni një dosje të vlefshme.
+original=Choose a folder for the vault.
+translation=Zgjidh një dosje për kasafortën.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=Hap kasafortën
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=Hap kasafortën në modalitetin e kufizuar
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Veprim në pritje
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Veprim në pritje për {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Hidh poshtë veprimin
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Kjo lidhje të çon te kasaforta «{{vault}}», e cila nuk ndodhet në këtë pajisje.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=Titull në rresht
 original=Line numbers
 translation=Numrat e rreshtave
 
+[menu-items.properties]
+original=Properties
+translation=Vetitë
+
+[menu-items.backlinks]
+original=Backlinks
+translation=Lidhjet e prapme
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=Listë me pika
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=Palos më pak
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Modaliteti i burimit
+original=Source
+translation=Burimi
 
 [menu-items.reading-view]
-original=Reading View
-translation=Pamja e leximit
+original=Read
+translation=Lexo
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=Dosje e re
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Ndrysho rendin e rradhitjes
+original=Sort
+translation=Rendit
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=Hap lidhjet kthyese për dokumentin aktiv
 original=Toggle backlinks in document
 translation=Ndërro mes lidhjeve kthyese në dokument
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Lidhje të prapme në dokument
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Përmendje të referuara
@@ -5550,13 +5886,109 @@ translation=Frequency (nga e ulët në e lartë)
 original=Show nested tags
 translation=Shfaq etiketimet e degëzuara (nested)
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Palos të gjitha
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Bashko etiketat
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Zgjero të gjitha
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation=Etiketa {{newTag}} ekziston tashmë. Etiketa {{oldTag}} do të bashkohet me të.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Do të bashkohen edhe këto etiketa të ndërthurura:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Këto etiketa të ndërthurura ekzistojnë tashmë dhe do të bashkohen:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=dhe {{count}} të tjera
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=Do të ndryshojë {{count}} shënim.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=Do të ndryshojnë {{count}} shënime.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Bashko
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Po riemërtohen etiketat... {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Etiketa u riemërtua në {{count}} shënim
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Etiketa u riemërtua në {{count}} shënime
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Etiketa u bashkua në {{count}} shënim
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Etiketa u bashkua në {{count}} shënime
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} nën-etiketë
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} nën-etiketa
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Etiketa nuk u riemërtua: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Nuk u arrit të ndryshohej {{count}} shënim:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Nuk u arrit të ndryshoheshin {{count}} shënime:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Një etiketë nuk mund të zhvendoset brenda vetes.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Zhvendos te...
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Shkruaj etiketën ku dëshiron ta zhvendosësh
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=për ta zhvendosur nën një etiketë të re
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Niveli kryesor
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Nuk u gjet asnjë etiketë që përputhet.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Zhvendos nën {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Zhvendos në nivelin kryesor
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=Hap vetitë e skedarit
 original=Open daily note
 translation=Hap shënimin ditor
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Shfaq në listën e vetive
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Afishimi i faqes
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Shënimi poshtë faqes {{id}} nuk u gjet. Kliko për ta krijuar.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Përpunues
+original=Edit and Source
+translation=Redakto dhe Burimi
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Afishim
+original=Read
+translation=Lexo
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=Bookmark frequently used files and searches.
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Shfaq faqerojtësit
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Palos të gjitha
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Adds a status bar item to show and change the current editor mode.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Duke lexuar
+original=Read
+translation=Lexo
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Modaliteti i burimit
+original=Source
+translation=Burimi
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Parapamje e drejtpërdrejtë
+original=Edit
+translation=Redakto
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=Krijo një kasafortë të re
 original=Sync log
 translation=Proçesverbali i sinkronizimit
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Filtër
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Të gjitha
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=U zbulua shërbim konfliktues i sinkronizimit të skedarëve
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Paralajmërim: Kasaforta juaj duket se po përdor {{service}} si shërbim sinkronizimi nga palë e tretë. Nëse përdorni Obsidian Sync me këtë kasafortë, mund të hasni konflikte, dëmtim skedarësh ose humbje të dhënash.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Kjo dosje duket se sinkronizohet nga {{service}}. Nëse përdorni edhe Obsidian Sync me këtë dosje, mund të hasni konflikte ose humbje të dhënash.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Nëse po përdorni iCloud Drive, dosjet Documents dhe Desktop mund të sinkronizohen nga iCloud. Kjo mund të shkaktojë konflikte me Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive mund të sinkronizojë dosjet tuaja Documents dhe Desktop. Kjo mund të shkaktojë konflikte me Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=Kompozuesi i shënimeve
 original=Merge two notes or split one into two.
 translation=Bashkoni, ndani dhe ripërpunoni shënimet.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Konfirmo bashkimin e dokumenteve
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Pyet për konfirmim para bashkimit të dy dokumenteve.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=Teksti pas ekstraktimit
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=Bashko dokumentin aktual me një tjetër...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Bashko të gjithë dokumentin me...
+original=Merge file with...
+translation=Bashko skedarin me...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=për të bashkuar në krye
 original=Select file to merge into...
 translation=Përzgjidh një dokument për t'ju përbashkuar...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Bashko dokumentet
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Bashko {{count}} shënime
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Jeni të sigurt që doni të përbashkoni"{{file}}" në "{{destination}}"? "{{file}}" do fshihet.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Bashko shënimet
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation={{count}} element tjetër do të anashkalohet.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation={{count}} elemente të tjera do të anashkalohen.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Bashkimi u ndal te “{{file}}”. U bashkuan {{count}} nga {{total}} shënime në “{{destination}}”.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Ta shtosh përmbajtjen e “{{source}}” te “{{destination}}”?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Ta shtosh përmbajtjen e {{count}} shënimeve te “{{destination}}”?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Nëse zgjedh «Bashko», shënimi burimor do të zhvendoset në koshin e sistemit.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Nëse zgjedh «Bashko», shënimet burimore do të zhvendosen në koshin e sistemit.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Nëse zgjedh «Bashko», shënimi burimor do të zhvendoset në dosjen “.trash” të kasafortës sate.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Nëse zgjedh «Bashko», shënimet burimore do të zhvendosen në dosjen “.trash” të kasafortës sate.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Nëse zgjedh «Bashko», shënimi burimor do të fshihet përgjithmonë.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Nëse zgjedh «Bashko», shënimet burimore do të fshihen përgjithmonë.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Përbashko
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=Në një shënim të ri
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=Fshi rreshtin
 original=Delete column
 translation=Fshi kolonën
 
+[table.action-delete-table]
+original=Delete table
+translation=Fshi tabelën
+
 [table.action-align-left]
 original=Align left
 translation=Rreshto majtas
@@ -10185,6 +10665,10 @@ translation=Rreshto në qendër
 [table.action-align-right]
 original=Align right
 translation=Rreshto djathtas
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Rikthe rreshtimin e parazgjedhur të kolonës
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=Tabelë: {{command}}
 original=Callout type
 translation=Lloji i bllokut të theksimit
 
+[callout.type.note]
+original=Note
+translation=Shënim
+
+[callout.type.summary]
+original=Summary
+translation=Përmbledhje
+
 [callout.type.info]
 original=Info
 translation=Info
-
-[callout.type.important]
-original=Important
-translation=E rëndësishme
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=Pyetje
 [callout.type.warning]
 original=Warning
 translation=Paralajmërim
+
+[callout.type.failure]
+original=Failure
+translation=Dështim
+
+[callout.type.danger]
+original=Danger
+translation=Rrezik
 
 [callout.type.quote]
 original=Quote

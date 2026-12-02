@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=Alegeți modul implicit în care se deschide o filă Markdown nouă.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Modul de editare
+original=Edit
+translation=Editare
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Modul de citire
+original=Read
+translation=Citire
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Sursă
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=Comutați întotdeauna la filele nou create
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Atunci când deschideți o legătură într-o filă nouă, comutați imediat la aceasta.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Alegeți modul de editare implicit
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=Alegeți modul de editare implicit la crearea unui nou panou.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Modul sursă
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Modul de previzualizare în direct
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=Directorul în care vor fi create însemnările noi
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=Însemnările nou create vor apărea sub acest director. Setările din module vor suprascrie această opțiune.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Șablon implicit pentru însemnările noi
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Se folosește ori de câte ori creezi o însemnare goală, de exemplu prin comanda „Însemnare nouă”, din exploratorul de fișiere, din pânză sau prin legături către însemnări care nu există încă. Notele zilnice și însemnările unice folosesc propriile șabloane.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Fișierul șablon „{{template}}” nu a fost găsit.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=Utilizați meniurile native
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Meniurile din întreaga aplicație vor fi conforme sistemului de operare. Acestea nu vor fi afectate de tema aleasă de către dvs.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Interfață nativă
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Folosește butoanele, meniurile și câmpurile de căutare din iOS. Acestea nu sunt afectate de tema ta.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Folosește barele, meniurile și casetele de dialog din Android, în culorile temei tale.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Deschide directorul cu teme
@@ -1014,6 +1026,14 @@ translation=Atribuite
 original=Assigned by me
 translation=Atribuite manual
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Filtru
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Filtrează după combinația de taste
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=Nu s-au găsit rezultate.
@@ -1270,6 +1290,50 @@ translation=Alegeți limba interfeței
 original=Change the display language.
 translation=Alegeți limba care va fi folosită pentru interfața aplicației Obsidian.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Formatul datei
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Alege cum sunt afișate datele în întreaga aplicație.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Implicit (conform setărilor regionale)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Prima zi a săptămânii
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Alege ziua cu care începe săptămâna în calendare.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Implicit ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=Format orar de 24 de ore
+
+[setting.about.option-digits]
+original=Digits
+translation=Cifre
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Alege cifrele folosite în numele notelor zilnice, în șabloane și în alte date formatate.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Implicit ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Formate
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Alegeți să primiți versiuni de inițiat
@@ -1325,6 +1389,10 @@ translation=Se validează...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Licență invalidă: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Licența nu a putut fi verificată: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=Căutați prin modulele instalate...
 original=Show installed only
 translation=Afișați doar modulele instalate
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Filtru
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Nu există module instalate.
@@ -2014,6 +2086,70 @@ translation=Mergeți la ultima linie
 original=Toggle keyboard
 translation=Comutați tastatura
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Tastatură de formatare
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Tastatură pentru blocuri
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Tastatura sistemului
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Enter
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Backspace
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Selectează
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Selectează blocul
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Anulează toate selecțiile
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Copiat
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Culoarea de evidențiere
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Limbajul blocului de cod
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Text simplu
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Mai multe limbaje
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Adaugă {{count}} fotografie
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Adaugă fotografii ({{count}})
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Toate fotografiile
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Configurați bara de instrumente mobilă
@@ -2034,9 +2170,101 @@ translation=Inserați un atașament
 original=Take photo
 translation=Fă o fotografie
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Alege un fișier
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Cameră
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Fotografii
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Fișiere
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Desen
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Scanează
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Stilou
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Marker
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Radieră
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Subțire
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Mediu
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Gros
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Culoare
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Negru
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Salvează ca PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Desenul nu a putut fi salvat.
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Scanarea nu a putut fi salvată.
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Scanerul nu a putut fi deschis.
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Renunți la acest desen?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Renunță
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Salvează ca imagine
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Salvează ca imagini
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Schimbă camera
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Nu este disponibilă nicio cameră.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Permite accesul la cameră din Setări pentru a face o fotografie.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=Dimensiune imagine: lățime {{size}}px
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Notă de subsol nouă...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Notă de subsol
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=Extindeți
 original=Collapse
 translation=Restrângeți
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Extinde bara laterală din stânga
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Restrânge bara laterală din stânga
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Extinde bara laterală din dreapta
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Restrânge bara laterală din dreapta
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=Nu s-a putut salva fișierul „{{filepath}}”. {{message}}.
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=Trageți pentru a rearanja
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Ați setat modul de citire ca mod implicit.
+original=Switched default view for new tabs to Read.
+translation=Ați setat Citire ca mod implicit pentru filele noi.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Ați setat modul de editare ca mod implicit.
+original=Switched default view for new tabs to Edit.
+translation=Ați setat Editare ca mod implicit pentru filele noi.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Filele noi se vor deschide implicit în modul sursă.
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=Gestionați
 [interface.label-new-tab]
 original=New tab
 translation=Filă nouă
+
+[interface.label-menu]
+original=Menu
+translation=Meniu
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=Ștergeți formatarea
 original=Quote
 translation=Citat
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Alege data
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Alege ora
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Luna precedentă
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Luna următoare
+
+[interface.date-picker.button-today]
+original=Today
+translation=Astăzi
+
+[interface.date-picker.button-now]
+original=Now
+translation=Acum
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Șterge
+
 [interface.empty-state.empty]
 original=Empty
 translation=Gol
@@ -2650,6 +2934,14 @@ translation=Căutați...
 original=Replace...
 translation=Înlocuiți...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Copiază ca Markdown
+
+[interface.menu.file]
+original=File
+translation=Fișier
+
 [interface.menu.edit]
 original=Edit
 translation=Editați
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=Legați de filă...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Modul sursă
+original=Source
+translation=Sursă
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Modul de citire
+original=Read
+translation=Citire
 
 [interface.menu.add-property]
 original=Add file property
 translation=Adăugați o proprietate fișierului
+
+[interface.menu.add-property-short]
+original=Property
+translation=Proprietate
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=Alegeți un nume pentru seif.
 original=Location
 translation=Destinația
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Alegeți directorul noului seif.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Setări implicite
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Noul dvs. seif va fi plasat în: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Setări dintr-un seif
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Noul seif pornește cu setările implicite, fără module sau teme.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Se copiază setările, modulele, temele, fragmentele CSS și combinațiile de taste. Filele deschise și marcajele rămân în seiful original.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Unele setări nu au putut fi copiate din celălalt seif. Acest seif s-a deschis cu setările care au putut fi copiate.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=Conectați-vă
 original=Create
 translation=Creați
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Creează seiful
+
 [interface.start-screen.button-back]
 original=Back
 translation=Înapoi
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Numele seifului nu poate rămâne gol.
+original=Enter a name for the vault.
+translation=Introduceți un nume pentru seif.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Numele seifului nu se poate termina cu un punct.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=În această locație există deja un director cu acest nume.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Vă rugăm să alegeți un director valid.
+original=Choose a folder for the vault.
+translation=Alegeți un director pentru seif.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=Deschide seiful
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=Deschide seiful în mod restricționat
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Acțiune în așteptare
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Acțiune în așteptare pentru {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Renunță la acțiune
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Această legătură duce la seiful „{{vault}}”, care nu se află pe acest dispozitiv.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=Titlu inline
 original=Line numbers
 translation=Numere de linie
 
+[menu-items.properties]
+original=Properties
+translation=Proprietăți
+
+[menu-items.backlinks]
+original=Backlinks
+translation=Linkuri inverse
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=Listă cu marcator punctat
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=Pliază mai puțin
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Mod sursă
+original=Source
+translation=Sursă
 
 [menu-items.reading-view]
-original=Reading View
-translation=Mod de citire
+original=Read
+translation=Citire
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=Director nou
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Schimbă ordinea de sortare
+original=Sort
+translation=Sortează
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=Deschide referințele pentru fișierul curent
 original=Toggle backlinks in document
 translation=Comută linkurile inverse în document
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Linkuri inverse în document
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Mențiuni conectate
@@ -5550,13 +5886,109 @@ translation=Frecvența (mică la mare)
 original=Show nested tags
 translation=Afișează etichetele imbricate
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Restrânge tot
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Îmbină etichetele
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Extinde tot
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation=Eticheta {{newTag}} există deja. Eticheta {{oldTag}} va fi îmbinată cu aceasta.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Vor fi îmbinate și aceste etichete imbricate:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Aceste etichete imbricate există deja și vor fi îmbinate:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=și încă {{count}}
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=Se va modifica {{count}} însemnare.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=Însemnări care vor fi modificate: {{count}}.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Îmbină
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Se redenumesc etichetele... {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Etichetă redenumită în {{count}} însemnare
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Etichetă redenumită în {{count}} însemnări
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Etichete îmbinate în {{count}} însemnare
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Etichete îmbinate în {{count}} însemnări
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} etichetă imbricată
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} etichete imbricate
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Eticheta nu a putut fi redenumită: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Nu s-a putut modifica {{count}} însemnare:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Nu s-au putut modifica {{count}} însemnări:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=O etichetă nu poate fi mutată în propria ierarhie.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Mută în...
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Introdu eticheta în care vrei să muți
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=pentru a muta într-o etichetă nouă
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Nivel principal
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Nicio etichetă nu corespunde.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Mută în {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Mută la nivelul principal
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=Deschide proprietățile fișierului
 original=Open daily note
 translation=Deschide nota zilnică
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Afișează în lista de proprietăți
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Previzualizare pagină
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Nota de subsol {{id}} nu a fost găsită. Faceți clic pentru a crea.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Editor
+original=Edit and Source
+translation=Editare și Sursă
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Preview
+original=Read
+translation=Citire
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=Bookmark frequently used files and searches.
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Afișează marcajele
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Restrânge tot
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Adds a status bar item to show and change the current editor mode.
 
 [plugins.editor-status.read]
-original=Reading
+original=Read
 translation=Citire
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Mod sursă
+original=Source
+translation=Sursă
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Previzualizare în direct
+original=Edit
+translation=Editare
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=Creează un seif nou
 original=Sync log
 translation=Jurnal Sync
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Filtru
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Toate
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=S-a detectat un serviciu de sincronizare a fișierelor conflictual
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Avertisment: Seiful dvs. pare să folosească {{service}} ca serviciu terț de sincronizare. Dacă folosiți Obsidian Sync cu acest seif, este posibil să întâlniți conflicte, coruperea fișierelor sau pierderea datelor.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Acest director pare să fie sincronizat de {{service}}. Dacă folosiți și Obsidian Sync cu acest director, pot apărea conflicte sau pierderi de date.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Dacă folosiți iCloud Drive, folderele Documente și Desktop ar putea fi sincronizate de iCloud. Acest lucru poate cauza conflicte cu Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive poate sincroniza directoarele Documente și Desktop, ceea ce poate cauza conflicte cu Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=Compozitor de însemnări
 original=Merge two notes or split one into two.
 translation=Merge, split, and refactor notes.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Confirmă îmbinarea fișierelor
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Solicită confirmare înainte de a îmbina două fișiere.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=Text după extragere
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=Îmbină fișierul curent cu un alt fișier...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Îmbină întregul fișier cu...
+original=Merge file with...
+translation=Îmbină fișierul cu...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=pentru a îmbina la început
 original=Select file to merge into...
 translation=Selectați fișierul în care să se îmbine...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Îmbină fișierul
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Îmbină {{count}} însemnări
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Are you sure you want to merge "{{file}}" into "{{destination}}"? "{{file}}" will be deleted.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Îmbină însemnările
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=Se va omite încă {{count}} element.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=Se vor omite încă {{count}} elemente.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Îmbinarea s-a oprit la „{{file}}”. S-au îmbinat {{count}} din {{total}} însemnări în „{{destination}}”.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Adaugi conținutul din „{{source}}” în „{{destination}}”?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Adaugi în „{{destination}}” conținutul din {{count}} însemnări?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Dacă alegi „Îmbină”, însemnarea sursă va fi mutată în coșul de gunoi al sistemului.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Dacă alegi „Îmbină”, însemnările sursă vor fi mutate în coșul de gunoi al sistemului.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Dacă alegi „Îmbină”, însemnarea sursă va fi mutată în directorul „.trash” din seif.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Dacă alegi „Îmbină”, însemnările sursă vor fi mutate în directorul „.trash” din seif.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Dacă alegi „Îmbină”, însemnarea sursă va fi ștearsă definitiv.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Dacă alegi „Îmbină”, însemnările sursă vor fi șterse definitiv.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Îmbină
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=Într-o însemnare nouă
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=Șterge rândul
 original=Delete column
 translation=Șterge coloana
 
+[table.action-delete-table]
+original=Delete table
+translation=Șterge tabelul
+
 [table.action-align-left]
 original=Align left
 translation=Aliniază la stânga
@@ -10185,6 +10665,10 @@ translation=Aliniază la centru
 [table.action-align-right]
 original=Align right
 translation=Aliniază la dreapta
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Resetează alinierea coloanei
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=Tabel: {{command}}
 original=Callout type
 translation=Tip de explicație
 
+[callout.type.note]
+original=Note
+translation=Notă
+
+[callout.type.summary]
+original=Summary
+translation=Rezumat
+
 [callout.type.info]
 original=Info
 translation=Informații
-
-[callout.type.important]
-original=Important
-translation=Important
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=Întrebare
 [callout.type.warning]
 original=Warning
 translation=Avertisment
+
+[callout.type.failure]
+original=Failure
+translation=Eșec
+
+[callout.type.danger]
+original=Danger
+translation=Pericol
 
 [callout.type.quote]
 original=Quote

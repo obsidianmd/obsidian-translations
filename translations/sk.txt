@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=Predvolené zobrazenie, v ktorom sa otvorí nová karta Markdown.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Režim úprav
+original=Edit
+translation=Úpravy
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Režim čítania
+original=Read
+translation=Čítanie
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Režim zdroja
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=Otvoriť novú kartu v popredí
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Pri otvorení odkazu v novej karte, sa na ňu hneď prepne.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Predvolený režim úprav
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=Predvolený režim úprav, ktorý sa použije na nový panel.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Režim zdrojového kódu
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Režim živého náhľadu
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=Priečinok pre vytváranie nových poznámok
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=Novo vytvorené poznámky sa budú vytvárať pod týmto priečinkom. Nastavenia iných pluginov toto nastavenie prepíšu
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Predvolená šablóna pre nové poznámky
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Použije sa pri každom vytvorení prázdnej poznámky, napríklad príkazom „Nová poznámka“, cez prieskumník súborov, v nástroji Canvas alebo cez odkaz na poznámku, ktorá ešte neexistuje. Denné a jedinečné poznámky používajú vlastné šablóny.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Súbor šablóny „{{template}}“ sa nenašiel.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=Predvolené menu
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Menu v aplikácii sa bude zhodovať s operačným systémom. Menu nebude ovplyvnené témou.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Natívne rozhranie
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Používa tlačidlá, ponuky a vyhľadávacie polia systému iOS. Vaša téma ich vzhľad neovplyvní.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Používa lišty, ponuky a dialógové okná systému Android vo farbách vašej témy.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Otvoriť priečinok s témami
@@ -1014,6 +1026,14 @@ translation=Priradené
 original=Assigned by me
 translation=Priradené mnou
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Filter
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Filtrovať podľa klávesovej skratky
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=Nenašli sa žiadne výsledky.
@@ -1270,6 +1290,50 @@ translation=Jazyk
 original=Change the display language.
 translation=Zmena zobrazovaného jazyka.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Formát dátumu
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Vyberte, ako sa majú dátumy zobrazovať v celej aplikácii.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Predvolené (podľa miestnych nastavení)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Prvý deň v týždni
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Vyberte, ktorým dňom sa v kalendároch začína týždeň.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Predvolené ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24-hodinový formát času
+
+[setting.about.option-digits]
+original=Digits
+translation=Číslice
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Vyberte číslice, ktoré sa majú používať v názvoch denných poznámok, v šablónach a pri formátovaní ďalších dátumov.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Predvolené ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Formáty
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Dostávať insider buildy
@@ -1325,6 +1389,10 @@ translation=Overovanie...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Licencia je neplatná: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Licenciu sa nepodarilo overiť: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=Hľadať nainštalované pluginy...
 original=Show installed only
 translation=Zobraziť iba nainštalované
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Filter
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Nie sú nainštalované žiadne doplnky.
@@ -2014,6 +2086,70 @@ translation=Prejsť na posledný riadok
 original=Toggle keyboard
 translation=Klávesnica
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Klávesnica na formátovanie
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Klávesnica na prácu s blokmi
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Systémová klávesnica
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Return
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Backspace
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Vybrať
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Vybrať blok
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Zrušiť celý výber
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Skopírované
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Farba zvýraznenia
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Jazyk bloku kódu
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Obyčajný text
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Ďalšie jazyky
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Pridať {{count}} fotografiu
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Pridať fotografie ({{count}})
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Všetky fotografie
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Konfigurovať nástrojový panel
@@ -2034,9 +2170,101 @@ translation=Vložiť prílohu
 original=Take photo
 translation=Odfotiť
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Vybrať súbor
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Fotoaparát
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Fotografie
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Súbory
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Kresba
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Skenovať
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Pero
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Fixka
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Guma
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Tenký
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Stredný
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Hrubý
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Farba
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Čierna
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Uložiť ako PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Kresbu sa nepodarilo uložiť
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Sken sa nepodarilo uložiť
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Skener sa nepodarilo otvoriť
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Zahodiť túto kresbu?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Zahodiť
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Uložiť ako obrázok
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Uložiť ako obrázky
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Prepnúť fotoaparát
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Nie je k dispozícii žiadny fotoaparát.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Ak chcete nasnímať fotografiu, povoľte v nastaveniach prístup k fotoaparátu.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=Veľkosť obrázku: {{size}}px široký
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Nová poznámka pod čiarou...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Poznámka pod čiarou
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=Zobraziť postranný panel
 original=Collapse
 translation=Skryť postranný panel
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Rozbaliť ľavý bočný panel
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Zbaliť ľavý bočný panel
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Rozbaliť pravý bočný panel
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Zbaliť pravý bočný panel
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=Súbor "{{filepath}}" sa nepodarilo uložiť. {{message}}.
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=Pretiahnutím zmeníte usporiadanie
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Predvolený režim bol prepnutý na režim čítania.
+original=Switched default view for new tabs to Read.
+translation=Predvolené zobrazenie nových kariet bolo prepnuté na „Čítanie“.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Predvolený režim bol prepnutý na režim úprav.
+original=Switched default view for new tabs to Edit.
+translation=Predvolené zobrazenie nových kariet bolo prepnuté na „Úpravy“.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Predvolené zobrazenie nových kariet sa preplo na režim zdroja.
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=Spravovať
 [interface.label-new-tab]
 original=New tab
 translation=Nová karta
+
+[interface.label-menu]
+original=Menu
+translation=Ponuka
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=Odstrániť formátovanie
 original=Quote
 translation=Citácia
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Vybrať dátum
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Vybrať čas
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Predchádzajúci mesiac
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Nasledujúci mesiac
+
+[interface.date-picker.button-today]
+original=Today
+translation=Dnes
+
+[interface.date-picker.button-now]
+original=Now
+translation=Teraz
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Vymazať
+
 [interface.empty-state.empty]
 original=Empty
 translation=Prázdne
@@ -2650,6 +2934,14 @@ translation=Vyhľadať...
 original=Replace...
 translation=Nahradiť...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Kopírovať ako Markdown
+
+[interface.menu.file]
+original=File
+translation=Súbor
+
 [interface.menu.edit]
 original=Edit
 translation=Upraviť
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=Prepojiť s kartou...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Režim zdrojového kódu
+original=Source
+translation=Zdroj
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Režim čítania
+original=Read
+translation=Čítanie
 
 [interface.menu.add-property]
 original=Add file property
 translation=Pridať vlastnosť súboru
+
+[interface.menu.add-property-short]
+original=Property
+translation=Vlastnosť
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=Zadajte meno vášho úžasného trezoru.
 original=Location
 translation=Umiestnenie
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Zvoľte umiestnenie nového trezoru.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Predvolené nastavenia
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Váš novo vytvorený trezor bude umiestnený v: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Nastavenia z trezora
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Trezor bude mať predvolené nastavenia, bez doplnkov a tém.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Skopírujú sa nastavenia, doplnky, témy, úryvky a klávesové skratky. Otvorené karty a záložky sa neprenesú.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Niektoré nastavenia sa nepodarilo skopírovať z druhého trezora. Tento trezor sa otvoril s nastaveniami, ktoré sa podarilo skopírovať.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=Pripojiť
 original=Create
 translation=Vytvoriť
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Vytvoriť trezor
+
 [interface.start-screen.button-back]
 original=Back
 translation=Späť
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Meno trezoru nesmie byť prázdne.
+original=Enter a name for the vault.
+translation=Zadajte názov trezora.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Meno trezoru nesmie končiť bodkou.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=Na tomto mieste už existuje priečinok s týmto názvom.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Zvoľte prosím platný priečinok.
+original=Choose a folder for the vault.
+translation=Zvoľte priečinok pre trezor.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=Otvoriť trezor
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=Otvoriť trezor v obmedzenom režime
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Čakajúca akcia
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Čakajúca akcia pre trezor {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Zahodiť akciu
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Tento odkaz smeruje na trezor „{{vault}}“, ktorý nie je v tomto zariadení.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=Vložený názov
 original=Line numbers
 translation=Čísla riadkov
 
+[menu-items.properties]
+original=Properties
+translation=Vlastnosti
+
+[menu-items.backlinks]
+original=Backlinks
+translation=Spätné odkazy
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=Zoznam odrážok
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=Zrolovať menej
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Režim zdrojového kódu
+original=Source
+translation=Zdroj
 
 [menu-items.reading-view]
-original=Reading View
-translation=Režim čítania
+original=Read
+translation=Čítanie
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=Nový priečinok
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Zmena zoradenia
+original=Sort
+translation=Zoradiť
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=Otvoriť spätné odkazy v aktuálnom súbore
 original=Toggle backlinks in document
 translation=Zapnúť/vypnúť spätné odkazy v dokumente
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Spätné odkazy v dokumente
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Prepojené zmienky
@@ -5550,13 +5886,109 @@ translation=Zoradiť podľa počtu výskytu (od najmenšieho po najväčšie)
 original=Show nested tags
 translation=Zobraziť vnorené značky
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Zbaliť všetko
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Zlúčiť značky
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Rozbaliť všetko
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation=Značka {{newTag}} už existuje. Značka {{oldTag}} sa s ňou zlúči.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Zlúčia sa aj tieto vnorené značky:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Tieto vnorené značky už existujú a zlúčia sa:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=a ďalšie ({{count}})
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=Zmení sa {{count}} poznámka.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=Počet poznámok, ktoré sa zmenia: {{count}}.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Zlúčiť
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Premenúvajú sa značky… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Značka bola premenovaná v {{count}} poznámke
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Značka bola premenovaná v {{count}} poznámkach
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Značky boli zlúčené v {{count}} poznámke
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Značky boli zlúčené v {{count}} poznámkach
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} vnorená značka
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation=Vnorené značky: {{count}}
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Značku sa nepodarilo premenovať: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Nepodarilo sa zmeniť {{count}} poznámku:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Počet poznámok, ktoré sa nepodarilo zmeniť: {{count}}:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Značku nemožno presunúť do seba samej.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Presunúť do…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Zadajte značku, do ktorej chcete značku presunúť
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=na presunutie do novej značky
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Najvyššia úroveň
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Žiadne zodpovedajúce značky.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Presunúť do značky {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Presunúť na najvyššiu úroveň
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=Otvoriť vlastnosti súboru
 original=Open daily note
 translation=Otvoriť dennú poznámku
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Zobraziť v zozname vlastností
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Náhľad poznámky
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Poznámka pod čiarou {{id}} nebola nájdená. Kliknite pre vytvorenie.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Editor
+original=Edit and Source
+translation=Úpravy a zdroj
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Náhľad
+original=Read
+translation=Čítanie
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=Uložte si záložky často používaných súborov a hľadaní.
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Zobraziť záložky
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Zbaliť všetko
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Pridá položku stavového riadku na zobrazenie a zmenu aktuálneho módu editora.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Režim čítania
+original=Read
+translation=Čítanie
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Režim zdrojového kódu
+original=Source
+translation=Zdroj
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Živý náhľad
+original=Edit
+translation=Úpravy
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=Vytvoriť nový trezor
 original=Sync log
 translation=Záznam synchronizácií
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Filter
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Všetko
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=Bola zistená konfliktná služba synchronizácie súborov
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Varovanie: Váš trezor používa {{service}} ako synchronizačnú službu tretej strany. Ak použijete Obsidian Sync s týmto trezorom, môžu sa vyskytnúť konflikty, poškodenie súboru alebo hrozí strata dát.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Zdá sa, že tento priečinok synchronizuje služba {{service}}. Ak na jeho synchronizáciu použijete aj Obsidian Sync, môže dôjsť ku konfliktom alebo strate dát.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Ak používate iCloud Drive, vaše Dokumenty a Priečinky pracovnej plochy môžu byť synchronizované cez iCloud. To môže spôsobiť konflikty s Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive môže synchronizovať priečinky Dokumenty a Pracovná plocha, čo môže spôsobiť konflikty s Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=Zlučovač poznámok
 original=Merge two notes or split one into two.
 translation=Zlúčenie, rozdelenie a refaktorovanie poznámok.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Potvrdiť zlúčenie súboru
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Vyzvať pred zlúčením dvoch súborov.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=Text po extrakcií
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=Zlúčiť aktuálny súbor s ďalším súborom...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Zlúčiť celý súbor s...
+original=Merge file with...
+translation=Zlúčiť súbor s...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=zlúčiť navrchu
 original=Select file to merge into...
 translation=Vyberte súbor, do ktorého sa má zlúčiť...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Zlúčiť súbor
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Zlúčiť poznámky ({{count}})
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Ste si istý, že chcete zlúčiť "{{file}}" do "{{destination}}"? "{{file}}" bude odstránený.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Zlúčiť poznámky
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=Preskočí sa {{count}} ďalšia položka.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=Počet ďalších položiek, ktoré sa preskočia: {{count}}.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Zlučovanie sa zastavilo pri súbore „{{file}}“. Do poznámky „{{destination}}“ sa zlúčilo {{count}} z celkového počtu {{total}} poznámok.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Pridať obsah poznámky „{{source}}“ do poznámky „{{destination}}“?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Pridať obsah vybraných poznámok ({{count}}) do poznámky „{{destination}}“?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Po výbere možnosti Zlúčiť sa zdrojová poznámka presunie do systémového koša.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Po výbere možnosti Zlúčiť sa zdrojové poznámky presunú do systémového koša.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Po výbere možnosti Zlúčiť sa zdrojová poznámka presunie do priečinka „.trash“ vo vašom trezore.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Po výbere možnosti Zlúčiť sa zdrojové poznámky presunú do priečinka „.trash“ vo vašom trezore.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Po výbere možnosti Zlúčiť sa zdrojová poznámka natrvalo odstráni.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Po výbere možnosti Zlúčiť sa zdrojové poznámky natrvalo odstránia.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Zlúčiť
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=Do novej poznámky
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=Odstrániť riadok
 original=Delete column
 translation=Odstrániť stĺpec
 
+[table.action-delete-table]
+original=Delete table
+translation=Odstrániť tabuľku
+
 [table.action-align-left]
 original=Align left
 translation=Zarovnať vľavo
@@ -10185,6 +10665,10 @@ translation=Zarovnať na stred
 [table.action-align-right]
 original=Align right
 translation=Zarovnať vpravo
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Obnoviť predvolené zarovnanie stĺpca
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=Tabuľka: {{command}}
 original=Callout type
 translation=Typ upozornenia
 
+[callout.type.note]
+original=Note
+translation=Poznámka
+
+[callout.type.summary]
+original=Summary
+translation=Súhrn
+
 [callout.type.info]
 original=Info
 translation=Informácia
-
-[callout.type.important]
-original=Important
-translation=Dôležité
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=Otázka
 [callout.type.warning]
 original=Warning
 translation=Varovanie
+
+[callout.type.failure]
+original=Failure
+translation=Zlyhanie
+
+[callout.type.danger]
+original=Danger
+translation=Nebezpečenstvo
 
 [callout.type.quote]
 original=Quote

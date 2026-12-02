@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=Standardvyn som en ny markdownflik öppnas i.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Redigeringsvy
+original=Edit
+translation=Redigera
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Läsvy
+original=Read
+translation=Läs
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Källkodsläge
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=Fokusera alltid nya flikar
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=När en länk öppnas i en ny flik, byt till den automatiskt
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Standardskrivläge
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=Standardskrivläge som en ny panel börjar med.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Källkodsläge
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Förhandsvy
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=Mapp för att skapa nya anteckningar inuti
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=Nya filer kommer hamna under den här mappen. Tillägg kan sätta sig över det här.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Standardmall för nya anteckningar
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Används när du skapar en tom anteckning, till exempel med kommandot Ny anteckning, via filutforskaren, i Canvas eller via en länk till en anteckning som ännu inte finns. Dagliga anteckningar och unika anteckningar använder egna mallar.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Mallfilen ”{{template}}” hittades inte.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=Operativsystemets menyer
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Menyer i appen kommer matcha operativsystemet. De kommer inte påverkas av det valda temat.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Systemets gränssnitt
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Använd knappar, menyer och sökfält från iOS. De påverkas inte av ditt tema.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Använd Androids fält, menyer och dialogrutor med färgerna från ditt tema.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Öppna temamappen
@@ -1014,6 +1026,14 @@ translation=Tilldelade
 original=Assigned by me
 translation=Tilldelade av mig
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Filter
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Filtrera efter tangentbordsgenväg
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=Inga resultat hittades.
@@ -1270,6 +1290,50 @@ translation=Språk
 original=Change the display language.
 translation=Ändra visningsspråket.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Datumformat
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Välj hur datum visas i hela appen.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Standard (baserat på regionala inställningar)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Första veckodag
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Välj vilken dag veckan börjar på i kalendrar.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Standard ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24-timmarsformat
+
+[setting.about.option-digits]
+original=Digits
+translation=Siffror
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Välj vilka siffror som används i namn på dagliga anteckningar, i mallar och i andra formaterade datum.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Standard ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Format
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Få insider-byggen
@@ -1325,6 +1389,10 @@ translation=Validerar ...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Licens ogiltig: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Det gick inte att verifiera licensen: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=Sök efter installerade tillägg...
 original=Show installed only
 translation=Visa endast installerade
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Filter
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Inga tillägg installerade.
@@ -2014,6 +2086,70 @@ translation=Gå till sista raden
 original=Toggle keyboard
 translation=Växla tangentbord
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Formateringstangentbord
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Blocktangentbord
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Systemtangentbord
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Retur
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Backsteg
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Markera
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Markera block
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Avmarkera allt
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Kopierat
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Markeringsfärg
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Språk för kodblock
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Ofomaterad text
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Fler språk
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Lägg till {{count}} foto
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Lägg till {{count}} foton
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Alla foton
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Konfigurera mobilt verktygsfält
@@ -2034,9 +2170,101 @@ translation=Infoga bilaga
 original=Take photo
 translation=Ta foto
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Välj fil
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Kamera
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Foton
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Filer
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Teckning
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Skanna
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Penna
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Markeringspenna
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Suddgummi
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Tunn
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Medel
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Tjock
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Färg
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Svart
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Spara som PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Det gick inte att spara teckningen
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Det gick inte att spara skanningen
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Det gick inte att öppna skannern
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Vill du kassera teckningen?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Kassera
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Spara som bild
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Spara som bilder
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Byt kamera
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Ingen kamera är tillgänglig.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Tillåt åtkomst till kameran i Inställningar för att kunna ta ett foto.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=Bildstorlek: {{size}}px bred
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Ny fotnot...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Fotnot
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=Expandera
 original=Collapse
 translation=Kollapsa
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Expandera vänster sidopanel
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Vik in vänster sidopanel
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Expandera höger sidopanel
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Vik in höger sidopanel
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=Misslyckades med att spara filen "{{filepath}}". {{message}}.
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=Dra för att ordna om
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Bytte standardvy till läsvy.
+original=Switched default view for new tabs to Read.
+translation=Bytte standardvy för nya flikar till Läs.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Bytte standardvy till redigeringsvy.
+original=Switched default view for new tabs to Edit.
+translation=Bytte standardvy för nya flikar till Redigera.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Nya flikar öppnas nu som standard i källkodsläge.
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=Hantera
 [interface.label-new-tab]
 original=New tab
 translation=Ny flik
+
+[interface.label-menu]
+original=Menu
+translation=Meny
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=Rensa formatering
 original=Quote
 translation=Citat
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Välj datum
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Välj tid
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Föregående månad
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Nästa månad
+
+[interface.date-picker.button-today]
+original=Today
+translation=I dag
+
+[interface.date-picker.button-now]
+original=Now
+translation=Nu
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Rensa
+
 [interface.empty-state.empty]
 original=Empty
 translation=Tomt
@@ -2650,6 +2934,14 @@ translation=Sök...
 original=Replace...
 translation=Ersätt...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Kopiera som Markdown
+
+[interface.menu.file]
+original=File
+translation=Fil
+
 [interface.menu.edit]
 original=Edit
 translation=Redigera
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=Länka med flik...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Källkodsläge
+original=Source
+translation=Källkod
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Läsvy
+original=Read
+translation=Läs
 
 [interface.menu.add-property]
 original=Add file property
 translation=Lägg till filegenskap
+
+[interface.menu.add-property-short]
+original=Property
+translation=Egenskap
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=Välj ett namn för ditt fantastiska valv.
 original=Location
 translation=Plats
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Välj en plats för att placera ditt nya valv.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Standardinställningar
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Ditt nya valv kommer att placeras i: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Inställningar från ett valv
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Valvet skapas med standardinställningar, utan tillägg eller teman.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Inställningar, tillägg, teman, css-instick och tangentbordsgenvägar kopieras. Öppna flikar och bokmärken kopieras inte.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Vissa inställningar kunde inte kopieras från det andra valvet. Det här valvet öppnades med de inställningar som gick att kopiera.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=Anslut
 original=Create
 translation=Skapa
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Skapa valv
+
 [interface.start-screen.button-back]
 original=Back
 translation=Tillbaka
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Valvnamn kan inte vara tomt.
+original=Enter a name for the vault.
+translation=Ange ett namn för valvet.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Valvnamn kan inte sluta med en punkt.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=Det finns redan en mapp med det här namnet på den här platsen.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Vänligen välj en giltig mapp.
+original=Choose a folder for the vault.
+translation=Välj en mapp för valvet.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=Öppna valv
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=Öppna valv i begränsat läge
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Väntande åtgärd
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Väntande åtgärd för {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Kassera åtgärden
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Länken leder till valvet ”{{vault}}”, som inte finns på den här enheten.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=Inbäddad rubrik
 original=Line numbers
 translation=Radnummer
 
+[menu-items.properties]
+original=Properties
+translation=Egenskaper
+
+[menu-items.backlinks]
+original=Backlinks
+translation=Bakåtlänkar
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=Punktlista
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=Vik ut mindre
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Källkodsläge
+original=Source
+translation=Källkod
 
 [menu-items.reading-view]
-original=Reading View
-translation=Läsvy
+original=Read
+translation=Läs
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=Ny mapp
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Ändra sorteringsordning
+original=Sort
+translation=Sortera
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=Öppna bakåtlänkar för aktuell fil
 original=Toggle backlinks in document
 translation=Växla bakåtlänkar i dokument
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Bakåtlänkar i dokument
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Länkade omnämnanden
@@ -5550,13 +5886,109 @@ translation=Frekvens (låg till hög)
 original=Show nested tags
 translation=Visa inbäddade taggar
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Kollapsa alla
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Sammanfoga taggar
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Expandera alla
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} finns redan. {{oldTag}} kommer att sammanfogas med den.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Följande undertaggar kommer också att sammanfogas:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Följande undertaggar finns redan och kommer att sammanfogas:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=och {{count}} till
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation={{count}} anteckning kommer att ändras.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation={{count}} anteckningar kommer att ändras.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Sammanfoga
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Byter namn på taggar… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Bytte namn i {{count}} anteckning
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Bytte namn i {{count}} anteckningar
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Sammanfogade taggar i {{count}} anteckning
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Sammanfogade taggar i {{count}} anteckningar
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} underordnad tagg
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} underordnade taggar
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Det gick inte att byta namn på taggen: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Det gick inte att ändra {{count}} anteckning:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Det gick inte att ändra {{count}} anteckningar:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=En tagg kan inte flyttas in under sig själv.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Flytta till…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Skriv namnet på taggen du vill flytta till
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=för att flytta in under en ny tagg
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Översta nivån
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Inga matchande taggar.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Flytta in under {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Flytta till översta nivån
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=Öppna filegenskaper
 original=Open daily note
 translation=Öppna daglig anteckning
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Visa i egenskapslistan
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Sidförhandsvisning
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Fotnot {{id}} hittades inte. Klicka för att skapa.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Redigerare
+original=Edit and Source
+translation=Redigera och Källkod
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Förhandsvisning
+original=Read
+translation=Läs
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=Bokmärk ofta använda filer och sökningar.
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Visa bokmärken
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Kollapsa alla
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Lägger till ett statusfältselement för att visa och ändra det aktuella redigeringsläget.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Läsning
+original=Read
+translation=Läs
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Källkodsläge
+original=Source
+translation=Källkod
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Förhandsvisning
+original=Edit
+translation=Redigera
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=Skapa nytt valv
 original=Sync log
 translation=Sync-logg
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Filter
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Alla
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=Konflikterande filsynkroniseringstjänst upptäckt
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Varning: Ditt valv verkar använda {{service}} som en tredje parts synkroniseringstjänst. Om du använder Obsidian Sync med detta valv kan du stöta på konflikter, filkorruption eller dataförlust.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Den här mappen verkar synkroniseras av {{service}}. Om du även använder Obsidian Sync med den här mappen kan det orsaka konflikter eller dataförlust.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Om du använder iCloud Drive kan dina Dokument- och Skrivbordsmappar synkroniseras av iCloud. Detta kan orsaka konflikter med Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive kan synkronisera dina mappar Dokument och Skrivbord, vilket kan orsaka konflikter med Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=Anteckningshantering
 original=Merge two notes or split one into two.
 translation=Slå samman, dela och omstrukturera anteckningar.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Bekräfta filsammanfogning
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Fråga innan du slår samman två filer.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=Text efter extraktion
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=Slå samman aktuell fil med en annan fil...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Slå samman hela filen med...
+original=Merge file with...
+translation=Sammanfoga filen med...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=för att slå samman överst
 original=Select file to merge into...
 translation=Välj fil att slå samman till...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Slå samman fil
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Sammanfoga {{count}} anteckningar
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Är du säker på att du vill slå samman "{{file}}" till "{{destination}}"? "{{file}}" kommer att raderas.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Sammanfoga anteckningar
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation={{count}} annat objekt hoppas över.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation={{count}} andra objekt hoppas över.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Sammanfogningen avbröts vid ”{{file}}”. {{count}} av {{total}} anteckningar sammanfogades med ”{{destination}}”.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Vill du lägga till innehållet från ”{{source}}” i ”{{destination}}”?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Vill du lägga till innehållet från {{count}} anteckningar i ”{{destination}}”?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Om du väljer Sammanfoga flyttas källanteckningen till systemets papperskorg.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Om du väljer Sammanfoga flyttas källanteckningarna till systemets papperskorg.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Om du väljer Sammanfoga flyttas källanteckningen till mappen ”.trash” i ditt valv.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Om du väljer Sammanfoga flyttas källanteckningarna till mappen ”.trash” i ditt valv.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Om du väljer Sammanfoga raderas källanteckningen permanent.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Om du väljer Sammanfoga raderas källanteckningarna permanent.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Slå samman
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=Till ny anteckning
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=Radera rad
 original=Delete column
 translation=Radera kolumn
 
+[table.action-delete-table]
+original=Delete table
+translation=Radera tabell
+
 [table.action-align-left]
 original=Align left
 translation=Justera vänster
@@ -10185,6 +10665,10 @@ translation=Justera mitten
 [table.action-align-right]
 original=Align right
 translation=Justera höger
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Återställ kolumnjustering
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=Tabell: {{command}}
 original=Callout type
 translation=Callout-typ
 
+[callout.type.note]
+original=Note
+translation=Anteckning
+
+[callout.type.summary]
+original=Summary
+translation=Sammanfattning
+
 [callout.type.info]
 original=Info
 translation=Info
-
-[callout.type.important]
-original=Important
-translation=Viktigt
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=Fråga
 [callout.type.warning]
 original=Warning
 translation=Varning
+
+[callout.type.failure]
+original=Failure
+translation=Misslyckande
+
+[callout.type.danger]
+original=Danger
+translation=Fara
 
 [callout.type.quote]
 original=Quote

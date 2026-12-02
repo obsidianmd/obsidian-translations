@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=একটি নতুন Markdown ট্যাব যে ডিফল্ট ভিউতে খোলা হয়।
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=সম্পাদনা রূপ
+original=Edit
+translation=সম্পাদনা
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=পঠন রূপ
+original=Read
+translation=পঠন
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=সোর্স
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=সর্বদা নতুন ট্যাবগুলিতে �
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=যখন আপনি একটি নতুন ট্যাবে একটি লিঙ্ক খুলবেন, তখনই ওই ট্যাবটা আপনার সামনে খুলে যাবে।
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=সম্পাদনা রূপের ডিফল্ট
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=ডিফল্টে মার্কডাউন ফাইল যেভাবে দেখা যাবে।
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=সোর্স মোড
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=লাইভ প্রিভিউ
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=নতুন নোট যে ফোল্ডারে বানা�
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=নতুন তৈরি নোটগুলি এই ফোল্ডারের নীচে প্রদর্শিত হবে। প্লাগইন সেটিংস এটিকে অগ্রাহ্য করতে পারবে।
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=নতুন নোটের ডিফল্ট টেমপ্লেট
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=‘নতুন নোট’ কমান্ড, ফাইল এক্সপ্লোরার, ক্যানভাস বা এখনো তৈরি হয়নি এমন নোটের লিঙ্ক থেকে খালি নোট তৈরি করলে এই টেমপ্লেট ব্যবহার করা হয়। দৈনিক নোট ও অনন্য নোটের জন্য আলাদা টেমপ্লেট ব্যবহার করা হয়।
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=“{{template}}” টেমপ্লেট ফাইলটি পাওয়া যায়নি।
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=নেটিভ মেনুস
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=অ্যাপ জুড়ে থাকা মেনুগুলি অপারেটিং সিস্টেমের সাথে মিলবে। আপনার থিমের দ্বারা সেগুলি প্রভাবিত হবে না।
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=নেটিভ ইন্টারফেস
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=iOS-এর বোতাম, মেনু ও অনুসন্ধান ক্ষেত্র ব্যবহার করুন। আপনার থিম এগুলোর চেহারায় কোনো প্রভাব ফেলবে না।
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=আপনার থিমের রঙে Android-এর বার, মেনু ও ডায়ালগ ব্যবহার করুন।
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=থিম ফোল্ডার খুলুন
@@ -1014,6 +1026,14 @@ translation=নির্ধারিত
 original=Assigned by me
 translation=আমি নির্ধারণ করেছি
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=ফিল্টার
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=কীবোর্ড শর্টকাট দিয়ে ফিল্টার করুন
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=কোনো ফলাফল পাওয়া যায়নি।
@@ -1270,6 +1290,50 @@ translation=ভাষা
 original=Change the display language.
 translation=ভাষা পরিবর্তন করুন।
 
+[setting.about.option-date-format]
+original=Date format
+translation=তারিখের বিন্যাস
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=অ্যাপের সব জায়গায় তারিখ কীভাবে দেখানো হবে তা বেছে নিন।
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=ডিফল্ট (ভাষা ও অঞ্চল অনুযায়ী)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=সপ্তাহের প্রথম দিন
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=ক্যালেন্ডারে সপ্তাহ কোন দিন থেকে শুরু হবে তা বেছে নিন।
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=ডিফল্ট ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=২৪ ঘণ্টার সময় বিন্যাস
+
+[setting.about.option-digits]
+original=Digits
+translation=অঙ্ক
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=দৈনিক নোটের নাম, টেমপ্লেট ও অন্যান্য বিন্যাসে দেখানো তারিখে কোন অঙ্ক ব্যবহার করা হবে তা বেছে নিন।
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=ডিফল্ট ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=বিন্যাস
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=ইনসাইডার বিল্ডস
@@ -1325,6 +1389,10 @@ translation=যাচাই করা হচ্ছে...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=লাইসেন্স অবৈধ: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=লাইসেন্স যাচাই করা যায়নি: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=ইনস্টলড প্লাগইন অনুসন্ধা
 original=Show installed only
 translation=শুধুমাত্র ইনস্টলড প্লাগইনগুলো দেখান
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=ফিল্টার
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=কোনো প্লাগইন ইনস্টল করা নেই।
@@ -2014,6 +2086,70 @@ translation=শেষ লাইনে যান
 original=Toggle keyboard
 translation=কীবোর্ড খুলুন
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=বিন্যাসের কীবোর্ড
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=ব্লক কীবোর্ড
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=সিস্টেম কীবোর্ড
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=রিটার্ন
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=ব্যাকস্পেস
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=নির্বাচন করুন
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=ব্লক নির্বাচন করুন
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=সব নির্বাচন বাতিল করুন
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=কপি হয়েছে
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=হাইলাইটের রং
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=কোড ব্লকের ভাষা
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=সাধারণ টেক্সট
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=আরও ভাষা
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation={{count}}টি ছবি যোগ করুন
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation={{count}}টি ছবি যোগ করুন
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=সব ছবি
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=টুলবার ঠিক করুন
@@ -2034,9 +2170,101 @@ translation=আটাচমেন্ট যোগ করুন
 original=Take photo
 translation=ছবি তুলুন
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=ফাইল বেছে নিন
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=ক্যামেরা
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=ছবি
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=ফাইল
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=আঁকুন
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=স্ক্যান করুন
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=কলম
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=মার্কার
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=ইরেজার
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=সরু
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=মাঝারি
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=মোটা
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=রং
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=কালো
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=PDF হিসেবে সংরক্ষণ করুন
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=আঁকা ছবিটি সংরক্ষণ করা যায়নি
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=স্ক্যানটি সংরক্ষণ করা যায়নি
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=স্ক্যানার খোলা যায়নি
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=আঁকা ছবিটি বাতিল করবেন?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=বাতিল করুন
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=ছবি হিসেবে সংরক্ষণ করুন
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=আলাদা ছবি হিসেবে সংরক্ষণ করুন
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=ক্যামেরা বদলান
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=কোনো ক্যামেরা উপলভ্য নেই।
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=ছবি তুলতে সেটিংসে ক্যামেরা ব্যবহারের অনুমতি দিন।
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=ছবির সাইজ: প্রস্থ {{size}}px
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=নতুন পাদটীকা...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=পাদটীকা
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=বিস্তার
 original=Collapse
 translation=বন্ধ
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=বাঁ পাশের সাইডবার বিস্তার করুন
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=বাঁ পাশের সাইডবার বন্ধ করুন
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=ডান পাশের সাইডবার বিস্তার করুন
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=ডান পাশের সাইডবার বন্ধ করুন
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation="{{filepath}}" ফাইলটি সংরক্ষণ করা যায়নি|{{message}}|
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=পুনরায় সাজানোর জন্য টেনে আনুন
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=ডিফল্ট থেকে পঠন রূপে পরিবর্তন করা হয়েছে।
+original=Switched default view for new tabs to Read.
+translation=নতুন ট্যাবের ডিফল্ট ভিউ পঠনে পরিবর্তন করা হয়েছে।
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=ডিফল্ট থেকে সম্পাদনা রূপে স্যুইচ করা হয়েছে।
+original=Switched default view for new tabs to Edit.
+translation=নতুন ট্যাবের ডিফল্ট ভিউ সম্পাদনায় পরিবর্তন করা হয়েছে।
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=নতুন ট্যাবের ডিফল্ট ভিউ সোর্স মোডে বদলানো হয়েছে।
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=পরিচালনা
 [interface.label-new-tab]
 original=New tab
 translation=নতুন ট্যাব
+
+[interface.label-menu]
+original=Menu
+translation=মেনু
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=পরিষ্কার করুন ফরম্যাটিং
 original=Quote
 translation=উদ্ধৃতি
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=তারিখ বেছে নিন
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=সময় বেছে নিন
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=আগের মাস
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=পরের মাস
+
+[interface.date-picker.button-today]
+original=Today
+translation=আজ
+
+[interface.date-picker.button-now]
+original=Now
+translation=এখন
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=মুছুন
+
 [interface.empty-state.empty]
 original=Empty
 translation=খালি
@@ -2650,6 +2934,14 @@ translation=খুঁজুন...
 original=Replace...
 translation=প্রতিস্থাপন করুন...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Markdown হিসেবে কপি করুন
+
+[interface.menu.file]
+original=File
+translation=ফাইল
+
 [interface.menu.edit]
 original=Edit
 translation=সম্পাদনা
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=ট্যাবের সাথে লিঙ্ক করুন...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=সোর্স মোড
+original=Source
+translation=সোর্স
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=রিডিং ভিউ
+original=Read
+translation=পঠন
 
 [interface.menu.add-property]
 original=Add file property
 translation=ফাইল প্রপার্টি যোগ করুন
+
+[interface.menu.add-property-short]
+original=Property
+translation=বৈশিষ্ট্য
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=আপনার ভল্টের জন্য একটি না�
 original=Location
 translation=অবস্থান
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=আপনার নতুন ভল্ট রাখার জন্য একটি জায়গা বেছে নিন।
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=ডিফল্ট সেটিংস
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=আপনার নতুন ভল্ট এখানে রাখা হবে: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=অন্য ভল্টের সেটিংস
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=ডিফল্ট সেটিংস দিয়ে শুরু হবে। কোনো প্লাগইন বা থিম থাকবে না।
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=সেটিংস, প্লাগইন, থিম, স্নিপেট ও কীবোর্ড শর্টকাট কপি হবে। খোলা ট্যাব ও বুকমার্ক কপি হবে না।
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=অন্য ভল্ট থেকে কিছু সেটিংস কপি করা যায়নি। যে সেটিংসগুলো কপি করা গেছে, সেগুলো দিয়েই এই ভল্ট খোলা হয়েছে।
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=সংযোগ
 original=Create
 translation=তৈরি
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=ভল্ট তৈরি করুন
+
 [interface.start-screen.button-back]
 original=Back
 translation=পিছনে
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=ভল্টের নাম ফাঁকা রাখা যাবে না।
+original=Enter a name for the vault.
+translation=ভল্টের নাম লিখুন।
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=ভল্টের নাম ডট(.) দিয়ে শেষ হতে পারবে না।
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=এই অবস্থানে একই নামে একটি ফোল্ডার আগে থেকেই আছে।
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=অনুগ্রহ করে একটি বৈধ ফোল্ডার নির্বাচন করুন।
+original=Choose a folder for the vault.
+translation=ভল্টের জন্য একটি ফোল্ডার নির্বাচন করুন।
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=ভল্ট খুলুন
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=সীমাবদ্ধ মোডে ভল্ট খুলুন
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=অপেক্ষমাণ কাজ
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation={{vault}}-এর জন্য অপেক্ষমাণ কাজ
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=কাজটি বাতিল করুন
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=এই লিঙ্কটি “{{vault}}” নামের একটি ভল্টের জন্য, যা এই ডিভাইসে নেই।
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=ইনলাইন শিরোনাম
 original=Line numbers
 translation=লাইন নম্বর
 
+[menu-items.properties]
+original=Properties
+translation=বৈশিষ্ট্য
+
+[menu-items.backlinks]
+original=Backlinks
+translation=ব্যাকলিংক
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=বুলেট তালিকা
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=কম ভাঁজ করুন
 
 [menu-items.source-mode]
-original=Source Mode
-translation=সোর্স মোড
+original=Source
+translation=সোর্স
 
 [menu-items.reading-view]
-original=Reading View
-translation=পঠন মোড
+original=Read
+translation=পঠন
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=নতুন ফোল্ডার
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=সাজানোর ক্রম পরিবর্তন করুন
+original=Sort
+translation=সাজানো
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=বর্তমান ফাইলের ব্যাকলিঙ্
 original=Toggle backlinks in document
 translation=ডকুমেন্টের শেষে ব্যাকলিঙ্ক দেখান
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=ডকুমেন্টের ব্যাকলিঙ্ক
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=লিঙ্ক করা মেনশন
@@ -5550,13 +5886,109 @@ translation=ব্যবহার (কম থেকে বেশি)
 original=Show nested tags
 translation=নেস্টেড ট্যাগ দেখান
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=সব ভাঁজ করুন
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=ট্যাগ একত্রিত করুন
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=সব প্রসারিত করুন
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} আগে থেকেই আছে। {{oldTag}} এর সঙ্গে একত্রিত করা হবে।
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=এই উপ-ট্যাগগুলোও একত্রিত করা হবে:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=এই উপ-ট্যাগগুলো আগে থেকেই আছে এবং সেগুলো একত্রিত করা হবে:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=এবং আরও {{count}}টি
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation={{count}}টি নোটে পরিবর্তন হবে।
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation={{count}}টি নোটে পরিবর্তন হবে।
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=একত্রিত করুন
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=ট্যাগগুলোর নাম পরিবর্তন করা হচ্ছে... {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation={{count}}টি নোটে নাম পরিবর্তন করা হয়েছে
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation={{count}}টি নোটে নাম পরিবর্তন করা হয়েছে
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation={{count}}টি নোটে ট্যাগ একত্রিত করা হয়েছে
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation={{count}}টি নোটে ট্যাগ একত্রিত করা হয়েছে
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}}টি অধীনস্থ ট্যাগ
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}}টি অধীনস্থ ট্যাগ
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=ট্যাগের নাম পরিবর্তন করা যায়নি: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation={{count}}টি নোট পরিবর্তন করা যায়নি:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation={{count}}টি নোট পরিবর্তন করা যায়নি:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=কোনো ট্যাগকে তার নিজের অধীনে সরানো যায় না।
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=সরান...
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=যে ট্যাগের অধীনে সরাতে চান, সেটির নাম লিখুন
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=নতুন ট্যাগের অধীনে সরাতে
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=শীর্ষ স্তর
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=মিলে যায় এমন কোনো ট্যাগ নেই।
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation={{tag}}-এর অধীনে সরান
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=শীর্ষ স্তরে সরান
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=ফাইল প্রপার্টি খুলুন
 original=Open daily note
 translation=ডেইলি নোট খুলুন
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=বৈশিষ্ট্যের তালিকায় দেখান
+
 [plugins.page-preview.name]
 original=Page preview
 translation=পৃষ্টার প্রিভিউ
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=ফুটনোট {{id}} খুঁজে পাওয়া যায়নি। তৈরি করতে ক্লিক করুন।
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=সম্পাদক
+original=Edit and Source
+translation=সম্পাদনা ও সোর্স
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=প্রিভিউ
+original=Read
+translation=পঠন
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=বারংবার ব্যবহৃত ফাইল ও অন�
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=বুকমার্ক দেখান
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=সব সংকুচিত করুন
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=বর্তমান সম্পাদক মোড দেখাতে ও পরিবর্তন করতে স্ট্যাটাস বারে আইটেম যোগ করে।
 
 [plugins.editor-status.read]
-original=Reading
+original=Read
 translation=পঠন
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=সোর্স মোড
+original=Source
+translation=সোর্স
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=লাইভ প্রিভিউ
+original=Edit
+translation=সম্পাদনা
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=নতুন ভল্ট তৈরি করুন
 original=Sync log
 translation=সিঙ্ক লগ
 
+[plugins.sync.label-filter]
+original=Filter
+translation=ফিল্টার
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=সব
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=তৃতীয় পক্ষের সিঙ্ক সার্ভিসের সাথে দ্বন্দ্ব সনাক্ত হয়েছে
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=সতর্কতা: আপনার ভল্টে {{service}} তৃতীয় পক্ষের সিঙ্ক সার্ভিস হিসেবে ব্যবহৃত হচ্ছে। এই ভল্টে Obisidian Sync ব্যবহার করলে ফাইল কনফ্লিক্ট, ডেটা ক্ষতি বা করাপশন হতে পারে।
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=মনে হচ্ছে এই ফোল্ডারটি {{service}} দিয়ে সিঙ্ক করা হচ্ছে। একই ফোল্ডারে Obsidian Sync-ও ব্যবহার করলে দ্বন্দ্ব দেখা দিতে পারে বা ডেটা হারিয়ে যেতে পারে।
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=আপনি যদি iCloud Drive ব্যবহার করেন, তাহলে আপনার Documents ও Desktop ফোল্ডার iCloud দ্বারা সিঙ্ক হতে পারে। এটি Obisidian Sync এর সাথে দ্বন্দ্ব তৈরি করতে পারে।
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive আপনার Documents ও Desktop ফোল্ডার সিঙ্ক করতে পারে, যা Obsidian Sync-এর সাথে দ্বন্দ্ব তৈরি করতে পারে।
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=নোট কম্পোজার
 original=Merge two notes or split one into two.
 translation=নোট মার্জ, বিভক্ত ও পুনর্গঠন করুন।
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=ফাইল মার্জ নিশ্চিতকরণ
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=দুটি ফাইল মার্জ করার আগে নিশ্চিতকরণ দেখান।
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=এক্সট্রাকশনের পর টেক্সট
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=বর্তমান ফাইল অন্য একটি ফাইলের সাথে মার্জ করুন...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=সম্পূর্ণ ফাইল মার্জ করুন...
+original=Merge file with...
+translation=অন্য ফাইলের সঙ্গে একত্রিত করুন...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=উপরে মার্জ করতে
 original=Select file to merge into...
 translation=যে ফাইলে মার্জ করবেন তা নির্বাচন করুন...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=ফাইল মার্জ করুন
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation={{count}}টি নোট একত্রিত করুন
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=আপনি কি নিশ্চিতভাবে "{{file}}" ফাইলটি "{{destination}}" এ মার্জ করতে চান? "{{file}}" মুছে ফেলা হবে।
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=নোট একত্রিত করুন
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=আরও {{count}}টি আইটেম বাদ দেওয়া হবে।
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=আরও {{count}}টি আইটেম বাদ দেওয়া হবে।
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=“{{file}}” ফাইলে এসে একত্রিত করার কাজ থেমে গেছে। মোট {{total}}টি নোটের মধ্যে {{count}}টি “{{destination}}”-এ একত্রিত করা হয়েছে।
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=“{{source}}”-এর বিষয়বস্তু “{{destination}}”-এ যোগ করবেন?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation={{count}}টি নোটের বিষয়বস্তু “{{destination}}”-এ যোগ করবেন?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=‘একত্রিত করুন’ বেছে নিলে উৎস নোটটি সিস্টেমের ট্র্যাশে সরানো হবে।
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=‘একত্রিত করুন’ বেছে নিলে উৎস নোটগুলো সিস্টেমের ট্র্যাশে সরানো হবে।
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=‘একত্রিত করুন’ বেছে নিলে উৎস নোটটি আপনার ভল্টের “.trash” ফোল্ডারে সরানো হবে।
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=‘একত্রিত করুন’ বেছে নিলে উৎস নোটগুলো আপনার ভল্টের “.trash” ফোল্ডারে সরানো হবে।
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=‘একত্রিত করুন’ বেছে নিলে উৎস নোটটি স্থায়ীভাবে মুছে ফেলা হবে।
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=‘একত্রিত করুন’ বেছে নিলে উৎস নোটগুলো স্থায়ীভাবে মুছে ফেলা হবে।
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=মার্জ করুন
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=নতুন নোটে
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=সারি মুছুন
 original=Delete column
 translation=শ্রেণী মুছুন
 
+[table.action-delete-table]
+original=Delete table
+translation=টেবিল মুছুন
+
 [table.action-align-left]
 original=Align left
 translation=বামে সারিবদ্ধ করুন
@@ -10185,6 +10665,10 @@ translation=মাঝখানে সারিবদ্ধ করুন
 [table.action-align-right]
 original=Align right
 translation=ডানে সারিবদ্ধ করুন
+
+[table.action-align-default]
+original=Reset column alignment
+translation=কলামের সারিবিন্যাস ডিফল্টে ফেরান
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=টেবিল: {{command}}
 original=Callout type
 translation=কলআউট ধরন
 
+[callout.type.note]
+original=Note
+translation=নোট
+
+[callout.type.summary]
+original=Summary
+translation=সারাংশ
+
 [callout.type.info]
 original=Info
 translation=তথ্য
-
-[callout.type.important]
-original=Important
-translation=গুরুত্বপূর্ণ
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=প্রশ্ন
 [callout.type.warning]
 original=Warning
 translation=সতর্কতা
+
+[callout.type.failure]
+original=Failure
+translation=ব্যর্থতা
+
+[callout.type.danger]
+original=Danger
+translation=বিপদ
 
 [callout.type.quote]
 original=Quote

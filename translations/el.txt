@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=Η προεπιλεγμένη εμφάνιση που ανοίγουν τα νέα παράθυρα.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Λειτουργία επεξεργασίας
+original=Edit
+translation=Επεξεργασία
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Λειτουργία ανάγνωσης
+original=Read
+translation=Ανάγνωση
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Πηγαίος κώδικας
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=Πάντα εστίαση σε νέα καρτέλα
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Όταν ανοιχτεί σύνδεσμος σε νέα καρτέλα, άμεση εναλλαγή στη καρτέλα.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Προεπιλεγμένη λειτουργία επεξεργασίας
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=Προεπιλεγμένη λειτουργία επεξεργασίας που ανοίγουν τα νέα παράθυρα.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Λειτουργία κώδικα
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Ζωντανή προεπισκόπηση
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=Φάκελος που θα δημιουργούνται καινού
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=Καινούργιες σημειώσεις θα εμφανίζονται κάτω από αυτό τον φάκελο. Οι ρυθμίσεις προσθέτων παρακάμπτουν αυτή την επιλογή.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Προεπιλεγμένο πρότυπο για νέες σημειώσεις
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Χρησιμοποιείται κάθε φορά που δημιουργείτε μια κενή σημείωση, για παράδειγμα μέσω της εντολής «Νέα σημείωση», της εξερεύνησης αρχείων, του Καμβά ή συνδέσμων προς σημειώσεις που δεν υπάρχουν ακόμη. Οι ημερήσιες σημειώσεις και οι μοναδικές σημειώσεις χρησιμοποιούν τα δικά τους πρότυπα.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Το αρχείο προτύπου «{{template}}» δεν βρέθηκε.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=Έμφυτα μενού
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Τα μενού της εφαρμογή θα ταιριάξουν με αυτά του συστήματος. Δεν θα επηρεαστούν από το θέμα.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Διεπαφή συστήματος
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Χρησιμοποιήστε τα κουμπιά, τα μενού και τα πεδία αναζήτησης του iOS. Το θέμα σας δεν επηρεάζει την εμφάνισή τους.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Χρησιμοποιήστε τις γραμμές, τα μενού και τα παράθυρα διαλόγου του Android με τα χρώματα του θέματός σας.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Άνοιγμα φακέλου θεμάτων
@@ -1014,6 +1026,14 @@ translation=Ορίσμένα
 original=Assigned by me
 translation=Ορισμένα από εμένα
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Φίλτρο
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Φιλτράρισμα κατά συντόμευση πληκτρολογίου
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=Δεν βρέθηκαν αποτελέσματα.
@@ -1270,6 +1290,50 @@ translation=Γλώσσα
 original=Change the display language.
 translation=Αλλάξτε την γλώσσα.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Μορφή ημερομηνίας
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Επιλέξτε πώς θα εμφανίζονται οι ημερομηνίες σε όλη την εφαρμογή.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Προεπιλογή (βάσει τοπικών ρυθμίσεων)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Πρώτη ημέρα της εβδομάδας
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Επιλέξτε ποια ημέρα θα εμφανίζεται ως πρώτη ημέρα της εβδομάδας στα ημερολόγια.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Προεπιλογή ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24ωρη μορφή ώρας
+
+[setting.about.option-digits]
+original=Digits
+translation=Ψηφία
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Επιλέξτε ποια ψηφία θα χρησιμοποιούνται στα ονόματα των ημερήσιων σημειώσεων, στα πρότυπα και σε άλλες μορφοποιημένες ημερομηνίες.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Προεπιλογή ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Μορφές
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Λάβετε δοκιμαστικές εκδόσεις
@@ -1325,6 +1389,10 @@ translation=Επικύρωση...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Άκυρη άδεια: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Δεν ήταν δυνατή η επαλήθευση της άδειας: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=Αναζητήστε εγκατεστημένα πρόσθετα...
 original=Show installed only
 translation=Προβολή μόνο εγκατεστημένων
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Φίλτρο
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Δεν υπάρχουν εγκατεστημένα πρόσθετα.
@@ -2014,6 +2086,70 @@ translation=Πηγαίνετε στην τεληκή γραμμή
 original=Toggle keyboard
 translation=Εναλλαγή πληκτρολογίου
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Πληκτρολόγιο μορφοποίησης
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Πληκτρολόγιο μπλοκ
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Πληκτρολόγιο συστήματος
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Αλλαγή γραμμής
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Διαγραφή προς τα πίσω
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Επιλογή
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Επιλογή μπλοκ
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Κατάργηση όλων των επιλογών
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Αντιγράφηκε
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Χρώμα επισήμανσης
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Γλώσσα μπλοκ κώδικα
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Απλό κείμενο
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Περισσότερες γλώσσες
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Προσθήκη {{count}} φωτογραφίας
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Προσθήκη {{count}} φωτογραφιών
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Όλες οι φωτογραφίες
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Προσαρμόστε εργαλειοθήκη για κινητά
@@ -2034,9 +2170,101 @@ translation=Εισάγετε επισύναψη
 original=Take photo
 translation=Λήψη φωτογραφίας
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Επιλογή αρχείου
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Κάμερα
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Φωτογραφίες
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Αρχεία
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Σχέδιο
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Σάρωση
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Πένα
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Μαρκαδόρος
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Γόμα
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Λεπτή
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Μεσαία
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Παχιά
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Χρώμα
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Μαύρο
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Αποθήκευση ως PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Δεν ήταν δυνατή η αποθήκευση του σχεδίου
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Δεν ήταν δυνατή η αποθήκευση της σάρωσης
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Δεν ήταν δυνατό το άνοιγμα του σαρωτή
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Να απορριφθεί αυτό το σχέδιο;
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Απόρριψη
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Αποθήκευση ως εικόνα
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Αποθήκευση ως εικόνες
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Εναλλαγή κάμερας
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Δεν υπάρχει διαθέσιμη κάμερα.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Επιτρέψτε την πρόσβαση στην κάμερα από τις Ρυθμίσεις για να τραβήξετε φωτογραφία.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=Μέγεθος εικόνας: πλάτος {{size}}px
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Νέα υποσημείωση...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Υποσημείωση
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=Επεκτείνετε
 original=Collapse
 translation=Κλείστε
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Ανάπτυξη αριστερής πλευρικής γραμμής
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Σύμπτυξη αριστερής πλευρικής γραμμής
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Ανάπτυξη δεξιάς πλευρικής γραμμής
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Σύμπτυξη δεξιάς πλευρικής γραμμής
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=Αδυναμία αποθήκευσης αρχείου "{{filepath}}". {{message}}.
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=Σύρετε για τακτοποιήση
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Αλλάξτε την λειτουργία προβολής σε ανάγνωσης.
+original=Switched default view for new tabs to Read.
+translation=Η προεπιλεγμένη προβολή για τις νέες καρτέλες άλλαξε σε «Ανάγνωση».
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Αλλάξτε την λειτουργία προβολής σε συντάκτη.
+original=Switched default view for new tabs to Edit.
+translation=Η προεπιλεγμένη προβολή για τις νέες καρτέλες άλλαξε σε «Επεξεργασία».
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Η λειτουργία πηγαίου κώδικα ορίστηκε ως προεπιλογή για τις νέες καρτέλες.
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=Διαχειριστείτε
 [interface.label-new-tab]
 original=New tab
 translation=Νέα καρτέλα
+
+[interface.label-menu]
+original=Menu
+translation=Μενού
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=Εκκαθάριση μορφοποίησης
 original=Quote
 translation=Παράθεση
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Επιλογή ημερομηνίας
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Επιλογή ώρας
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Προηγούμενος μήνας
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Επόμενος μήνας
+
+[interface.date-picker.button-today]
+original=Today
+translation=Σήμερα
+
+[interface.date-picker.button-now]
+original=Now
+translation=Τώρα
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Εκκαθάριση
+
 [interface.empty-state.empty]
 original=Empty
 translation=Κενό
@@ -2650,6 +2934,14 @@ translation=Αναζήτηση...
 original=Replace...
 translation=Αντικατάσταση...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Αντιγραφή ως Markdown
+
+[interface.menu.file]
+original=File
+translation=Αρχείο
+
 [interface.menu.edit]
 original=Edit
 translation=Επεξεργασία
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=Σύνδεση με καρτέλα...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Λειτουγία κώδικα
+original=Source
+translation=Πηγαίος κώδικας
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Λειτουγία ανάγνωσης
+original=Read
+translation=Ανάγνωση
 
 [interface.menu.add-property]
 original=Add file property
 translation=Προσθήκη ιδιότητας αρχείου
+
+[interface.menu.add-property-short]
+original=Property
+translation=Ιδιότητα
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=Επιλέξτε όνομα για το φοβερό σας φυλά
 original=Location
 translation=Τοποθεσία
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Επιλέξτε μέρος αποθήκευσης για το νέο φυλάκιο.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Προεπιλεγμένες ρυθμίσεις
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Το καινούργιο σας φυλάκιο θα τοποθετηθεί στο: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Ρυθμίσεις από θησαυροφυλάκιο
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Το νέο θησαυροφυλάκιο ξεκινά με τις προεπιλεγμένες ρυθμίσεις, χωρίς πρόσθετα ή θέματα.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Αντιγράφονται οι ρυθμίσεις, τα πρόσθετα, τα θέματα, τα αποσπάσματα και οι συντομεύσεις πληκτρολογίου. Οι ανοιχτές καρτέλες και οι σελιδοδείκτες δεν αντιγράφονται.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Δεν ήταν δυνατή η αντιγραφή ορισμένων ρυθμίσεων από το άλλο θησαυροφυλάκιο. Αυτό το θησαυροφυλάκιο άνοιξε με όσες ρυθμίσεις αντιγράφηκαν.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=Σύνδεση
 original=Create
 translation=Δημιουργία
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Δημιουργία θησαυροφυλακίου
+
 [interface.start-screen.button-back]
 original=Back
 translation=Επιστροφή
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Το όνομα δεν μπορεί να είναι κενό.
+original=Enter a name for the vault.
+translation=Εισαγάγετε ένα όνομα για το θησαυροφυλάκιο.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Το όνομα του θησαυροφυλακίου δεν μπορεί να τελειώνει με τελεία.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=Υπάρχει ήδη φάκελος με αυτό το όνομα σε αυτήν τη θέση.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Παρακαλούμε επιλέξτε έναν έγκυρο φάκελο.
+original=Choose a folder for the vault.
+translation=Επιλέξτε έναν φάκελο για το θησαυροφυλάκιο.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=Άνοιγμα θησαυροφυλακίου
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=Άνοιγμα θησαυροφυλακίου σε περιορισμένη λειτουργία
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Ενέργεια σε εκκρεμότητα
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Ενέργεια σε εκκρεμότητα για το «{{vault}}»
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Απόρριψη ενέργειας
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Αυτός ο σύνδεσμος οδηγεί στο θησαυροφυλάκιο «{{vault}}», το οποίο δεν υπάρχει σε αυτήν τη συσκευή.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=Ενσωματωμένος τίτλος
 original=Line numbers
 translation=Αριθμοί γραμμών
 
+[menu-items.properties]
+original=Properties
+translation=Ιδιότητες
+
+[menu-items.backlinks]
+original=Backlinks
+translation=Οπισθοσύνδεσμοι
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=Λίστα με Κουκίδες
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=Ξεδίπλωμα Λιγότερων
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Λειτουργία Κώδικα
+original=Source
+translation=Πηγαίος κώδικας
 
 [menu-items.reading-view]
-original=Reading View
-translation=Λειτουργία Ανάγνωσης
+original=Read
+translation=Ανάγνωση
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=Νέος φάκελος
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Αλλαγή σειράς ταξινόμησης
+original=Sort
+translation=Ταξινόμηση
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=Άνοιγμα backlinks για το τρέχον αρχείο
 original=Toggle backlinks in document
 translation=Ενεργοποίηση/Απενεργοποίηση backlinks σε έγγραφο
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Backlinks σε έγγραφο
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Συνδεδεμένες αναφορές
@@ -5550,13 +5886,109 @@ translation=Συχνότητα (αύξουσα)
 original=Show nested tags
 translation=Προβολή ένθετων ετικετών
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Κλείσιμο όλων
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Συγχώνευση ετικετών
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Επέκταση όλων
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation=Η ετικέτα {{newTag}} υπάρχει ήδη. Η ετικέτα {{oldTag}} θα συγχωνευτεί σε αυτήν.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Θα συγχωνευτούν επίσης οι εξής ένθετες ετικέτες:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Οι εξής ένθετες ετικέτες υπάρχουν ήδη και θα συγχωνευτούν:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=και ακόμη {{count}}
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=Θα αλλάξει {{count}} σημείωση.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=Θα αλλάξουν {{count}} σημειώσεις.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Συγχώνευση
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Μετονομασία ετικετών… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Η ετικέτα μετονομάστηκε σε {{count}} σημείωση
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Η ετικέτα μετονομάστηκε σε {{count}} σημειώσεις
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Η ετικέτα συγχωνεύτηκε σε {{count}} σημείωση
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Η ετικέτα συγχωνεύτηκε σε {{count}} σημειώσεις
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} ένθετη ετικέτα
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} ένθετες ετικέτες
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Αποτυχία μετονομασίας της ετικέτας: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Δεν ήταν δυνατή η τροποποίηση {{count}} σημείωσης:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Δεν ήταν δυνατή η τροποποίηση {{count}} σημειώσεων:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Μια ετικέτα δεν μπορεί να μετακινηθεί μέσα στην ίδια.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Μετακίνηση σε…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Πληκτρολογήστε την ετικέτα προορισμού
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=για μετακίνηση μέσα σε νέα ετικέτα
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Ανώτατο επίπεδο
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Δεν βρέθηκαν ετικέτες που να ταιριάζουν.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Μετακίνηση μέσα στην ετικέτα {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Μετακίνηση στο ανώτατο επίπεδο
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=Άνοιγμα ιδιοτήτων αρχείου
 original=Open daily note
 translation=Άνοιγμα ημερήσιας σημείωσης
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Εμφάνιση στη λίστα ιδιοτήτων
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Προεπισκόπισης σελίδας
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Η υποσημείωση {{id}} δεν βρέθηκε. Κάντε κλικ για δημιουργία.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Λειτουργία επεξεργασίας
+original=Edit and Source
+translation=Επεξεργασία και πηγαίος κώδικας
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Προβολή ανάγνωσης
+original=Read
+translation=Ανάγνωση
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=Αποθηκεύστε συντομεύσεις σε αρχεία, �
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Εμφάνιση σελιδοδεικτών
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Σύμπτυξη όλων
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Προσθέτη ένα ορατό στοιχείο μπάρας κατάστασης και αλλάζει την τρέχουσα λειτουργία συντάκτη.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Ανάκτηση
+original=Read
+translation=Ανάγνωση
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Λειτουργία κώδικα
+original=Source
+translation=Πηγαίος κώδικας
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Ζωντανή Προεπισκόπηση
+original=Edit
+translation=Επεξεργασία
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=Δημιουργία νέου φυλάκιου
 original=Sync log
 translation=Καταγραφή συγχρονισμού
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Φίλτρο
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Όλα
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=Εντοπίστηκε αντικρουόμενη υπηρεσία συγχρ. αρχείων
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Προσοχή: Το φυλάκιο φαίνεται να χρησιμοποιεί {{service}} ως υπηρεσία συγχρωνισμού τρίτων. Αν διαθέτε Obsidian Sync με το φυλάκιο, μπορεί να παρατηρίσετε αυτή την σύγκρουση, αλλοίωση αρχείων, ή απώλεια δεδομένων.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Αυτός ο φάκελος φαίνεται να συγχρονίζεται από την υπηρεσία {{service}}. Η χρήση και του Obsidian Sync για τον ίδιο φάκελο μπορεί να προκαλέσει συγκρούσεις ή απώλεια δεδομένων.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Αν έχετε iCloud Drive, οι φάκελοι στα Έγγραφα και στην Επιφ. Εργασίας μπορεί να συγχρ. από iCloud. Μπορεί να προκαλέσει συγκρούσης με το Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=Το iCloud Drive ενδέχεται να συγχρονίζει τους φακέλους «Έγγραφα» και «Επιφάνεια εργασίας», κάτι που μπορεί να προκαλέσει συγκρούσεις με το Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=Συνθέτης σημειώσεων
 original=Merge two notes or split one into two.
 translation=Συγχώνευση, χώρισμα και ανακατασκευή σημειώσεων.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Επιβεβαίωση συγχώνευσης αρχείου
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Υπόδειξη πριν την συγχώνευση δύο αρχείων.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=Κείμενο μετά την εξαγωγή
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=Συγχώνευση τρέχοντος αρχείου με άλλο αρχείο...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Συγχώνευση ολόκληρου αρχείου με...
+original=Merge file with...
+translation=Συγχώνευση αρχείου με...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=συγχώνευση στην κορυφή
 original=Select file to merge into...
 translation=Επιλέξτε αρχείο για συγχώνευση σε...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Συγχώνευση αρχείου
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Συγχώνευση {{count}} σημειώσεων
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Σίγουρα θέλετε να συγχωνεύσετε το "{{file}}" σε "{{destination}}"; Το "{{file}}" θα διαγραφεί.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Συγχώνευση σημειώσεων
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=Θα παραλειφθεί {{count}} άλλο στοιχείο.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=Θα παραλειφθούν {{count}} άλλα στοιχεία.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Η συγχώνευση σταμάτησε στο αρχείο «{{file}}». Συγχωνεύτηκαν {{count}} από τις {{total}} σημειώσεις στη σημείωση «{{destination}}».
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Να προστεθεί το περιεχόμενο της σημείωσης «{{source}}» στη σημείωση «{{destination}}»;
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Να προστεθεί το περιεχόμενο {{count}} σημειώσεων στη σημείωση «{{destination}}»;
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Αν επιλέξετε «Συγχώνευση», η αρχική σημείωση θα μετακινηθεί στον κάδο απορριμμάτων του συστήματος.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Αν επιλέξετε «Συγχώνευση», οι αρχικές σημειώσεις θα μετακινηθούν στον κάδο απορριμμάτων του συστήματος.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Αν επιλέξετε «Συγχώνευση», η αρχική σημείωση θα μετακινηθεί στον φάκελο «.trash» του θησαυροφυλακίου σας.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Αν επιλέξετε «Συγχώνευση», οι αρχικές σημειώσεις θα μετακινηθούν στον φάκελο «.trash» του θησαυροφυλακίου σας.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Αν επιλέξετε «Συγχώνευση», η αρχική σημείωση θα διαγραφεί οριστικά.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Αν επιλέξετε «Συγχώνευση», οι αρχικές σημειώσεις θα διαγραφούν οριστικά.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Συγχώνευση
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=Σε νέα σημείωση
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=Διαγραφή γραμμής
 original=Delete column
 translation=Διαγραφή στήλης
 
+[table.action-delete-table]
+original=Delete table
+translation=Διαγραφή πίνακα
+
 [table.action-align-left]
 original=Align left
 translation=Στοίχιση αριστερά
@@ -10185,6 +10665,10 @@ translation=Στοίχιση στο κέντρο
 [table.action-align-right]
 original=Align right
 translation=Στοίχιση δεξιά
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Επαναφορά στοίχισης στήλης
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=Πίνακας: {{command}}
 original=Callout type
 translation=Τύπος πλαισίου επισήμανσης
 
+[callout.type.note]
+original=Note
+translation=Σημείωση
+
+[callout.type.summary]
+original=Summary
+translation=Σύνοψη
+
 [callout.type.info]
 original=Info
 translation=Πληροφορίες
-
-[callout.type.important]
-original=Important
-translation=Σημαντικό
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=Ερώτηση
 [callout.type.warning]
 original=Warning
 translation=Προειδοποίηση
+
+[callout.type.failure]
+original=Failure
+translation=Αποτυχία
+
+[callout.type.danger]
+original=Danger
+translation=Κίνδυνος
 
 [callout.type.quote]
 original=Quote

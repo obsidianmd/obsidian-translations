@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=设置新标签页的默认视图模式。
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=编辑视图
+original=Edit
+translation=编辑
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=阅读视图
+original=Read
+translation=阅读
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=源码模式
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=始终聚焦新标签页
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=当你在新标签页打开链接，立即切换至新标签页。
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=默认编辑模式
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=在编辑视图下，新标签页默认采用的编辑模式。
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=源码模式
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=实时预览
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=存放新建笔记的文件夹
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=指定存放新笔记的文件夹，插件可能会修改此设置。
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=新建笔记的默认模板
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=创建空白笔记时使用此模板，例如通过“新建笔记”命令、文件浏览器、白板或指向尚未创建的笔记的链接来创建笔记时。日记和唯一笔记使用各自的模板。
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=找不到模板文件“{{template}}”。
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=原生菜单
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Obsidian 中所有的菜单都会匹配操作系统，不会跟随主题样式
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=原生界面
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=使用 iOS 原生按钮、菜单和搜索框。这些界面元素不受主题影响。
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=使用 Android 原生栏、菜单和对话框，并应用当前主题的配色。
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=打开主题文件夹
@@ -1014,6 +1026,14 @@ translation=已分配
 original=Assigned by me
 translation=由我分配
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=筛选
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=按快捷键筛选
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=未找到结果。
@@ -1270,6 +1290,50 @@ translation=语言
 original=Change the display language.
 translation=更改界面语言。
 
+[setting.about.option-date-format]
+original=Date format
+translation=日期格式
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=选择应用中各处日期的显示格式。
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=默认（根据区域设置）
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=每周的第一天
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=选择日历中每周从哪一天开始。
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=默认（{{day}}）
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24 小时制
+
+[setting.about.option-digits]
+original=Digits
+translation=数字样式
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=选择日记名称、模板及其他格式化日期中使用的数字样式。
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=默认（{{digits}}）
+
+[setting.about.option-formats]
+original=Formats
+translation=格式
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=接收内部版本
@@ -1325,6 +1389,10 @@ translation=正在验证…
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=无效的许可证: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=无法验证商用许可：
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=搜索已安装的插件…
 original=Show installed only
 translation=仅显示已安装
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=筛选
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=未安装插件。
@@ -2014,6 +2086,70 @@ translation=跳至最后一行
 original=Toggle keyboard
 translation=收起键盘
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=格式键盘
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=块键盘
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=系统键盘
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=回车
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=退格
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=选择
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=选中块
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=取消全部选择
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=已复制
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=高亮颜色
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=代码块语言
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=纯文本
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=更多语言
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=添加 {{count}} 张照片
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=添加 {{count}} 张照片
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=所有照片
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=设置移动端工具栏
@@ -2034,9 +2170,101 @@ translation=插入附件
 original=Take photo
 translation=拍照
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=选择文件
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=相机
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=照片
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=文件
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=绘图
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=扫描
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=画笔
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=马克笔
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=橡皮擦
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=细
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=中
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=粗
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=颜色
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=黑色
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=保存为 PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=无法保存绘图
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=无法保存扫描结果
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=无法打开扫描器
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=要丢弃这张绘图吗？
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=丢弃
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=保存为图片
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=保存为图片
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=切换摄像头
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=没有可用的摄像头。
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=请在系统设置中允许访问摄像头，以便拍照。
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=图片大小: {{size}}px
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=新建脚注…
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=脚注
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=展开
 original=Collapse
 translation=收起
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=展开左侧边栏
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=收起左侧边栏
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=展开右侧边栏
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=收起右侧边栏
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=“{{filepath}}” 文件保存失败。 {{message}}。
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=拖动可调整布局
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=已将默认视图切换为阅读视图。
+original=Switched default view for new tabs to Read.
+translation=已将新标签页的默认视图切换为“阅读”。
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=已将默认视图切换为编辑视图。
+original=Switched default view for new tabs to Edit.
+translation=已将新标签页的默认视图切换为“编辑”。
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=新标签页的默认视图已切换为源码模式。
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=管理
 [interface.label-new-tab]
 original=New tab
 translation=新标签页
+
+[interface.label-menu]
+original=Menu
+translation=菜单
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=清除格式
 original=Quote
 translation=引用
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=选择日期
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=选择时间
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=上个月
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=下个月
+
+[interface.date-picker.button-today]
+original=Today
+translation=今天
+
+[interface.date-picker.button-now]
+original=Now
+translation=现在
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=清除
+
 [interface.empty-state.empty]
 original=Empty
 translation=空
@@ -2650,6 +2934,14 @@ translation=查找…
 original=Replace...
 translation=替换…
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=复制为 Markdown
+
+[interface.menu.file]
+original=File
+translation=文件
+
 [interface.menu.edit]
 original=Edit
 translation=编辑
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=关联标签页…
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=源码模式
+original=Source
+translation=源码
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=阅读视图
+original=Read
+translation=阅读
 
 [interface.menu.add-property]
 original=Add file property
 translation=增加笔记属性
+
+[interface.menu.add-property-short]
+original=Property
+translation=属性
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=给新仓库起一个名字
 original=Location
 translation=仓库位置
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=指定新仓库的存放位置。
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=默认设置
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=新仓库将存放于：
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=从现有仓库复制设置
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=使用默认设置，不包含插件或主题。
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=复制设置、插件、主题、片段和快捷键。不复制已打开的标签页和书签。
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=无法从另一个仓库复制部分设置。此仓库已使用成功复制的设置打开。
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=连接
 original=Create
 translation=创建
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=创建仓库
+
 [interface.start-screen.button-back]
 original=Back
 translation=返回
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=仓库名称不能为空。
+original=Enter a name for the vault.
+translation=请输入仓库名称。
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=仓库名称不能以英文句号.结尾。
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=此位置已存在同名文件夹。
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=请选择一个有效的文件夹。
+original=Choose a folder for the vault.
+translation=请为仓库选择一个文件夹。
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=打开仓库
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=在受限模式下打开仓库
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=待处理操作
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation={{vault}} 的待处理操作
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=丢弃操作
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=此链接指向名为“{{vault}}”的仓库，但此设备上没有该仓库。
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=页面内标题
 original=Line numbers
 translation=行号
 
+[menu-items.properties]
+original=Properties
+translation=属性
+
+[menu-items.backlinks]
+original=Backlinks
+translation=反向链接
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=无序列表
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=展开
 
 [menu-items.source-mode]
-original=Source Mode
-translation=源码模式
+original=Source
+translation=源码
 
 [menu-items.reading-view]
-original=Reading View
-translation=阅读视图
+original=Read
+translation=阅读
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,7 +5063,7 @@ original=New folder
 translation=新建文件夹
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
+original=Sort
 translation=排序
 
 [plugins.file-explorer.action-reveal-file]
@@ -5422,10 +5762,6 @@ translation=在新标签页中打开反向链接列表
 original=Toggle backlinks in document
 translation=在标签页中显示反向链接
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=在标签页中显示反向链接
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=链接当前文件
@@ -5550,13 +5886,109 @@ translation=使用频次 (从低到高)
 original=Show nested tags
 translation=显示嵌套情况
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=全部折叠
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=合并标签
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=全部展开
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} 已存在。{{oldTag}} 将合并到 {{newTag}} 中。
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=以下嵌套标签也将合并：
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=以下嵌套标签已存在，将进行合并：
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=另有 {{count}} 项
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=将修改 {{count}} 篇笔记。
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=将修改 {{count}} 篇笔记。
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=合并
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=正在重命名标签… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=已在 {{count}} 篇笔记中重命名标签
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=已在 {{count}} 篇笔记中重命名标签
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=已在 {{count}} 篇笔记中合并标签
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=已在 {{count}} 篇笔记中合并标签
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} 个嵌套标签
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} 个嵌套标签
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=无法重命名标签：{{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=无法修改以下 {{count}} 篇笔记：
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=无法修改以下 {{count}} 篇笔记：
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=不能将标签移到自身或其下级标签下。
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=移动到…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=输入目标标签
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=移到新标签下
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=顶层
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=没有匹配的标签。
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=移到 {{tag}} 下
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=移到顶层
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=打开笔记属性
 original=Open daily note
 translation=打开日记
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=在属性列表中显示
+
 [plugins.page-preview.name]
 original=Page preview
 translation=页面预览
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=脚注 {{id}} 未找到，点击以创建。
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=编辑模式
+original=Edit and Source
+translation=编辑和源码
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=预览模式
+original=Read
+translation=阅读
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=为常用文件及搜索加上书签。
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=显示书签列表
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=全部折叠
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=开启后将在状态栏中添加一个显示当前标签页视图状态的按钮，点击按钮可切换当前标签页视图状态。
 
 [plugins.editor-status.read]
-original=Reading
-translation=阅读视图
+original=Read
+translation=阅读
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=源码模式
+original=Source
+translation=源码
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=实时阅览
+original=Edit
+translation=编辑
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=新建远程仓库
 original=Sync log
 translation=同步日志
 
+[plugins.sync.label-filter]
+original=Filter
+translation=筛选
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=所有
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=检测到文件同步服务冲突
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=警告：你的仓库似乎正在使用 {{service}} 作为第三方同步服务。 如果你在该仓库中同时使用 Obsidian 同步服务，你可能会遇到文件冲突、损坏或数据丢失等情况。
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=此文件夹似乎正在通过 {{service}} 同步。同时使用 Obsidian Sync 同步此文件夹可能会导致冲突或数据丢失。
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=如果你正在使用 iCloud，你的文档与桌面文件夹可能会通过 iCloud 同步。这可能会与 Obsidian 同步服务冲突。
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive 可能会同步你的“文稿”和“桌面”文件夹，这可能会与 Obsidian Sync 冲突。
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=笔记重组
 original=Merge two notes or split one into two.
 translation=合并两篇笔记，或将笔记部分内容移动到另一笔记中。
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=合并提示
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=在合并两篇笔记前通过对话框询问是否合并。
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=替代原文的方式
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=将当前笔记合并到其他笔记中
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=将该笔记合并到…
+original=Merge file with...
+translation=将该文件合并到…
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=并入所选笔记开头
 original=Select file to merge into...
 translation=选择需要并入的笔记…
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=合并 {{count}} 篇笔记
+
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
 translation=合并笔记
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=是否要将 “{{file}}” 合并到 “{{destination}}” 中？合并后 “{{file}}” 将会被删除。
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=将跳过其他 {{count}} 项。
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=将跳过其他 {{count}} 项。
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=合并在处理“{{file}}”时停止。已将 {{total}} 篇笔记中的 {{count}} 篇合并到“{{destination}}”。
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=要将“{{source}}”的内容添加到“{{destination}}”吗？
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=要将 {{count}} 篇笔记的内容添加到“{{destination}}”吗？
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=选择“合并”后，源笔记将移至系统回收站。
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=选择“合并”后，源笔记将移至系统回收站。
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=选择“合并”后，源笔记将移至仓库中的“.trash”文件夹。
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=选择“合并”后，源笔记将移至仓库中的“.trash”文件夹。
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=选择“合并”后，源笔记将被永久删除。
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=选择“合并”后，源笔记将被永久删除。
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=合并
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=合并到新笔记
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=删除行
 original=Delete column
 translation=删除列
 
+[table.action-delete-table]
+original=Delete table
+translation=删除表格
+
 [table.action-align-left]
 original=Align left
 translation=左对齐
@@ -10185,6 +10665,10 @@ translation=居中对齐
 [table.action-align-right]
 original=Align right
 translation=右对齐
+
+[table.action-align-default]
+original=Reset column alignment
+translation=重置列对齐方式
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=表格: {{command}}
 original=Callout type
 translation=标注类型
 
+[callout.type.note]
+original=Note
+translation=备注
+
+[callout.type.summary]
+original=Summary
+translation=摘要
+
 [callout.type.info]
 original=Info
 translation=信息
-
-[callout.type.important]
-original=Important
-translation=重要
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=问题
 [callout.type.warning]
 original=Warning
 translation=警告
+
+[callout.type.failure]
+original=Failure
+translation=失败
+
+[callout.type.danger]
+original=Danger
+translation=危险
 
 [callout.type.quote]
 original=Quote

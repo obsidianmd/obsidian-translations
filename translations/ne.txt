@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=नयाँ मार्कडाउन ट्याब खोलिएको पूर्वनिर्धारित दृश्य।
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=दृश्य सम्पादन गर्दै
+original=Edit
+translation=सम्पादन
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=पढ्ने दृश्य
+original=Read
+translation=पढ्ने
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=स्रोत
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=सधैँ नयाँ ट्याबहरू केन्द�
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=जब तपाइँ नयाँ ट्याबमा लिङ्क खोल्नुहुन्छ, तुरुन्तै त्यसमा स्विच गर्नुहोस्।
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=पूर्वनिर्धारित सम्पादन मोड
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=नयाँ फलक सुरु हुने पूर्वनिर्धारित सम्पादन मोड।
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=स्रोत मोड
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=लाइभ पूर्वावलोकन
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=नयाँ नोटहरू सिर्जना गर्न �
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=नयाँ सिर्जना गरिएका नोटहरू यस फोल्डर अन्तर्गत देखिनेछन्। प्लगइन सेटिङहरूले यसलाई ओभरराइड गर्नेछन्।
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=नयाँ टिप्पणीहरूका लागि पूर्वनिर्धारित टेम्प्लेट
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=‘नयाँ टिप्पणी’ आदेश, फाइल एक्सप्लोरर, क्यानभास वा अझै नबनाइएका टिप्पणीका लिङ्कहरूबाट खाली टिप्पणी सिर्जना गर्दा यो टेम्प्लेट प्रयोग हुन्छ। दैनिक नोट र अद्वितीय टिप्पणीहरूले आफ्नै टेम्प्लेट प्रयोग गर्छन्।
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=टेम्प्लेट फाइल “{{template}}” फेला परेन।
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=नेटिभ मेनु
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=एप भरका मेनुहरू अपरेटिङ सिस्टमसँग मेल खानेछन्। तिनीहरू तपाईंको विषयवस्तुबाट प्रभावित हुनेछैनन्।
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=प्रणालीको इन्टरफेस
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=iOS का बटन, मेनु र खोजी फिल्डहरू प्रयोग गर्नुहोस्। यी तपाईंको थिमबाट प्रभावित हुँदैनन्।
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=तपाईंको थिमका रङहरूमा Android का पट्टी, मेनु र संवाद बाकसहरू प्रयोग गर्नुहोस्।
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=विषयवस्तुको फोल्डर खोल्नुहोस्
@@ -1014,6 +1026,14 @@ translation=असाइन गरिएको
 original=Assigned by me
 translation=प्रयोगकर्ताले असाइन गरिएको
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=फिल्टर
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=किबोर्ड सर्टकटअनुसार फिल्टर गर्नुहोस्
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=कुनै नतिजा भेटिएन।
@@ -1270,6 +1290,50 @@ translation=भाषा
 original=Change the display language.
 translation=प्रदर्शन भाषा परिवर्तन गर्नुहोस्।
 
+[setting.about.option-date-format]
+original=Date format
+translation=मितिको ढाँचा
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=एपभरि मितिहरू कसरी देखाइने भनेर छान्नुहोस्।
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=पूर्वनिर्धारित (भाषा र क्षेत्रअनुसार)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=हप्ताको पहिलो दिन
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=पात्रोमा हप्ता कुन दिनबाट सुरु हुने भनेर छान्नुहोस्।
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=पूर्वनिर्धारित ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=२४ घण्टे समय ढाँचा
+
+[setting.about.option-digits]
+original=Digits
+translation=अङ्कहरू
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=दैनिक नोटका नाम, टेम्प्लेट र ढाँचाबद्ध गरिएका अन्य मितिहरूमा प्रयोग हुने अङ्कहरू छान्नुहोस्।
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=पूर्वनिर्धारित ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=ढाँचाहरू
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=आन्तरिक निर्माणहरू प्राप्त गर्नुहोस्
@@ -1325,6 +1389,10 @@ translation=प्रमाणीकरण गर्दै...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=लाइसेन्स अवैध: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=इजाजतपत्र प्रमाणित गर्न सकिएन: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=स्थापित प्लगइनहरू खोज्नु
 original=Show installed only
 translation=स्थापित मात्र देखाउनुहोस्
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=फिल्टर
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=कुनै प्लगइन स्थापित छैन।
@@ -2014,6 +2086,70 @@ translation=अन्तिम लाइनमा जानुहोस्
 original=Toggle keyboard
 translation=किबोर्ड टगल गर्नुहोस्
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=ढाँचा मिलाउने किबोर्ड
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=ब्लक किबोर्ड
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=प्रणालीको किबोर्ड
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=इन्टर
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=ब्याकस्पेस
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=चयन गर्नुहोस्
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=ब्लक चयन गर्नुहोस्
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=सबै चयन हटाउनुहोस्
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=कपी गरियो
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=हाइलाइटको रङ
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=कोड ब्लकको भाषा
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=सादा पाठ
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=थप भाषाहरू
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation={{count}} तस्बिर थप्नुहोस्
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation={{count}} तस्बिर थप्नुहोस्
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=सबै तस्बिरहरू
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=मोबाइल उपकरणपट्टी कन्फिगर गर्नुहोस्
@@ -2034,9 +2170,101 @@ translation=संलग्नक घुसाउनुहोस्
 original=Take photo
 translation=फोटो खिच्नुहोस्
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=फाइल छान्नुहोस्
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=क्यामेरा
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=तस्बिरहरू
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=फाइलहरू
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=चित्र
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=स्क्यान
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=कलम
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=मार्कर
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=इरेजर
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=पातलो
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=मध्यम
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=बाक्लो
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=रङ
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=कालो
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=PDF का रूपमा सेभ गर्नुहोस्
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=चित्र सेभ गर्न सकिएन
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=स्क्यान सेभ गर्न सकिएन
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=स्क्यानर खोल्न सकिएन
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=यो चित्र त्याग्ने हो?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=त्याग्नुहोस्
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=तस्बिरका रूपमा सेभ गर्नुहोस्
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=तस्बिरहरूका रूपमा सेभ गर्नुहोस्
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=क्यामेरा बदल्नुहोस्
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=कुनै पनि क्यामेरा उपलब्ध छैन।
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=फोटो खिच्न सेटिङहरूमा क्यामेरा प्रयोग गर्ने अनुमति दिनुहोस्।
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=तस्बिर आकार: {{size}}px चौडाइ
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=नयाँ पादटिप्पणी...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=पादटिप्पणी
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=विस्तार गर्नुहोस्
 original=Collapse
 translation=संकुचन
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=बायाँ साइडबार विस्तार गर्नुहोस्
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=बायाँ साइडबार संकुचित गर्नुहोस्
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=दायाँ साइडबार विस्तार गर्नुहोस्
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=दायाँ साइडबार संकुचित गर्नुहोस्
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=फाइल "{{filepath}}" बचत गर्न असफल। {{message}}।
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=पुनर्व्यवस्थित गर्न तान्नुहोस्
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=पढ्ने दृश्यमा पूर्वनिर्धारित दृश्य मोड बदलियो।
+original=Switched default view for new tabs to Read.
+translation=नयाँ ट्याबहरूको पूर्वनिर्धारित दृश्य ‘पढ्ने’ मा बदलियो।
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=पूर्वनिर्धारित दृश्य मोडलाई सम्पादकमा बदलियो।
+original=Switched default view for new tabs to Edit.
+translation=नयाँ ट्याबहरूको पूर्वनिर्धारित दृश्य ‘सम्पादन’ मा बदलियो।
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=नयाँ ट्याबहरूको पूर्वनिर्धारित दृश्य स्रोत मोडमा बदलियो।
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=व्यवस्थापन
 [interface.label-new-tab]
 original=New tab
 translation=नयाँ ट्याब
+
+[interface.label-menu]
+original=Menu
+translation=मेनु
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=फर्म्याटिङ् खाली गर्नुहो
 original=Quote
 translation=उद्धरण
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=मिति छान्नुहोस्
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=समय छान्नुहोस्
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=अघिल्लो महिना
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=अर्को महिना
+
+[interface.date-picker.button-today]
+original=Today
+translation=आज
+
+[interface.date-picker.button-now]
+original=Now
+translation=अहिले
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=खाली गर्नुहोस्
+
 [interface.empty-state.empty]
 original=Empty
 translation=खाली
@@ -2650,6 +2934,14 @@ translation=फेला पार्नुहोस्...
 original=Replace...
 translation=बदल्नुहोस्...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Markdown का रूपमा कपी गर्नुहोस्
+
+[interface.menu.file]
+original=File
+translation=फाइल
+
 [interface.menu.edit]
 original=Edit
 translation=सम्पादन
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=ट्याबसँग लिङ्क गर्नुहोस्...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=स्रोत मोड
+original=Source
+translation=स्रोत
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=पढ्ने दृश्य
+original=Read
+translation=पढ्ने
 
 [interface.menu.add-property]
 original=Add file property
 translation=फाइल सम्पत्ति थप्नुहोस्
+
+[interface.menu.add-property-short]
+original=Property
+translation=गुण
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=आफ्नो अद्भुत भल्टको लागि �
 original=Location
 translation=स्थान
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=आफ्नो नयाँ भल्ट राख्नको लागि ठाउँ छान्नुहोस्।
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=पूर्वनिर्धारित सेटिङहरू
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=तपाईँको नयाँ भल्ट यसमा राखिनेछ: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=अर्को भल्टका सेटिङहरू
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=कुनै पनि प्लगइन वा थिमबिना पूर्वनिर्धारित सेटिङहरूबाट सुरु हुन्छ।
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=सेटिङहरू, प्लगइनहरू, थिमहरू, स्निपेटहरू र किबोर्ड सर्टकटहरू कपी हुन्छन्। खुला ट्याबहरू र बुकमार्कहरू भने कपी हुँदैनन्।
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=अर्को भल्टबाट केही सेटिङहरू कपी गर्न सकिएन। कपी गर्न सकिएका सेटिङहरूसहित यो भल्ट खुल्यो।
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=जडान
 original=Create
 translation=सिर्जना गर्नुहोस्
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=भल्ट सिर्जना गर्नुहोस्
+
 [interface.start-screen.button-back]
 original=Back
 translation=पछाडि
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=भल्ट नाम खाली हुन सक्दैन।
+original=Enter a name for the vault.
+translation=भल्टको नाम प्रविष्ट गर्नुहोस्।
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=भल्ट नाम डटमा अन्त्य हुन सक्दैन।
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=यो स्थानमा यही नामको फोल्डर पहिल्यै छ।
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=कृपया मान्य फोल्डर छान्नुहोस्।
+original=Choose a folder for the vault.
+translation=भल्टका लागि फोल्डर छान्नुहोस्।
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=भल्ट खोल्नुहोस्
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=प्रतिबन्धित मोडमा भल्ट खोल्नुहोस्
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=बाँकी कार्य
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation={{vault}} का लागि बाँकी कार्य
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=कार्य त्याग्नुहोस्
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=यो लिङ्क “{{vault}}” नामको भल्टका लागि हो, तर त्यो भल्ट यस उपकरणमा छैन।
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=इनलाइन शीर्षक
 original=Line numbers
 translation=लाइन नम्बरहरू
 
+[menu-items.properties]
+original=Properties
+translation=गुणहरू
+
+[menu-items.backlinks]
+original=Backlinks
+translation=ब्याकलिङ्कहरू
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=बुलेट सूची
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=कम तह
 
 [menu-items.source-mode]
-original=Source Mode
-translation=स्रोत मोड
+original=Source
+translation=स्रोत
 
 [menu-items.reading-view]
-original=Reading View
-translation=पढ्ने दृश्य
+original=Read
+translation=पढ्ने
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=नयाँ फोल्डर
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=क्रमबद्ध क्रम परिवर्तन गर्नुहोस्
+original=Sort
+translation=क्रमबद्ध गर्नुहोस्
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=हालको फाइलको ब्याकलिङ्कह
 original=Toggle backlinks in document
 translation=कागजातमा ब्याकलिङ्कहरू टगल गर्नुहोस्
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=कागजातमा ब्याकलिङ्कहरू
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=लिंक गरिएका उल्लेख
@@ -5550,13 +5886,109 @@ translation=फ्रिक्वेन्सी (कम देखि उच्�
 original=Show nested tags
 translation=नेस्टेड ट्यागहरू देखाउनुहोस्
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=सबैलाई संक्षिप्त गर्नुहोस्
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=ट्यागहरू मर्ज गर्नुहोस्
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=सबै विस्तार गर्नुहोस्
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} पहिल्यै छ। {{oldTag}} त्यसैमा मर्ज हुनेछ।
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=यी उप-ट्यागहरू पनि मर्ज हुनेछन्:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=यी उप-ट्यागहरू पहिल्यै छन् र मर्ज हुनेछन्:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=र थप {{count}} वटा
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation={{count}} वटा टिप्पणीमा परिवर्तन हुनेछ।
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation={{count}} वटा टिप्पणीहरूमा परिवर्तन हुनेछ।
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=मर्ज गर्नुहोस्
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=ट्यागहरूको नाम परिवर्तन हुँदैछ... {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation={{count}} टिप्पणीमा नाम परिवर्तन गरियो
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation={{count}} टिप्पणीहरूमा नाम परिवर्तन गरियो
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation={{count}} टिप्पणीमा मर्ज गरियो
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation={{count}} टिप्पणीहरूमा मर्ज गरियो
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} उपट्याग
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} उपट्यागहरू
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=ट्यागको नाम परिवर्तन गर्न सकिएन: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation={{count}} टिप्पणी परिवर्तन गर्न सकिएन:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation={{count}} टिप्पणीहरू परिवर्तन गर्न सकिएन:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=ट्यागलाई त्यही ट्यागभित्र सार्न सकिँदैन।
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=सार्नुहोस्...
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=भित्र सार्न चाहनुभएको ट्याग टाइप गर्नुहोस्
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=नयाँ ट्यागभित्र सार्न
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=शीर्ष तह
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=मिल्ने ट्याग फेला परेनन्।
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation={{tag}} भित्र सार्नुहोस्
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=शीर्ष तहमा सार्नुहोस्
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=फाइल गुणहरू खोल्नुहोस्
 original=Open daily note
 translation=दैनिक नोट खोल्नुहोस्
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=गुणहरूको सूचीमा देखाउनुहोस्
+
 [plugins.page-preview.name]
 original=Page preview
 translation=पृष्ठ पूर्वावलोकन
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=पादटिप्पणी {{id}} फेला परेन। सिर्जना गर्न क्लिक गर्नुहोस्।
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=सम्पादक
+original=Edit and Source
+translation=सम्पादन र स्रोत
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=पूर्वावलोकन
+original=Read
+translation=पढ्ने
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=पुस्तक चिन्ह बारम्बार प्�
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=पुस्तकचिनो देखाउनुहोस्
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=सबैलाई संक्षिप्त गर्नुहोस्
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=हालको सम्पादक मोड देखाउन र परिवर्तन गर्न स्थिति पट्टी वस्तु थप्छ।
 
 [plugins.editor-status.read]
-original=Reading
-translation=पढ्दै
+original=Read
+translation=पढ्ने
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=स्रोत मोड
+original=Source
+translation=स्रोत
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=लाइभ पूर्वावलोकन
+original=Edit
+translation=सम्पादन
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=नयाँ वाल्ट बनाउनुहोस्
 original=Sync log
 translation=सिंक लग
 
+[plugins.sync.label-filter]
+original=Filter
+translation=फिल्टर
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=सबै
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=विपरित फाइल सिंक सेवा पत्ता लाग्यो
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=चेतावनी: तपाईंको भल्टले तेस्रो पक्ष सिंक सेवाको रूपमा {{service}} प्रयोग गरिरहेको देखिन्छ। यदि तपाईंले यो भल्टसँग Obsidian Sync प्रयोग गर्नुभयो भने, तपाईं विवादमा पर्न सक्नुहुन्छ, फाइल भ्रष्टाचार, वा डाटा हानि।
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=यो फोल्डर {{service}} मार्फत सिंक भइरहेको देखिन्छ। यसमा Obsidian Sync पनि प्रयोग गर्दा द्वन्द्व उत्पन्न हुन सक्छ वा डाटा हराउन सक्छ।
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=यदि तपाइँ iCloud ड्राइभ प्रयोग गर्दै हुनुहुन्छ भने, तपाइँका कागजातहरू र डेस्कटप फोल्डरहरू iCloud द्वारा सिंक हुन सक्छन्। यसले Obsidian Sync सँग द्वन्द्व निम्त्याउन सक्छ।
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive ले तपाईंका Documents र Desktop फोल्डरहरू सिंक गर्न सक्छ, जसले Obsidian Sync सँग द्वन्द्व निम्त्याउन सक्छ।
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=नोट रचनाकार
 original=Merge two notes or split one into two.
 translation=मर्ज, विभाजन र रिफ्याक्टर नोटहरू।
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=फाइल मर्ज पुष्टि गर्नुहोस्
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=दुई फाइल मर्ज गर्नु अघि प्रम्प्ट गर्नुहोस्।
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=निकासी पछिको पाठ
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=अर्को फाइलसँग हालको फाइल मर्ज गर्नुहोस्...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=पूरै फाइल मर्ज गर्नुहोस्...
+original=Merge file with...
+translation=फाइल मर्ज गर्नुहोस्...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=शीर्षमा मर्ज गर्न
 original=Select file to merge into...
 translation=मर्ज गर्न फाइल चयन गर्नुहोस्...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=फाइल मर्ज गर्नुहोस्
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation={{count}} टिप्पणीहरू मर्ज गर्नुहोस्
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=के तपाइँ निश्चित हुनुहुन्छ कि तपाइँ "{{file}}" लाई "{{destination}}" मा मर्ज गर्न चाहनुहुन्छ? "{{file}}" मेटिनेछ? 
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=टिप्पणीहरू मर्ज गर्नुहोस्
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=अरू {{count}} वस्तु छोडिनेछ।
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=अरू {{count}} वस्तुहरू छोडिनेछन्।
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=“{{file}}” मा मर्ज गर्ने काम रोकियो। {{total}} मध्ये {{count}} टिप्पणीहरू “{{destination}}” मा मर्ज गरियो।
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=“{{source}}” को सामग्री “{{destination}}” मा थप्ने हो?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation={{count}} टिप्पणीहरूको सामग्री “{{destination}}” मा थप्ने हो?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=मर्ज विकल्प छान्दा स्रोत टिप्पणी तपाईंको प्रणालीको रद्दीटोकरीमा सारिनेछ।
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=मर्ज विकल्प छान्दा स्रोत टिप्पणीहरू तपाईंको प्रणालीको रद्दीटोकरीमा सारिनेछन्।
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=मर्ज विकल्प छान्दा स्रोत टिप्पणी तपाईंको भल्टको “.trash” फोल्डरमा सारिनेछ।
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=मर्ज विकल्प छान्दा स्रोत टिप्पणीहरू तपाईंको भल्टको “.trash” फोल्डरमा सारिनेछन्।
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=मर्ज विकल्प छान्दा स्रोत टिप्पणी स्थायी रूपमा मेटाइनेछ।
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=मर्ज विकल्प छान्दा स्रोत टिप्पणीहरू स्थायी रूपमा मेटाइनेछन्।
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=मर्ज गर्नुहोस्
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=नयाँ टिप्पणीमा
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=पङ्क्ति मेटाउनुहोस्
 original=Delete column
 translation=स्तम्भ मेटाउनुहोस्
 
+[table.action-delete-table]
+original=Delete table
+translation=तालिका मेटाउनुहोस्
+
 [table.action-align-left]
 original=Align left
 translation=बायाँ पङ्क्तिबद्ध गर्नुहोस्
@@ -10185,6 +10665,10 @@ translation=केन्द्रमा पङ्क्तिबद्ध गर
 [table.action-align-right]
 original=Align right
 translation=दायाँ पङ्क्तिबद्ध गर्नुहोस्
+
+[table.action-align-default]
+original=Reset column alignment
+translation=स्तम्भको पङ्क्तिबद्धता पूर्वनिर्धारित अवस्थामा फर्काउनुहोस्
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=तालिका: {{command}}
 original=Callout type
 translation=कलआउट प्रकार
 
+[callout.type.note]
+original=Note
+translation=टिप्पणी
+
+[callout.type.summary]
+original=Summary
+translation=सारांश
+
 [callout.type.info]
 original=Info
 translation=जानकारी
-
-[callout.type.important]
-original=Important
-translation=महत्वपूर्ण
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=प्रश्न
 [callout.type.warning]
 original=Warning
 translation=चेतावनी
+
+[callout.type.failure]
+original=Failure
+translation=असफलता
+
+[callout.type.danger]
+original=Danger
+translation=खतरा
 
 [callout.type.quote]
 original=Quote

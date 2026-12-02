@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=La visualització per defecte que s'obté en obrir una nova pestanya de Markdown.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Visualització d'edició
+original=Edit
+translation=Edita
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Visualització de lectura
+original=Read
+translation=Llegeix
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Codi font
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=Mantén sempre les pestanyes noves en primer pla
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Quan obres un enllaç en una nova pestanya, canvia immediatament a aquesta.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Mode d'edició per defecte
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=El mode d'edició per defecte amb el qual s'iniciarà una nova finestra.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Mode font
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Previsualització en viu
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=Carpeta per crear notes noves
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=Les notes noves creades apareixeran en aquesta carpeta. Les configuracions dels connectors poden canviar això.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Plantilla per defecte per a les notes noves
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=S'utilitza sempre que crees una nota en blanc, per exemple amb l'ordre «Nota nova», des de l'explorador de fitxers o el Canvas, o amb un enllaç a una nota que encara no existeix. Les notes diàries i les notes úniques utilitzen les seves pròpies plantilles.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=No s'ha trobat el fitxer de plantilla «{{template}}».
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=Menús nadius
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Els menús a tota l'aplicació coincidiran amb el sistema operatiu. No es veuran afectats pel teu tema.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Interfície nativa
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Utilitza els botons, els menús i els camps de cerca d'iOS. El tema no els modifica.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Utilitza les barres, els menús i els quadres de diàleg d'Android amb els colors del tema.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Obre la carpeta de temes
@@ -1014,6 +1026,14 @@ translation=Assignades
 original=Assigned by me
 translation=Assignades per mi
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Filtre
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Filtra per drecera de teclat
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=No s'ha trobat cap resultat.
@@ -1270,6 +1290,50 @@ translation=Idioma
 original=Change the display language.
 translation=Canvia l'idioma mostrat.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Format de data
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Tria com es mostren les dates a tota l'aplicació.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Per defecte (segons la configuració regional)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Primer dia de la setmana
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Tria quin dia de la setmana es mostra primer als calendaris.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Per defecte ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=Format horari de 24 hores
+
+[setting.about.option-digits]
+original=Digits
+translation=Dígits
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Tria els dígits que s'utilitzen als noms de les notes diàries, a les plantilles i en altres dates amb format.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Per defecte ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Formats
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Rebre versions de prova
@@ -1325,6 +1389,10 @@ translation=Validant...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Llicència no vàlida: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=No s'ha pogut verificar la llicència: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=Cerca connectors instal·lats...
 original=Show installed only
 translation=Mostra només els instal·lats
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Filtre
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=No hi ha connectors instal·lats.
@@ -2014,6 +2086,70 @@ translation=Ves a l'última línia
 original=Toggle keyboard
 translation=Activa/desactiva el teclat
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Teclat de format
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Teclat de blocs
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Teclat del sistema
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Retorn
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Retrocés
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Selecciona
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Selecciona el bloc
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Desselecciona-ho tot
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Copiat
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Color de ressaltat
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Llenguatge del bloc de codi
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Text sense format
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Més llenguatges
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Afegeix {{count}} foto
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Afegeix {{count}} fotos
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Totes les fotos
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Configura la barra d'eines mòbil
@@ -2034,9 +2170,101 @@ translation=Insereix un adjunt
 original=Take photo
 translation=Fes una foto
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Tria un fitxer
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Càmera
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Fotos
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Fitxers
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Dibuix
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Escaneja
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Bolígraf
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Retolador
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Goma d'esborrar
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Fi
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Mitjà
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Gruixut
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Color
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Negre
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Desa com a PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=No s'ha pogut desar el dibuix
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=No s'ha pogut desar el document escanejat
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=No s'ha pogut obrir l'escàner
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Vols descartar aquest dibuix?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Descarta
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Desa com a imatge
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Desa com a imatges
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Canvia de càmera
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=No hi ha cap càmera disponible.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Permet l'accés a la càmera a la configuració per poder fer una foto.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=Mida d'imatge: {{size}}px d'ample
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Nota a peu de pàgina nova...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Nota a peu de pàgina
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=Amplia
 original=Collapse
 translation=Redueix
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Desplega la barra lateral esquerra
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Contreu la barra lateral esquerra
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Desplega la barra lateral dreta
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Contreu la barra lateral dreta
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=No s'ha pogut desar el fitxer "{{filepath}}". {{message}}.
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=Arrossega per reorganitzar
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=S'ha canviat el mode de visualització per defecte a la visualització de lectura.
+original=Switched default view for new tabs to Read.
+translation=S'ha canviat la vista per defecte de les pestanyes noves a «Llegeix».
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=S'ha canviat el mode de visualització per defecte a l'editor.
+original=Switched default view for new tabs to Edit.
+translation=S'ha canviat la vista per defecte de les pestanyes noves a «Edita».
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Les pestanyes noves ara s'obren per defecte en mode de codi font.
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=Gestionar
 [interface.label-new-tab]
 original=New tab
 translation=Nova pestanya
+
+[interface.label-menu]
+original=Menu
+translation=Menú
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=Netaja el format
 original=Quote
 translation=Citació
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Tria una data
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Tria una hora
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Mes anterior
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Mes següent
+
+[interface.date-picker.button-today]
+original=Today
+translation=Avui
+
+[interface.date-picker.button-now]
+original=Now
+translation=Ara
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Esborra
+
 [interface.empty-state.empty]
 original=Empty
 translation=Buit
@@ -2650,6 +2934,14 @@ translation=Cerca...
 original=Replace...
 translation=Reemplaça...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Copia com a Markdown
+
+[interface.menu.file]
+original=File
+translation=Fitxer
+
 [interface.menu.edit]
 original=Edit
 translation=Edita
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=Enllaça amb la pestanya...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Mode codi
+original=Source
+translation=Codi font
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Vista de lectura
+original=Read
+translation=Llegeix
 
 [interface.menu.add-property]
 original=Add file property
 translation=Afegeix una propietat del fitxer
+
+[interface.menu.add-property-short]
+original=Property
+translation=Propietat
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=Trieu un nom per a la vostra magnífica arca.
 original=Location
 translation=Ubicació
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Trieu un lloc per posar la vostra arca nova.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Configuració per defecte
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=La vostra arca nova s'ubicarà a: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Configuració d'una cambra forta
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Comença amb la configuració per defecte, sense connectors ni temes.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Copia la configuració, els connectors, els temes, els fragments i les dreceres de teclat. No es copien les pestanyes obertes ni els marcadors.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=No s'han pogut copiar alguns paràmetres de l'altra cambra forta. Aquesta cambra forta s'ha obert amb els paràmetres que s'han pogut copiar.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=Connectar
 original=Create
 translation=Crear
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Crea una cambra forta
+
 [interface.start-screen.button-back]
 original=Back
 translation=Enrere
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=El nom de l'arca no pot estar buit.
+original=Enter a name for the vault.
+translation=Introduïu un nom per a la cambra forta.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=El nom de l'Arca no pot acabar amb un punt.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=Ja hi ha una carpeta amb aquest nom en aquesta ubicació.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Trieu una carpeta vàlida.
+original=Choose a folder for the vault.
+translation=Trieu una carpeta per a la cambra forta.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=Obre la cambra forta
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=Obre la cambra forta en mode restringit
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Acció pendent
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Acció pendent per a {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Descarta l'acció
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Aquest enllaç apunta a la cambra forta «{{vault}}», que no és en aquest dispositiu.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=Títol en línia
 original=Line numbers
 translation=Números de línia
 
+[menu-items.properties]
+original=Properties
+translation=Propietats
+
+[menu-items.backlinks]
+original=Backlinks
+translation=Enllaços inversos
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=Llista
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=Plega menys
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Mode font
+original=Source
+translation=Codi font
 
 [menu-items.reading-view]
-original=Reading View
-translation=Vista de lectura
+original=Read
+translation=Llegeix
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=Carpeta nova
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Canvia l'ordre de classificació
+original=Sort
+translation=Ordena
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=Obre els retroenllaços per al fitxer actual
 original=Toggle backlinks in document
 translation=Alterna els retroenllaços al document
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Retroenllaços al document
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Mencions enllaçades
@@ -5550,13 +5886,109 @@ translation=Freqüència (de baixa a alta)
 original=Show nested tags
 translation=Mostra les etiquetes emmascarades
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Redueix-ho tot
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Fusiona les etiquetes
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Expandeix-ho tot
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation=L'etiqueta {{newTag}} ja existeix. L'etiqueta {{oldTag}} s'hi fusionarà.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Aquestes etiquetes imbricades també es fusionaran:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Aquestes etiquetes imbricades ja existeixen i es fusionaran:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=i {{count}} més
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=Es modificarà {{count}} nota.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=Es modificaran {{count}} notes.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Fusiona
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=S’està canviant el nom de les etiquetes… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=S’ha canviat el nom de l’etiqueta en {{count}} nota
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=S’ha canviat el nom de l’etiqueta en {{count}} notes
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=S’ha fusionat l’etiqueta en {{count}} nota
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=S’ha fusionat l’etiqueta en {{count}} notes
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} etiqueta imbricada
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} etiquetes imbricades
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=No s’ha pogut canviar el nom de l’etiqueta: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=No s’ha pogut modificar {{count}} nota:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=No s’han pogut modificar {{count}} notes:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=No es pot moure una etiqueta dins de si mateixa.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Mou a…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Escriu l’etiqueta de destinació
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=per moure-la dins d’una etiqueta nova
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Nivell superior
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=No hi ha cap etiqueta que coincideixi.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Mou dins de {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Mou al nivell superior
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=Obre les propietats del fitxer
 original=Open daily note
 translation=Obre nota diària
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Mostra a la llista de propietats
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Previsualització de la pàgina
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=No s'ha trobat la nota a peu de pàgina {{id}}. Feu clic per crear-la.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Editor
+original=Edit and Source
+translation=Edita i Codi font
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Previsualització
+original=Read
+translation=Llegeix
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=Marca fitxers i cerques que fas servir amb freqüència.
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Mostra els marcadors
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Redueix-ho tot
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Afegeix un element a la barra d'estat per mostrar i canviar el mode actual de l'editor.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Lectura
+original=Read
+translation=Llegeix
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Mode de font
+original=Source
+translation=Codi font
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Previsualització en directe
+original=Edit
+translation=Edita
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=Crea una arca nova
 original=Sync log
 translation=Registre de sincronització
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Filtre
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Tots
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=S'ha detectat un servei de sincronització de fitxers en conflicte
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Advertència: La vostra arca sembla estar utilitzant {{service}} com a servei de sincronització de tercers. Si feu servir Obsidian Sync amb aquesta arca, podeu trobar-vos amb conflictes, corrupció de fitxers o pèrdua de dades.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Sembla que aquesta carpeta se sincronitza amb {{service}}. Si també hi feu servir Obsidian Sync, es poden produir conflictes o pèrdues de dades.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Si feu servir iCloud Drive, les carpetes Documents i Escriptori podrien estar sincronitzades amb iCloud. Això podria causar conflictes amb Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive pot sincronitzar les carpetes Documents i Escriptori, cosa que pot causar conflictes amb Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=Compositor de notes
 original=Merge two notes or split one into two.
 translation=Uneix, divideix i reorganitza notes.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Confirma la fusió de fitxers
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Sol·licita confirmació abans de fusionar dos fitxers.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=Text després de l'extracció
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=Fusiona el fitxer actual amb un altre fitxer...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Fusiona tot el fitxer amb...
+original=Merge file with...
+translation=Fusiona el fitxer amb...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=per fusionar a la part superior
 original=Select file to merge into...
 translation=Seleccioneu el fitxer per fusionar amb...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Fusiona el fitxer
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Fusiona {{count}} notes
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Esteu segur que voleu fusionar "{{file}}" amb "{{destination}}"? "{{file}}" s'eliminarà.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Fusiona les notes
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=S’ometrà {{count}} altre element.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=S’ometran {{count}} altres elements.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=La fusió s’ha aturat a «{{file}}». S’han fusionat {{count}} de {{total}} notes a «{{destination}}».
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Vols afegir el contingut de «{{source}}» a «{{destination}}»?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Vols afegir el contingut de {{count}} notes a «{{destination}}»?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Si tries «Fusiona», la nota d’origen es mourà a la paperera del sistema.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Si tries «Fusiona», les notes d’origen es mouran a la paperera del sistema.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Si tries «Fusiona», la nota d’origen es mourà a la carpeta «.trash» de la cambra forta.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Si tries «Fusiona», les notes d’origen es mouran a la carpeta «.trash» de la cambra forta.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Si tries «Fusiona», la nota d’origen se suprimirà definitivament.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Si tries «Fusiona», les notes d’origen se suprimiran definitivament.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Fusiona
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=En una nota nova
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=Eliminar fila
 original=Delete column
 translation=Eliminar columna
 
+[table.action-delete-table]
+original=Delete table
+translation=Suprimeix la taula
+
 [table.action-align-left]
 original=Align left
 translation=Alinea a l'esquerra
@@ -10185,6 +10665,10 @@ translation=Alinea al centre
 [table.action-align-right]
 original=Align right
 translation=Alinea a la dreta
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Restableix l’alineació de la columna
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=Taula: {{command}}
 original=Callout type
 translation=Tipus de destacat
 
+[callout.type.note]
+original=Note
+translation=Nota
+
+[callout.type.summary]
+original=Summary
+translation=Resum
+
 [callout.type.info]
 original=Info
 translation=Informació
-
-[callout.type.important]
-original=Important
-translation=Important
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=Pregunta
 [callout.type.warning]
 original=Warning
 translation=Advertència
+
+[callout.type.failure]
+original=Failure
+translation=Fallada
+
+[callout.type.danger]
+original=Danger
+translation=Perill
 
 [callout.type.quote]
 original=Quote

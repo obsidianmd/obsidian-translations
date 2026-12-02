@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=Standart bo'yicha yangi tab tanlangan rejimda ochiladi.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Tahrirlovchi
+original=Edit
+translation=Tahrirlash
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Ko'rish
+original=Read
+translation=O‘qish
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Manba
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=Yangi tablarni fokuslash
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Yangi tabda havolani ochganda, unga avtomatik ravishda o'tish.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Standart tahrirlash rejimi
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=Standart bo'yicha tahrirlovchi tanlangan rejimda ochiladi.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Manba rejimi
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Jonli ko'rinish
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=Yangi eslatmalarni yaratish uchun papka
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=Yangi eslatmalar ushbu papkada yaratiladi. Plagin sozlamalari bu qiymatni o'zgartirishi mumkin.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Yangi eslatmalar uchun standart shablon
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Bu shablon «Yangi eslatma» buyrug‘i, fayl o‘rganuvchi, Canvas yoki hali mavjud bo‘lmagan eslatmaga havola orqali bo‘sh eslatma yaratganingizda ishlatiladi. Kundalik qaydlar va noyob eslatmalar o‘z shablonlaridan foydalanadi.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=“{{template}}” shablon fayli topilmadi.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=Tizim kontekst menyusi
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Ilovaning kontekst menyularini tanlangan mavzudan qat'iy nazar operatsion tizimga mos ravishda ko'rsatish.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Tizim interfeysi
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=iOS tugmalari, menyulari va qidiruv maydonlaridan foydalanish. Tanlangan mavzu ularning ko‘rinishiga ta’sir qilmaydi.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Android panellari, menyulari va muloqot oynalarini tanlangan mavzu ranglarida ko‘rsatish.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Mavzular papkasini ochish
@@ -1014,6 +1026,14 @@ translation=Tayinlangan
 original=Assigned by me
 translation=Mening tayinlanganlarim
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Filtr
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Klaviatura yorlig‘i bo‘yicha filtrlash
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=Natijalar topilmadi.
@@ -1270,6 +1290,50 @@ translation=Til
 original=Change the display language.
 translation=Interfeys tilini o'zgartiradi.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Sana formati
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Ilovada sanalar qanday ko‘rsatilishini tanlang.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Standart (til va hudud sozlamalariga ko‘ra)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Haftaning birinchi kuni
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Taqvimlarda hafta qaysi kundan boshlanishini tanlang.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Standart ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24 soatlik vaqt formati
+
+[setting.about.option-digits]
+original=Digits
+translation=Raqamlar
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Kundalik qaydlar nomlarida, shablonlarda va boshqa formatlangan sanalarda ishlatiladigan raqamlarni tanlang.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Standart ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Formatlar
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Erta qurilmalarni olish
@@ -1325,6 +1389,10 @@ translation=Tekshirilmoqda...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Litsenziya noto'g'ri: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Litsenziyani tekshirib bo‘lmadi: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=O'rnatilgan plaginlarni qidirish...
 original=Show installed only
 translation=Faqat o'rnatilganlarni ko'rsatish
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Filtr
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=O‘rnatilgan plaginlar yo‘q.
@@ -2014,6 +2086,70 @@ translation=Oxirgi qator
 original=Toggle keyboard
 translation=Klaviatura
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Formatlash klaviaturasi
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Bloklar klaviaturasi
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Tizim klaviaturasi
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Yangi qator
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Backspace
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Tanlash
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Blokni tanlash
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Barcha tanlovlarni bekor qilish
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Nusxa olindi
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Ajratib ko‘rsatish rangi
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Kod bloki tili
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Oddiy matn
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Boshqa tillar
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation={{count}} ta surat qo‘shish
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation={{count}} ta surat qo‘shish
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Barcha suratlar
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Asboblar panelini sozlash
@@ -2034,9 +2170,101 @@ translation=Ilova
 original=Take photo
 translation=Suratga olish
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Faylni tanlash
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Kamera
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Suratlar
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Fayllar
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Chizish
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Skanerlash
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Qalam
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Marker
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=O‘chirg‘ich
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Ingichka
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=O‘rtacha
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Qalin
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Rang
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Qora
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=PDF sifatida saqlash
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Chizmani saqlab bo‘lmadi
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Skanerlangan faylni saqlab bo‘lmadi
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Skanerni ochib bo‘lmadi
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Bu chizma saqlanmasinmi?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Saqlamaslik
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Rasm sifatida saqlash
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Rasmlar sifatida saqlash
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Kamerani almashtirish
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Kamera mavjud emas.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Suratga olish uchun Sozlamalarda kameradan foydalanishga ruxsat bering.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=Rasm o'lchami: {{size}}px kenglik
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Yangi izoh...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Izoh
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=Kengaytirish
 original=Collapse
 translation=Yig‘ish
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Chap yon panelni kengaytirish
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Chap yon panelni yig‘ish
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=O‘ng yon panelni kengaytirish
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=O‘ng yon panelni yig‘ish
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=Faylni "{{filepath}}" saqlashda xatolik yuz berdi. {{message}}.
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=Siljitish
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Ko‘rish rejimi standart ravishda yoqilgan.
+original=Switched default view for new tabs to Read.
+translation=Yangi ichki varaqlar uchun standart ko‘rinish «O‘qish»ga o‘zgartirildi.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Tahrirlash rejimi standart ravishda yoqilgan.
+original=Switched default view for new tabs to Edit.
+translation=Yangi ichki varaqlar uchun standart ko‘rinish «Tahrirlash»ga o‘zgartirildi.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Yangi ichki varaqlar uchun standart ko‘rinish manba rejimiga o‘zgartirildi.
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=Boshqarish
 [interface.label-new-tab]
 original=New tab
 translation=Yangi tab
+
+[interface.label-menu]
+original=Menu
+translation=Menyu
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=Formatlashni tozalash
 original=Quote
 translation=Iqtibos
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Sanani tanlash
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Vaqtni tanlash
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Oldingi oy
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Keyingi oy
+
+[interface.date-picker.button-today]
+original=Today
+translation=Bugun
+
+[interface.date-picker.button-now]
+original=Now
+translation=Hozir
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Tozalash
+
 [interface.empty-state.empty]
 original=Empty
 translation=Bo‘sh
@@ -2650,6 +2934,14 @@ translation=Topish...
 original=Replace...
 translation=O'zgartirish...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Markdown sifatida nusxa olish
+
+[interface.menu.file]
+original=File
+translation=Fayl
+
 [interface.menu.edit]
 original=Edit
 translation=Tahrirlash
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=Tab bilan bog'lash...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Manba kodini ko'rish
+original=Source
+translation=Manba
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Ko'rish
+original=Read
+translation=O‘qish
 
 [interface.menu.add-property]
 original=Add file property
 translation=Fayl xususiyatini qo'shish
+
+[interface.menu.add-property-short]
+original=Property
+translation=Xususiyat
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=Yangi xazinaning nomini kiriting.
 original=Location
 translation=Joylashuv
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Yangi xazinaning joylashuvini ko'rsating.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Standart sozlamalar
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Yangi xazina quyidagi joyda bo'ladi: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Boshqa ombordagi sozlamalar
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Ombor standart sozlamalar bilan, plaginlar va mavzularsiz ochiladi.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Sozlamalar, plaginlar, mavzular, CSS parchalari va klaviatura yorliqlaridan nusxa olinadi. Ochiq ichki varaqlar va xatcho‘plar ko‘chirilmaydi.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Boshqa ombordagi ayrim sozlamalardan nusxa olib bo‘lmadi. Bu ombor faqat nusxalangan sozlamalar bilan ochildi.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=Ulashing
 original=Create
 translation=Yaratish
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Ombor yaratish
+
 [interface.start-screen.button-back]
 original=Back
 translation=Orqaga
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Xazinaning nomi bo'sh bo'lishi mumkin emas.
+original=Enter a name for the vault.
+translation=Ombor nomini kiriting.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Xazinaning nomi nuqta bilan tugamasligi kerak.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=Bu joyda shu nomli jild allaqachon mavjud.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Iltimos, mavjud papkani tanlang.
+original=Choose a folder for the vault.
+translation=Ombor uchun jild tanlang.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=Omborni ochish
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=Omborni cheklangan rejimda ochish
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Kutilayotgan amal
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation={{vault}} ombori uchun kutilayotgan amal
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Amalni bekor qilish
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Bu havola «{{vault}}» nomli omborga tegishli, ammo bu qurilmada bunday ombor yo‘q.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=Satr ichidagi sarlavha
 original=Line numbers
 translation=Satr raqamlari
 
+[menu-items.properties]
+original=Properties
+translation=Xususiyatlar
+
+[menu-items.backlinks]
+original=Backlinks
+translation=Orqa havolalar
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=Ro'yxat
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=Kamroq yig'ish
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Manba kodini ko'rish
+original=Source
+translation=Manba
 
 [menu-items.reading-view]
-original=Reading View
-translation=Ko'rish
+original=Read
+translation=O‘qish
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=Yangi papka
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Saralash tartibi
+original=Sort
+translation=Saralash
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=Joriy fayl uchun orqa havolalarni ko'rsatish
 original=Toggle backlinks in document
 translation=Hujjatdagi orqa havolalarni yoqish/o'chirish
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Orqa havolalarni ko'rsatish
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Havola bilan eslatmalar
@@ -5550,13 +5886,109 @@ translation=Chastota bo'yicha (kam -> ko'p)
 original=Show nested tags
 translation=Ichki teglarni ko'rsatish
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Hammasini qisqartirish
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Teglarni birlashtirish
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Hammasini kengaytirish
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} allaqachon mavjud. {{oldTag}} unga birlashtiriladi.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Quyidagi ichki teglar ham birlashtiriladi:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Quyidagi ichki teglar allaqachon mavjud va birlashtiriladi:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=va yana {{count}} ta
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation={{count}} ta eslatma o‘zgaradi.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation={{count}} ta eslatma o‘zgaradi.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Birlashtirish
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Teglar nomi o‘zgartirilmoqda... {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation={{count}} ta eslatmada teg nomi o‘zgartirildi
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation={{count}} ta eslatmada teg nomi o‘zgartirildi
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation={{count}} ta eslatmada teglar birlashtirildi
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation={{count}} ta eslatmada teglar birlashtirildi
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} ta ichki teg
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} ta ichki teg
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Teg nomini o‘zgartirib bo‘lmadi: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation={{count}} ta eslatmani o‘zgartirib bo‘lmadi:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation={{count}} ta eslatmani o‘zgartirib bo‘lmadi:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Tegni o‘z ichiga ko‘chirib bo‘lmaydi.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Ko‘chirish...
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Qaysi teg ichiga ko‘chirishni yozing
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=yangi teg ichiga ko‘chirish uchun
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Yuqori daraja
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Mos teglar topilmadi.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation={{tag}} ichiga ko‘chirish
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Yuqori darajaga ko‘chirish
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=Fayl xususiyatlarini ochish
 original=Open daily note
 translation=Kunlik eslatmani ochish
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Xususiyatlar roʻyxatida ko‘rsatish
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Sahifa oldindan ko‘rish
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation={{id}} izohi topilmadi. Yaratish uchun bosing.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Tahrirchi
+original=Edit and Source
+translation=Tahrirlash va manba
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Oldindan ko‘rish
+original=Read
+translation=O‘qish
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=Tez-tez foydalaniladigan fayllar va qidiruv so'rovlarini xatcho'plar
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Xatcho'plarni ko'rsatish
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Hammasini qisqartirish
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Holat satriga tahrirlovchining joriy rejimini ko'rsatuvchi elementni qo'shadi.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Ko'rish
+original=Read
+translation=O‘qish
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Manba kodini ko'rish
+original=Source
+translation=Manba
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Jonli oldindan ko'rish
+original=Edit
+translation=Tahrirlash
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=Yangi saqlash joyi
 original=Sync log
 translation=Sinxronizatsiya tarixi
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Filtr
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Hammasi
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=Nizo tug'diruvchi uchinchi tomon manzil
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=E'tibor: Xazinangiz {{service}} tomonidan uchinchi tomon manzilini ishlatadi deb ko'rinishda. Agar siz Obsidian Sync'ni ushbu xazina bilan ishlatsangiz, siz nizolar, fayllarning buzilishi yoki ma'lumotlarni yo'qotish bilan uchrashishingiz mumkin.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Bu jild {{service}} orqali sinxronlanayotganga o‘xshaydi. Bu jild uchun Obsidian Sync’ni ham ishlatish ziddiyatlarga yoki ma’lumotlar yo‘qolishiga olib kelishi mumkin.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Agar siz iCloud Drive'ni ishlatsangiz, Dokumentlar va Ish stolingiz papkalar iCloud bilan sinxronizatsiya qilinadi. Bu Obsidian Sync bilan nizolarga olib kelishi mumkin.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive «Hujjatlar» va «Ish stoli» jildlaringizni sinxronlashi mumkin. Bu Obsidian Sync bilan ziddiyatlarga olib kelishi mumkin.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=Eslatma kompozitori
 original=Merge two notes or split one into two.
 translation=Eslatmalarni birlashtiradi, chiqaradi yoki o'zgartiradi.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Fayllarni birlashtirishni tasdiqlash
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Fayllarni birlashtirish uchun tasdiqlash oynasini ko'rsatadi.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=Chiqishdan keyingi matn
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=Joriy faylni boshqa fayl bilan birlashtirish...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Barcha faylni birlashtirish...
+original=Merge file with...
+translation=Faylni boshqa fayl bilan birlashtirish...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=yuqoriga joylashtirish
 original=Select file to merge into...
 translation=Birlashtirish uchun faylni tanlang...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Faylni birlashtirish
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation={{count}} ta eslatmani birlashtirish
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Siz "{{file}}" faylini "{{destination}}" bilan birlashtirishni xohlaysizmi? "{{file}}" fayli o'chiriladi.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Eslatmalarni birlashtirish
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=Yana {{count}} ta element o‘tkazib yuboriladi.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=Yana {{count}} ta element o‘tkazib yuboriladi.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Birlashtirish «{{file}}» faylida to‘xtadi. Jami {{total}} ta eslatmadan {{count}} tasi «{{destination}}» eslatmasiga birlashtirildi.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=«{{source}}» eslatmasining mazmuni «{{destination}}» eslatmasiga qo‘shilsinmi?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation={{count}} ta eslatmaning mazmuni «{{destination}}» eslatmasiga qo‘shilsinmi?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=«Birlashtirish»ni tanlasangiz, manba eslatma tizim savatiga ko‘chiriladi.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=«Birlashtirish»ni tanlasangiz, manba eslatmalar tizim savatiga ko‘chiriladi.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=«Birlashtirish»ni tanlasangiz, manba eslatma omboringizdagi «.trash» jildiga ko‘chiriladi.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=«Birlashtirish»ni tanlasangiz, manba eslatmalar omboringizdagi «.trash» jildiga ko‘chiriladi.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=«Birlashtirish»ni tanlasangiz, manba eslatma butunlay o‘chiriladi.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=«Birlashtirish»ni tanlasangiz, manba eslatmalar butunlay o‘chiriladi.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Birlashtirish
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=Yangi eslatmaga
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=Qatorni o'chirish
 original=Delete column
 translation=Ustunni o'chirish
 
+[table.action-delete-table]
+original=Delete table
+translation=Jadvalni o‘chirish
+
 [table.action-align-left]
 original=Align left
 translation=Chapga hizolash
@@ -10185,6 +10665,10 @@ translation=Markazga hizolash
 [table.action-align-right]
 original=Align right
 translation=O'ngga hizolash
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Ustun tekislanishini standart holatga qaytarish
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=Jadval: {{command}}
 original=Callout type
 translation=Chiqish blok turi
 
+[callout.type.note]
+original=Note
+translation=Eslatma
+
+[callout.type.summary]
+original=Summary
+translation=Qisqacha mazmun
+
 [callout.type.info]
 original=Info
 translation=Ma'lumot
-
-[callout.type.important]
-original=Important
-translation=Muhim
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=Savol
 [callout.type.warning]
 original=Warning
 translation=Ogohlantirish
+
+[callout.type.failure]
+original=Failure
+translation=Muvaffaqiyatsizlik
+
+[callout.type.danger]
+original=Danger
+translation=Xavf
 
 [callout.type.quote]
 original=Quote

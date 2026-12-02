@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=புதிய Markdown தாவல் திறக்கப்படும் இயல்புநிலை காட்சி.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=தொகுக்கும் காட்சி
+original=Edit
+translation=தொகு
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=வாசிப்புப் பார்வை
+original=Read
+translation=வாசி
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=மூல முறை
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=புதிய தாவல்களை எப்போதும்
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=நீங்கள் ஒரு இணைப்பை புதிய தாவலில் திறக்கும்போது, உடனடியாக அதற்கு மாறவும்.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=இயல்புநிலை தொகுக்கும் முறை
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=புதிய தாவல் தொடங்கும் இயல்புநிலை தொகுக்கும் முறை.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=மூல முறை
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=நேரடி முன்னோட்டம்
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=புதிய குறிப்புகளை உருவாக
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=புதிதாக உருவாக்கப்பட்ட குறிப்புகள் இந்தக் கோப்புறையின் கீழ் தோன்றும்.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=புதிய குறிப்புகளுக்கான இயல்புநிலை வார்ப்புரு
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=‘புதிய குறிப்பு’ கட்டளை, கோப்பு உலாவி, கேன்வாஸ் அல்லது இன்னும் உருவாக்கப்படாத குறிப்புகளுக்கான இணைப்புகள் வழியாக வெற்றுக் குறிப்பை உருவாக்கும்போது இந்த வார்ப்புரு பயன்படுத்தப்படும். தினசரி குறிப்புகளும் தனித்துவக் குறிப்புகளும் தங்களுக்கான வார்ப்புருக்களைப் பயன்படுத்தும்.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=“{{template}}” வார்ப்புருக் கோப்பு கிடைக்கவில்லை.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=இயல்பான மெனுக்கள்
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=மெனுக்கள் உங்கள் இயங்குதளத்திற்கு ஏற்றவாறு இருக்கும். அவை கருப்பொருள்களால் மாற்றியமைக்கப்படாது.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=சாதனத்தின் இடைமுகம்
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=iOS பொத்தான்கள், பட்டியல்கள் மற்றும் தேடல் புலங்களைப் பயன்படுத்தவும். உங்கள் கருப்பொருள் அவற்றின் தோற்றத்தை மாற்றாது.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Android பட்டைகள், பட்டியல்கள் மற்றும் உரையாடல் பெட்டிகளை உங்கள் கருப்பொருளின் நிறங்களில் பயன்படுத்தவும்.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=கருப்பொருள் கோப்புறையைத் திற
@@ -1014,6 +1026,14 @@ translation=ஒதுக்கப்பட்டவை
 original=Assigned by me
 translation=என்னால் ஒதுக்கப்பட்டவை
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=வடிகட்டி
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=விசைப்பலகை குறுக்குவழியின்படி வடிகட்டு
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=முடிவுகள் எதுவும் கிடைக்கவில்லை.
@@ -1270,6 +1290,50 @@ translation=மொழி
 original=Change the display language.
 translation=காட்சி மொழியை மாற்றவும்.
 
+[setting.about.option-date-format]
+original=Date format
+translation=தேதி வடிவம்
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=செயலி முழுவதும் தேதிகள் எவ்வாறு காட்டப்பட வேண்டும் என்பதைத் தேர்வுசெய்யவும்.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=இயல்புநிலை (மொழி மற்றும் பிராந்திய அமைப்பின்படி)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=வாரத்தின் முதல் நாள்
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=நாள்காட்டிகளில் வாரம் எந்த நாளில் தொடங்க வேண்டும் என்பதைத் தேர்வுசெய்யவும்.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=இயல்புநிலை ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24 மணி நேர வடிவம்
+
+[setting.about.option-digits]
+original=Digits
+translation=இலக்கங்கள்
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=தினசரி குறிப்புப் பெயர்கள், வார்ப்புருக்கள் மற்றும் பிற வடிவமைக்கப்பட்ட தேதிகளில் பயன்படுத்த வேண்டிய இலக்கங்களைத் தேர்வுசெய்யவும்.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=இயல்புநிலை ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=வடிவங்கள்
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Insider பதிப்புகளைப் பெறு
@@ -1325,6 +1389,10 @@ translation=சரிபார்க்கிறது...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=உரிமம் செல்லாதது: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=உரிமத்தைச் சரிபார்க்க முடியவில்லை: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=நிறுவிய செருகுநிரல்களைத�
 original=Show installed only
 translation=நிறுவியதை மட்டும் காட்டு
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=வடிகட்டி
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=செருகுநிரல்கள் எதுவும் நிறுவப்படவில்லை.
@@ -2014,6 +2086,70 @@ translation=கடைசி வரிக்குச் செல்
 original=Toggle keyboard
 translation=விசைப்பலகை
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=வடிவமைப்பு விசைப்பலகை
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=தொகுதி விசைப்பலகை
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=கணினி அமைப்பின் விசைப்பலகை
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=புதிய வரி
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=பின்னழி
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=தேர்வுசெய்
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=தொகுதியைத் தேர்வுசெய்
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=அனைத்துத் தேர்வுகளையும் நீக்கு
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=நகலெடுக்கப்பட்டது
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=தனிப்படுத்திக் காட்டும் நிறம்
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=குறியீட்டுத் தொகுதியின் மொழி
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=வெற்று உரை
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=மேலும் மொழிகள்
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation={{count}} புகைப்படத்தைச் சேர்
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation={{count}} புகைப்படங்களைச் சேர்
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=அனைத்துப் புகைப்படங்கள்
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=கருவிப்பட்டையை அமை
@@ -2034,9 +2170,101 @@ translation=இணைப்புக்கோப்புக்கோப்ப�
 original=Take photo
 translation=புகைப்படம் எடு
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=கோப்பைத் தேர்ந்தெடு
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=கேமரா
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=புகைப்படங்கள்
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=கோப்புகள்
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=வரைபடம்
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=ஸ்கேன் செய்
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=பேனா
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=மார்க்கர்
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=அழிப்பான்
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=மெல்லிய
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=நடுத்தர
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=தடிமனான
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=நிறம்
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=கருப்பு
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=PDF ஆகச் சேமி
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=வரைபடத்தைச் சேமிக்க முடியவில்லை
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=ஸ்கேன் செய்ததைச் சேமிக்க முடியவில்லை
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=ஸ்கேனரைத் திறக்க முடியவில்லை
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=இந்த வரைபடத்தை நிராகரிக்கவா?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=நிராகரி
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=படமாகச் சேமி
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=படங்களாகச் சேமி
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=கேமராவை மாற்று
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=கேமரா எதுவும் கிடைக்கவில்லை.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=படம் எடுக்க, அமைப்புகளில் கேமராவைப் பயன்படுத்த அனுமதி அளிக்கவும்.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=பட அளவு: {{size}}px அகலம்
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=புதிய அடிக்குறிப்பு...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=அடிக்குறிப்பு
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=விரிவாக்கு
 original=Collapse
 translation=சுருக்கு
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=இடது பக்கப்பட்டையை விரி
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=இடது பக்கப்பட்டையைச் சுருக்கு
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=வலது பக்கப்பட்டையை விரி
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=வலது பக்கப்பட்டையைச் சுருக்கு
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=“{{filepath}}” கோப்பைச் சேமிக்க முடியவில்லை. {{message}}. தரவு இழப்பைத் தவிர்க்க, இந்தக் கோப்பின் உள்ளடக்கத்தை உடனடியாக காப்புப்பிரதி எடுக்கவும்.
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=வரிசை மாற்ற இழுக்கவும்
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=வாசிப்பு முறைக்கு மாற்றப்பட்டது.
+original=Switched default view for new tabs to Read.
+translation=புதிய தாவல்களுக்கான இயல்புநிலைப் பார்வை ‘வாசி’ என மாற்றப்பட்டது.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=தொகுக்கும் முறைக்கு மாற்றப்பட்டது.
+original=Switched default view for new tabs to Edit.
+translation=புதிய தாவல்களுக்கான இயல்புநிலைப் பார்வை ‘தொகு’ என மாற்றப்பட்டது.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=புதிய தாவல்களின் இயல்புநிலைப் பார்வை மூல முறைக்கு மாற்றப்பட்டது.
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=நிர்வகி
 [interface.label-new-tab]
 original=New tab
 translation=புதிய தாவல்
+
+[interface.label-menu]
+original=Menu
+translation=பட்டி
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=வடிவமைப்பை அழி
 original=Quote
 translation=மேற்கோள்
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=தேதியைத் தேர்ந்தெடு
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=நேரத்தைத் தேர்ந்தெடு
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=முந்தைய மாதம்
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=அடுத்த மாதம்
+
+[interface.date-picker.button-today]
+original=Today
+translation=இன்று
+
+[interface.date-picker.button-now]
+original=Now
+translation=இப்போது
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=அழி
+
 [interface.empty-state.empty]
 original=Empty
 translation=காலி
@@ -2650,6 +2934,14 @@ translation=கண்டுபிடி...
 original=Replace...
 translation=மாற்று...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Markdown ஆக நகலெடு
+
+[interface.menu.file]
+original=File
+translation=கோப்பு
+
 [interface.menu.edit]
 original=Edit
 translation=தொகு
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=தாவலை இணைப்பு செய்...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=மூல முறை
+original=Source
+translation=மூலம்
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=வாசிப்புப் பார்வை
+original=Read
+translation=வாசி
 
 [interface.menu.add-property]
 original=Add file property
 translation=பண்பு-யை சேர்
+
+[interface.menu.add-property-short]
+original=Property
+translation=பண்பு
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=உங்கள் புதிய பெட்டகத்திற
 original=Location
 translation=இருப்பிடம்
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=உங்கள் புதிய பெட்டகம் அமைய வேண்டிய இடத்தைத் தேர்வு செய்யவும்.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=இயல்புநிலை அமைப்புகள்
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=உங்கள் புதிய பெட்டகம் இங்கு வைக்கப்படும்: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=ஒரு பெட்டகத்திலிருந்து அமைப்புகள்
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=செருகுநிரல்களோ கருப்பொருள்களோ இல்லாமல், இயல்புநிலை அமைப்புகளுடன் தொடங்கும்.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=அமைப்புகள், செருகுநிரல்கள், கருப்பொருள்கள், துணுக்குகள் மற்றும் விசைப்பலகை குறுக்குவழிகள் நகலெடுக்கப்படும். திறந்த தாவல்களும் புத்தகக்குறிகளும் நகலெடுக்கப்படாது.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=மற்ற பெட்டகத்திலிருந்து சில அமைப்புகளை நகலெடுக்க முடியவில்லை. நகலெடுக்க முடிந்த அமைப்புகளுடன் இந்தப் பெட்டகம் திறக்கப்பட்டது.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=இணை
 original=Create
 translation=உருவாக்கு
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=பெட்டகத்தை உருவாக்கு
+
 [interface.start-screen.button-back]
 original=Back
 translation=பின்செல்
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=பெட்டகத்தின் பெயர் காலியாக இருக்கக்கூடாது.
+original=Enter a name for the vault.
+translation=பெட்டகத்திற்குப் பெயரை உள்ளிடவும்.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=பெயர் புள்ளியில் (.) முடியக்கூடாது.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=இந்தப் பெயரில் ஒரு கோப்புறை ஏற்கெனவே இந்த இடத்தில் உள்ளது.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=சரியான கோப்புறையைத் தேர்ந்தெடுக்கவும்.
+original=Choose a folder for the vault.
+translation=பெட்டகத்திற்கான கோப்புறையைத் தேர்ந்தெடுக்கவும்.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=பெட்டகத்தைத் திற
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=கட்டுப்படுத்தப்பட்ட முறையில் பெட்டகத்தைத் திற
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=நிலுவையில் உள்ள செயல்
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation={{vault}} பெட்டகத்திற்கான நிலுவைச் செயல்
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=செயலை நிராகரி
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=இந்த இணைப்பு “{{vault}}” என்ற பெட்டகத்திற்கானது. அந்தப் பெட்டகம் இந்தச் சாதனத்தில் இல்லை.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=உள்வரித் தலைப்பு
 original=Line numbers
 translation=வரி எண்கள்
 
+[menu-items.properties]
+original=Properties
+translation=பண்புகள்
+
+[menu-items.backlinks]
+original=Backlinks
+translation=பின்னோக்கு இணைப்புகள்
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=Bullet பட்டியல்
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=குறைவாக மடி
 
 [menu-items.source-mode]
-original=Source Mode
-translation=மூல முறை
+original=Source
+translation=மூலம்
 
 [menu-items.reading-view]
-original=Reading View
-translation=வாசிப்புக் காட்சி
+original=Read
+translation=வாசி
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=புதிய கோப்புறை
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=வரிசை முறையை மாற்று
+original=Sort
+translation=வரிசைப்படுத்து
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=தற்போதைய குறிப்பிற்கான ப
 original=Toggle backlinks in document
 translation=ஆவணத்தில் பின்னிணைப்புகளை மாற்று
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=ஆவணத்தில் பின்னிணைப்புகள்
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=இணைக்கப்பட்ட குறிப்புகள்
@@ -5550,13 +5886,109 @@ translation=எண்ணிக்கை (குறைவு முதல் அ�
 original=Show nested tags
 translation=உள்ளமை குறிச்சொற்களைக் காட்டு
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=அனைத்தையும் சுருக்கு
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=குறிச்சொற்களை இணை
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=அனைத்தையும் விரி
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} ஏற்கெனவே உள்ளது. அதனுடன் {{oldTag}} இணைக்கப்படும்.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=பின்வரும் துணைக் குறிச்சொற்களும் இணைக்கப்படும்:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=பின்வரும் துணைக் குறிச்சொற்கள் ஏற்கெனவே உள்ளன; அவை இணைக்கப்படும்:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=மேலும் {{count}}
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation={{count}} குறிப்பு மாறும்.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation={{count}} குறிப்புகள் மாறும்.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=இணை
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=குறிச்சொற்கள் மறுபெயரிடப்படுகின்றன... {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation={{count}} குறிப்பில் மறுபெயரிடப்பட்டது
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation={{count}} குறிப்புகளில் மறுபெயரிடப்பட்டது
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation={{count}} குறிப்பில் இணைக்கப்பட்டது
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation={{count}} குறிப்புகளில் இணைக்கப்பட்டது
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} உட்குறிச்சொல்
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} உட்குறிச்சொற்கள்
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=குறிச்சொல்லை மறுபெயரிட முடியவில்லை: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation={{count}} குறிப்பை மாற்ற முடியவில்லை:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation={{count}} குறிப்புகளை மாற்ற முடியவில்லை:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=ஒரு குறிச்சொல்லை அதற்குள்ளேயே நகர்த்த முடியாது.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=இதற்கு நகர்த்து...
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=எந்தக் குறிச்சொல்லுக்குள் நகர்த்த வேண்டுமோ, அதைத் தட்டச்சு செய்யவும்
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=புதிய குறிச்சொல்லுக்குள் நகர்த்த
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=மேல் நிலை
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=பொருந்தும் குறிச்சொற்கள் இல்லை.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation={{tag}} குறிச்சொல்லுக்குள் நகர்த்து
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=மேல் நிலைக்கு நகர்த்து
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=கோப்பு பண்புகளைத் திற
 original=Open daily note
 translation=தினசரி குறிப்பைத் திற
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=பண்புப் பட்டியலில் காட்டு
+
 [plugins.page-preview.name]
 original=Page preview
 translation=பக்க முன்னோட்டம்
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=அடிக்குறிப்பு {{ID}} காணப்படவில்லை. உருவாக்க கிளிக் செய்யவும்.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=தொகுக்கும் காட்சி
+original=Edit and Source
+translation=தொகு மற்றும் மூலம்
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=வாசிப்புப் பார்வை
+original=Read
+translation=வாசி
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=அடிக்கடி பயன்படுத்தும் க
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=புத்தகக்குறிகளைப் பார்
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=அனைத்தையும் சுருக்கு
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Status bar-ல் தற்போதைய தொகுக்கும் முறை-ஐக் காட்டவும்/மாற்றவும் உதவும்.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Reading
+original=Read
+translation=வாசி
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=மூல முறை
+original=Source
+translation=மூலம்
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=நேரடி முன்னோட்டம்
+original=Edit
+translation=தொகு
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=புதிய பெட்டகத்தை உருவாக்
 original=Sync log
 translation=ஒத்திசைவுப் பதிவேடு
 
+[plugins.sync.label-filter]
+original=Filter
+translation=வடிகட்டி
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=அனைத்தும்
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=முரண்பாடான கோப்பு ஒத்திசைவு சேவை கண்டறியப்பட்டது
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=எச்சரிக்கை: உங்கள் பெட்டகம் {{service}} போன்ற மற்றொரு சேவையால் ஒத்திசைக்கப்படுகிறது. Obsidian Sync-உடன் இதைப் பயன்படுத்தினால் தரவு சிதைய வாய்ப்புள்ளது.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=இந்தக் கோப்புறை {{service}} மூலம் ஒத்திசைக்கப்படுவதாகத் தெரிகிறது. இதற்கு Obsidian Sync-ஐயும் பயன்படுத்தினால் மோதல்கள் அல்லது தரவு இழப்பு ஏற்படலாம்.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=iCloud Drive பயன்படுத்தினால் மோதல்கள் ஏற்படலாம்.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive உங்கள் ஆவணங்கள் மற்றும் மேசை கோப்புறைகளை ஒத்திசைக்கக்கூடும். இதனால் Obsidian Sync உடன் மோதல்கள் ஏற்படலாம்.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=குறிப்பு அமைப்பாளர்
 original=Merge two notes or split one into two.
 translation=இரண்டு குறிப்புகளை ஒன்றிணைக்க அல்லது ஒரு குறிப்பை இரண்டாகப் பிரிக்க உதவும்.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=கோப்பு ஒன்றிணைப்பை உறுதிசெய்
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=இரண்டு கோப்புகளை ஒன்றிணைக்கும் முன் கேட்கவும்.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=பிரித்தெடுத்த பிறகு உரை
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=தற்போதைய கோப்பை மற்றொரு கோப்புடன் ஒன்றிணை...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=முழு கோப்பையும் இதனுடன் ஒன்றிணை...
+original=Merge file with...
+translation=கோப்பை இதனுடன் இணை...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=மேலே ஒன்றிணைக்க
 original=Select file to merge into...
 translation=ஒன்றிணைக்க வேண்டிய கோப்பைத் தேர்ந்தெடுக்கவும்...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=கோப்பை ஒன்றிணை
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation={{count}} குறிப்புகளை இணை
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=நிச்சயமாக “{{கோப்பு}}”-ஐ “{{destination}}”-உடன் ஒன்றிணைக்கவா? “{{கோப்பு}}” நீக்கப்படும்.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=குறிப்புகளை இணை
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=மற்றொரு உருப்படி ({{count}}) தவிர்க்கப்படும்.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=மற்ற {{count}} உருப்படிகள் தவிர்க்கப்படும்.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=“{{file}}” கோப்பில் இணைப்பு நிறுத்தப்பட்டது. மொத்தம் {{total}} குறிப்புகளில் {{count}} குறிப்புகள் “{{destination}}” குறிப்புடன் இணைக்கப்பட்டன.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=“{{source}}” குறிப்பின் உள்ளடக்கத்தை “{{destination}}” குறிப்பில் சேர்க்கவா?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation={{count}} குறிப்புகளின் உள்ளடக்கத்தை “{{destination}}” குறிப்பில் சேர்க்கவா?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=“இணை” என்பதைத் தேர்ந்தெடுத்தால், மூலக் குறிப்பு உங்கள் கணினியின் குப்பைத்தொட்டிக்கு நகர்த்தப்படும்.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=“இணை” என்பதைத் தேர்ந்தெடுத்தால், மூலக் குறிப்புகள் உங்கள் கணினியின் குப்பைத்தொட்டிக்கு நகர்த்தப்படும்.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=“இணை” என்பதைத் தேர்ந்தெடுத்தால், மூலக் குறிப்பு உங்கள் பெட்டகத்திலுள்ள “.trash” கோப்புறைக்கு நகர்த்தப்படும்.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=“இணை” என்பதைத் தேர்ந்தெடுத்தால், மூலக் குறிப்புகள் உங்கள் பெட்டகத்திலுள்ள “.trash” கோப்புறைக்கு நகர்த்தப்படும்.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=“இணை” என்பதைத் தேர்ந்தெடுத்தால், மூலக் குறிப்பு நிரந்தரமாக நீக்கப்படும்.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=“இணை” என்பதைத் தேர்ந்தெடுத்தால், மூலக் குறிப்புகள் நிரந்தரமாக நீக்கப்படும்.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=ஒன்றிணை
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=புதிய குறிப்பில் இணை
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=நிரையை நீக்கு
 original=Delete column
 translation=நிரலை நீக்கு
 
+[table.action-delete-table]
+original=Delete table
+translation=அட்டவணையை நீக்கு
+
 [table.action-align-left]
 original=Align left
 translation=இடதுபுறம் சீரமை
@@ -10185,6 +10665,10 @@ translation=மையத்தில் சீரமை
 [table.action-align-right]
 original=Align right
 translation=வலதுபுறம் சீரமை
+
+[table.action-align-default]
+original=Reset column alignment
+translation=நெடுவரிசைச் சீரமைப்பை மீட்டமை
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=அட்டவணை: {{கட்டளை}}
 original=Callout type
 translation=Callout வகை
 
+[callout.type.note]
+original=Note
+translation=குறிப்பு
+
+[callout.type.summary]
+original=Summary
+translation=சுருக்கம்
+
 [callout.type.info]
 original=Info
 translation=தகவல்
-
-[callout.type.important]
-original=Important
-translation=முக்கியம்
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=கேள்வி
 [callout.type.warning]
 original=Warning
 translation=எச்சரிக்கை
+
+[callout.type.failure]
+original=Failure
+translation=தோல்வி
+
+[callout.type.danger]
+original=Danger
+translation=ஆபத்து
 
 [callout.type.quote]
 original=Quote

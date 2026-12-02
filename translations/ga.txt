@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=An dearcadh réamhshocraithe ina n-osclaítear cluaisín Markdown nua isteach.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Féach eagarthóireachta
+original=Edit
+translation=Cuir in eagar
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Féach léitheoire
+original=Read
+translation=Léigh
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Foinse
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=Déan cluaisíní nua a dhíriú
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Nuair a osclaíonn tú nasc i gcluaisín nua, aistrigh chuige láithreach.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Modh eagarthóireachta réamh
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=An modh eagarthóireachta réamhshocraithe tosóidh cluaisín nua leis.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Modh foinse
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Réamhamharc Beo
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=Fillteán chun nótaí nua a chruthú i
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=Feicfidh nótaí nua-chruthaithe faoin bhfillteán seo. Déanfaidh socruithe breiseán athshlánú é seo.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Teimpléad réamhshocraithe do nótaí nua
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Úsáidtear an teimpléad seo aon uair a chruthaíonn tú nóta folamh, mar shampla leis an ordú ‘Nóta nua’, leis an taispeántóir comhad, le Canbhás nó le nasc chuig nóta nach bhfuil ann fós. Úsáideann nótaí laethúla agus nótaí uathúla a dteimpléid féin.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Níor aimsíodh an comhad teimpléid “{{template}}”.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=Biachláir dúchasacha
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Meaitneoidh biachláir ar fud an aip an córas oibriúcháin. Ní bheidh tionchar ag do théama orthu.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Comhéadan dúchasach
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Úsáid cnaipí, roghchláir agus réimsí cuardaigh iOS. Ní imreoidh do théama aon tionchar orthu.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Úsáid barraí, roghchláir agus boscaí dialóige Android i ndathanna do théama.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Fillteán téamaí osc
@@ -1014,6 +1026,14 @@ translation=Sannaithe
 original=Assigned by me
 translation=Sannaithe agam
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Scagaire
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Scag de réir aicearra méarchláir
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=Níor aimsíodh torthaí ar bith.
@@ -1270,6 +1290,50 @@ translation=Teanga
 original=Change the display language.
 translation=Athraigh an teanga taispeána.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Formáid dáta
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Roghnaigh conas a thaispeánfar dátaí ar fud na haipe.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Réamhshocrú (de réir na socruithe logchaighdeáin)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=An chéad lá den tseachtain
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Roghnaigh an lá a dtosaíonn an tseachtain air sna féilirí.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Réamhshocrú ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=Am 24 uair an chloig
+
+[setting.about.option-digits]
+original=Digits
+translation=Digití
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Roghnaigh na digití a úsáidfear in ainmneacha nótaí laethúla, i dteimpléid agus i ndátaí formáidithe eile.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Réamhshocrú ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Formáidí
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Faigh leaganacha luathrochtana
@@ -1325,6 +1389,10 @@ translation=Bailíochtú...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Ceadúnas míbhailí: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Níorbh fhéidir an ceadúnas a fhíorú: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=Cuardaigh breiseáin suiteáilte
 original=Show installed only
 translation=Taispeáin suiteáilte amháin
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Scagaire
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Níl aon bhreiseáin suiteáilte.
@@ -2014,6 +2086,70 @@ translation=Téigh go dtí an líne dheireanach
 original=Toggle keyboard
 translation=Toggle méarchlár
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Méarchlár formáidithe
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Méarchlár bloc
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Méarchlár an chórais
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Iontráil
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Cúlspás
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Roghnaigh
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Roghnaigh bloc
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Díroghnaigh gach rud
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Cóipeáladh
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Dath aibhsithe
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Teanga an bhloic chóid
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Gnáth-théacs
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Tuilleadh teangacha
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Cuir {{count}} ghrianghraf leis
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Cuir grianghraif leis ({{count}})
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Gach grianghraf
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Cumraigh barras uirlisí
@@ -2034,9 +2170,101 @@ translation=Cuir isteach ceangaltán
 original=Take photo
 translation=Glac grianghraf
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Roghnaigh comhad
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Ceamara
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Grianghraif
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Comhaid
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Líníocht
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Scan
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Peann
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Marcóir
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Scriosán
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Tanaí
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Meánach
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Tiubh
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Dath
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Dubh
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Sábháil mar PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Níorbh fhéidir an líníocht a shábháil
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Níorbh fhéidir an scanadh a shábháil
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Níorbh fhéidir an scanóir a oscailt
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=An bhfuil fonn ort an líníocht seo a chaitheamh i leataobh?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Caith i leataobh
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Sábháil mar íomhá
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Sábháil mar íomhánna
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Athraigh an ceamara
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Níl aon cheamara ar fáil.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Chun grianghraf a thógáil, ceadaigh rochtain ar an gceamara sna Socruithe.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=Méid an íomhá: {{size}} px ar leithead
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Foot nua...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Fonóta
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=Leathnaigh
 original=Collapse
 translation=Titim
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Leathnaigh an taobhbharra ar chlé
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Laghdaigh an taobhbharra ar chlé
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Leathnaigh an taobhbharra ar dheis
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Laghdaigh an taobhbharra ar dheis
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=Theip ar chomhad “{{filepath}}” a shábháil. {{message}}. Déan cúltaca d'ábhar an chomhaid seo anois chun sonraí a chailleadh a sheachaint.
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=Tarraing chun athshocrú
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Athraigh modh amharc réamhshocraithe go léitheoire
+original=Switched default view for new tabs to Read.
+translation=Athraíodh an t-amharc réamhshocraithe do chluaisíní nua go «Léigh».
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Aistrigh modh amharc réamhshocraithe go radharc eag
+original=Switched default view for new tabs to Edit.
+translation=Athraíodh an t-amharc réamhshocraithe do chluaisíní nua go «Cuir in eagar».
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Is é an mód foinse an t-amharc réamhshocraithe do chluaisíní nua anois.
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=Bainistiú
 [interface.label-new-tab]
 original=New tab
 translation=Cluaisín nua
+
+[interface.label-menu]
+original=Menu
+translation=Roghchlár
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=Formáidiú Glan
 original=Quote
 translation=Sleachta
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Roghnaigh dáta
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Roghnaigh am
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=An mhí roimhe seo
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=An chéad mhí eile
+
+[interface.date-picker.button-today]
+original=Today
+translation=Inniu
+
+[interface.date-picker.button-now]
+original=Now
+translation=Anois
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Glan
+
 [interface.empty-state.empty]
 original=Empty
 translation=Folamh
@@ -2650,6 +2934,14 @@ translation=Aimsigh...
 original=Replace...
 translation=Cuir in ionad...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Cóipeáil mar Markdown
+
+[interface.menu.file]
+original=File
+translation=Comhad
+
 [interface.menu.edit]
 original=Edit
 translation=Cuir in eagar
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=Nasc le cluaisín...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Modh foinse
+original=Source
+translation=Foinse
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Féach léitheoire
+original=Read
+translation=Léigh
 
 [interface.menu.add-property]
 original=Add file property
 translation=Cuir maoin comhad leis
+
+[interface.menu.add-property-short]
+original=Property
+translation=Airí
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=Roghnaigh ainm do do chluiche uamhnach.
 original=Location
 translation=Suíomh
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Roghnaigh áit chun do chluiche nua a chur.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Socruithe réamhshocraithe
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Cuirfear do ghabhálaí nua i: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Socruithe ó bhoghta
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Tosaíonn an boghta leis na socruithe réamhshocraithe, gan aon bhreiseán ná téama.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Cóipeáiltear na socruithe, na breiseáin, na téamaí, na sleachta agus na haicearraí méarchláir. Ní chóipeáiltear cluaisíní oscailte ná leabharmharcanna.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Níorbh fhéidir roinnt socruithe a chóipeáil ón mboghta eile. Osclaíodh an boghta seo leis na socruithe arbh fhéidir iad a chóipeáil.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=Ceangail
 original=Create
 translation=Cruthaigh
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Cruthaigh boghta
+
 [interface.start-screen.button-back]
 original=Back
 translation=Ar ais
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Ní féidir ainm an treoir a bheith folamh.
+original=Enter a name for the vault.
+translation=Cuir isteach ainm don bhoghta.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Ní féidir deireadh a chur le ponc ainm an trealaimh.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=Tá fillteán leis an ainm seo sa suíomh seo cheana féin.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Roghnaigh fillteán bailí le do thoil.
+original=Choose a folder for the vault.
+translation=Roghnaigh fillteán don bhoghta.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=Oscail boghta
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=Oscail boghta i mód srianta
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Gníomh ar feitheamh
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Gníomh ar feitheamh do {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Caith an gníomh i leataobh
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Baineann an nasc seo le boghta darb ainm “{{vault}}”, nach bhfuil ar an ngléas seo.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=Teideal inlíne
 original=Line numbers
 translation=Uimhreacha línte
 
+[menu-items.properties]
+original=Properties
+translation=Airíonna
+
+[menu-items.backlinks]
+original=Backlinks
+translation=Cúl-naisc
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=Liosta piléar
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=Fill Níos Lú
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Mód Foinse
+original=Source
+translation=Foinse
 
 [menu-items.reading-view]
-original=Reading View
-translation=Féach Léitheoire
+original=Read
+translation=Léigh
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=fillteán nua
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Athraigh ord sórtála
+original=Sort
+translation=Sórtáil
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=Oscail backlinks don nóta reatha
 original=Toggle backlinks in document
 translation=Athraigh backlinks sa doiciméad
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Backlinks sa doiciméad
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Luanna nasctha
@@ -5550,13 +5886,109 @@ translation=Minicíocht (íseal go ard)
 original=Show nested tags
 translation=Taispeáin clibeanna neadaithe
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Thit go léir
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Cumaisc clibeanna
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Leathnaigh go léir
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation=Tá {{newTag}} ann cheana féin. Cumascfar {{oldTag}} leis.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Cumascfar na clibeanna neadaithe seo freisin:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Tá na clibeanna neadaithe seo ann cheana féin agus cumascfar iad:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=agus {{count}} eile
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=Athrófar {{count}} nóta.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=Líon na nótaí a athrófar: {{count}}.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Cumaisc
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Clibeanna á n-athainmniú... {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Athainmníodh an chlib i {{count}} nóta
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Athainmníodh an chlib i {{count}} nóta
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Cumascadh an chlib i {{count}} nóta
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Cumascadh an chlib i {{count}} nóta
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} chlib neadaithe
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation=Clibeanna neadaithe: {{count}}
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Níorbh fhéidir an chlib a athainmniú: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Níorbh fhéidir {{count}} nóta a athrú:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Níorbh fhéidir {{count}} nóta a athrú:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Ní féidir clib a bhogadh isteach inti féin.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Bog go...
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Clóscríobh ainm na clibe ar mhaith leat bogadh isteach inti
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=chun bogadh isteach i gclib nua
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Barrleibhéal
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Níor aimsíodh clib ar bith a mheaitseálann.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Bog isteach in {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Bog go dtí an barrleibhéal
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=Airíonna comhad oscail
 original=Open daily note
 translation=Nóta laethúil oscailte
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Taispeáin i liosta na n-airíonna
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Réamhamharc leathanach
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Níor aimsíodh foot {{id}}. Cliceáil chun a chruthú.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Féach eagarthóireachta
+original=Edit and Source
+translation=Cuir in eagar agus Foinse
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Féach léitheoire
+original=Read
+translation=Léigh
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=Sábháil aicearraí chuig comhaid, cuardaigh, ceannteidil agus grai
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Taispeáin leabharmharcanna
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Thit go léir
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Taispeáin an toggle modh eagarthóireachta sa bharra stádais.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Léamh
+original=Read
+translation=Léigh
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Modh foinse
+original=Source
+translation=Foinse
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Réamhamharc Beo
+original=Edit
+translation=Cuir in eagar
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=Cruthaigh clúdach nua
 original=Sync log
 translation=Logáil sioncrónaithe
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Scagaire
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Gach
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=Braithíodh seirbhís sioncrónú comhaid
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Rabhadh: Is cosúil go bhfuil {{service}} á úsáid ag do ghabháil mar sheirbhís sioncrónaithe tríú páirtí. Má úsáideann tú Obsidian Sync leis an gclár seo, d'fhéadfadh go mbeadh coinbhleachtaí, éilliú comhad nó caillteanas sonraí ort.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Is cosúil go bhfuil an fillteán seo á shioncrónú ag {{service}}. Má úsáideann tú Obsidian Sync leis an bhfillteán seo freisin, d’fhéadfadh coinbhleachtaí nó caillteanas sonraí tarlú.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Má tá iCloud Drive á úsáid agat, d'fhéadfadh iCloud do dhoiciméid agus fillteáin Deisce a shioncronú. D'fhéadfadh sé seo a bheith ina chúis le coinbhleachtaí le Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=D’fhéadfadh iCloud Drive d’fhillteáin Doiciméid agus Deasc a shioncrónú, rud a d’fhéadfadh coinbhleachtaí a chruthú le Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=Nóta cumadóir
 original=Merge two notes or split one into two.
 translation=Cumaisc dhá nóta nó roinn ceann amháin ina dhá cheann.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Deimhnigh cumasc comhaid
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Pras sula ndéantar dhá chomhad a chumasc.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=Téacs tar éis eastóscadh
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=Cumaisc an comhad reatha le comhad eile...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Cumaisc an comhad iomlán le...
+original=Merge file with...
+translation=Cumaisc an comhad le...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=a chumasc ag an mbarr
 original=Select file to merge into...
 translation=Roghnaigh comhad le cumasc i...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Comhad a chumasc
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Cumaisc {{count}} nóta
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=An bhfuil tú cinnte gur mhaith leat “{{file}}” a chumasc isteach i “{{destination}}”? Scriosfar “{{file}}”.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Cumaisc nótaí
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=Scipeálfar {{count}} mhír eile.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=Scipeálfar {{count}} mír eile.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Stopadh an cumasc ag “{{file}}”. As {{total}} nóta, cumascadh {{count}} díobh isteach in “{{destination}}”.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=An gcuirfear ábhar “{{source}}” le “{{destination}}”?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=An gcuirfear ábhar {{count}} nóta le “{{destination}}”?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Má roghnaíonn tú Cumaisc, bogfar an nóta foinse go bosca bruscair an chórais.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Má roghnaíonn tú Cumaisc, bogfar na nótaí foinse go bosca bruscair an chórais.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Má roghnaíonn tú Cumaisc, bogfar an nóta foinse go dtí an fillteán “.trash” i do bhoghta.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Má roghnaíonn tú Cumaisc, bogfar na nótaí foinse go dtí an fillteán “.trash” i do bhoghta.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Má roghnaíonn tú Cumaisc, scriosfar an nóta foinse go buan.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Má roghnaíonn tú Cumaisc, scriosfar na nótaí foinse go buan.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Cumaisc
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=I nóta nua
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=Scrios an tsraith
 original=Delete column
 translation=Scrios colún
 
+[table.action-delete-table]
+original=Delete table
+translation=Scrios an tábla
+
 [table.action-align-left]
 original=Align left
 translation=Ailínigh ar chlé
@@ -10185,6 +10665,10 @@ translation=Ionad ailínigh
 [table.action-align-right]
 original=Align right
 translation=Ailínigh ar dheis
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Athshocraigh ailíniú na gcolún
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=Tábla: {{command}}
 original=Callout type
 translation=Cineál glaonna
 
+[callout.type.note]
+original=Note
+translation=Nóta
+
+[callout.type.summary]
+original=Summary
+translation=Achoimre
+
 [callout.type.info]
 original=Info
 translation=Eolas
-
-[callout.type.important]
-original=Important
-translation=Tábhachtach
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=Ceist
 [callout.type.warning]
 original=Warning
 translation=Rabhadh
+
+[callout.type.failure]
+original=Failure
+translation=Teip
+
+[callout.type.danger]
+original=Danger
+translation=Contúirt
 
 [callout.type.quote]
 original=Quote

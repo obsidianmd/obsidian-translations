@@ -195,12 +195,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=Standard-Ansicht, in der sich neue Markdown-Tabs öffnen.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Bearbeitungsmodus
+original=Edit
+translation=Bearbeiten
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Leseansicht
+original=Read
+translation=Lesen
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Quellcode-Ansicht
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +213,6 @@ translation=Neue Tabs immer fokussieren
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Beim Öffnen eines Links in einem neuen Tab sofort zu diesem wechseln.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Standardmodus zum Bearbeiten
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=Der Standardmodus, in dem ein neuer Tab zum Bearbeiten geöffnet wird.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Quellcode-Ansicht
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Live-Vorschau
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -457,6 +445,18 @@ translation=Ordnerpfad für neue Notizen
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
 translation=Speichert neue Notizen an diesem Ort.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Standardvorlage für neue Notizen
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Diese Vorlage wird verwendet, wenn du eine leere Notiz erstellst, etwa über „Neue Notiz“, im Dateiexplorer, in Canvas oder über einen Link zu einer noch nicht vorhandenen Notiz. Tägliche und eindeutige Notizen verwenden eigene Vorlagen.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Die Vorlagendatei „{{template}}“ wurde nicht gefunden.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -750,6 +750,18 @@ translation=Native Menüs
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Der Menü-Stil wird an die Systemeinstellung angepasst. Das gewählte Farbschema hat darauf keinen Einfluss.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Native Benutzeroberfläche
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Verwendet die Schaltflächen, Menüs und Suchfelder von iOS. Dein Thema hat keinen Einfluss auf deren Darstellung.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Verwendet die Leisten, Menüs und Dialoge von Android in den Farben deines Themas.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Themen-Ordner öffnen
@@ -1014,6 +1026,14 @@ translation=Zugewiesen
 original=Assigned by me
 translation=Von mir zugewiesen
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Filter
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Nach Tastenkürzel filtern
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=Keine Ergebnisse gefunden.
@@ -1270,6 +1290,50 @@ translation=Sprache
 original=Change the display language.
 translation=Wähle die Anzeige-Sprache aus.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Datumsformat
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Lege fest, wie Datumsangaben in der gesamten App angezeigt werden.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Standard (gemäß Regionseinstellungen)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Erster Wochentag
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Lege fest, mit welchem Wochentag die Woche in Kalendern beginnt.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Standard ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24-Stunden-Format
+
+[setting.about.option-digits]
+original=Digits
+translation=Ziffern
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Wähle, welche Ziffern für die Namen täglicher Notizen, in Vorlagen und für andere formatierte Datumsangaben verwendet werden.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Standard ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Formate
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Insider-Builds erhalten
@@ -1325,6 +1389,10 @@ translation=Bestätigen...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Lizenz ungültig: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Die Lizenz konnte nicht überprüft werden: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1838,6 +1906,10 @@ translation=Installierte Erweiterungen durchsuchen...
 original=Show installed only
 translation=Nur installierte anzeigen
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Filter
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Keine Erweiterungen installiert.
@@ -2014,6 +2086,70 @@ translation=Springe zur letzten Zeile
 original=Toggle keyboard
 translation=Tastatur umschalten
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Formatierungstastatur
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Blocktastatur
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Systemtastatur
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Eingabe
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Rücktaste
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Auswählen
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Block auswählen
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Auswahl aufheben
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Kopiert
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Hervorhebungsfarbe
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Sprache des Quelltext-Blocks
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Reiner Text
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Weitere Sprachen
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation={{count}} Foto hinzufügen
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation={{count}} Fotos hinzufügen
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Alle Fotos
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Mobile-Werkzeugleiste bearbeiten
@@ -2034,9 +2170,101 @@ translation=Anhang hinzufügen
 original=Take photo
 translation=Foto aufnehmen
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Datei auswählen
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Kamera
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Fotos
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Dateien
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Zeichnung
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Scannen
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Stift
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Marker
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Radierer
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Dünn
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Mittel
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Dick
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Farbe
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Schwarz
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Als PDF speichern
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Die Zeichnung konnte nicht gespeichert werden.
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Der Scan konnte nicht gespeichert werden.
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Der Scanner konnte nicht geöffnet werden.
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Diese Zeichnung verwerfen?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Verwerfen
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Als Bild speichern
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Als Bilder speichern
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Kamera wechseln
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Es ist keine Kamera verfügbar.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Erlaube den Kamerazugriff in den Einstellungen, um ein Foto aufzunehmen.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2101,6 +2329,10 @@ translation=Bildgröße: {{size}}px breit
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Neue Fußnote...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Fußnote
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2226,6 +2458,22 @@ translation=Ausklappen
 original=Collapse
 translation=Einklappen
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Linke Seitenleiste ausklappen
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Linke Seitenleiste einklappen
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Rechte Seitenleiste ausklappen
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Rechte Seitenleiste einklappen
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
 translation=Fehler beim Speichern der Datei „{{filepath}}“. {{message}}.
@@ -2291,12 +2539,16 @@ original=Drag to rearrange
 translation=Zum Umordnen ziehen
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Standard-Ansicht auf Leseansicht umgeschaltet.
+original=Switched default view for new tabs to Read.
+translation=Standardansicht für neue Tabs auf „Lesen“ umgeschaltet.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Standard-Ansicht auf Bearbeitungsmodus umgeschaltet.
+original=Switched default view for new tabs to Edit.
+translation=Standardansicht für neue Tabs auf „Bearbeiten“ umgeschaltet.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Neue Tabs werden jetzt standardmäßig in der Quellcode-Ansicht geöffnet.
 
 [interface.msg-upgrade-installer]
 original=To use this feature, please re-install with latest installer available from our website.
@@ -2417,6 +2669,10 @@ translation=Verwalten
 [interface.label-new-tab]
 original=New tab
 translation=Neuer Tab
+
+[interface.label-menu]
+original=Menu
+translation=Menü
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2810,34 @@ translation=Formatierung entfernen
 original=Quote
 translation=Zitat
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Datum auswählen
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Uhrzeit auswählen
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Vorheriger Monat
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Nächster Monat
+
+[interface.date-picker.button-today]
+original=Today
+translation=Heute
+
+[interface.date-picker.button-now]
+original=Now
+translation=Jetzt
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Auswahl löschen
+
 [interface.empty-state.empty]
 original=Empty
 translation=Leer
@@ -2650,6 +2934,14 @@ translation=Suchen...
 original=Replace...
 translation=Ersetzen...
 
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Als Markdown kopieren
+
+[interface.menu.file]
+original=File
+translation=Datei
+
 [interface.menu.edit]
 original=Edit
 translation=Bearbeiten
@@ -2715,16 +3007,20 @@ original=Link with tab...
 translation=Mit Tab verlinken...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Quellcode-Ansicht
+original=Source
+translation=Quellcode
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Leseansicht
+original=Read
+translation=Lesen
 
 [interface.menu.add-property]
 original=Add file property
 translation=Dateieigenschaften hinzufügen
+
+[interface.menu.add-property-short]
+original=Property
+translation=Eigenschaft
 
 [interface.menu.delete]
 original=Delete
@@ -2890,13 +3186,25 @@ translation=Wähle einen Namen für deinen wunderbaren Vault.
 original=Location
 translation=Speicherort
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Wähle einen Speicherort für deinen neuen Vault.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Standardeinstellungen
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Dein neuer Vault wird hier gespeichert: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Einstellungen aus einem Vault
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Der neue Vault startet mit den Standardeinstellungen, ohne Erweiterungen oder Themen.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Kopiert Einstellungen, Erweiterungen, Themen, Snippets und Tastenkürzel. Offene Tabs und Lesezeichen werden nicht übernommen.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Einige Einstellungen konnten nicht aus dem anderen Vault kopiert werden. Dieser Vault wurde mit den Einstellungen geöffnet, die kopiert werden konnten.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3290,29 @@ translation=Verbinden
 original=Create
 translation=Erstellen
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Vault erstellen
+
 [interface.start-screen.button-back]
 original=Back
 translation=Zurück
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Der Vault-Name darf nicht leer sein.
+original=Enter a name for the vault.
+translation=Gib einen Namen für den Vault ein.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Der Vault-Name darf nicht mit einem Punkt enden.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=An diesem Speicherort gibt es bereits einen Ordner mit diesem Namen.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Bitte wähle einen gültigen Ordner.
+original=Choose a folder for the vault.
+translation=Wähle einen Ordner für den Vault.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3497,6 +3813,22 @@ translation=Vault öffnen
 [interface.start-screen.mobile.button-open-vault-restricted]
 original=Open vault in restricted mode
 translation=Vault im eingeschränkten Modus öffnen
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Ausstehende Aktion
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Ausstehende Aktion für {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Aktion verwerfen
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Dieser Link verweist auf den Vault „{{vault}}“, der auf diesem Gerät nicht vorhanden ist.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -4550,6 +4882,14 @@ translation=Inline-Titel
 original=Line numbers
 translation=Zeilennummern
 
+[menu-items.properties]
+original=Properties
+translation=Eigenschaften
+
+[menu-items.backlinks]
+original=Backlinks
+translation=Rückverweise
+
 [menu-items.toggle-bullet-list]
 original=Bullet List
 translation=Auflistung
@@ -4615,12 +4955,12 @@ original=Fold Less
 translation=Aktuelle Überschrift oder Liste ausklappen
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Quellcode-Ansicht
+original=Source
+translation=Quellcode
 
 [menu-items.reading-view]
-original=Reading View
-translation=Leseansicht
+original=Read
+translation=Lesen
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,8 +5063,8 @@ original=New folder
 translation=Neuer Ordner
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Sortierreihenfolge ändern
+original=Sort
+translation=Sortieren
 
 [plugins.file-explorer.action-reveal-file]
 original=Reveal file in navigation
@@ -5422,10 +5762,6 @@ translation=Rückverweise für die aktive Datei öffnen
 original=Toggle backlinks in document
 translation=Rückverweise im Dokument ein-/ausblenden
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Rückverweise im Dokument
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Verlinkte Erwähnungen
@@ -5550,13 +5886,109 @@ translation=Häufigkeit (aufsteigend)
 original=Show nested tags
 translation=Verschachtelte Tags anzeigen
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Alle einklappen
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Tags mergen
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Alle ausklappen
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} ist bereits vorhanden. {{oldTag}} wird mit diesem Tag gemergt.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Diese verschachtelten Tags werden ebenfalls gemergt:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Diese verschachtelten Tags sind bereits vorhanden und werden gemergt:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=und {{count}} weitere
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation={{count}} Notiz wird geändert.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation={{count}} Notizen werden geändert.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Mergen
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Tags werden umbenannt … {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=In {{count}} Notiz umbenannt
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=In {{count}} Notizen umbenannt
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=In {{count}} Notiz gemergt
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=In {{count}} Notizen gemergt
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} verschachtelter Tag
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} verschachtelte Tags
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Tag konnte nicht umbenannt werden: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation={{count}} Notiz konnte nicht geändert werden:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation={{count}} Notizen konnten nicht geändert werden:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Ein Tag kann nicht in sich selbst verschoben werden.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Verschieben nach …
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Ziel-Tag eingeben
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=um in einen neuen Tag zu verschieben
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Oberste Ebene
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Keine passenden Tags.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=In {{tag}} verschieben
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Auf die oberste Ebene verschieben
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,6 +6102,10 @@ translation=Dateieigenschaften öffnen
 original=Open daily note
 translation=Tagesnotiz öffnen
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=In der Eigenschaftenliste anzeigen
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Seitenvorschau
@@ -5691,12 +6127,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Fußnote {{id}} nicht gefunden. Klicken zum Erstellen.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Editor
+original=Edit and Source
+translation=Bearbeiten und Quellcode
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Vorschau
+original=Read
+translation=Lesen
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6157,6 @@ translation=Lesezeichen für häufig verwendete Dateien und Suchvorgänge.
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Zeige Lesezeichen
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Alle einklappen
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -6455,16 +6887,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Lässt dich den Modus zum Bearbeiten über eine Schaltfläche in der Statusleiste ändern.
 
 [plugins.editor-status.read]
-original=Reading
+original=Read
 translation=Lesen
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Quellcode-Ansicht
+original=Source
+translation=Quellcode
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Live-Vorschau
+original=Edit
+translation=Bearbeiten
 
 [plugins.publish.name]
 original=Publish
@@ -7566,6 +7998,10 @@ translation=Neuen Vault erstellen
 original=Sync log
 translation=Sync-Log
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Filter
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Alle
@@ -7603,12 +8039,12 @@ original=Conflicting file sync service detected
 translation=Konkurrierenden Synchronisierungsdienst erkannt
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Achtung: Dein Vault scheint {{service}} als externen Synchronisierungsdienst zu verwenden. Wenn du Obsidian Sync mit diesem Vault verwendest, riskierst du Konflikte, Datenbeschädigung und Datenverlust.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Dieser Ordner wird anscheinend von {{service}} synchronisiert. Wenn du für diesen Ordner zusätzlich Obsidian Sync verwendest, kann das zu Konflikten oder Datenverlust führen.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Falls du iCloud Drive verwendest, könnten deine Dokumente und Desktop-Ordner von iCloud synchronisiert werden. Das kann Konflikte mit Obsidian Sync verursachen.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive synchronisiert möglicherweise deine Ordner „Dokumente“ und „Schreibtisch“. Das kann Konflikte mit Obsidian Sync verursachen.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -8246,14 +8682,6 @@ translation=Notizen-Werkbank
 original=Merge two notes or split one into two.
 translation=Zusammenführen, Aufteilen und Umgestalten von Notizen.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Verbinden von Notizen bestätigen
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Fragt nach, bevor zwei Notizen zusammengeführt werden.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=Text nach Extrahierung
@@ -8287,8 +8715,8 @@ original=Merge current file with another file...
 translation=Verbinde aktive Notiz mit einer anderen Notiz...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Verbinde gesamte Notiz mit...
+original=Merge file with...
+translation=Datei mergen mit …
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8734,65 @@ translation=zum Verbinden am Anfang
 original=Select file to merge into...
 translation=Wähle Notiz zum Verbinden...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Notiz zusammenführen
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation={{count}} Notizen mergen
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Bist du sicher, dass du „{{file}}“ mit „{{destination}}“ zusammenführen möchtest? „{{file}}“ wird dabei gelöscht.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Notizen mergen
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation={{count}} weiteres Element wird übersprungen.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation={{count}} weitere Elemente werden übersprungen.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Mergen bei „{{file}}“ abgebrochen. {{count}} von {{total}} Notizen wurden in „{{destination}}“ gemergt.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Den Inhalt von „{{source}}“ zu „{{destination}}“ hinzufügen?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Den Inhalt von {{count}} Notizen zu „{{destination}}“ hinzufügen?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Wenn du „Mergen“ wählst, wird die Quellnotiz in den Papierkorb des Systems verschoben.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Wenn du „Mergen“ wählst, werden die Quellnotizen in den Papierkorb des Systems verschoben.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Wenn du „Mergen“ wählst, wird die Quellnotiz in den Ordner „.trash“ in deinem Vault verschoben.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Wenn du „Mergen“ wählst, werden die Quellnotizen in den Ordner „.trash“ in deinem Vault verschoben.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Wenn du „Mergen“ wählst, wird die Quellnotiz endgültig gelöscht.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Wenn du „Mergen“ wählst, werden die Quellnotizen endgültig gelöscht.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Verbinden
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=In neue Notiz
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -10174,6 +10650,10 @@ translation=Zeile löschen
 original=Delete column
 translation=Spalte löschen
 
+[table.action-delete-table]
+original=Delete table
+translation=Tabelle löschen
+
 [table.action-align-left]
 original=Align left
 translation=Links ausrichten
@@ -10185,6 +10665,10 @@ translation=Mittig ausrichten
 [table.action-align-right]
 original=Align right
 translation=Rechts ausrichten
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Spaltenausrichtung zurücksetzen
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10694,17 @@ translation=Tabelle: {{command}}
 original=Callout type
 translation=Callout-Typ
 
+[callout.type.note]
+original=Note
+translation=Notiz
+
+[callout.type.summary]
+original=Summary
+translation=Zusammenfassung
+
 [callout.type.info]
 original=Info
 translation=Info
-
-[callout.type.important]
-original=Important
-translation=Wichtig
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10721,14 @@ translation=Frage
 [callout.type.warning]
 original=Warning
 translation=Warnung
+
+[callout.type.failure]
+original=Failure
+translation=Fehlschlag
+
+[callout.type.danger]
+original=Danger
+translation=Gefahr
 
 [callout.type.quote]
 original=Quote
