@@ -30,6 +30,26 @@ translation=Voorbeeld: map/notitie
 original=No file selected
 translation=Geen bestand geselecteerd
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Geen map geselecteerd
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Map ‘{{path}}’ aanmaken
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Kan de map ‘{{path}}’ niet aanmaken.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Een mapnaam mag niet met een punt beginnen.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Een mapnaam mag geen van de volgende tekens bevatten: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Deze optie aanpassen vereist een herstart om effect te hebben..
@@ -1506,6 +1526,10 @@ translation=Wachtwoordveld mag niet leeg zijn.
 original=Login failed, please double check your email and password.
 translation=Inloggen mislukt, controleer uw e-mail en wachtwoord nogmaals.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Bezig met inloggen...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Registreren mislukt
@@ -1530,6 +1554,46 @@ translation=De tweestapsverificatiecode bestaat uit zes cijfers.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Tweestapsverificatiecode is onjuist, controleer je verificatie-app.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Uitgeschakeld op grond van het beleid van je organisatie.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Verplicht op grond van het beleid van je organisatie.
+
+[setting.policy.label-required]
+original=Required
+translation=Verplicht
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Geblokkeerd
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Het beleid van je organisatie staat de plug-in ‘{{name}}’ niet toe.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Voor de plug-in ‘{{name}}’ v{{version}} is een nieuwere versie van Obsidian vereist.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Niet toegestaan volgens het beleid van je organisatie.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=De plug-in ‘{{name}}’ wordt beheerd via het beleid van je organisatie.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Je kunt de plug-in ‘{{name}}’ pas inschakelen zodra het exemplaar van je organisatie beschikbaar is. Raadpleeg ‘Debuginformatie weergeven’ voor meer informatie.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Er is een probleem met het exemplaar van deze plug-in van je organisatie. Raadpleeg {{debugInfo}} voor meer informatie.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Plug-in lijst
@@ -1545,14 +1609,6 @@ translation=Filter plug-ins op naam of beschrijving.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Doorzoek plug-ins...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Uitgeschakeld door het beleid van je organisatie.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Vereist door het beleid van je organisatie.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Plug-in installeren "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Kan plug-in niet installeren "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Plug-in “{{name}}” is niet toegestaan volgens het beleid van je organisatie.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Niet toegestaan volgens het beleid van je organisatie.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Cofigureer mobiele werkbalk
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Toegevoegde opties
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Opdrachten
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Nieuw tabblad
 original=Menu
 translation=Menu
 
+[interface.label-commands]
+original=Commands
+translation=Opdrachten
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Geen menu-items gevonden.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Zoeken in menu...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Werkbalk verbergen
@@ -3065,6 +3121,14 @@ translation=Verwijderen
 [interface.menu.delete-file]
 original=Delete file
 translation=Verwijder bestand
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Een kopie maken
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Dupliceren
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Bestand van buiten de kluis openen...
 original=Manage vaults
 translation=Kluizen beheren
 
+[commands.find-in-view]
+original=Find in view
+translation=Zoeken in weergave
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Zoeken en vervangen in notitie
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Wissel bewerk- en leesmodus
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Wissel live-voorbeeld- en bronmodus
+original=Toggle source mode
+translation=Bronmodus aan/uit
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Hernoemen
 original=Delete
 translation=Verwijderen
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Dupliceren
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Dupliceren
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Bestandsnaam mag de volgende tekens niet bevatten: 
@@ -5586,17 +5646,9 @@ translation=Vanuit {{filename}} terug naar de bestandsresultaten
 original=No notes found. Enter to create a new one.
 translation=Geen notities gevonden. Druk op Enter om een nieuwe te maken.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Geen menu-items gevonden.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Typ de bestandsnaam om ernaar te wisselen of te creëren...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Zoeken in menu...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Terugverwijzing in document
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Toon terugverwijzingen in document standaard wanneer nieuwe vensters geopend worden.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Met deze instelling toon of verberg je teruglinks in alle geopende notitietabbladen en stel je de standaard voor nieuwe tabbladen in.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Selecteer een opdracht...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Bewaarde opdrachten
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Opdracht vastmaken
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Opdracht losmaken
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Naar sneltoetsen
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Vanuit {{command}} terug naar de opdrachtresultaten
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Herhalen
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Nieuw doek
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Dupliceren
 
 [plugins.canvas.action-remove]
 original=Remove

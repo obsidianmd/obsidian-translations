@@ -30,6 +30,26 @@ translation=Amedya: akaram/tazmilt
 original=No file selected
 translation=Ulac afaylu yettwafernen
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Ulac akaram yettwafernen
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Rnu akaram “{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Yegguma ad yettwarnu ukaram “{{path}}”.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Isem n ukaram ur yezmir ara ad yebdu s tneqqiḍt.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Isem n ukaram ur yezmir ara ad yesɛu yiwen seg yisekkilen-a: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Abeddel n tnefrunt-agi yesra tulsa n usekker iwakken ad yeddu.
@@ -1506,6 +1526,10 @@ translation=Awal n uɛeddi ur yezmir ara ad yili d ilem.
 original=Login failed, please double check your email and password.
 translation=Anekcum yecceḍ, ttxil-k·m senqed imayl d wawal-ik·im n uɛeddi.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Anekcum ɣer umiḍan...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Yecceḍ ujerred
@@ -1530,6 +1554,46 @@ translation=Tangalt n usesteb 2FA ilaq ad tesɛu 6 n yizwilen.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Tangalt 2FA tecceḍ, ttxil-k·m senqed asnas-ik·im n usesteb.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Yettwakkes urmad-is ilmend n tsertit n tuddsa-inek.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Tasertit n tuddsa-inek tesra-t.
+
+[setting.policy.label-required]
+original=Required
+translation=Yettwasra
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Yettwasewḥel
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Tasertit n tuddsa-inek ur tettḥudd ara azegrir “{{name}}”.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Azegrir “{{name}}” v{{version}} yesra lqem n Obsidian ugar n umaynut.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Tasertit n tuddsa-inek ur t-tettḥudd ara.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Azegrir “{{name}}” yettusefrak ilmend n tsertit n tuddsa-inek.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Azegrir “{{name}}” ur yezmir ara ad yermed alamma anɣel n tuddsa-inek yella. Wali « Sken talɣut n useɣti n tuccḍiwin » i wugar n telqayt.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Yella wugur deg unɣel n uzegrir-a n tuddsa-inek. Wali {{debugInfo}} i wugar n telqayt.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Tabdart n yisiɣzaf
@@ -1545,14 +1609,6 @@ translation=Sti isiɣzaf s yisem neɣ aglam.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Nadi isiɣzaf...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Yensa s tsertit n tuddsa-k.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Yettwasra s tsertit n tuddsa-k.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Asbeddi n usiɣzef “{{name}}”...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Yecceḍ usbeddi n usiɣzef “{{name}}”.
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Azegrir “{{name}}” ur yettwasireg ara s tsertit n tuddsa-k.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Ur yettwasireg ara s tsertit n tuddsa-k.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Swel tafeggagt n yifecka n tiliɣri
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Tixtiṛiyin yettwarnan
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Tinaḍin
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Iccer amaynut
 original=Menu
 translation=Umuɣ
 
+[interface.label-commands]
+original=Commands
+translation=Tinaḍin
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Ulac aferdis n wumuɣ i yettwafen.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Nadi deg wumuɣ...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Ffer tasfift
@@ -3065,6 +3121,14 @@ translation=Kkes
 [interface.menu.delete-file]
 original=Delete file
 translation=Kkes afaylu
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Eg anɣel
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Sleg
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Ldi afaylu seg berra n ukaram n weḥraz...
 original=Manage vaults
 translation=Sefrek ikaramen n weḥraz 
 
+[commands.find-in-view]
+original=Find in view
+translation=Af deg taskant
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Af u semselsi deg tezmilt
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Senfel taskant n teẓrigt/tɣuri 
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Senfel taskant srid/askar n uɣbalu
+original=Toggle source mode
+translation=Senfel askar n uɣbalu
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Snifel isem...
 original=Delete
 translation=Kkes
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Xdem anɣel
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Sleg
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Isem n ufaylu ur yezmir ara ad yesɛu isekkilen-a: 
@@ -5586,17 +5646,9 @@ translation=Uɣal seg {{filename}} ɣer yigmaḍ n unadi n yifuyla
 original=No notes found. Enter to create a new one.
 translation=Ulac tizmiltin i yettwafan. Sekcem i wesnulfu n yiwet tamaynut.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Ulac aferdis n wumuɣ i yettwafen.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Af-d neɣ snulfu-d tazmilt...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Nadi deg wumuɣ...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Sken iseɣwan ikcamen deg wadda n tezmiltin
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Err iseɣwan ikcamen d wid yettbanen s umezwer deg yiccaren imaynuten.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Asnifel n uɣewwaṛ-a yeskanay neɣ yeffer iseɣwan ikcamen deg yiccaren n tezmilin yeldin merra, yerna yesbadu aɣewwaṛ amezwer i yiccaren imaynuten.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Fren taladna...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Tiludna yettwasbeḍen 
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Sbeḍ tanaḍt
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Kkes asbeḍ n tnaḍt
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Ddu ɣer tqeffalin n unegzum
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Uɣal ɣer yigmaḍ n tnaḍt {{command}}
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Ales
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Abeckil amaynut
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Sleg
 
 [plugins.canvas.action-remove]
 original=Remove

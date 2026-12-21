@@ -30,6 +30,26 @@ translation=ตัวอย่าง: folder/note
 original=No file selected
 translation=ไม่ได้เลือกไฟล์
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=ยังไม่ได้เลือกโฟลเดอร์
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=สร้างโฟลเดอร์ “{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=ไม่สามารถสร้างโฟลเดอร์ “{{path}}” ได้
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=ชื่อโฟลเดอร์ต้องไม่ขึ้นต้นด้วยจุด
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=ชื่อโฟลเดอร์ต้องไม่มีอักขระต่อไปนี้: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=การปรับแต่งค่าจะมีผลเมื่อรีสตาร์ทโปรแกรม
@@ -1506,6 +1526,10 @@ translation=กรุณากรอกพาสเวิร์ด
 original=Login failed, please double check your email and password.
 translation=ล็อกอินไม่สำเร็จ กรุณาตรวจสอบอีเมลหรือรหัสผ่านให้ถูกต้อง
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=กำลังเข้าสู่ระบบ...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=สมัครสมาชิกไม่สำเร็จ
@@ -1530,6 +1554,46 @@ translation=รหัสยืนยันตัวตน 2FA ต้องมี
 original=2FA code is incorrect, please double check your authenticator app.
 translation=รหัส 2FA ไม่ถูกต้อง โปรดตรวจสอบแอปยืนยันตัวตนของคุณอีกครั้ง
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=ปิดใช้งานตามนโยบายขององค์กรของคุณ
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=นโยบายขององค์กรของคุณกำหนดให้เปิดใช้งาน
+
+[setting.policy.label-required]
+original=Required
+translation=จำเป็น
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=ถูกบล็อก
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=นโยบายขององค์กรของคุณไม่อนุญาตให้ใช้ปลั๊กอิน “{{name}}”
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=ปลั๊กอิน “{{name}}” v{{version}} ต้องใช้ Obsidian เวอร์ชันใหม่กว่า
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=นโยบายขององค์กรของคุณไม่อนุญาต
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=ปลั๊กอิน “{{name}}” ได้รับการจัดการตามนโยบายขององค์กรของคุณ
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=ไม่สามารถเปิดใช้งานปลั๊กอิน “{{name}}” ได้จนกว่าสำเนาขององค์กรของคุณจะพร้อมใช้งาน ดูรายละเอียดใน “แสดงข้อมูลดีบัก”
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=ปลั๊กอินนี้มีปัญหาในสำเนาขององค์กรของคุณ ดูรายละเอียดใน {{debugInfo}}
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=รายการปลั๊กอิน
@@ -1545,14 +1609,6 @@ translation=ค้นหาปลั๊กอินด้วยชื่อห�
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=ค้นหาปลั๊กอิน...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=ปิดใช้งานตามนโยบายขององค์กรของคุณ
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=จำเป็นต้องเปิดใช้งานตามนโยบายขององค์กรของคุณ
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=กำลังติดตั้งปลั๊กอิน "{{name
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=ติดตั้งปลั๊กอิน "{{name}}" ไม่สำเร็จ
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=นโยบายขององค์กรของคุณไม่อนุญาตให้ใช้ปลั๊กอิน “{{name}}”
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=ไม่ได้รับอนุญาตตามนโยบายขององค์กรของคุณ
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=ปรับแต่งแถบเครื่องมืออ�
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=ตัวเลือกที่เลือกใช้
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=คำสั่ง
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=แท็บใหม่
 original=Menu
 translation=เมนู
 
+[interface.label-commands]
+original=Commands
+translation=คำสั่ง
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=ไม่พบรายการเมนู
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=ค้นหาในเมนู...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=ซ่อนริบบอน
@@ -3065,6 +3121,14 @@ translation=ลบ
 [interface.menu.delete-file]
 original=Delete file
 translation=ลบไฟล์
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=สร้างสำเนา
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=ทำซ้ำ
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=เปิดไฟล์จากภายนอกห้องน�
 original=Manage vaults
 translation=จัดการห้องนิรภัย
 
+[commands.find-in-view]
+original=Find in view
+translation=ค้นหาในมุมมองนี้
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=ค้นหาและแทนที่ในโน้ต
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=สลับระหว่างโหมดปรับแก้/โหมดอ่าน
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=สลับระหว่างโหมดพรีวิวสด/โหมดต้นฉบับToggle Live Preview/Source mode
+original=Toggle source mode
+translation=สลับโหมดซอร์ส
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=เปลี่ยนชื่อ
 original=Delete
 translation=ลบ
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=ทำซ้ำ
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=ทำซ้ำ
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=ชื่อไฟล์ไม่สามารถมีตัวอักษรเหล่านี้ได้: 
@@ -5586,17 +5646,9 @@ translation=กลับไปยังผลการค้นหาไฟล�
 original=No notes found. Enter to create a new one.
 translation=ไม่พบโน้ต กด Enter เพื่อสร้างใหม่
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=ไม่พบรายการเมนู
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=พิมพ์ชื่อไฟล์ที่จะเปิดหรือสร้างใหม่...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=ค้นหาในเมนู...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=แบ็คลิงค์ในเอกสาร
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=แสดงแบ็คลิงค์ในเอกสารเป็นค่าเริ่มต้นเมื่อสร้างหน้าต่างใหม่
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=การเปลี่ยนการตั้งค่านี้จะแสดงหรือซ่อนแบ็คลิงค์ในแท็บโน้ตที่เปิดอยู่ทั้งหมด และกำหนดค่าเริ่มต้นสำหรับแท็บใหม่
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=เลือกคำสั่ง...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=คำสั่งที่ถูกปักหมุดไว้
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=ปักหมุดคำสั่ง
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=เลิกปักหมุดคำสั่ง
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=ไปที่การตั้งค่าฮ็อตคีย์
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=กลับไปที่ผลการค้นหาคำสั่งจาก {{command}}
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=ทำซ้ำ
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=ผืนผ้าใบใหม่
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=ทำซ้ำ
 
 [plugins.canvas.action-remove]
 original=Remove

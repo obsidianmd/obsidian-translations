@@ -30,6 +30,26 @@ translation=Приклад: тека/нотатка
 original=No file selected
 translation=Файл не вибрано
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Теку не вибрано
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Створити теку «{{path}}»
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Не вдалося створити теку «{{path}}».
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Назва теки не може починатися з крапки.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Назва теки не може містити таких символів: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Зміна цього налаштування потребує перезавантаження.
@@ -1506,6 +1526,10 @@ translation=Пароль не може бути порожнім..
 original=Login failed, please double check your email and password.
 translation=Неправильна адреса електронної пошти або пароль.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Вхід до облікового запису...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Не вдалося зареєструватися
@@ -1530,6 +1554,46 @@ translation=Код автентифікації має складатися з 6
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Код двофакторної автентифікації невірний, будь ласка, перевірте ваш застосунок автентифікації ще раз.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Вимкнено згідно з політикою вашої організації.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Обов’язково згідно з політикою вашої організації.
+
+[setting.policy.label-required]
+original=Required
+translation=Обов’язково
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Заблоковано
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Політика вашої організації не дозволяє використовувати додаток «{{name}}».
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Для додатка «{{name}}» версії {{version}} потрібна новіша версія Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Не дозволено політикою вашої організації.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Додаток «{{name}}» керується політикою вашої організації.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Додаток «{{name}}» не можна ввімкнути, доки не стане доступною копія вашої організації. Щоб дізнатися більше, виберіть «Показати інформацію для налагодження».
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Виникла проблема з копією цього додатка від вашої організації. Докладніше: {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Список додатків
@@ -1545,14 +1609,6 @@ translation=Пошук додатків за назвою або описом.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Пошук додатків...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Вимкнено політикою вашої організації.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Обов’язково згідно з політикою вашої організації.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Встановлюється додаток "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Не вдалося встановити додаток "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Додаток «{{name}}» не дозволено політикою вашої організації.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Не дозволено політикою вашої організації.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Налаштувати тулбар
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Додані опції
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Команди
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Нова вкладка
 original=Menu
 translation=Меню
 
+[interface.label-commands]
+original=Commands
+translation=Команди
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Пунктів меню не знайдено.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Пошук у меню...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Приховати стрічкове меню
@@ -3065,6 +3121,14 @@ translation=Видалити
 [interface.menu.delete-file]
 original=Delete file
 translation=Видалити файл
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Створити копію
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Дублювати
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Відкрити файл за межами сховища...
 original=Manage vaults
 translation=Керувати сховищами
 
+[commands.find-in-view]
+original=Find in view
+translation=Знайти в поточному поданні
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Знайти й замінити в нотатці
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Змінити режим редагування/читання
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Змінити режим динамічного/джерельного редагування
+original=Toggle source mode
+translation=Перемкнути джерельний режим
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Перейменувати
 original=Delete
 translation=Видалити
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Створити копію
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Дублювати
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Ім'я файлу не повинно містити такі символи: 
@@ -5586,17 +5646,9 @@ translation=Повернутися з меню {{filename}} до результ�
 original=No notes found. Enter to create a new one.
 translation=Такої нотатки не знайдено. Натисніть Enter, щоб створити нову.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Пунктів меню не знайдено.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Наберіть ім'я файлу для створення або переходу...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Пошук у меню...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Зворотні посилання в документі
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Показувати зворотні посилання в документі за замовчуванням для нових відкритих областей.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Це налаштування показує або приховує зворотні посилання в усіх відкритих вкладках із нотатками й задає поведінку за замовчуванням для нових вкладок.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Виберіть команду...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Закріплені команди
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Закріпити команду
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Відкріпити команду
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Перейти до сполучень клавіш
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Повернутися від «{{command}}» до результатів пошуку команд
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Повторення
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Нове полотно
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Дублювати
 
 [plugins.canvas.action-remove]
 original=Remove

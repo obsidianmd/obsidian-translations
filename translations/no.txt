@@ -30,6 +30,26 @@ translation=Eksempel: mappe/notat
 original=No file selected
 translation=Ingen fil valgt
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Ingen mappe er valgt
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Opprett mappen «{{path}}»
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Kunne ikke opprette mappen «{{path}}».
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Mappenavnet kan ikke begynne med et punktum.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Mappenavnet kan ikke inneholde noen av disse tegnene: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Endring av dette alternativet krever omstart for å tre i kraft.
@@ -1506,6 +1526,10 @@ translation=Du må oppgi et passord.
 original=Login failed, please double check your email and password.
 translation=Innlogging feilet, vennligst sjekk at emailen og passordet er riktig.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Logger inn …
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Registrering mislyktes
@@ -1530,6 +1554,46 @@ translation=2FA-autentiseringskoden må være 6 siffer.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=2FA-koden er feil. Dobbeltsjekk autentiseringsappen din.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Deaktivert av organisasjonens retningslinjer.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Påkrevd i henhold til organisasjonens retningslinjer.
+
+[setting.policy.label-required]
+original=Required
+translation=Påkrevd
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Blokkert
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Tillegget «{{name}}» er ikke tillatt i henhold til organisasjonens retningslinjer.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Tillegget «{{name}}» v{{version}} krever en nyere versjon av Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Ikke tillatt i henhold til organisasjonens retningslinjer.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Tillegget «{{name}}» styres av organisasjonens retningslinjer.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Tillegget «{{name}}» kan ikke aktiveres før organisasjonens kopi er tilgjengelig. Se «Vis feilsøkingsinformasjon» for mer informasjon.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Det er et problem med organisasjonens kopi av dette tillegget. Se {{debugInfo}} for mer informasjon.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Tilleggsliste
@@ -1545,14 +1609,6 @@ translation=Filtrer tillegg etter navn eller beskrivelse.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Søk i tillegg...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Deaktivert i henhold til organisasjonens retningslinjer.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Påkrevd i henhold til organisasjonens retningslinjer.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Installerer tillegget «{{name}}»...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Kunne ikke installere tillegget «{{name}}».
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Tillegget «{{name}}» er ikke tillatt i henhold til organisasjonens retningslinjer.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Ikke tillatt i henhold til organisasjonens retningslinjer.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Konfigurer mobil verktøylinje
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Tilføyde alternativer
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Kommandoer
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Ny fane
 original=Menu
 translation=Meny
 
+[interface.label-commands]
+original=Commands
+translation=Kommandoer
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Fant ingen menyelementer.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Søk i menyen …
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Skjul verktøylinje
@@ -3065,6 +3121,14 @@ translation=Slett
 [interface.menu.delete-file]
 original=Delete file
 translation=Slett fil
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Lag en kopi
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Dupliser
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Åpne fil utenfor hvelvet...
 original=Manage vaults
 translation=Administrer hvelv
 
+[commands.find-in-view]
+original=Find in view
+translation=Finn i visningen
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Finn og erstatt i notat
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Veksle redigerings-/lesevisning
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Veksle Live-forhåndsvisning/kildemodus
+original=Toggle source mode
+translation=Veksle kildemodus
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Endre navn
 original=Delete
 translation=Slett
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Lag en kopi
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Dupliser
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Filnavn kan ikke inneholde noen av de følgende tegnene: 
@@ -5586,17 +5646,9 @@ translation=Tilbake fra {{filename}} til filsøkeresultatene
 original=No notes found. Enter to create a new one.
 translation=Ingen notater funnet. Trykk enter for å lage nytt.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Fant ingen menyelementer.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Skriv inn notat du vil åpne eller lage...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Søk i menyen...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Backlink in document
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Show backlinks in document by default when opening new panes.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Når du endrer denne innstillingen, vises eller skjules tilbakelenker i alle åpne notatfaner, og standardinnstillingen for nye faner oppdateres.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Velg en kommando …
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Festede kommandoer
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Fest kommando
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Løsne kommando
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Gå til hurtigtaster
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Tilbake til kommandotreffene fra {{command}}
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Gjenta
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Ny Canvas
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Dupliser
 
 [plugins.canvas.action-remove]
 original=Remove

@@ -30,6 +30,26 @@ translation=例: フォルダ/ノート
 original=No file selected
 translation=ファイルが選択されていません
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=フォルダが選択されていません
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=フォルダ「{{path}}」を作成
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=フォルダ「{{path}}」を作成できませんでした。
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=フォルダ名の先頭にドットは使えません。
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=フォルダ名には次の文字を使用できません: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=このオプションを変更した後、変更した設定を適用するには再起動する必要があります。
@@ -1506,6 +1526,10 @@ translation=パスワード欄に入力が必要です。
 original=Login failed, please double check your email and password.
 translation=ログインに失敗しました、メールアドレスとパスワードを確認してください。
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=ログイン中…
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=サインアップに失敗しました。
@@ -1530,6 +1554,46 @@ translation=二要素認証コードは6桁の数字である必要がありま�
 original=2FA code is incorrect, please double check your authenticator app.
 translation=二要素認証コードが正しくありません。認証アプリをダブルチェックしてください。
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=組織のポリシーにより無効になっています。
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=組織のポリシーにより必須になっています。
+
+[setting.policy.label-required]
+original=Required
+translation=必須
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=ブロック済み
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=プラグイン「{{name}}」は組織のポリシーにより許可されていません。
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=プラグイン「{{name}}」v{{version}}を使用するには、より新しいバージョンのObsidianが必要です。
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=組織のポリシーにより許可されていません。
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=プラグイン「{{name}}」は組織のポリシーによって管理されています。
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=組織が提供するプラグイン「{{name}}」が利用可能になるまで、有効にできません。詳細は「デバッグ情報を表示」で確認してください。
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=組織が提供するこのプラグインに問題があります。詳細は{{debugInfo}}で確認してください。
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=プラグインリスト
@@ -1545,14 +1609,6 @@ translation=プラグイン名または説明文でプラグインを検索し�
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=プラグインを検索…
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=組織のポリシーにより無効になっています。
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=組織のポリシーにより必須になっています。
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=プラグイン "{{name}}" をインストールしています…
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=プラグイン "{{name}}" のインストールに失敗しました。
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=プラグイン「{{name}}」は組織のポリシーで許可されていません。
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=組織のポリシーで許可されていません。
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=モバイルツールバーの設定を開く
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=追加のオプション
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=コマンド
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=新規タブ
 original=Menu
 translation=メニュー
 
+[interface.label-commands]
+original=Commands
+translation=コマンド
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=メニュー項目が見つかりませんでした。
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=メニューを検索…
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=リボンメニューを非表示
@@ -3065,6 +3121,14 @@ translation=削除
 [interface.menu.delete-file]
 original=Delete file
 translation=ファイルを削除
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=コピーを作成
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=複製を作成
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=保管庫外のファイルを開く...
 original=Manage vaults
 translation=保管庫を管理
 
+[commands.find-in-view]
+original=Find in view
+translation=ビュー内を検索
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=ノート内を検索し置換
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=編集ビュー/リーディングビューを切り替える
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=ライブプレビュー/ソースモードを切り替え
+original=Toggle source mode
+translation=ソースモードを切り替え
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=名前を変更…
 original=Delete
 translation=削除
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=コピーを作成
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=複製を作成
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=ファイル名には次の文字を使えません: 
@@ -5586,17 +5646,9 @@ translation={{filename}}のメニューからファイルの検索結果に戻�
 original=No notes found. Enter to create a new one.
 translation=ノートが見つかりません。Enterキーで新規ノートを作成します。
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=メニュー項目が見つかりませんでした。
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=移動/作成したいファイル名を入力…
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=メニューを検索…
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=…
 original=Show backlinks at the bottom of notes
 translation=ドキュメント内バックリンク
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=新規ペインを開いた際にデフォルトでドキュメント内にバックリンクを表示します。
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=この設定を変更すると、開いているすべてのノートタブでバックリンクの表示・非表示が切り替わり、新しいタブのデフォルトにもなります。
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=コマンドを選択...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=ピン留めされたコマンド
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=コマンドをピン留め
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=コマンドのピン留めを解除
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=ショートカットキーの設定を開く
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=「{{command}}」からコマンドの検索結果に戻る
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=リピート
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=新規キャンバス
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=複製を作成
 
 [plugins.canvas.action-remove]
 original=Remove

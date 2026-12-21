@@ -30,6 +30,26 @@ translation=Exemplos: pasta/nota
 original=No file selected
 translation=Nenhum ficheiro selecionado
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Nenhuma pasta selecionada
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Criar pasta «{{path}}»
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Não foi possível criar a pasta «{{path}}».
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=O nome da pasta não pode começar por um ponto.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=O nome da pasta não pode conter nenhum destes caracteres: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Modificar esta opção requer reiniciar a aplicação para ter efeito.
@@ -1506,6 +1526,10 @@ translation=Senha não pode estar vazia.
 original=Login failed, please double check your email and password.
 translation=Login falhou. Verifique se o seu e-mail e senha estão corretos.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=A iniciar sessão...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Falha ao registar
@@ -1530,6 +1554,46 @@ translation=O código do autenticador 2FA deve ter 6 dígitos.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=O código 2FA está incorreto. Verifique a aplicação autenticadora.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Desativado pela política da sua organização.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Exigido pela política da sua organização.
+
+[setting.policy.label-required]
+original=Required
+translation=Obrigatório
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Bloqueado
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=O plugin «{{name}}» não é permitido pela política da sua organização.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=O plugin «{{name}}» v{{version}} requer uma versão mais recente do Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Não permitido pela política da sua organização.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=O plugin «{{name}}» é gerido pela política da sua organização.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Não é possível ativar o plugin «{{name}}» enquanto a cópia da sua organização não estiver disponível. Para mais detalhes, consulte «Mostrar informações de depuração».
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Há um problema com a cópia deste plugin da sua organização. Para mais detalhes, consulte {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Lista de plugins
@@ -1545,14 +1609,6 @@ translation=Filtre plugins por nome ou descrição.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Procurar plugins...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Desativado pela política da sua organização.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Exigido pela política da sua organização.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=A instalar o plugin "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Falha ao instalar o plugin "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=O plugin “{{name}}” não é permitido pela política da sua organização.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Não permitido pela política da sua organização.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Configurar barra de ferramentas móvel
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Opções adicionais
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Comandos
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Nova aba
 original=Menu
 translation=Menu
 
+[interface.label-commands]
+original=Commands
+translation=Comandos
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Não foram encontrados itens no menu.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Pesquisar no menu...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Ocultar ribbon
@@ -3065,6 +3121,14 @@ translation=Eliminar
 [interface.menu.delete-file]
 original=Delete file
 translation=Eliminar ficheiro
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Criar uma cópia
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Duplicar
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Abrir ficheiro de fora do cofre...
 original=Manage vaults
 translation=Gerir cofres
 
+[commands.find-in-view]
+original=Find in view
+translation=Localizar na vista
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Localizar e substituir na nota
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Alternar entre visualização de edição/leitura
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Alterar entre modo de Visualização ao vivo/Origem
+original=Toggle source mode
+translation=Alternar modo de origem
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Renomear
 original=Delete
 translation=Eliminar
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Fazer uma cópia
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Duplicar
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=O nome do ficheiro não pode ter nenhum destes caracteres: 
@@ -5586,17 +5646,9 @@ translation=Voltar aos resultados de ficheiros a partir de {{filename}}
 original=No notes found. Enter to create a new one.
 translation=Nenhuma nota encontrada. Entre para criar uma nova.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Não foram encontrados itens no menu.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Digite nome de um arquivo para alternar ou criar...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Pesquisar no menu...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Backlink no documento
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Mostrar backlinks no document por predefinição quando se abre novos painéis.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Alterar esta definição mostra ou oculta os links inversos em todos os separadores de notas abertos e define a opção predefinida para os novos separadores.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Selecionar um comando...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Comandos fixados
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Fixar comando
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Desafixar comando
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Ir para os atalhos de teclado
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Voltar aos resultados de comandos a partir de {{command}}
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Repetir
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Novo Canvas
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Duplicar
 
 [plugins.canvas.action-remove]
 original=Remove

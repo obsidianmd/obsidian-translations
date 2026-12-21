@@ -30,6 +30,26 @@ translation=উদাহরণ: ফোল্ডার/নোট
 original=No file selected
 translation=কোনো ফাইল নির্বাচিত নেই
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=কোনো ফোল্ডার নির্বাচন করা হয়নি
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=“{{path}}” ফোল্ডার তৈরি করুন
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=“{{path}}” ফোল্ডার তৈরি করা যায়নি।
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=ফোল্ডারের নাম ডট দিয়ে শুরু করা যাবে না।
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=ফোল্ডারের নামে এই অক্ষরগুলোর কোনোটি ব্যবহার করা যাবে না: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=এই বিকল্পটি পরিবর্তন করলে কার্যকর হতে পুনরায় চালু করতে হবে।
@@ -1506,6 +1526,10 @@ translation=পাসওয়ার্ড খালি আছে| পাসও�
 original=Login failed, please double check your email and password.
 translation=লগইন ব্যর্থ হয়েছে, আপনার ইমেল and পাসওয়ার্ড পুনরায় মেলান|
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=লগইন হচ্ছে...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=সাইন আপ ব্যর্থ হয়েছে
@@ -1530,6 +1554,46 @@ translation=2FA অথেন্টিকেটর কোডটি অবশ্�
 original=2FA code is incorrect, please double check your authenticator app.
 translation=2FA কোডটি ভুল, অনুগ্রহ করে আপনার অথেন্টিকেটর অ্যাপটিতে আবার পরীক্ষা করে দেখুন।
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=আপনার প্রতিষ্ঠানের নীতি অনুযায়ী বন্ধ করা হয়েছে।
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=আপনার প্রতিষ্ঠানের নীতি অনুযায়ী বাধ্যতামূলক।
+
+[setting.policy.label-required]
+original=Required
+translation=বাধ্যতামূলক
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=অবরুদ্ধ
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=আপনার প্রতিষ্ঠানের নীতি অনুযায়ী “{{name}}” প্লাগইনটি ব্যবহারের অনুমতি নেই।
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=“{{name}}” প্লাগইনের v{{version}} চালাতে Obsidian-এর আরও নতুন সংস্করণ প্রয়োজন।
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=আপনার প্রতিষ্ঠানের নীতি অনুযায়ী অনুমোদিত নয়।
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=“{{name}}” প্লাগইনটি আপনার প্রতিষ্ঠানের নীতি অনুযায়ী পরিচালিত হয়।
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=আপনার প্রতিষ্ঠানের কপিটি পাওয়া না যাওয়া পর্যন্ত “{{name}}” প্লাগইনটি সক্রিয় করা যাবে না। বিস্তারিত জানতে “ডিবাগ তথ্য দেখান” দেখুন।
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=এই প্লাগইনের যে কপিটি আপনার প্রতিষ্ঠান সরবরাহ করে, তাতে সমস্যা আছে। বিস্তারিত জানতে {{debugInfo}} দেখুন।
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=প্লাগইনের তালিকা
@@ -1545,14 +1609,6 @@ translation=নাম অথবা বর্ণনা অনুসারে প�
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=প্লাগইন অনুসন্ধান করুন...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=আপনার প্রতিষ্ঠানের নীতিমালা অনুযায়ী বন্ধ করা হয়েছে।
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=আপনার প্রতিষ্ঠানের নীতিমালা অনুযায়ী আবশ্যক।
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation="{{name}}" প্লাগইনটি ইনস্টল করা 
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation="{{name}}" প্লাগইনটি ইনস্টল করা সম্ভব হয়নি।
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=আপনার প্রতিষ্ঠানের নীতিমালা অনুযায়ী “{{name}}” প্লাগইনটি অনুমোদিত নয়।
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=আপনার প্রতিষ্ঠানের নীতিমালা অনুযায়ী অনুমোদিত নয়।
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=টুলবার ঠিক করুন
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=যোগ করা বিকল্পগুলি
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=কমান্ড
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=নতুন ট্যাব
 original=Menu
 translation=মেনু
 
+[interface.label-commands]
+original=Commands
+translation=কমান্ড
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=মেনুতে কোনো আইটেম পাওয়া যায়নি।
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=মেনুতে অনুসন্ধান করুন...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=রিবন লুকান
@@ -3065,6 +3121,14 @@ translation=মোছা
 [interface.menu.delete-file]
 original=Delete file
 translation=ফাইল মুছুন
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=কপি তৈরি করুন
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=প্রতিলিপি তৈরি করুন
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=ভল্টের বাইরে থেকে ফাইল খু�
 original=Manage vaults
 translation=ভল্ট পরিচালনা করুন
 
+[commands.find-in-view]
+original=Find in view
+translation=বর্তমান ভিউতে সন্ধান করুন
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=নোটে সন্ধান ও প্রতিস্থাপন করুন
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=এডিট/রিডিং ভিউ পরিবর্তন করুন
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=লাইভ প্রিভিউ/সোর্স মোড পরিবর্তন করুন
+original=Toggle source mode
+translation=সোর্স মোড পরিবর্তন করুন
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=নাম পরিবর্তন
 original=Delete
 translation=মুছুন
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=একটি কপি তৈরি করুন
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=নকল করুন
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=ফাইলের নামে নিচের কোনো অক্ষর থাকতে পারবে না: 
@@ -5586,17 +5646,9 @@ translation={{filename}} থেকে ফাইলের অনুসন্ধ�
 original=No notes found. Enter to create a new one.
 translation=কোনো নোট পাওয়া যায়নি। নতুন নোট তৈরি করতে Enter চাপুন।
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=মেনুতে কোনো আইটেম পাওয়া যায়নি।
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=সুইচ বা তৈরি করতে ফাইলের নাম টাইপ করুন...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=মেনুতে অনুসন্ধান করুন...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=ডকুমেন্টের শেষে ব্যাকলিঙ্ক দেখান
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=সম্পূর্ণ নতুন প্যানে ব্যাকলিঙ্ক দেখান।
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=এই সেটিংস পরিবর্তন করলে সব খোলা নোট ট্যাবে ব্যাকলিংক দেখানো বা লুকানো হয় এবং নতুন ট্যাবের জন্য ডিফল্ট নির্ধারিত হয়।
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=একটি কমান্ড নির্বাচন করু�
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=পিন করা কমান্ডসমূহ
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=কমান্ড পিন করুন
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=কমান্ডের পিন সরান
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=কীবোর্ড শর্টকাটে যান
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation={{command}} থেকে কমান্ডের ফলাফলে ফিরে যান
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=পুনরাবৃত্তি
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=নতুন ক্যানভাস
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=প্রতিলিপি
 
 [plugins.canvas.action-remove]
 original=Remove

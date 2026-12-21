@@ -30,6 +30,26 @@ translation=esim. kansio/muistiinpano
 original=No file selected
 translation=Tiedostoa ei ole valittu
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Kansiota ei ole valittu
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Luo kansio ”{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Kansiota ”{{path}}” ei voitu luoda.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Kansion nimi ei voi alkaa pisteellä.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Kansion nimessä ei saa olla mitään seuraavista merkeistä: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Tämän asetuksen vaihtaminen vaatii ohjelman uudelleenkäynnistyksen.
@@ -1506,6 +1526,10 @@ translation=Salasana ei voi olla tyhjä.
 original=Login failed, please double check your email and password.
 translation=Kirjautuminen epäonnistui. Tarkista sähköpostiosoitteesi ja salasanasi.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Kirjaudutaan sisään...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Rekisteröinti epäonnistui
@@ -1530,6 +1554,46 @@ translation=Kaksivaiheisen todennuksen koodissa pitää olla kuusi numeroa.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Kaksivaiheisen todennuksen koodi on väärin. Tarkista todennussovelluksesi uudelleen.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Poistettu käytöstä organisaatiosi käytännön mukaisesti.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Organisaatiosi käytäntö edellyttää tätä.
+
+[setting.policy.label-required]
+original=Required
+translation=Pakollinen
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Estetty
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Organisaatiosi käytäntö ei salli lisäosaa ”{{name}}”.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Lisäosan ”{{name}}” versio {{version}} vaatii uudemman Obsidian-version.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Organisaatiosi käytäntö ei salli tätä.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Lisäosaa ”{{name}}” hallitaan organisaatiosi käytännön mukaisesti.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Lisäosaa ”{{name}}” ei voi ottaa käyttöön, ennen kuin organisaatiosi kopio siitä on saatavilla. Valitse ”Näytä virheenkorjaustiedot”, niin näet lisätietoja.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Organisaatiosi kopiossa tästä lisäosasta on ongelma. Katso lisätietoja kohdasta {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Lisäosalista
@@ -1545,14 +1609,6 @@ translation=Suodata lisäosia nimen tai kuvauksen perustella.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Hae lisäosia...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Poistettu käytöstä organisaatiosi käytännön mukaisesti.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Organisaatiosi käytäntö edellyttää tätä.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Asennetaan lisäosaa ”{{name}}”...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Lisäosan ”{{name}}” asentaminen epäonnistui.
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Organisaatiosi käytäntö ei salli lisäosaa ”{{name}}”.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Organisaatiosi käytäntö ei salli tätä.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Mukauta työkalupalkkia
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Lisätyt vaihtoehdot
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Komennot
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Uusi välilehti
 original=Menu
 translation=Valikko
 
+[interface.label-commands]
+original=Commands
+translation=Komennot
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Valikkokohteita ei löytynyt.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Hae valikosta...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Piilota valintanauha
@@ -3065,6 +3121,14 @@ translation=Poista
 [interface.menu.delete-file]
 original=Delete file
 translation=Poista tiedosto
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Luo kopio
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Kahdenna
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Avaa tiedosto holvin ulkopuolelta...
 original=Manage vaults
 translation=Hallinnoi holveja
 
+[commands.find-in-view]
+original=Find in view
+translation=Etsi näkymästä
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Etsi ja korvaa muistiinpanossa
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Vaihda luku- ja muokkaustilan välillä
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Vaihda visuaalisen ja lähdekooditilan välillä
+original=Toggle source mode
+translation=Vaihda lähdekooditilaan tai pois siitä
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Muuta nimeä...
 original=Delete
 translation=Poista
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Tee kopio
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Tee kopio
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Tiedostonimi ei voi sisältää mitään seuraavista merkeistä: 
@@ -5586,17 +5646,9 @@ translation=Takaisin tiedoston {{filename}} valikosta tiedostohaun tuloksiin
 original=No notes found. Enter to create a new one.
 translation=Muistiinpanoa ei löytynyt. Paina Enter luodaksesi uuden.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Valikkokohteita ei löytynyt.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Hae tiedostoa tai luo uusi...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Hae valikosta...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Näytä paluulinkit muistiinpanon alla
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Näyttää paluulinkit oletuksena uusissa välilehdissä.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Tämän asetuksen muuttaminen näyttää tai piilottaa paluulinkit kaikissa avoimissa muistiinpanojen välilehdissä ja määrittää oletuksen uusille välilehdille.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Valitse komento...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Kiinnitetyt komennot
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Kiinnitä komento
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Poista komennon kiinnitys
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Siirry pikanäppäimiin
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Palaa komennosta {{command}} komentohakutuloksiin
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Toista
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Uusi valkotaulu
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Kahdenna
 
 [plugins.canvas.action-remove]
 original=Remove

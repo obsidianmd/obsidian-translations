@@ -30,6 +30,26 @@ translation=Exemplu: director/însemnare
 original=No file selected
 translation=Niciun fișier selectat
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Niciun director selectat
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Creează directorul „{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Nu s-a putut crea directorul „{{path}}”.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Numele directorului nu poate începe cu un punct.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Numele directorului nu poate conține niciunul dintre următoarele caractere: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Schimbarea acestei opțiuni necesită o repornire pentru a lua efect.
@@ -1506,6 +1526,10 @@ translation=Câmpul de parolă nu poate fi gol.
 original=Login failed, please double check your email and password.
 translation=Autentificare nereușită, vă rugăm să verificați adresa de e-mail și parola.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Se efectuează autentificarea...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Înregistrare nereușită
@@ -1530,6 +1554,46 @@ translation=Codul de autentificare 2FA trebuie să aibă 6 cifre.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Codul 2FA este incorect, vă rugăm să verificați din nou aplicația de autentificare.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Dezactivat conform politicii organizației tale.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Obligatoriu conform politicii organizației tale.
+
+[setting.policy.label-required]
+original=Required
+translation=Obligatoriu
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Blocat
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Modulul „{{name}}” nu este permis de politica organizației tale.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Modulul „{{name}}” v{{version}} necesită o versiune mai recentă de Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Nepermis conform politicii organizației tale.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Modulul „{{name}}” este gestionat conform politicii organizației tale.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Modulul „{{name}}” nu poate fi activat până când copia organizației tale nu este disponibilă. Pentru detalii, consultă „Afișează informațiile de depanare”.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Există o problemă cu copia acestui modul furnizată de organizația ta. Pentru detalii, consultă {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Lista de module
@@ -1545,14 +1609,6 @@ translation=Filtrați modulele după nume sau descriere.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Căutați prin modulele integrate...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Dezactivat prin politica organizației tale.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Obligatoriu conform politicii organizației tale.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Se instalează modulul „{{name}}”...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Instalarea modulului „{{name}}” a eșuat.
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Modulul „{{name}}” nu este permis de politica organizației tale.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Nepermis de politica organizației tale.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Configurați bara de instrumente mobilă
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Opțiuni adăugate
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Comenzi
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Filă nouă
 original=Menu
 translation=Meniu
 
+[interface.label-commands]
+original=Commands
+translation=Comenzi
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Nu s-a găsit niciun element de meniu.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Caută în meniu...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Ascunde panglica
@@ -3065,6 +3121,14 @@ translation=Șterge
 [interface.menu.delete-file]
 original=Delete file
 translation=Ștergeți fișierul
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Creează o copie
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Duplicați
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Deschide un fișier din afara seifului...
 original=Manage vaults
 translation=Gestionează seifurile
 
+[commands.find-in-view]
+original=Find in view
+translation=Caută în vizualizarea curentă
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Căutați și înlocuiți în însemnare
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Comutați modul editare/citire
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Comutați modul previzualizare în direct/sursă
+original=Toggle source mode
+translation=Comutați modul sursă
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Redenumește
 original=Delete
 translation=Șterge
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Creează o copie
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Duplicați
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Numele fișierului nu poate conține niciunul din următoarele caractere: 
@@ -5586,17 +5646,9 @@ translation=Înapoi de la {{filename}} la rezultatele căutării de fișiere
 original=No notes found. Enter to create a new one.
 translation=Nu au fost găsite note. Apasă Enter pentru a crea o notă nouă.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Nu s-a găsit niciun element de meniu.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Introdu numele fișierului la care vrei să comuți sau pe care vrei să-l creezi...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Caută în meniu...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Backlink in document
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Show backlinks in document by default when opening new panes.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Modificarea acestei setări afișează sau ascunde linkurile inverse în toate filele deschise cu însemnări și stabilește comportamentul implicit pentru filele noi.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Selectează o comandă...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Comenzi fixate
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Fixează comanda
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Anulează fixarea comenzii
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Accesează combinațiile de taste
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Înapoi la rezultatele căutării de comenzi pentru {{command}}
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Repetă
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Pânză nouă
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Duplicați
 
 [plugins.canvas.action-remove]
 original=Remove

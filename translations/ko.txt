@@ -30,6 +30,26 @@ translation=예시: 폴더/노트
 original=No file selected
 translation=선택된 파일 없음
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=선택한 폴더 없음
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=‘{{path}}’ 폴더 만들기
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=‘{{path}}’ 폴더를 만들 수 없습니다.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=폴더 이름은 마침표로 시작할 수 없습니다.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=폴더 이름에는 다음 문자를 사용할 수 없습니다: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=해당 옵션을 변경 후 적용하려면 앱을 재시작 해야 합니다.
@@ -1506,6 +1526,10 @@ translation=비밀번호 항목은 비어있을 수 없습니다.
 original=Login failed, please double check your email and password.
 translation=로그인에 실패했습니다. 이메일과 비밀번호를 다시 확인해주세요.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=로그인 중...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=회원가입에 실패하였습니다.
@@ -1530,6 +1554,46 @@ translation=이중인증 코드는 반드시 6자이어야 합니다.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=이중인증 코드가 일치하지 않습니다. 인증 앱을 다시 확인해주세요.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=조직 정책에 따라 비활성화되었습니다.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=조직 정책에 따라 필수입니다.
+
+[setting.policy.label-required]
+original=Required
+translation=필수
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=차단됨
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=조직 정책에서 ‘{{name}}’ 플러그인을 허용하지 않습니다.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=‘{{name}}’ 플러그인 v{{version}}에는 더 최신 버전의 Obsidian이 필요합니다.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=조직 정책에서 허용하지 않습니다.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=‘{{name}}’ 플러그인은 조직 정책에 따라 관리됩니다.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=조직에서 제공하는 ‘{{name}}’ 플러그인을 사용할 수 있게 되기 전에는 활성화할 수 없습니다. 자세한 내용은 ‘디버그 정보 표시’에서 확인하세요.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=조직에서 제공하는 이 플러그인에 문제가 있습니다. 자세한 내용은 {{debugInfo}}를 참조하세요.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=플러그인 목록
@@ -1545,14 +1609,6 @@ translation=플러그인 이름이나 설명으로 플러그인을 찾습니다.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=플러그인 검색하기...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=조직의 정책에 따라 비활성화되었습니다.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=조직의 정책에 따라 필수입니다.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation="{{name}}" 플러그인 설치 중...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation="{{name}}" 플러그인 설치에 실패했습니다.
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=조직의 정책에 따라 “{{name}}” 플러그인이 허용되지 않습니다.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=조직의 정책에 따라 허용되지 않습니다.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=모바일 툴바 설정하기
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=추가한 옵션
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=명령
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=새 탭
 original=Menu
 translation=메뉴
 
+[interface.label-commands]
+original=Commands
+translation=명령
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=메뉴 항목을 찾을 수 없습니다.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=메뉴 검색...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=리본 숨기기
@@ -3065,6 +3121,14 @@ translation=삭제
 [interface.menu.delete-file]
 original=Delete file
 translation=파일 삭제
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=사본 만들기
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=복제
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=보관함 외부의 파일 열기...
 original=Manage vaults
 translation=보관함 관리
 
+[commands.find-in-view]
+original=Find in view
+translation=현재 보기에서 찾기
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=노트 내 찾기 및 바꾸기
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=편집/읽기 화면 전환
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=실시간 미리보기/원본 모드 전환
+original=Toggle source mode
+translation=원본 모드 전환
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=이름 변경
 original=Delete
 translation=삭제
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=복사본 생성
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=복제
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=파일 이름에는 다음 문자들을 사용할 수 없습니다: 
@@ -5586,17 +5646,9 @@ translation={{filename}}에서 파일 검색 결과로 돌아가기
 original=No notes found. Enter to create a new one.
 translation=노트를 찾지 못했습니다. Enter 키를 눌러 새 노트를 만들어보세요.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=메뉴 항목을 찾을 수 없습니다.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=이동하거나 생성하려는 파일 이름 입력...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=메뉴 검색...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=문서 내 백링크
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=새 패널을 열 때 기본값으로 문서 내 백링크를 표시합니다.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=이 설정을 변경하면 열려 있는 모든 노트 탭에서 백링크를 표시하거나 숨기며, 새 탭에도 이 설정이 기본값으로 적용됩니다.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=명령 선택...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=즐겨찾기된 명령어
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=명령 고정
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=명령 고정 해제
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=키보드 단축키 설정으로 이동
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation={{command}}에서 명령 검색 결과로 돌아가기
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=반복
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=새 캔버스
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=복제
 
 [plugins.canvas.action-remove]
 original=Remove

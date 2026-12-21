@@ -30,6 +30,26 @@ translation=Nümunə: qovluq/qeyd
 original=No file selected
 translation=
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Bu seçimin dəyişdirilməsinin təsirini görmək üçün yenidən başladılmaq tələb olunur.
@@ -1506,6 +1526,10 @@ translation=
 original=Login failed, please double check your email and password.
 translation=Login failed, please double-check your email and password.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=
@@ -1530,6 +1554,46 @@ translation=
 original=2FA code is incorrect, please double check your authenticator app.
 translation=
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=
+
+[setting.policy.label-required]
+original=Required
+translation=
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=
@@ -1544,14 +1608,6 @@ translation=
 
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
-translation=
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
 translation=
 
 [setting.third-party-plugin.name]
@@ -1793,14 +1849,6 @@ translation=Installing plugin "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Failed to install plugin "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2140,10 +2188,6 @@ translation=
 
 [setting.mobile-toolbar.option-added-options]
 original=Added options
-translation=
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
 translation=
 
 [setting.mobile-toolbar.label-more-commands]
@@ -2710,6 +2754,18 @@ translation=
 original=Menu
 translation=
 
+[interface.label-commands]
+original=Commands
+translation=
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=
@@ -3064,6 +3120,14 @@ translation=
 
 [interface.menu.delete-file]
 original=Delete file
+translation=
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=
+
+[interface.menu.duplicate]
+original=Duplicate
 translation=
 
 [interface.menu.create-file]
@@ -4262,6 +4326,10 @@ translation=
 original=Manage vaults
 translation=
 
+[commands.find-in-view]
+original=Find in view
+translation=
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=
@@ -4299,7 +4367,7 @@ original=Toggle editing/reading view
 translation=
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
+original=Toggle source mode
 translation=
 
 [commands.delete-current-file]
@@ -5210,14 +5278,6 @@ translation=Rename
 original=Delete
 translation=
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=File name cannot contain any of the following characters: 
@@ -5586,17 +5646,9 @@ translation=
 original=No notes found. Enter to create a new one.
 translation=
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Type file to switch to or create...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=
 original=Show backlinks at the bottom of notes
 translation=Backlink in document
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Show backlinks in document by default when opening new panes.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6512,6 +6564,22 @@ translation=
 
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
+translation=
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
 translation=
 
 [plugins.markdown-format-importer.name]
@@ -9456,10 +9524,6 @@ translation=
 
 [plugins.canvas.action-new-canvas]
 original=New canvas
-translation=
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
 translation=
 
 [plugins.canvas.action-remove]

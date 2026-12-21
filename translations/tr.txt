@@ -30,6 +30,26 @@ translation=Örnek: klasör/not
 original=No file selected
 translation=Dosya seçilmedi
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Klasör seçilmedi
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=“{{path}}” klasörünü oluştur
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=“{{path}}” klasörü oluşturulamadı.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Klasör adı noktayla başlayamaz.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Klasör adı şu karakterlerin hiçbirini içeremez: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Bu seçeneği değiştirdiğinizde etkisini görmek için yeniden başlatmanız gerekir.
@@ -1506,6 +1526,10 @@ translation=Şifre boş bırakılamaz.
 original=Login failed, please double check your email and password.
 translation=Giriş başarısız, lütfen e-posta ve şifrenizi kontrol edin.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Giriş yapılıyor...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Kaydolma başarısız oldu
@@ -1530,6 +1554,46 @@ translation=2FA doğrulama kodu 6 haneli olmalıdır.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=2FA kodu yanlış, lütfen doğrulama uygulamanızı tekrar kontrol edin.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Kuruluşunuzun ilkesi gereği devre dışı bırakıldı.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Kuruluşunuzun ilkesi gereği zorunlu.
+
+[setting.policy.label-required]
+original=Required
+translation=Zorunlu
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Engellendi
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Kuruluşunuzun ilkesi “{{name}}” eklentisine izin vermiyor.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=“{{name}}” eklentisinin v{{version}} sürümü, Obsidian'ın daha yeni bir sürümünü gerektiriyor.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Kuruluşunuzun ilkesi buna izin vermiyor.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=“{{name}}” eklentisi kuruluşunuzun ilkesine göre yönetiliyor.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Kuruluşunuzun kopyası kullanılabilir olana kadar “{{name}}” eklentisi etkinleştirilemez. Ayrıntılar için “Hata ayıklama bilgilerini göster” seçeneğine bakın.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Bu eklentinin kuruluşunuza ait kopyasında bir sorun var. Ayrıntılar için {{debugInfo}} bölümüne bakın.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Eklenti listesi
@@ -1545,14 +1609,6 @@ translation=Eklentileri isim veya açıklamaya göre filtrele.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Eklenti ara...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Kuruluşunuzun politikası gereği kapatıldı.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Kuruluşunuzun politikası gereği zorunludur.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation="{{name}}" eklentisi indiriliyor...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Yüklenemedi "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Kuruluşunuzun politikası “{{name}}” eklentisine izin vermiyor.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Kuruluşunuzun politikası gereği izin verilmiyor.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Mobil araç çubuğunu ayarla
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Ekli seçenekler
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Komutlar
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Yeni sekme
 original=Menu
 translation=Menü
 
+[interface.label-commands]
+original=Commands
+translation=Komutlar
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Menü öğesi bulunamadı.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Menüde ara...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Araç çubuğunu gizle
@@ -3065,6 +3121,14 @@ translation=Sil
 [interface.menu.delete-file]
 original=Delete file
 translation=Dosyayı sil
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Kopyasını oluştur
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Çoğalt
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Kasa dışından dosya aç...
 original=Manage vaults
 translation=Kasaları yönet
 
+[commands.find-in-view]
+original=Find in view
+translation=Görünümde bul
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Notta bul ve değiştir
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Düzenleme/okuma modunu değiştir
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Canlı Önizleme/Kaynak modunu değiştir
+original=Toggle source mode
+translation=Kaynak modunu aç/kapat
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Yeniden adlandır
 original=Delete
 translation=Sil
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Kopyasını oluştur
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Çoğalt
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Dosya adı bu karakterleri içeremez: 
@@ -5586,17 +5646,9 @@ translation={{filename}} menüsünden dosya sonuçlarına dön
 original=No notes found. Enter to create a new one.
 translation=Not bulunamadı. Yeni bir tane oluşturmak için Enter.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Menü öğesi bulunamadı.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Geçmek ya da oluşturmak için dosya adını yazın...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Menüde ara...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Dökümandaki geri bağlantılar
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Yeni bölmeler açarken varsayılan olarak belgede geri bağlantıları göster.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Bu ayar, tüm açık not sekmelerinde geri bağlantıları gösterir veya gizler ve yeni sekmeler için varsayılanı belirler.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Bir komut seç...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Sabitlenmiş komutlar
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Komutu sabitle
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Komutun sabitlemesini kaldır
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Kısayol tuşlarına git
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=“{{command}}” komutundan komut sonuçlarına dön
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Tekrar
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Yeni tuval
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Çoğalt
 
 [plugins.canvas.action-remove]
 original=Remove

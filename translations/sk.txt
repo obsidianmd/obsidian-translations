@@ -30,6 +30,26 @@ translation=Napr. priečinok/poznámka
 original=No file selected
 translation=Nie je vybraný žiadny súbor
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Nie je vybratý žiadny priečinok
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Vytvoriť priečinok „{{path}}“
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Nepodarilo sa vytvoriť priečinok „{{path}}“.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Názov priečinka sa nesmie začínať bodkou.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Názov priečinka nesmie obsahovať žiadny z týchto znakov: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Na prejavenie tejto zmeny je nutný reštart.
@@ -1506,6 +1526,10 @@ translation=Heslo nesmie byť prázdne.
 original=Login failed, please double check your email and password.
 translation=Prihlásenie zlyhalo, prosím skontrolujte váš email a heslo.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Prebieha prihlasovanie…
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Registrácia zlyhala
@@ -1530,6 +1554,46 @@ translation=2FA kód musí byť 6 miestny.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=2FA kód je nesprávny, prosím skontrolujte aplikáciu autentifikátora.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Vypnuté na základe pravidiel vašej organizácie.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Vyžadujú to pravidlá vašej organizácie.
+
+[setting.policy.label-required]
+original=Required
+translation=Povinné
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Zablokované
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Plugin „{{name}}“ nie je povolený pravidlami vašej organizácie.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Doplnok „{{name}}“ (verzia {{version}}) vyžaduje novšiu verziu aplikácie Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Pravidlá vašej organizácie to nepovoľujú.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Doplnok „{{name}}“ sa spravuje podľa pravidiel vašej organizácie.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Doplnok „{{name}}“ nie je možné povoliť, kým nebude dostupná kópia od vašej organizácie. Podrobnosti nájdete v časti „Zobraziť informácie o ladení“.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Vyskytol sa problém s kópiou tohto doplnku od vašej organizácie. Podrobnosti nájdete v časti {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Zoznam pluginov
@@ -1545,14 +1609,6 @@ translation=Filtrovať pluginy podľa názvu alebo popisu.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Hľadať pluginy...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Vypnuté pravidlami vašej organizácie.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Vyžadované pravidlami vašej organizácie.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Inštaluje sa plugin "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Plugin "{{name}}" sa nepodarilo nainštalovať.
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Plugin „{{name}}“ nie je povolený pravidlami vašej organizácie.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Nepovolené pravidlami vašej organizácie.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Konfigurovať nástrojový panel
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Pridať možnosti
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Príkazy
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Nová karta
 original=Menu
 translation=Ponuka
 
+[interface.label-commands]
+original=Commands
+translation=Príkazy
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Nenašli sa žiadne položky ponuky.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Hľadať v ponuke…
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Skryť panel nástrojov
@@ -3065,6 +3121,14 @@ translation=Odstrániť
 [interface.menu.delete-file]
 original=Delete file
 translation=Odstrániť súbor
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Vytvoriť kópiu
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Duplikovať
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Otvoriť súbor mimo trezora...
 original=Manage vaults
 translation=Spravovať trezory
 
+[commands.find-in-view]
+original=Find in view
+translation=Nájsť v aktuálnom zobrazení
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Nájsť a nahradiť v poznámke
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Prepnúť režim úprav/režim čítania
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Prepnúť režim náhľadu/režim zdrojového kódu
+original=Toggle source mode
+translation=Prepnúť režim zdroja
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Premenovať...
 original=Delete
 translation=Odstrániť
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Kopírovať
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Duplikovať
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Názov súboru nemôže obsahovať žiadny z nasledujúcich znakov: 
@@ -5586,17 +5646,9 @@ translation=Späť z ponuky súboru {{filename}} k výsledkom vyhľadávania sú
 original=No notes found. Enter to create a new one.
 translation=Nenašli sa žiadne poznámky. Enter pre vytvorenie novej poznámky.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Nenašli sa žiadne položky ponuky.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Napíšte názov súboru, na ktorý sa chcete prepnúť alebo ho vytvoriť...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Hľadať v ponuke...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Spätné odkazy v dokumente
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Pri otvorení nového panelu zobraziť spätné odkazy v dokumente.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Zmenou tohto nastavenia zobrazíte alebo skryjete spätné odkazy na všetkých otvorených kartách s poznámkami a určíte predvolené nastavenie pre nové karty.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Vyberte príkaz...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Pripnuté príkazy
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Pripnúť príkaz
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Odopnúť príkaz
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Prejsť na klávesové skratky
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Späť z príkazu {{command}} na výsledky vyhľadávania príkazov
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Opakovať
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Nové plátno
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Duplikovať
 
 [plugins.canvas.action-remove]
 original=Remove

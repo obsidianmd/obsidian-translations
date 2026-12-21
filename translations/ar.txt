@@ -30,6 +30,26 @@ translation=مثال: مجلد/ملاحظة
 original=No file selected
 translation=لم يتم تحديد ملف
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=لم يتم تحديد أي مجلد
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=إنشاء المجلد «{{path}}»
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=تعذّر إنشاء المجلد «{{path}}».
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=لا يمكن أن يبدأ اسم المجلد بنقطة.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=لا يمكن أن يحتوي اسم المجلد على أيّ من هذه المحارف: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=يتطلب تغيير هذا الخيار إعادة تشغيل البرنامج ليظهر تأثيره.
@@ -1506,6 +1526,10 @@ translation=لا يمكن ترك كلمة المرور فارغة.
 original=Login failed, please double check your email and password.
 translation=فشل تسجيل الدخول، يرجى التحقق مرة أخرى من البريد الإلكتروني وكلمة المرور الخاصة بك.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=جارٍ تسجيل الدخول...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=فشل في التسجيل
@@ -1530,6 +1554,46 @@ translation=يجب أن يكون رمز المصادقة الثنائية من 6
 original=2FA code is incorrect, please double check your authenticator app.
 translation=رمز المصادقة الثنائية، غير صحيح، يرجى التحقق مرة أخرى من تطبيق المصادقة الخاص بك
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=معطّل بموجب سياسة مؤسستك.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=مطلوب بموجب سياسة مؤسستك.
+
+[setting.policy.label-required]
+original=Required
+translation=مطلوب
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=محظور
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=لا تسمح سياسة مؤسستك باستخدام المكوّن الإضافي «{{name}}».
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=يتطلّب الإصدار {{version}} من المكوّن الإضافي «{{name}}» إصدارًا أحدث من Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=غير مسموح به بموجب سياسة مؤسستك.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=تتم إدارة المكوّن الإضافي «{{name}}» وفقًا لسياسة مؤسستك.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=لا يمكن تمكين المكوّن الإضافي «{{name}}» إلى أن تتوفّر نسخة مؤسستك منه. راجع «عرض معلومات تصحيح الأخطاء» للاطّلاع على التفاصيل.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=هناك مشكلة في نسخة مؤسستك من هذا المكوّن الإضافي. راجع {{debugInfo}} للاطّلاع على التفاصيل.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=قائمة الإضافات
@@ -1545,14 +1609,6 @@ translation=تصفية الإضافات حسب الاسم أو الوصف.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=البحث في الإضافات...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=تم إيقافه بموجب سياسة مؤسستك.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=مطلوب بموجب سياسة مؤسستك.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=جارٍ تثبيت الإضافة "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=فشل تثبيت الإضافة "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=المكوّن الإضافي «{{name}}» غير مسموح به بموجب سياسة مؤسستك.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=غير مسموح به بموجب سياسة مؤسستك.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=تهيئة شريط أدوات الهاتف
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=الخيارات المضافة
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=الأوامر
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=علامة تبويب جديدة
 original=Menu
 translation=القائمة
 
+[interface.label-commands]
+original=Commands
+translation=الأوامر
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=لم يُعثر على أي عناصر في القائمة.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=البحث في القائمة...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=إخفاء الشريط
@@ -3065,6 +3121,14 @@ translation=حذف
 [interface.menu.delete-file]
 original=Delete file
 translation=حذف الملف
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=إنشاء نسخة
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=تكرار
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=فتح ملف من خارج الخزنة...
 original=Manage vaults
 translation=إدارة الخزنات
 
+[commands.find-in-view]
+original=Find in view
+translation=البحث في العرض
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=بحث واستبدال في الملاحظة
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=تبديل وضع التحرير/القراءة
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=تبديل معاينة مباشرة/وضع المصدر
+original=Toggle source mode
+translation=تبديل وضع المصدر
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=إعادة التسمية
 original=Delete
 translation=حذف
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=أنشئ نسخة
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=استنساخ
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=اسم الملف لا يمكن أن يحتوي على أي من الأحرف التالية: 
@@ -5586,17 +5646,9 @@ translation=العودة من {{filename}} إلى نتائج البحث عن ا�
 original=No notes found. Enter to create a new one.
 translation=لا توجد ملاحظات. اضغط على Enter لإنشاء واحدة جديدة.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=لم يُعثر على أي عناصر في القائمة.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=اكتب اسم الملف الذي تريد التنقل إليه أو إنشاؤه...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=بحث في القائمة...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=روابط خلفية في مستند
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=إظهار الروابط الخلفية في المستند افتراضيًا عند فتح نوافذ جديدة.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=يؤدي تغيير هذا الإعداد إلى إظهار الروابط الخلفية أو إخفائها في جميع علامات تبويب الملاحظات المفتوحة، ويحدّد السلوك الافتراضي لعلامات التبويب الجديدة.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=حدّد أمرًا...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=الأوامر المثبتة
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=تثبيت الأمر
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=إلغاء تثبيت الأمر
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=الانتقال إلى اختصارات لوحة المفاتيح
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=العودة من «{{command}}» إلى نتائج البحث عن الأوامر
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=تكرار
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=لوحة بصرية جديدة
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=تكرار
 
 [plugins.canvas.action-remove]
 original=Remove

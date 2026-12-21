@@ -30,6 +30,26 @@ translation=Példa: mappa/jegyzet
 original=No file selected
 translation=Nincs fájl kiválasztva
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Nincs kiválasztva mappa
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=„{{path}}” mappa létrehozása
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Nem sikerült létrehozni a(z) „{{path}}” mappát.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=A mappa neve nem kezdődhet ponttal.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=A mappa neve nem tartalmazhatja a következő karakterek egyikét sem: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Ezen beállítás érvényesítéséhez újraindítás szükséges.
@@ -1506,6 +1526,10 @@ translation=A jelszó mező nem lehet üres.
 original=Login failed, please double check your email and password.
 translation=A bejelentkezés sikertelen. Kérjük, ellenőrizze az e-mail címet és a jelszót.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Bejelentkezés folyamatban…
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=A regisztráció sikertelen
@@ -1530,6 +1554,46 @@ translation=A 2FA hitelesítő kód 6 számjegyű kell legyen.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=A 2FA kód helytelen, kérjük, ellenőrizze a hitelesítő alkalmazást.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=A szervezet házirendje alapján ki van kapcsolva.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=A szervezet házirendje előírja.
+
+[setting.policy.label-required]
+original=Required
+translation=Kötelező
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Letiltva
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=A szervezet házirendje nem engedélyezi a(z) „{{name}}” bővítményt.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=A(z) „{{name}}” bővítmény {{version}} verziójához az Obsidian újabb verziója szükséges.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=A szervezet házirendje nem engedélyezi.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=A(z) „{{name}}” bővítményt a szervezet házirendje kezeli.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=A(z) „{{name}}” bővítmény nem engedélyezhető, amíg a szervezet példánya nem érhető el. A részletekért válassza a „Hibakeresési információk megjelenítése” parancsot.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Probléma van a bővítmény szervezeti példányával. A részletek itt találhatók: {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Bővítmények
@@ -1545,14 +1609,6 @@ translation=Bővítmények szűrése név vagy leírás alapján.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Bővítmények keresése...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=A szervezet házirendje letiltotta.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=A szervezet házirendje megköveteli.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Bővítmény telepítése: “{{name}}”...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Nem sikerült telepíteni a bővítményt: “{{name}}”.
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=A szervezet házirendje nem engedélyezi a(z) „{{name}}” bővítményt.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=A szervezet házirendje nem engedélyezi.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Mobil eszköztár konfigurálása
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Hozzáadott lehetőségek
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Parancsok
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Új lap
 original=Menu
 translation=Menü
 
+[interface.label-commands]
+original=Commands
+translation=Parancsok
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Nem található menüelem.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Keresés a menüben…
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Szalag elrejtése
@@ -3065,6 +3121,14 @@ translation=Törlés
 [interface.menu.delete-file]
 original=Delete file
 translation=Fájl törlése
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Másolat készítése
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Duplikálás
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Fájl megnyitása a széfen kívülről...
 original=Manage vaults
 translation=Széfek kezelése
 
+[commands.find-in-view]
+original=Find in view
+translation=Keresés a nézetben
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Keresés és csere a jegyzetben
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Szerkesztési/olvasási nézet váltása
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Élő előnézet/forrásmód váltása
+original=Toggle source mode
+translation=Forrás mód váltása
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Átnevezés
 original=Delete
 translation=Törlés
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Másolat készítése
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Duplikálás
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=A fájlnév nem tartalmazhatja az alábbi karaktereket: 
@@ -5586,17 +5646,9 @@ translation=Vissza a fájltalálatokhoz innen: {{filename}}
 original=No notes found. Enter to create a new one.
 translation=Nem található jegyzet. Létrehozáshoz üssön Enter-t.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Nincs találat a menüben.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Fájlnév vagy létrehozás...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Keresés a menüben...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Visszahivatkozás megjelenítése jegyzetek alján
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Az új lapok megnyitásakor alapértelmezetten megjeleníti a visszahivatkozásokat.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=A beállítás módosítása megjeleníti vagy elrejti a visszahivatkozásokat a jegyzetek összes megnyitott lapján, és meghatározza az új lapok alapértelmezett beállítását.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Parancs kiválasztása...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Rögzített parancsok
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Parancs rögzítése
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Parancs rögzítésének feloldása
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Ugrás a gyorsbillentyűkhöz
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Vissza a parancstalálatokhoz innen: {{command}}
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Ismétlés
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Új vászon
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Duplikálás
 
 [plugins.canvas.action-remove]
 original=Remove

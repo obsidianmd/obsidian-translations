@@ -30,6 +30,26 @@ translation=Ví dụ: folder/note
 original=No file selected
 translation=Chưa chọn tệp nào
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Chưa chọn thư mục
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Tạo thư mục “{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Không thể tạo thư mục “{{path}}”.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Tên thư mục không được bắt đầu bằng dấu chấm.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Tên thư mục không được chứa các ký tự sau: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Thay đổi tùy chọn này yêu cầu khởi động lại để có hiệu lực.
@@ -1506,6 +1526,10 @@ translation=Mật khẩu không thể để trống.
 original=Login failed, please double check your email and password.
 translation=Đăng nhập thất bại, vui lòng kiểm tra lại email và mật khẩu của bạn.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Đang đăng nhập...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Đăng ký thất bại
@@ -1530,6 +1554,46 @@ translation=Mã xác thực 2FA phải gồm 6 chữ số.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Mã 2FA không chính xác, vui lòng kiểm tra lại ứng dụng xác thực của bạn.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Đã tắt theo chính sách của tổ chức bạn.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Bắt buộc theo chính sách của tổ chức bạn.
+
+[setting.policy.label-required]
+original=Required
+translation=Bắt buộc
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Bị chặn
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Plugin “{{name}}” không được phép sử dụng theo chính sách của tổ chức bạn.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Plugin “{{name}}” v{{version}} yêu cầu phiên bản Obsidian mới hơn.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Không được phép theo chính sách của tổ chức bạn.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Plugin “{{name}}” được quản lý theo chính sách của tổ chức bạn.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Không thể bật plugin “{{name}}” cho đến khi bản sao do tổ chức bạn cung cấp có sẵn. Xem mục “Hiển thị thông tin gỡ lỗi” để biết chi tiết.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Bản sao plugin này do tổ chức bạn cung cấp gặp sự cố. Xem {{debugInfo}} để biết chi tiết.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Danh sách phần mở rộng
@@ -1545,14 +1609,6 @@ translation=Lọc phần mở rộng theo tên hoặc mô tả.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Tìm kiếm phần mở rộng...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Đã tắt theo chính sách của tổ chức bạn.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Bắt buộc theo chính sách của tổ chức bạn.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Đang cài đặt phần mở rộng "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Không cài đặt được phần mở rộng "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Plugin “{{name}}” không được chính sách của tổ chức bạn cho phép.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Không được chính sách của tổ chức bạn cho phép.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Cấu hình thanh công cụ di động
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Các tùy chọn đã thêm
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Lệnh
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Tab mới
 original=Menu
 translation=Menu
 
+[interface.label-commands]
+original=Commands
+translation=Lệnh
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Không tìm thấy mục nào trong menu.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Tìm kiếm trong menu...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Ẩn thanh công cụ
@@ -3065,6 +3121,14 @@ translation=Xóa
 [interface.menu.delete-file]
 original=Delete file
 translation=Xóa tệp
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Tạo bản sao
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Nhân bản
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Mở tệp từ bên ngoài kho...
 original=Manage vaults
 translation=Quản lý kho
 
+[commands.find-in-view]
+original=Find in view
+translation=Tìm trong chế độ xem
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Tìm và thay thế trong ghi chú
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Bật/tắt chế độ chỉnh sửa/xem
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Bật/tắt chế độ xem trước/nguồn
+original=Toggle source mode
+translation=Bật/tắt chế độ nguồn
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Đổi tên
 original=Delete
 translation=Xóa
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Tạo bản sao
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Nhân bản
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Tên tệp không được chứa bất kỳ ký tự sau: 
@@ -5586,17 +5646,9 @@ translation=Quay lại kết quả tìm tệp từ {{filename}}
 original=No notes found. Enter to create a new one.
 translation=Không tìm thấy ghi chú nào. Nhấn Enter để tạo ghi chú mới.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Không tìm thấy mục nào trong menu.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Nhập tên tệp để chuyển đến hoặc tạo...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Tìm kiếm trong menu...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Liên kết đến trong tài liệu
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Mặc định hiển thị liên kết đến trong tài liệu khi mở các ô mới.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Cài đặt này hiển thị hoặc ẩn liên kết ngược trong tất cả các thẻ ghi chú đang mở, đồng thời đặt tùy chọn mặc định cho các thẻ mới.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Chọn lệnh...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Lệnh được ghim
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Ghim lệnh
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Bỏ ghim lệnh
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Mở cài đặt phím tắt
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Quay lại kết quả tìm lệnh từ {{command}}
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Lặp lại
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Bảng mới
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Nhân bản
 
 [plugins.canvas.action-remove]
 original=Remove

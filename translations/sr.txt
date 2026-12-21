@@ -30,6 +30,26 @@ translation=Пример: датотека/белешка
 original=No file selected
 translation=Није изабрана датотека
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Није изабрана ниједна фасцикла
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Направи фасциклу „{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Није могуће направити фасциклу „{{path}}”.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Назив фасцикле не може да почиње тачком.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Назив фасцикле не сме да садржи ниједан од следећих знакова: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Измене на овом подешавању захтевају поновно покретање како би биле примењене.
@@ -1506,6 +1526,10 @@ translation=Лозинка не може да буде празна.
 original=Login failed, please double check your email and password.
 translation=Пријава није успела, молимо проверите вашу емаил адресу и лозинку.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Пријава је у току...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Није успела регистрација
@@ -1530,6 +1554,46 @@ translation=2FA аутентификатор код мора имати 6 циф
 original=2FA code is incorrect, please double check your authenticator app.
 translation=2FA код је неправилан, молимо проверите вашу аутентификатор апликацију.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Искључено према правилима ваше организације.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Обавезно према правилима ваше организације.
+
+[setting.policy.label-required]
+original=Required
+translation=Обавезно
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Блокирано
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Додатак „{{name}}” није дозвољен према правилима ваше организације.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=За додатак „{{name}}” v{{version}} потребна је новија верзија апликације Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Није дозвољено према правилима ваше организације.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Додатком „{{name}}” управља се према правилима ваше организације.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Додатак „{{name}}” не може да се омогући док копија ваше организације не буде доступна. За детаље погледајте „Прикажи податке за отклањање грешака”.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Постоји проблем са копијом овог додатка у вашој организацији. За детаље погледајте {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Листа додатака
@@ -1545,14 +1609,6 @@ translation=Филтрирајте плагине по имену или опи�
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Претражи плагине...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Искључено смерницама ваше организације.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Обавезно према смерницама ваше организације.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Инсталирање плагина "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Неуспешно инсталирање плагина "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Додатак „{{name}}“ није дозвољен смерницама ваше организације.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Није дозвољено смерницама ваше организације.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Конфигуриши мобилну траку са алаткам
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Додате опције
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Команде
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Нова картица
 original=Menu
 translation=Мени
 
+[interface.label-commands]
+original=Commands
+translation=Команде
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Није пронађена ниједна ставка менија.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Претражи мени...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Сакриј траку
@@ -3065,6 +3121,14 @@ translation=Обриши
 [interface.menu.delete-file]
 original=Delete file
 translation=Избриши фајл
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Направи копију
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Дуплирај
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Отвори датотеку изван трезора...
 original=Manage vaults
 translation=Управљај трезорима
 
+[commands.find-in-view]
+original=Find in view
+translation=Пронађи у приказу
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Пронађи и замени у белешци
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Пребаци на режим уређивања/читања
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Пребаци између живог прегледа и извора
+original=Toggle source mode
+translation=Укључи или искључи режим извора
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Преименуј
 original=Delete
 translation=Избриши
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Направи копију
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Дуплирај
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Име фајла не сме да садржи следеће карактере: 
@@ -5586,17 +5646,9 @@ translation=Назад на резултате претраге датотека
 original=No notes found. Enter to create a new one.
 translation=Нема белешки пронађених. Притисни Enter за креирање нове.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Није пронађена ниједна ставка менија.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Унеси име фајла за пребацивање или креирање...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Претражи мени...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Повратна повезница у документу
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Подразумевано прикажи повратне повезнице у документу приликом отварања нових панела.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Променом овог подешавања приказујеш или сакриваш повратне везе у свим отвореним картицама са белешкама и постављаш подразумевану вредност за нове картице.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Изабери команду...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Прикључене команде
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Закачи команду
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Откачи команду
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Иди на пречице на тастатури
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Назад на резултате претраге команди из „{{command}}”
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Понављање
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Ново платно
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Дуплирај
 
 [plugins.canvas.action-remove]
 original=Remove

@@ -30,6 +30,26 @@ translation=Exempel: mapp/anteckning
 original=No file selected
 translation=Ingen fil vald
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Ingen mapp vald
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Skapa mappen ”{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Det gick inte att skapa mappen ”{{path}}”.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Mappnamnet får inte börja med en punkt.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Mappnamnet får inte innehålla något av följande tecken: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Ändring av denna inställning kräver omstart för verkan
@@ -1506,6 +1526,10 @@ translation=Lösenord kan inte vara tomt.
 original=Login failed, please double check your email and password.
 translation=Inloggning misslyckades. Vänligen kontrollera ditt email och lösenord.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Loggar in...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Misslyckades med att registrera
@@ -1530,6 +1554,46 @@ translation=2FA-autentiseringskoden måste vara 6-siffrig.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=2FA-koden är felaktig. Vänligen kontrollera din autentiseringsapplikation.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Avstängt enligt organisationens policy.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Krävs enligt organisationens policy.
+
+[setting.policy.label-required]
+original=Required
+translation=Obligatoriskt
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Blockerat
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Tillägget ”{{name}}” är inte tillåtet enligt organisationens policy.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Tillägget ”{{name}}” v{{version}} kräver en nyare version av Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Inte tillåtet enligt organisationens policy.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Tillägget ”{{name}}” hanteras enligt organisationens policy.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Tillägget ”{{name}}” kan inte aktiveras förrän organisationens kopia är tillgänglig. Se ”Visa felsökningsinformation” för mer information.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Det finns ett problem med organisationens kopia av det här tillägget. Se {{debugInfo}} för mer information.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Tilläggslista
@@ -1545,14 +1609,6 @@ translation=Filtrera grundtillägg efter namn eller beskrivning.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Sök efter grundtillägg...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Inaktiverat enligt din organisations policy.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Krävs enligt din organisations policy.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Installerar tillägg "{{name}}" ...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Misslyckades med att installera tillägg "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Tillägget ”{{name}}” tillåts inte enligt din organisations policy.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Tillåts inte enligt din organisations policy.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Konfigurera mobilt verktygsfält
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Tillagda alternativ
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Kommandon
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Ny flik
 original=Menu
 translation=Meny
 
+[interface.label-commands]
+original=Commands
+translation=Kommandon
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Inga menyalternativ hittades.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Sök i menyn...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Dölj ribbon
@@ -3065,6 +3121,14 @@ translation=Radera
 [interface.menu.delete-file]
 original=Delete file
 translation=Radera fil
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Skapa en kopia
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Duplicera
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Öppna fil utanför valvet...
 original=Manage vaults
 translation=Hantera valv
 
+[commands.find-in-view]
+original=Find in view
+translation=Hitta i vyn
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Hitta och ersätt i anteckning
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Växla redigerings-/läsningsvy
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Växla förhandsvy/källkodsläge
+original=Toggle source mode
+translation=Växla källkodsläge
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Byt namn
 original=Delete
 translation=Radera
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Gör en kopia
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Duplicera
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Filnamn får inte innehålla något av följande tecken: 
@@ -5586,17 +5646,9 @@ translation=Tillbaka till filresultaten från {{filename}}
 original=No notes found. Enter to create a new one.
 translation=Inga anteckningar hittades. Tryck Enter för att skapa en ny.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Inga menyalternativ hittades.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Skriv fil för att växla till eller skapa...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Sök i menyn...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Bakåtlänk i dokument
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Visa bakåtlänkar i dokument som standard när du öppnar nya paneler.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=När du ändrar den här inställningen visas eller döljs bakåtlänkar i alla öppna anteckningsflikar. Ändringen gäller också som standard för nya flikar.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Välj ett kommando...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Fästa kommandon
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Fäst kommandot
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Lossa kommandot
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Gå till tangentbordsgenvägar
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Tillbaka från {{command}} till kommandoresultaten
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Upprepa
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Ny canvas
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=duplicera
 
 [plugins.canvas.action-remove]
 original=Remove

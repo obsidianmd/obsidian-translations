@@ -30,6 +30,26 @@ translation=Contoh: folder/catatan
 original=No file selected
 translation=Tidak ada file yang dipilih
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Belum ada folder yang dipilih
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Buat folder “{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Tidak dapat membuat folder “{{path}}”.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Nama folder tidak boleh diawali dengan titik.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Nama folder tidak boleh memuat karakter berikut: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Mengubah opsi ini memerlukan mulai ulang agar berlaku.
@@ -1506,6 +1526,10 @@ translation=Kata sandi tidak boleh kosong.
 original=Login failed, please double check your email and password.
 translation=Gagal masuk, periksa kembali surel dan kata sandi Anda.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Sedang masuk...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Gagal daftar
@@ -1530,6 +1554,46 @@ translation=Kode otentikator 2FA haruslah 6 digit.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Kode 2FA salah, harap periksa kembali aplikasi otentikasi Anda.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Dinonaktifkan oleh kebijakan organisasi Anda.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Diwajibkan oleh kebijakan organisasi Anda.
+
+[setting.policy.label-required]
+original=Required
+translation=Wajib
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Diblokir
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Plugin “{{name}}” tidak diizinkan oleh kebijakan organisasi Anda.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Plugin “{{name}}” v{{version}} memerlukan versi Obsidian yang lebih baru.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Tidak diizinkan oleh kebijakan organisasi Anda.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Plugin “{{name}}” dikelola melalui kebijakan organisasi Anda.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Plugin “{{name}}” tidak dapat diaktifkan hingga salinan dari organisasi Anda tersedia. Lihat "Tampilkan info debug" untuk detailnya.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Ada masalah dengan salinan plugin ini dari organisasi Anda. Lihat {{debugInfo}} untuk detailnya.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Daftar Plugin
@@ -1545,14 +1609,6 @@ translation=Saring plugin berdasarkan nama atau deskripsi.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Cari plugin...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Dinonaktifkan oleh kebijakan organisasi Anda.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Diwajibkan oleh kebijakan organisasi Anda.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Memasang plugin "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Gagal memasang plugin "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Plugin “{{name}}” tidak diizinkan oleh kebijakan organisasi Anda.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Tidak diizinkan oleh kebijakan organisasi Anda.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Atur bilah alat seluler
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Opsi yang ditambahkan
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Perintah
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Tab baru
 original=Menu
 translation=Menu
 
+[interface.label-commands]
+original=Commands
+translation=Perintah
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Tidak ada item menu yang ditemukan.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Cari di menu...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Sembunyikan bilah alat
@@ -3065,6 +3121,14 @@ translation=Hapus
 [interface.menu.delete-file]
 original=Delete file
 translation=Hapus berkas
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Buat salinan
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Duplikasi
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Buka file dari luar brankas...
 original=Manage vaults
 translation=Kelola brankas
 
+[commands.find-in-view]
+original=Find in view
+translation=Cari dalam tampilan
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Cari dan ganti di dalam catatan
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Pengalih tampilan ubah/baca
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Pengalih Pratinjau Nyata/Mode Sumber
+original=Toggle source mode
+translation=Alihkan mode sumber
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Ubah nama
 original=Delete
 translation=Hapus
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Buat salinan
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Duplikasi
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Nama berkas tidak boleh berisi salah satu diantara karakter berikut: 
@@ -5586,17 +5646,9 @@ translation=Kembali dari {{filename}} ke hasil pencarian file
 original=No notes found. Enter to create a new one.
 translation=Catatan tidak ditemukan. Enter untuk buat baru.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Tidak ada item menu yang ditemukan.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Ketik nama berkas untuk beralih atau membuat...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Cari di menu...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Backlink di dokumen
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Tampilkan backlink di dokumen secara bawaan saat membuka panel.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Mengubah pengaturan ini akan menampilkan atau menyembunyikan tautan balik di semua tab catatan yang terbuka dan menetapkan pengaturan bawaan untuk tab baru.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Pilih perintah...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Perintah tersemat
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Sematkan perintah
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Lepas sematan perintah
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Buka pengaturan pintasan keyboard
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Kembali dari {{command}} ke hasil pencarian perintah
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Ulangi
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Kanvas baru
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Duplikasi
 
 [plugins.canvas.action-remove]
 original=Remove

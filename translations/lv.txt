@@ -30,6 +30,26 @@ translation=Piemērs: mape/piezīme
 original=No file selected
 translation=Nav atlasīts neviens fails
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Nav atlasīta neviena mape
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Izveidot mapi “{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Neizdevās izveidot mapi “{{path}}”.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Mapes nosaukums nedrīkst sākties ar punktu.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Mapes nosaukumā nedrīkst būt neviena no šīm rakstzīmēm: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Šīs opcijas maiņa prasa restartu, lai stātos spēkā.
@@ -1506,6 +1526,10 @@ translation=Parole nevar būt tukša.
 original=Login failed, please double check your email and password.
 translation=Pieteikšanās neizdevās, lūdzu, pārbaudiet savu e-pastu un paroli.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Notiek pieteikšanās...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Neizdevās reģistrēties
@@ -1530,6 +1554,46 @@ translation=2FA autentifikatora kodam jābūt 6 cipariem.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=2FA kods ir nepareizs, lūdzu, pārbaudiet savu autentifikatora lietotni.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Atspējots saskaņā ar jūsu organizācijas politiku.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Obligāts saskaņā ar jūsu organizācijas politiku.
+
+[setting.policy.label-required]
+original=Required
+translation=Obligāts
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Bloķēts
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Jūsu organizācijas politika neatļauj izmantot spraudni “{{name}}”.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Spraudnim “{{name}}” (v{{version}}) ir nepieciešama jaunāka Obsidian versija.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Nav atļauts saskaņā ar jūsu organizācijas politiku.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Spraudnis “{{name}}” tiek pārvaldīts saskaņā ar jūsu organizācijas politiku.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Spraudni “{{name}}” nevar iespējot, kamēr nav pieejama jūsu organizācijas spraudņa kopija. Lai uzzinātu vairāk, atlasiet “Rādīt atkļūdošanas informāciju”.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Radusies problēma ar jūsu organizācijas spraudņa kopiju. Plašāku informāciju skatiet šeit: {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Spraudņu saraksts
@@ -1545,14 +1609,6 @@ translation=Filtrēt spraudņus pēc nosaukuma vai apraksta.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Meklēt spraudņus...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Izslēgts saskaņā ar jūsu organizācijas politiku.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Obligāts saskaņā ar jūsu organizācijas politiku.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Instalē spraudni "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Neizdevās instalēt spraudni "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Spraudnis “{{name}}” nav atļauts saskaņā ar jūsu organizācijas politiku.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Nav atļauts saskaņā ar jūsu organizācijas politiku.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Konfigurēt mobilo rīkjoslu
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Pievienotās opcijas
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Komandas
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Jauna cilne
 original=Menu
 translation=Izvēlne
 
+[interface.label-commands]
+original=Commands
+translation=Komandas
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Nav atrasts neviens izvēlnes vienums.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Meklēt izvēlnē...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Slēpt lenti
@@ -3065,6 +3121,14 @@ translation=Dzēst
 [interface.menu.delete-file]
 original=Delete file
 translation=Dzēst failu
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Izveidot kopiju
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Dublēt
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Atvērt failu ārpus glabātuves...
 original=Manage vaults
 translation=Pārvaldīt glabātuves
 
+[commands.find-in-view]
+original=Find in view
+translation=Atrast skatā
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Atrast un aizstāt piezīmē
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Pārslēgt rediģēšanas/lasīšanas skatu
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Pārslēgt priekšskatījumu/avotu
+original=Toggle source mode
+translation=Pārslēgt avota režīmu
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Pārdēvēt
 original=Delete
 translation=Dzēst
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Izveidot kopiju
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Dublēt
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Faila nosaukums nedrīkst saturēt šādus simbolus: 
@@ -5586,17 +5646,9 @@ translation=Atgriezties no {{filename}} pie failu meklēšanas rezultātiem
 original=No notes found. Enter to create a new one.
 translation=Nav atrastas piezīmes. Nospiediet Enter, lai izveidotu jaunu.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Nav atrasts neviens izvēlnes vienums.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Ierakstiet faila nosaukumu, lai pārslēgtos vai izveidotu...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Meklēt izvēlnē...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Atpakaļsaite dokumentā
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Pēc noklusējuma rādīt atpakaļsaites dokumentā, atverot jaunas rūtiņas.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Šis iestatījums rāda vai paslēpj atpakaļsaites visās atvērtajās piezīmju cilnēs un nosaka noklusējuma iestatījumu jaunām cilnēm.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Atlasiet komandu...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Piespraustās komandas
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Piespraust komandu
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Atspraust komandu
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Pāriet uz tastatūras īsinājumtaustiņiem
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Atgriezties no komandas {{command}} pie komandu rezultātiem
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Atkārtot
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Jauns audekls
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Dublēt
 
 [plugins.canvas.action-remove]
 original=Remove

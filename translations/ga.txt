@@ -30,6 +30,26 @@ translation=Sampla: fillteán/nóta
 original=No file selected
 translation=Níl aon chomhad roghnaithe
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Níl aon fhillteán roghnaithe
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Cruthaigh an fillteán “{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Níorbh fhéidir an fillteán “{{path}}” a chruthú.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Ní féidir le hainm fillteáin tosú le ponc.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Ní féidir aon cheann de na carachtair seo a úsáid in ainm fillteáin: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Éilíonn an rogha seo a athrú chun atosú a bheith i bhfeidhm.
@@ -1506,6 +1526,10 @@ translation=Ní féidir le pasfhocal a bheith folamh.
 original=Login failed, please double check your email and password.
 translation=Theip ar logáil isteach, seiceáil faoi dhó do r-phost agus do phasfhocal.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Ag logáil isteach...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Theip ar chlárú
@@ -1530,6 +1554,46 @@ translation=Caithfidh cód fíordheimhnithe 2FA a bheith 6 dhigit.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Tá cód 2FA mícheart, seiceáil do aip fíordheimhnithe faoi dhó le do thoil.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Díchumasaithe de réir bheartas d’eagraíochta.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Riachtanach de réir bheartas d’eagraíochta.
+
+[setting.policy.label-required]
+original=Required
+translation=Riachtanach
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Bactha
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Ní cheadaítear an breiseán “{{name}}” faoi bheartas d’eagraíochta.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Teastaíonn leagan níos nuaí de Obsidian chun an breiseán “{{name}}” v{{version}} a úsáid.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Ní cheadaítear é faoi bheartas d’eagraíochta.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Bainistítear an breiseán “{{name}}” de réir bheartas d’eagraíochta.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Ní féidir an breiseán “{{name}}” a chumasú go dtí go mbeidh cóip d’eagraíochta ar fáil. Féach ar “Taispeáin faisnéis dífhabhtaithe” le haghaidh sonraí.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Tá fadhb le cóip d’eagraíochta den bhreiseán seo. Féach ar {{debugInfo}} le haghaidh sonraí.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Liosta breiseáin
@@ -1545,14 +1609,6 @@ translation=Scagaigh breiseáin de réir ainm nó tuairisc.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Cuardaigh breiseáin...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Díchumasaithe de réir bheartas d'eagraíochta.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Riachtanach de réir bheartas d'eagraíochta.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Suiteáil breiseán “{{name}}”...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Theip ar an breiseán “{{name}}” a shuiteáil.
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Ní cheadaítear an breiseán “{{name}}” de réir bheartas d'eagraíochta.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Ní cheadaítear é de réir bheartas d'eagraíochta.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Cumraigh barras uirlisí
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Roghanna breise
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Orduithe
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Cluaisín nua
 original=Menu
 translation=Roghchlár
 
+[interface.label-commands]
+original=Commands
+translation=Orduithe
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Níor aimsíodh aon mhír roghchláir.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Cuardaigh sa roghchlár...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Folaigh ribín
@@ -3065,6 +3121,14 @@ translation=Scrios
 [interface.menu.delete-file]
 original=Delete file
 translation=Scrios comhad
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Déan cóip
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Dúbláil
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Oscail comhad ón taobh amuigh den bhoghta...
 original=Manage vaults
 translation=Bainistigh boghtaí
 
+[commands.find-in-view]
+original=Find in view
+translation=Aimsigh san amharc
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Aimsigh agus ionadaigh sa nóta
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Athraigh amharc eagarthóireachta/léithe
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Athraigh Réamhamharc Beo/Modh Foinse
+original=Toggle source mode
+translation=Athraigh mód foinse
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Athainmnigh...
 original=Delete
 translation=Scrios
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Déan cóip
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Dúblach
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Ní féidir aon cheann de na carachtair seo a bheith san ainm comhaid: 
@@ -5586,17 +5646,9 @@ translation=Ar ais ó {{filename}} chuig torthaí an chuardaigh comhad
 original=No notes found. Enter to create a new one.
 translation=Níor aimsíodh aon nótaí. Iontráil chun ceann nua a chruthú.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Níor aimsíodh aon mhír sa roghchlár.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Faigh nó cruthaigh nóta...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Cuardaigh an roghchlár...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Taispeáin backlinks ag bun na nótaí
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Déan backlinks le feiceáil i gcluaisíní nua de réir réamhshocraithe.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Má athraíonn tú an socrú seo, taispeánfar nó folófar cúl-naisc i ngach cluaisín nóta atá oscailte agus socrófar an réamhshocrú do chluaisíní nua.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Roghnaigh ordú...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Orduithe brionnaithe
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Cuir biorán leis an ordú
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Bain an biorán den ordú
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Téigh chuig na haicearraí méarchláir
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Fill ó {{command}} ar thorthaí cuardaigh na n-orduithe
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Déan arís
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Canbhás nua
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Dúbláil
 
 [plugins.canvas.action-remove]
 original=Remove

@@ -30,6 +30,26 @@ translation=Пример: папка/заметка
 original=No file selected
 translation=Файл не выбран
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Папка не выбрана
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Создать папку «{{path}}»
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Не удалось создать папку «{{path}}».
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Имя папки не может начинаться с точки.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Имя папки не может содержать следующие символы: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Изменение данного параметра потребует перезапуск приложения.
@@ -1506,6 +1526,10 @@ translation=Пароль не может быть пустым.
 original=Login failed, please double check your email and password.
 translation=Неправильный адрес электронной почты или пароль.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Выполняется вход…
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Не удалось зарегистрироваться
@@ -1530,6 +1554,46 @@ translation=Код двухфакторной аутентификации до�
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Код двухфакторной аутентификации неверен, пожалуйста, перепроверьте приложение аутентификации ещё раз.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Отключено политикой вашей организации.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Обязательно согласно политике вашей организации.
+
+[setting.policy.label-required]
+original=Required
+translation=Обязательно
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Заблокировано
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Плагин «{{name}}» запрещён политикой вашей организации.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Для плагина «{{name}}» версии {{version}} нужна более новая версия Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Запрещено политикой вашей организации.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Плагин «{{name}}» управляется политикой вашей организации.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Плагин «{{name}}» нельзя включить, пока не станет доступна копия вашей организации. Подробнее — в разделе «Показать информацию для отладки».
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Возникла проблема с копией этого плагина, предоставленной вашей организацией. Подробнее: {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Управление плагинами
@@ -1545,14 +1609,6 @@ translation=Поиск встроенных плагинов по наимено
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Поиск встроенных плагинов...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Отключено политикой вашей организации.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Обязательно по политике вашей организации.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Устанавливается плагин "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Не удалось установить плагин "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Плагин «{{name}}» запрещён политикой вашей организации.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Запрещено политикой вашей организации.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Настройка инструментария
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Добавленные опции
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Команды
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Новая вкладка
 original=Menu
 translation=Меню
 
+[interface.label-commands]
+original=Commands
+translation=Команды
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Пункты меню не найдены.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Поиск по меню…
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Скрыть вертикальную панель
@@ -3065,6 +3121,14 @@ translation=Удалить
 [interface.menu.delete-file]
 original=Delete file
 translation=Удалить файл
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Создать копию
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Дублировать
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Открыть файл за пределами хранилища..
 original=Manage vaults
 translation=Управление хранилищами
 
+[commands.find-in-view]
+original=Find in view
+translation=Найти в текущей вкладке
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Найти и заменить в заметке
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Переключиться между режимами редактирования и просмотра
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Переключиться между режимами Динамический просмотр/Исходный код
+original=Toggle source mode
+translation=Переключить режим исходного кода
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Переименовать
 original=Delete
 translation=Удалить
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Создать копию
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Дублировать
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Имя файла не должно содержать следующие символы: 
@@ -5586,17 +5646,9 @@ translation=Вернуться из меню файла {{filename}} к резу
 original=No notes found. Enter to create a new one.
 translation=Такой заметки не найдено. Нажмите Enter, чтобы создать новую.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Пункты меню не найдены.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Введите имя файла для создания или перехода...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Поиск по меню...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Обратные ссылки в документе
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Показать обратные ссылки в документе при открытии в новой области по умолчанию.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Изменение этой настройки показывает или скрывает обратные ссылки во всех открытых вкладках с заметками и задаёт значение по умолчанию для новых вкладок.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Выберите команду...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Закреплённые команды
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Закрепить команду
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Открепить команду
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Перейти к сочетаниям клавиш
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Вернуться от команды «{{command}}» к результатам поиска команд
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Замостить
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Новый холст
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Дублировать
 
 [plugins.canvas.action-remove]
 original=Remove

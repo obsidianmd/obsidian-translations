@@ -30,6 +30,26 @@ translation=例：資料夾/筆記.md
 original=No file selected
 translation=未選取檔案
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=未選取資料夾
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=建立資料夾「{{path}}」
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=無法建立資料夾「{{path}}」。
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=資料夾名稱不能以半形句點開頭。
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=資料夾名稱不得包含下列任何字元：
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=變更此選項後，必須重新啟動才能讓更動生效。
@@ -1506,6 +1526,10 @@ translation=密碼不能留空。
 original=Login failed, please double check your email and password.
 translation=登入失敗。請檢查您的電子郵件地址與密碼。
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=正在登入…
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=註冊失敗
@@ -1530,6 +1554,46 @@ translation=雙重驗證碼必須為 6 位數。
 original=2FA code is incorrect, please double check your authenticator app.
 translation=雙重驗證碼錯誤，請再次確認您的驗證器應用程式。
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=已依貴組織的政策停用。
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=貴組織的政策要求啟用。
+
+[setting.policy.label-required]
+original=Required
+translation=必要
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=已封鎖
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=貴組織的政策不允許使用外掛「{{name}}」。
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=外掛「{{name}}」v{{version}} 需要較新版本的 Obsidian。
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=貴組織的政策不允許使用。
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=外掛「{{name}}」由貴組織的政策管理。
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=貴組織提供的外掛「{{name}}」副本可用後，才能啟用此外掛。請參閱「顯示除錯資訊」以瞭解詳情。
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=貴組織提供的此外掛副本有問題。詳情請參閱 {{debugInfo}}。
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=外掛程式清單
@@ -1545,14 +1609,6 @@ translation=以名稱或描述過濾外掛程式。
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=搜尋外掛程式……
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=已依據貴組織的政策關閉。
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=貴組織的政策要求啟用。
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=正在安裝「{{name}}」外掛程式……
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=無法安裝「{{name}}」外掛程式。
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=貴組織的政策不允許使用外掛「{{name}}」。
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=貴組織的政策不允許使用。
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=設定行動版工具列
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=已新增選項
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=命令
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=新分頁
 original=Menu
 translation=選單
 
+[interface.label-commands]
+original=Commands
+translation=命令
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=找不到選單項目。
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=搜尋選單…
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=隱藏功能區選單
@@ -3065,6 +3121,14 @@ translation=刪除
 [interface.menu.delete-file]
 original=Delete file
 translation=刪除檔案
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=建立副本
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=建立副本
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=從保管庫外部開啟檔案…
 original=Manage vaults
 translation=管理保管庫
 
+[commands.find-in-view]
+original=Find in view
+translation=在目前檢視中尋找
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=在筆記中尋找並取代
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=切換編輯/閱讀檢視模式
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=切換實際預覽/原始碼模式
+original=Toggle source mode
+translation=切換原始碼模式
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=重新命名
 original=Delete
 translation=刪除
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=建立副本
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=複製
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=檔案名稱不能包含下列字元：
@@ -5586,17 +5646,9 @@ translation=從 {{filename}} 返回檔案搜尋結果
 original=No notes found. Enter to create a new one.
 translation=找不到本筆記。按下 Enter 鍵以建立該筆記。
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=找不到符合的選單項目。
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=輸入以切換或建立檔案……
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=搜尋選單…
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=……
 original=Show backlinks at the bottom of notes
 translation=文件的反向連結
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=開啟新窗格時，預設顯示文件中的反向連結。
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=變更此設定會在所有已開啟的筆記分頁中顯示或隱藏反向連結，並套用為新分頁的預設值。
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=選取命令...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=已釘選命令
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=釘選命令
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=取消釘選命令
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=前往快捷鍵設定
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=從「{{command}}」返回命令搜尋結果
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=重複
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=新增畫布
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=建立副本
 
 [plugins.canvas.action-remove]
 original=Remove

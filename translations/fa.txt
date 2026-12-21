@@ -30,6 +30,26 @@ translation=نمونه: پوشه/یادداشت
 original=No file selected
 translation=هیچ فایلی انتخاب نشده است
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=هیچ پوشه‌ای انتخاب نشده است
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=ایجاد پوشهٔ «{{path}}»
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=ایجاد پوشهٔ «{{path}}» ممکن نبود.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=نام پوشه نمی‌تواند با نقطه شروع شود.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=نام پوشه نمی‌تواند شامل هیچ‌یک از این نویسه‌ها باشد: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=برای اعمال این گزینه‌ها باید برنامه را باز و بسته کنید.
@@ -1506,6 +1526,10 @@ translation=گذرواژه نبایست خالی باشد.
 original=Login failed, please double check your email and password.
 translation=ورود به مشکل خورد، ایمیل و گذرواژه را وارسی کنید.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=در حال ورود...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=ثبت‌نام ناموفق بود
@@ -1530,6 +1554,46 @@ translation=کد درستی‌سنجی دومرحله‌ای باید شش رق�
 original=2FA code is incorrect, please double check your authenticator app.
 translation=کد درستی‌سنجی دومرحله‌ای نادرست است. برنامه‌ی درستی‌سنجتان را دوباره بررسی فرمایید.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=طبق سیاست سازمان شما غیرفعال شده است.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=طبق سیاست سازمان شما الزامی است.
+
+[setting.policy.label-required]
+original=Required
+translation=الزامی
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=مسدود
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=استفاده از افزونهٔ «{{name}}» طبق سیاست سازمان شما مجاز نیست.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=نسخهٔ {{version}} افزونهٔ «{{name}}» به نسخهٔ جدیدتری از Obsidian نیاز دارد.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=طبق سیاست سازمان شما مجاز نیست.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=افزونهٔ «{{name}}» طبق سیاست سازمان شما مدیریت می‌شود.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=تا زمانی که نسخهٔ سازمان شما در دسترس نباشد، نمی‌توان افزونهٔ «{{name}}» را فعال کرد. برای جزئیات، به «نمایش اطلاعات اشکال‌زدایی» مراجعه کنید.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=نسخه‌ای که سازمان شما از این افزونه ارائه کرده، مشکلی دارد. برای جزئیات، به {{debugInfo}} مراجعه کنید.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=فهرست افزونه‌ها
@@ -1545,14 +1609,6 @@ translation=پالایش افزونه‌ها براساس نام یا توضیح
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=جست‌وجوی افزونه‌ها...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=طبق خط‌مشی سازمان شما غیرفعال شده است.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=طبق خط‌مشی سازمان شما الزامی است.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=افزونه‌ی "{{name}}" دارد نصب می‌شود...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=نصب افزونه‌ی "{{name}}" به مشکل خورد.
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=افزونهٔ «{{name}}» طبق خط‌مشی سازمان شما مجاز نیست.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=طبق خط‌مشی سازمان شما مجاز نیست.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=پیکربندی نوارابزار گوشی
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=گزینه‌های افزوده
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=دستورها
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=زبانه‌ی نو
 original=Menu
 translation=منو
 
+[interface.label-commands]
+original=Commands
+translation=دستورها
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=هیچ گزینه‌ای در منو یافت نشد.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=جستجو در منو...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=پنهان کردن روبان
@@ -3065,6 +3121,14 @@ translation=حذف
 [interface.menu.delete-file]
 original=Delete file
 translation=حذف پرونده
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=ایجاد کپی
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=تکثیر
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=باز کردن فایل از خارج گاوصندوق...
 original=Manage vaults
 translation=مدیریت گاوصندوق‌ها
 
+[commands.find-in-view]
+original=Find in view
+translation=یافتن در نما
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=یافتن و جایگزینی در یادداشت
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=نمای خواندن/ویرایش
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=نمای حالت پیش‌نمایش زنده/منبع
+original=Toggle source mode
+translation=تغییر حالت منبع
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=نام‌گذاری
 original=Delete
 translation=حذف
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=ایجاد یک کپی
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=تکثیر
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=در نام پرونده نمی‌توانید از این نویسه‌ها استفاده کنید: 
@@ -5586,17 +5646,9 @@ translation=بازگشت از {{filename}} به نتایج جستجوی فایل
 original=No notes found. Enter to create a new one.
 translation=یادداشتی پیدا نشد. برای ساخت یادداشتی نو با این نام، کلید اینتر را بزنید.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=هیچ گزینه‌ای در منو یافت نشد.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=برای ساخت یا پرش به یادداشت نامش را بنویسید...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=جستجو در منو...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=پشت‌وند در یادداشت
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=نمایش پیش‌فرض پشت‌وندها هنگام باز کردن برگ‌های نو.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=با تغییر این تنظیم، بک‌لینک‌ها در همهٔ زبانه‌های بازِ یادداشت نمایش داده یا پنهان می‌شوند و همین حالت برای زبانه‌های جدید نیز پیش‌فرض می‌شود.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=یک دستور انتخاب کنید...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=فرمان‌های سنجاق‌شده
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=سنجاق کردن دستور
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=برداشتن سنجاق دستور
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=رفتن به میانبرهای صفحه‌کلید
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=بازگشت از «{{command}}» به نتایج جستجوی دستورها
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=تکرار
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=بوم نو
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=تکثیر
 
 [plugins.canvas.action-remove]
 original=Remove

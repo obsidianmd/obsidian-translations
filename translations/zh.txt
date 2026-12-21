@@ -30,6 +30,26 @@ translation=例: 文件夹/笔记
 original=No file selected
 translation=未选择文件
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=未选择文件夹
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=创建文件夹“{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=无法创建文件夹“{{path}}”。
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=文件夹名称不能以句点开头。
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=文件夹名称不能包含以下任何字符：
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=此选项更改需重启后方可生效。
@@ -1506,6 +1526,10 @@ translation=密码不能为空。
 original=Login failed, please double check your email and password.
 translation=登录失败，请检查你的邮箱和密码。
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=正在登录…
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=注册失败
@@ -1530,6 +1554,46 @@ translation=2FA 的验证码必须为6位数。
 original=2FA code is incorrect, please double check your authenticator app.
 translation=2FA 验证码不正确，请再次检查你的验证器应用。
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=已根据你所在组织的策略关闭。
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=你所在组织的策略要求启用此项。
+
+[setting.policy.label-required]
+original=Required
+translation=必须启用
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=已阻止
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=你所在组织的策略不允许使用插件“{{name}}”。
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=插件“{{name}}”v{{version}} 需要更新版本的 Obsidian。
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=你所在组织的策略不允许使用此项。
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=插件“{{name}}”由你所在组织的策略管理。
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=你所在组织提供的插件副本可用后，才能启用插件“{{name}}”。有关详情，请参阅“显示调试信息”。
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=你所在组织提供的此插件副本存在问题。有关详情，请参阅 {{debugInfo}}。
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=插件列表
@@ -1545,14 +1609,6 @@ translation=通过插件名称或描述来寻找插件。
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=输入插件名称或描述…
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=已根据你所在组织的策略关闭。
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=你所在组织的策略要求启用。
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=正在安装插件 “{{name}}”…
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=无法安装插件 “{{name}}”
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=你所在组织的策略不允许使用插件“{{name}}”。
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=你所在组织的策略不允许使用。
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=设置移动端工具栏
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=已添加的选项
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=命令
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=新标签页
 original=Menu
 translation=菜单
 
+[interface.label-commands]
+original=Commands
+translation=命令
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=未找到菜单项。
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=搜索菜单…
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=隐藏功能区
@@ -3065,6 +3121,14 @@ translation=删除
 [interface.menu.delete-file]
 original=Delete file
 translation=删除文件
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=创建副本
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=创建副本
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=打开仓库外的文件...
 original=Manage vaults
 translation=管理仓库
 
+[commands.find-in-view]
+original=Find in view
+translation=在当前视图中查找
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=在笔记中查找并替换
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=切换编辑/阅读视图
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=切换实时阅览/源码模式
+original=Toggle source mode
+translation=切换源码模式
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=重命名
 original=Delete
 translation=删除
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=创建副本
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=创建副本
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=文件名不能包含下列字符: 
@@ -5586,17 +5646,9 @@ translation=从 {{filename}} 返回文件搜索结果
 original=No notes found. Enter to create a new one.
 translation=未找到该笔记。按下回车键以创建该笔记。
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=未找到菜单项。
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=输入以切换或创建文件…
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=搜索菜单…
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=…
 original=Show backlinks at the bottom of notes
 translation=在标签页中显示反向链接
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=在标签页底部显示当前笔记的反向链接。
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=更改此设置会在所有已打开的笔记标签页中显示或隐藏反向链接，并设定新标签页的默认行为。
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=选择命令...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=置顶命令
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=固定命令
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=取消固定命令
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=转到快捷键设置
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=从 {{command}} 返回命令搜索结果
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=重复
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=新建白板
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=创建副本
 
 [plugins.canvas.action-remove]
 original=Remove

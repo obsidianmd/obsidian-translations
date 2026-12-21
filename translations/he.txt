@@ -30,6 +30,26 @@ translation=דוגמה: תיקייה/הערה
 original=No file selected
 translation=לא נבחר קובץ
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=לא נבחרה תיקייה
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=צור תיקייה ״{{path}}״
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=לא ניתן ליצור את התיקייה ״{{path}}״.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=שם התיקייה לא יכול להתחיל בנקודה.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=שם התיקייה לא יכול להכיל אף אחד מהתווים הבאים: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=שינוי אפשרות זו דורש הפעלה מחדש כדי להיכנס לתוקף.
@@ -1506,6 +1526,10 @@ translation=הסיסמה לא יכולה להיות ריקה.
 original=Login failed, please double check your email and password.
 translation=ההתחברות נכשלה, אנא בדוק שוב את האימייל והסיסמה שלך.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=מתבצעת התחברות...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=ההרשמה נכשלה
@@ -1530,6 +1554,46 @@ translation=קוד המאמת 2FA חייב להיות בן 6 ספרות.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=קוד 2FA שגוי, אנא בדוק שוב את אפליקציית המאמת שלך.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=כבוי בהתאם למדיניות הארגון שלך.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=נדרש לפי מדיניות הארגון שלך.
+
+[setting.policy.label-required]
+original=Required
+translation=נדרש
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=חסום
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=התוסף ״{{name}}״ אינו מותר לפי מדיניות הארגון שלך.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=גרסה {{version}} של התוסף ״{{name}}״ דורשת גרסה חדשה יותר של Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=אינו מותר לפי מדיניות הארגון שלך.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=התוסף ״{{name}}״ מנוהל בהתאם למדיניות הארגון שלך.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=לא ניתן להפעיל את התוסף ״{{name}}״ עד שהעותק של הארגון שלך יהיה זמין. לפרטים, פתח את ״הצג פרטי ניפוי שגיאות״.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=יש בעיה בעותק של התוסף הזה שבידי הארגון שלך. לפרטים, ראה {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=רשימת תוספים
@@ -1545,14 +1609,6 @@ translation=סנן תוספים לפי שם או תיאור.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=חיפוש תוספים...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=מושבת לפי מדיניות הארגון שלך.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=נדרש לפי מדיניות הארגון שלך.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=מתקין את התוסף "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=התקנת התוסף "{{name}}" נכשלה.
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=התוסף „{{name}}” אינו מורשה לפי מדיניות הארגון שלך.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=אינו מורשה לפי מדיניות הארגון שלך.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=הגדר את סרגל הכלים לנייד
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=נוספו אפשרויות
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=פקודות
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=כרטיסייה חדשה
 original=Menu
 translation=תפריט
 
+[interface.label-commands]
+original=Commands
+translation=פקודות
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=לא נמצאו פריטים בתפריט.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=חיפוש בתפריט...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=הסתר סרט
@@ -3065,6 +3121,14 @@ translation=מחק
 [interface.menu.delete-file]
 original=Delete file
 translation=מחק קובץ
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=צור עותק
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=שכפול
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=פתיחת קובץ מחוץ לכספת...
 original=Manage vaults
 translation=נהל כספות
 
+[commands.find-in-view]
+original=Find in view
+translation=חיפוש בתצוגה
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=חפש והחלף בהערה
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=החלף בין עריכה לקריאה
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=החלף מצב תצוגה מקדימה חיה/מקור
+original=Toggle source mode
+translation=החלף מצב מקור
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=שנה שם
 original=Delete
 translation=מחק
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=צור עותק
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=שכפל
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=שם הקובץ אינו יכול להכיל אף אחד מהתווים הבאים:
@@ -5586,17 +5646,9 @@ translation=חזרה מ־{{filename}} לתוצאות חיפוש הקבצים
 original=No notes found. Enter to create a new one.
 translation=לא נמצאו הערות. הקש Enter כדי ליצור הערה חדשה.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=לא נמצאו פריטים בתפריט.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=מצא או צור הערה...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=חיפוש בתפריט...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=הצג קישורים נכנסים בתחתית ההערות.
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=הצג קישורים נכנסים בכרטיסיות חדשות כברירת מחדל.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=שינוי ההגדרה הזו מציג או מסתיר קישורים חוזרים בכל הלשוניות הפתוחות של הערות וקובע את ברירת המחדל ללשוניות חדשות.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=בחירת פקודה...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=פקודות מוצמדות
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=נעץ פקודה
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=בטל נעיצת פקודה
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=עבור לקיצורי מקלדת
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=חזרה מ־{{command}} לתוצאות חיפוש הפקודות
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=חזרה
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=קנבס חדש
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=שכפל
 
 [plugins.canvas.action-remove]
 original=Remove

@@ -30,6 +30,26 @@ translation=Misol: papka/izoh
 original=No file selected
 translation=Fayl tanlanmagan
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Jild tanlanmagan
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=“{{path}}” jildini yaratish
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=“{{path}}” jildini yaratib bo‘lmadi.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Jild nomi nuqta bilan boshlanmasligi kerak.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Jild nomida quyidagi belgilardan foydalanib bo‘lmaydi: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Bu parametrni o'zgartirish uchun dasturni qayta ishga tushirish talab etiladi.
@@ -1506,6 +1526,10 @@ translation=Parol bo'sh bo'lishi mumkin emas.
 original=Login failed, please double check your email and password.
 translation=Elektron pochta manzili yoki parol noto'g'ri.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Hisobga kirilmoqda...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Roʻyxatdan oʻtish amalga oshmadi
@@ -1530,6 +1554,46 @@ translation=Ikki faktorli autentifikatsiya kodi 6 ta raqamdan iborat bo'lishi ke
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Ikki faktorli autentifikatsiya kodi noto'g'ri, iltimos, autentifikatsiya dasturini yana bir bor tekshiring.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Tashkilotingiz siyosatiga ko‘ra o‘chirilgan.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Tashkilotingiz siyosatiga ko‘ra majburiy.
+
+[setting.policy.label-required]
+original=Required
+translation=Majburiy
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Bloklangan
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Tashkilotingiz siyosati “{{name}}” plaginidan foydalanishga ruxsat bermaydi.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=“{{name}}” plaginining v{{version}} versiyasi uchun Obsidian’ning yangiroq versiyasi kerak.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Tashkilotingiz siyosatiga ko‘ra ruxsat etilmagan.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=“{{name}}” plagini tashkilotingiz siyosatiga muvofiq boshqariladi.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Tashkilotingizdagi nusxa foydalanishga tayyor bo‘lmaguncha “{{name}}” plaginini yoqib bo‘lmaydi. Batafsil ma’lumot uchun «Nosozliklarni tuzatish ma’lumotlarini ko‘rsatish» bandini tanlang.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Tashkilotingizdagi ushbu plagin nusxasida muammo bor. Batafsil ma’lumot uchun {{debugInfo}} bandiga qarang.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Plaginlarni boshqarish
@@ -1545,14 +1609,6 @@ translation=O'rnatilgan plaginlarni nomi yoki tavsifi bo'yicha qidirish.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=O'rnatilgan plaginlarni qidirish...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Tashkilotingiz siyosatiga muvofiq oʻchirilgan.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Tashkilotingiz siyosatiga muvofiq majburiy.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1793,14 +1849,6 @@ translation=Plagin "{{name}}" o'rnatilmoqda...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Plagin "{{name}}" o'rnatish mumkin emas.
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Tashkilotingiz siyosatiga koʻra “{{name}}” plaginiga ruxsat berilmagan.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Tashkilotingiz siyosatiga koʻra ruxsat berilmagan.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -2141,10 +2189,6 @@ translation=Asboblar panelini sozlash
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Qo'shilgan variantlar
-
-[setting.mobile-toolbar.option-commands]
-original=Commands
-translation=Buyruqlar
 
 [setting.mobile-toolbar.label-more-commands]
 original=More commands
@@ -2710,6 +2754,18 @@ translation=Yangi tab
 original=Menu
 translation=Menyu
 
+[interface.label-commands]
+original=Commands
+translation=Buyruqlar
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Menyu bandlari topilmadi.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Menyudan qidirish...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=Ribbonni yashirish
@@ -3065,6 +3121,14 @@ translation=O‘chirish
 [interface.menu.delete-file]
 original=Delete file
 translation=Faylni o'chirish
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Nusxa olish
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Dublikat yaratish
 
 [interface.menu.create-file]
 original=Create this file
@@ -4262,6 +4326,10 @@ translation=Ombordan tashqaridagi faylni ochish...
 original=Manage vaults
 translation=Omborlarni boshqarish
 
+[commands.find-in-view]
+original=Find in view
+translation=Ko‘rinishda topish
+
 [commands.search-replace-current-file]
 original=Find and replace in note
 translation=Eslatmada topish va almashtirish
@@ -4299,8 +4367,8 @@ original=Toggle editing/reading view
 translation=Tahrir va ko'rish rejimlari o'rtasida o'tish
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Dinamik ko'rish/Manba kodi rejimlari o'rtasida o'tish
+original=Toggle source mode
+translation=Manba rejimini yoqish yoki o‘chirish
 
 [commands.delete-current-file]
 original=Delete current file
@@ -5210,14 +5278,6 @@ translation=Nomini o'zgartirish
 original=Delete
 translation=O'chirish
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Nusxasini yaratish
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Dublikat yaratish
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Fayl nomi quyidagi belgilarni o'z ichiga olmasligi kerak: 
@@ -5586,17 +5646,9 @@ translation={{filename}} menyusidan fayl qidiruvi natijalariga qaytish
 original=No notes found. Enter to create a new one.
 translation=Bunday eslatma topilmadi. Yangi yaratish uchun Enter tugmasini bosing.
 
-[plugins.quick-switcher.label-no-menu-items]
-original=No menu items found.
-translation=Menyu bandlari topilmadi.
-
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
 translation=Yaratish yoki o'tish uchun fayl nomini kiriting...
-
-[plugins.quick-switcher.prompt-search-menu]
-original=Search menu...
-translation=Menyuda qidirish...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5874,9 +5926,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Hujjatdagi orqa havolalar
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Hujjatni yangi panelda ochishda orqa havolalarni ko'rsatish.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Bu sozlamani o‘zgartirish barcha ochiq eslatma ichki varaqlarida orqa havolalarni ko‘rsatadi yoki yashiradi hamda yangi ichki varaqlar uchun standart holatni belgilaydi.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -6513,6 +6565,22 @@ translation=Buyruqni tanlang...
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
 translation=Qo'shilgan buyruqlar
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Buyruqni qadash
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Buyruqni qadashdan chiqarish
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Klaviatura yorliqlariga o‘tish
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation={{command}} buyrug‘idan buyruqlar qidiruvi natijalariga qaytish
 
 [plugins.markdown-format-importer.name]
 original=Format converter
@@ -9457,10 +9525,6 @@ translation=Takrorlash
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Yangi kanvas
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Dublikat yaratish
 
 [plugins.canvas.action-remove]
 original=Remove
