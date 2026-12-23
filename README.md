@@ -109,7 +109,7 @@ Here is a table of language code to language name, in alphabetical order. The "A
 | `af` | Afrikaans | Afrikaans | 🚧 | | |
 | `am` | Amharic |  አማርኛ | ✅ | | |
 | `ar` | Arabic | العربية | ✅ | ✅ | ✅ |
-| `az` | Azerbaijani | ? | 🚧 | | |
+| `az` | Azerbaijani | Azərbaycan dili | ✅ | | |
 | `be` | Belarusian | Беларуская мова | ✅ | | |
 | `bg` | Bulgarian | български език | ✅ | | |
 | `bn` | Bengali | বাংলা | ✅ | ✅ | ✅ |
