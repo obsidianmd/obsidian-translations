@@ -173,7 +173,7 @@ Here is a table of language code to language name, in alphabetical order. The "A
 | `tr` | Turkish | Türkçe | ✅ | | ✅ |
 | `tt` | Tatar | Татарча | 🚧 | | |
 | `uk` | Ukrainian | Українська | ✅ | | ✅ |
-| `ur` | Urdu | اردو | 🚧 | | |
+| `ur` | Urdu | اردو | 🚧 | ✅ | |
 | `uz` | Uzbek | oʻzbekcha | ✅ | | |
 | `vi` | Vietnamese | Tiếng Việt | ✅ | | ✅ |
 | `zh` | Chinese (Simplified) | 简体中文 | ✅ | ✅ | ✅ |
