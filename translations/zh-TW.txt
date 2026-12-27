@@ -30,6 +30,26 @@ translation=例：資料夾/筆記.md
 original=No file selected
 translation=未選取檔案
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=未選取資料夾
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=建立資料夾「{{path}}」
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=無法建立資料夾「{{path}}」。
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=資料夾名稱不能以半形句點開頭。
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=資料夾名稱不得包含下列任何字元：
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=變更此選項後，必須重新啟動才能讓更動生效。
@@ -76,38 +96,38 @@ translation=顯示
 
 [setting.editor.option-spellcheck]
 original=Spellcheck
-translation=拼寫檢查
+translation=拼字檢查
 
 [setting.editor.option-spellcheck-description]
 original=Turn on the spellchecker.
-translation=開啟拼寫檢查器。目前只適用於英語（美式）。
+translation=開啟拼字檢查器。
 
 [setting.editor.spellcheck-languages]
 original=Spellcheck languages
-translation=檢查語言拼字
+translation=拼字檢查語言
 
 [setting.editor.spellcheck-languages-description]
 original=Choose the languages for the spellchecker to use.
-translation=選擇拼字檢查工具要檢查的語言。
+translation=選擇拼字檢查器要檢查的語言。
 
 [setting.editor.spellcheck-languages-mac-description]
 original=The native spellchecker will automatically detect the language being used for you on macOS.
-translation=原生的拼字檢查工具會自動偵測您在 macOS 使用的語言。
+translation=原生的拼字檢查器會自動偵測您在 macOS 使用的語言。
 
 [setting.editor.spellcheck-dict]
 original=Spellcheck dictionary
-translation=拼寫檢查詞典
+translation=拼字檢查詞典
 
 [setting.editor.spellcheck-dict-empty]
 original=The spellcheck dictionary is empty.
-translation=拼寫檢查詞典是空的。
+translation=拼字檢查詞典是空的。
 
 [setting.editor.option-show-inline-title]
 original=Inline title
 translation=內嵌標題
 
 [setting.editor.option-show-inline-title-description]
-original=Display the filename as an editable title inline with the file contents.
+original=Display the file name as an editable title inline with the file contents.
 translation=將檔名顯示為可編輯的標題，與檔案內容並列。
 
 [setting.editor.option-readable-line-length]
@@ -124,7 +144,7 @@ translation=精確的換行符號
 
 [setting.editor.option-strict-line-break-description]
 original=Markdown specs ignore single line breaks in reading view. Turn this off to make single line breaks visible.
-translation=在預覽模式下，根據 Markdown 語法忽略單行換行符號。將此選項關閉可在預覽中顯示單行換行符號。
+translation=在閱讀檢視下，Markdown 規範會忽略單行換行符號。關閉此選項可顯示單行換行符號。
 
 [setting.editor.option-properties-in-document]
 original=Properties in document
@@ -132,7 +152,7 @@ translation=文件內屬性
 
 [setting.editor.option-properties-in-document-description]
 original=Choose how properties are displayed at the top of notes. Select “source” to show properties as raw YAML.
-translation=選擇屬性在編輯器內的顯示方式。選擇 「來源」 將以 YAML 格式顯示屬性。
+translation=選擇屬性在筆記頂端的顯示方式。選擇「原始內容」將以原始 YAML 格式顯示屬性。
 
 [setting.editor.option-properties-hidden]
 original=Hidden
@@ -148,7 +168,7 @@ translation=原始內容
 
 [setting.editor.option-auto-pair-brackets]
 original=Auto-pair brackets
-translation=自動補全雙括號
+translation=自動補全括號
 
 [setting.editor.option-auto-pair-brackets-description]
 original=Pair brackets and quotes automatically.
@@ -160,15 +180,15 @@ translation=自動補全 Markdown 語法
 
 [setting.editor.option-auto-pair-markdown-description]
 original=Pair symbols automatically for bold, italic, code, and more.
-translation=自動補全表示粗體和斜體的標記。
+translation=自動補全粗體、斜體、程式碼等標記符號。
 
 [setting.editor.option-smart-indent-lists]
 original=Smart lists
-translation=智慧列表
+translation=智慧清單
 
 [setting.editor.option-smart-indent-lists-description]
 original=Automatically set indentation and place list items correctly.
-translation=開啟後 Obsidian 將根據換行和縮排情況自動調整列表符號。
+translation=自動設定縮排，並正確排列清單項目。
 
 [setting.editor.option-fold-heading]
 original=Fold heading
@@ -184,7 +204,7 @@ translation=收合縮排
 
 [setting.editor.option-fold-indent-description]
 original=Lets you fold part of an indentation, such as lists.
-translation=把相同的縮排內容（如列表）收合起來。
+translation=把相同的縮排內容（如清單）收合起來。
 
 [setting.editor.option-default-new-tab-view]
 original=Default view for new tabs
@@ -195,12 +215,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=開啟新 Markdown 分頁後的預設檢視模式。
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=編輯檢視模式
+original=Edit
+translation=編輯
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=閱讀檢視模式
+original=Read
+translation=閱讀
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=原始碼
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +233,6 @@ translation=一律聚焦於新分頁
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=當您在新分頁開啟連結後，立刻切換至該分頁。
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=預設編輯模式
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=新窗格預設啟動的編輯模式。
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=原始碼模式
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=實際預覽
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -240,7 +248,7 @@ translation=縮排指示
 
 [setting.editor.option-indentation-guide-description]
 original=Show vertical relationship lines between list items.
-translation=在要點間顯示垂直關聯線，以提供視覺提示。
+translation=在清單項目間顯示垂直關聯線。
 
 [setting.editor.option-use-tabs]
 original=Indent using tabs
@@ -248,15 +256,15 @@ translation=使用 Tab 鍵縮排
 
 [setting.editor.option-use-tabs-description]
 original=Use tabs to indent by pressing the “Tab” key. Turn this off to indent using 4 spaces.
-translation=按下 Tab 鍵可發送定位符來縮排。關閉此項後可發送空格來縮排。
+translation=按下 Tab 鍵時以定位字元縮排。關閉此項後則以 4 個空格縮排。
 
 [setting.editor.option-tab-size]
 original=Indent visual width
-translation=Tab 大小
+translation=縮排顯示寬度
 
 [setting.editor.option-tab-size-description]
 original=Number of spaces a tab character will render as.
-translation=一個 Tab 等於幾個空白。
+translation=一個定位字元顯示為幾個空格的寬度。
 
 [setting.editor.option-rtl]
 original=Right-to-left (RTL)
@@ -264,14 +272,14 @@ translation=右至左 (RTL)
 
 [setting.editor.option-rtl-description]
 original=Sets the default text direction of notes to right-to-left.
-translation=設定筆記的文字方向，讓文字能從右至左顯示。
+translation=將筆記的預設文字方向設為從右至左。
 
 [setting.editor.option-auto-convert-html]
 original=Convert pasted HTML to Markdown
-translation=自動轉換 HTML
+translation=將貼上的 HTML 轉換為 Markdown
 
 [setting.editor.option-auto-convert-html-description]
-original=Automatically convert HTML to Markdown when pasting and drag-and-drop from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
+original=Automatically convert HTML to Markdown when pasting or dragging from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
 translation=由網頁貼入或拖入時自動轉換 HTML 為 Markdown，使用 Ctrl/Cmd+Shift+V 貼入則不轉換。
 
 [setting.editor.option-vim-key-bindings]
@@ -352,7 +360,7 @@ translation=垃圾桶
 
 [setting.file.option-delete-destination]
 original=Deleted files
-translation=刪除檔案設定
+translation=已刪除的檔案
 
 [setting.file.option-delete-destination-description]
 original=What happens to a file after you delete it.
@@ -364,7 +372,7 @@ translation=移至資源回收筒
 
 [setting.file.option-choice-vault-trash]
 original=Move to Obsidian trash (.trash folder)
-translation=移至軟體回收筒（.trash 資料夾）
+translation=移至 Obsidian 回收筒（.trash 資料夾）
 
 [setting.file.option-choice-permanent-delete]
 original=Permanently delete
@@ -412,7 +420,7 @@ translation=指定檔案
 
 [setting.file.option-choice-daily-note]
 original=Daily note
-translation=日記
+translation=每日筆記
 
 [setting.file.option-default-open-file-path]
 original=File to open
@@ -424,7 +432,7 @@ translation=選取預設要開啟的指定檔案。
 
 [setting.file.option-always-update-links]
 original=Automatically update internal links
-translation=始終更新內部連結
+translation=自動更新內部連結
 
 [setting.file.option-always-update-links-description]
 original=Turn off to be prompted to update links after renaming a file.
@@ -436,7 +444,7 @@ translation=新建筆記儲存位置
 
 [setting.file.option-new-note-location-description]
 original=Where newly created notes are placed.
-translation=指定新建筆記的儲存位置，外掛程式可能會修改此設定。
+translation=指定新建筆記的儲存位置。
 
 [setting.file.option-choice-vault-root]
 original=Vault folder
@@ -456,7 +464,19 @@ translation=儲存新建筆記的資料夾
 
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
-translation=指定儲存新筆記的資料夾，外掛程式可能會修改此設定。
+translation=新建立的筆記會出現在此資料夾中。
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=新筆記的預設範本
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=建立空白筆記時會使用此範本，例如使用「新增筆記」命令、從檔案瀏覽器或畫布建立筆記，或點選指向尚未建立的筆記的連結。每日筆記和唯一筆記各自使用自己的範本。
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=找不到範本檔案「{{template}}」。
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -468,11 +488,11 @@ translation=自動產生 Wikilinks [[連結]] 與 ![[圖片]] 以取代 Markdown
 
 [setting.file.option-show-unsupported-files]
 original=Show all file types
-translation=偵測所有的副檔名
+translation=顯示所有檔案類型
 
 [setting.file.option-show-unsupported-files-description]
-original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File Explorer and Quick Switcher.
-translation=即使 Obsidian 無法開啟，也會顯示所有的副檔名，因此可以連結到它們，並在檔案瀏覽器與快速切換對話窗看到這些檔案。
+original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in the file explorer and Quick switcher.
+translation=即使 Obsidian 無法直接開啟，仍會顯示任何副檔名的檔案，因此您可以連結到它們，並在檔案瀏覽器與快速切換中看到這些檔案。
 
 [setting.file.option-links]
 original=Links
@@ -512,7 +532,7 @@ translation=附件
 
 [setting.file.option-choice-subdirectory]
 original=In subfolder under current folder
-translation=目前資料夾內的子目錄
+translation=目前資料夾內的子資料夾
 
 [setting.file.option-attachment-folder-path]
 original=Attachment folder path
@@ -524,19 +544,19 @@ translation=指定用於儲存附件的資料夾。新建的附件會儲存於�
 
 [setting.file.option-attachment-subfolder-path]
 original=Subfolder name
-translation=子目錄名稱
+translation=子資料夾名稱
 
 [setting.file.option-attachment-subfolder-path-description]
 original=If your file is in “vault/folder”, and you set subfolder name to “attachments”, attachments will be saved to “vault/folder/attachments”.
-translation=若檔案存在「vault/folder」，且子目錄名稱為「attachments」，則附件會被存在「vault/folder/attachments」。
+translation=若檔案存在「vault/folder」，且子資料夾名稱為「attachments」，則附件會被存在「vault/folder/attachments」。
 
 [setting.file.option-excluded-files]
 original=Excluded files
 translation=已排除的檔案
 
 [setting.file.option-excluded-files-desc]
-original=Excluded files will be hidden in Search, Graph View, and Unlinked Mentions, less noticeable in Quick Switcher and link suggestions.
-translation=已排除的檔案在不同的地方，如快速切換工具、連結建議，或是圖表檢視，可能會被隱藏或較為隱蔽。
+original=Excluded files will be hidden in Search, Graph view, and Unlinked mentions, and less noticeable in Quick switcher and link suggestions.
+translation=已排除的檔案會在搜尋、關聯圖檢視與未連結的提及中隱藏，並在快速切換與連結建議中較不顯眼。
 
 [setting.file.label-add-excluded-filter]
 original=Add exclusion...
@@ -560,11 +580,11 @@ translation=新增排除項目
 
 [setting.file.help-excluded-filter]
 original=Enter a path or a regular expression, e.g. /daily-.*/
-translation=輸入路徑或正則表達式，例如 /daily-.*/
+translation=輸入路徑或規則運算式，例如 /daily-.*/
 
 [setting.file.message-empty-filter]
 original=Filter cannot be empty
-translation=篩選器不可空白
+translation=篩選條件不可空白
 
 [setting.file.option-uri-callbacks]
 original=Allow URI callbacks
@@ -580,7 +600,7 @@ translation=外觀
 
 [setting.appearance.option-base-theme]
 original=Base color scheme
-translation=基本佈景主題
+translation=基本配色方案
 
 [setting.appearance.option-base-theme-description]
 original=Choose Obsidian's default color scheme.
@@ -600,7 +620,7 @@ translation=選擇整個應用程式使用的輔色。
 
 [setting.appearance.alias-accent-color]
 original=highlight brand primary color
-translation=反白 品牌 主要顏色
+translation=醒目提示 品牌 主要顏色
 
 [setting.appearance.dark-theme]
 original=Dark
@@ -656,7 +676,7 @@ translation=等寬字型
 
 [setting.appearance.option-monospace-font-description]
 original=Set font for places like code blocks and frontmatter.
-translation=設定程式碼區塊及正文前頁等區域的字型。
+translation=設定程式碼區塊及 frontmatter 等區域的字型。
 
 [setting.appearance.label-font-count]
 original={{count}} font
@@ -676,7 +696,7 @@ translation=目前未套用任何自訂字型。請在下方新增。
 
 [setting.appearance.label-font-applied]
 original=The first font from this list that is available on your system will be applied.
-translation=將套用此列表中首個您的系統可用的字型。
+translation=將套用此清單中首個您的系統可用的字型。
 
 [setting.appearance.msg-font-not-found]
 original=This font is not detected on your system.
@@ -692,7 +712,7 @@ translation=字型名稱
 
 [setting.appearance.option-community-themes]
 original=Community themes
-translation=查看社群主題
+translation=社群主題
 
 [setting.appearance.option-community-themes-description]
 original=Preview and use amazing themes created by the community.
@@ -708,7 +728,7 @@ translation=字型大小
 
 [setting.appearance.option-font-size-description]
 original=Font size in pixels that affects editing and reading views.
-translation=字型大小的像素值會影響編輯器與預覽。
+translation=影響編輯與閱讀檢視的字型大小（以像素為單位）。
 
 [setting.appearance.alias-font-size]
 original=text size zoom
@@ -750,6 +770,18 @@ translation=原生選單
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=整個應用程式的選單將配合作業系統的風格，不受您的主題影響。
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=原生介面
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=使用 iOS 原生的按鈕、選單和搜尋欄位。這些元件不受主題影響。
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=使用 Android 原生的介面列、選單和對話方塊，並套用主題配色。
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=開啟佈景主題資料夾
@@ -764,7 +796,7 @@ translation=管理用於調整應用程式外觀的 CSS 檔案集合。
 
 [setting.appearance.label-no-css-snippets-found]
 original=No CSS snippets found.
-translation=在 snippets 資料夾裡找不到 CSS 片段。
+translation=找不到 CSS 片段。
 
 [setting.appearance.label-enabled-snippets-count]
 original={{count}} enabled
@@ -772,7 +804,7 @@ translation=已啟用 {{count}} 個
 
 [setting.appearance.no-snippet-description]
 original=CSS snippets let you customize the appearance of Obsidian. Place CSS files in “{{path}}” for them to appear here.
-translation=CSS 程式碼片段可讓你自訂 Obsidian 的外觀。將 CSS 檔案放在「{{path}}」中，即可在此顯示。
+translation=CSS 程式碼片段可讓您自訂 Obsidian 的外觀。將 CSS 檔案放在「{{path}}」中，即可在此顯示。
 
 [setting.appearance.button-reload-snippets]
 original=Reload snippets
@@ -848,11 +880,11 @@ translation=選擇自訂圖示
 
 [setting.appearance.option-configure-ribbon]
 original=Ribbon menu configuration
-translation=功能區選單
+translation=功能區選單設定
 
 [setting.appearance.option-configure-ribbon-desc]
 original=Configure what commands appear in the ribbon menu.
-translation=設定哪些命令要出現在該導覽列的功能區選單中。
+translation=設定哪些命令要出現在功能區選單中。
 
 [setting.appearance.option-mobile-quick-ribbon-item]
 original=Quick access ribbon item
@@ -860,7 +892,7 @@ translation=快速存取功能區項目
 
 [setting.appearance.option-mobile-quick-ribbon-item-desc]
 original=Choose the behavior of tapping the ribbon button in the navigation menu. By default, this will open a menu showing all your ribbon items.
-translation=點選導覽選單的功能區項目將啟用該項目。點選並按住仍會顯示選單。
+translation=選擇點選導覽選單中的功能區按鈕時的行為。預設會開啟選單，顯示所有功能區項目。
 
 [setting.appearance.option-mobile-quick-ribbon-default]
 original=Open ribbon menu
@@ -876,7 +908,7 @@ translation=顯示功能區選單
 
 [setting.appearance.option-show-ribbon-desc]
 original=Display vertical toolbar on the side of the window.
-translation=於視窗側邊顯示垂直工具欄位。
+translation=於視窗側邊顯示垂直工具列。
 
 [setting.appearance.label-additional-ribbon-items]
 original=Other ribbon items
@@ -884,11 +916,11 @@ translation=其他功能區項目
 
 [setting.appearance.label-modal-configuration]
 original=Ribbon menu
-translation=功能區設定
+translation=功能區選單
 
 [setting.appearance.label-modal-configuration-desc]
 original=Choose what items you want to be active in the ribbon. Drag and drop to change the order.
-translation=選擇您想要顯示在功能表中的項目。拖曳以調整排序。
+translation=選擇您想要顯示在功能區中的項目。拖曳以調整排序。
 
 [setting.appearance.option-show-view-header]
 original=Show tab title bar
@@ -958,9 +990,9 @@ translation=在獨立視窗中開啟設定，而不是嵌入在應用程式中�
 original=Interface
 translation=介面
 
-[setting.interface.option-mobile]
-original=Mobile
-translation=行動裝置
+[setting.interface.option-controls]
+original=Controls
+translation=操作控制
 
 [setting.interface.option-advanced]
 original=Advanced
@@ -1000,7 +1032,7 @@ translation=全部
 
 [setting.hotkeys.label-show-conflicts]
 original=Conflicts
-translation=衝突（{{count}}）
+translation=衝突
 
 [setting.hotkeys.label-show-unassigned]
 original=Unassigned
@@ -1013,6 +1045,14 @@ translation=已指定
 [setting.hotkeys.label-show-user-assigned]
 original=Assigned by me
 translation=由我指定
+
+[setting.hotkeys.label-filter]
+original=Filter
+translation=篩選
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=依快速鍵篩選
 
 [setting.hotkeys.label-no-results-found]
 original=No results found.
@@ -1128,7 +1168,7 @@ translation=連結…
 
 [setting.keychain.msg-secrets-not-encrypted]
 original=Secrets are stored without encryption because no secret store is available on this system.
-translation=由於此系統沒有可用的密鑰保管庫，密鑰以未加密的情況下被儲存。
+translation=由於此系統沒有可用的密鑰保管庫，密鑰會以未加密的方式儲存。
 
 [setting.keychain.msg-secrets-not-encrypted-short]
 original=Secrets are not encrypted
@@ -1152,15 +1192,11 @@ translation=在 Linux 上，支援的密鑰保管庫包含：
 
 [setting.about.name]
 original=General
-translation=關於
+translation=一般
 
 [setting.about.label-commercial-license]
 original=Commercial license
 translation=商業授權
-
-[setting.about.label-license-key]
-original=License key
-translation=授權
 
 [setting.about.license-key-placeholder]
 original=Your license key...
@@ -1176,7 +1212,7 @@ translation=啟用
 
 [setting.about.label-unknown-version]
 original=Unknown
-translation=無標題
+translation=未知
 
 [setting.about.label-version]
 original=Version {{version}}
@@ -1196,7 +1232,7 @@ translation=Obsidian 需要一次較大的安裝程式更新，方能支援最�
 
 [setting.about.label-new-version-ready]
 original=A new version is ready to be installed. 
-translation=準備安裝新版本。 
+translation=新版本已可安裝。 
 
 [setting.about.label-disabled-updates]
 original=Updates are disabled.
@@ -1224,11 +1260,11 @@ translation=當啟動花費較預期為多的時間時警示。
 
 [setting.about.option-check-slow-startup-description]
 original=Diagnose issues with your app by seeing what is causing the app to load slowly.
-translation=檢查造成啟動緩慢的診斷。
+translation=檢視導致應用程式載入緩慢的原因，以診斷問題。
 
 [setting.about.button-check-startup]
 original=Check now
-translation=執行檢查。
+translation=立即檢查
 
 [setting.about.option-cli]
 original=Command line interface
@@ -1252,11 +1288,11 @@ translation=註冊
 
 [setting.about.option-get-help]
 original=Help
-translation=取得協助
+translation=說明
 
 [setting.about.option-get-help-description]
 original=Learn how to use Obsidian and get help from the community.
-translation=取得關於使用 Obsidian 的協助。
+translation=了解如何使用 Obsidian，並從社群取得協助。
 
 [setting.about.button-open]
 original=Open
@@ -1270,13 +1306,57 @@ translation=語言
 original=Change the display language.
 translation=更改介面語言。
 
+[setting.about.option-date-format]
+original=Date format
+translation=日期格式
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=選擇應用程式各處顯示日期的方式。
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=預設（依地區設定）
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=每週起始日
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=選擇行事曆中每週從星期幾開始。
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=預設（{{day}}）
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24 小時制
+
+[setting.about.option-digits]
+original=Digits
+translation=數字樣式
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=選擇每日筆記名稱、範本及其他格式化日期所使用的數字樣式。
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=預設（{{digits}}）
+
+[setting.about.option-formats]
+original=Formats
+translation=格式
+
 [setting.about.option-insider-build]
 original=Receive early access versions
-translation=接收內測版本
+translation=接收搶先體驗版本
 
 [setting.about.option-insider-build-description]
 original=Auto-update to the latest early access version. These versions include new features but may be less stable.
-translation=自動更新至內測版本以體驗最新功能。請注意，內測版本可能不太穩定。
+translation=自動更新至最新的搶先體驗版本。這些版本包含新功能，但可能較不穩定。
 
 [setting.about.option-advanced]
 original=Advanced
@@ -1316,7 +1396,7 @@ translation=您的商業授權金鑰為：「{{key}}」。
 
 [setting.about.label-commercial-license-info]
 original=Registered to “{{company}}” for {{seats}} users. Valid until {{expiry}}.
-translation=註冊給使用者：「{{company}}」 - {{seats}} 。有效期至 {{expiry}}。
+translation=已註冊給「{{company}}」，共 {{seats}} 位使用者。有效期至 {{expiry}}。
 
 [setting.about.label-validating-commercial-license]
 original=Validating...
@@ -1325,6 +1405,10 @@ translation=正在驗證……
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=授權無效：
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=無法驗證授權：
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1340,7 +1424,7 @@ translation=您目前的 Catalyst 授權為層級 {{tier}}。感謝您的支持�
 
 [setting.about.option-catalyst-desc-no-license]
 original=You don't have a Catalyst license. Catalyst is a one-time donation that helps Obsidian remain 100% user-supported and gives you early access to new features.
-translation=您目前沒有 Catalyst 授權，Catalyst 授權是一次性的贊助，以支持 Obsidian 的開發。
+translation=您目前沒有 Catalyst 授權。Catalyst 是一次性的贊助，可協助 Obsidian 維持 100% 由使用者支持，並讓您搶先體驗新功能。
 
 [setting.about.label-app]
 original=App
@@ -1359,12 +1443,12 @@ original=Your account
 translation=您的帳號
 
 [setting.account.option-your-account-desc]
-original=You're currently signed in as {{name}} ({{email}}).
+original=You're currently logged in as {{name}} ({{email}}).
 translation=您目前的登入身分：{{name}} ({{email}})。
 
 [setting.account.option-your-account-desc-no-login]
 original=You're not logged in right now. An account is only needed for Obsidian Sync, Obsidian Publish, and early access versions.
-translation=您尚未登入。僅 Obsidian Sync、Obsidian Publish，和 Catalyst 內測版本會需要您登入帳號。
+translation=您尚未登入。只有 Obsidian Sync、Obsidian Publish 和搶先體驗版本需要帳號。
 
 [setting.account.button-upgrade-catalyst]
 original=Upgrade
@@ -1376,7 +1460,7 @@ translation=商業授權
 
 [setting.account.option-commercial-license-desc]
 original=Help keep Obsidian 100% user-supported.
-translation=協助讓 Obsidian 保持 100% 使用者支援。
+translation=協助讓 Obsidian 保持 100% 由使用者支持。
 
 [setting.account.button-purchase]
 original=Purchase
@@ -1442,6 +1526,10 @@ translation=密碼不能留空。
 original=Login failed, please double check your email and password.
 translation=登入失敗。請檢查您的電子郵件地址與密碼。
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=正在登入…
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=註冊失敗
@@ -1466,6 +1554,46 @@ translation=雙重驗證碼必須為 6 位數。
 original=2FA code is incorrect, please double check your authenticator app.
 translation=雙重驗證碼錯誤，請再次確認您的驗證器應用程式。
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=已依貴組織的政策停用。
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=貴組織的政策要求啟用。
+
+[setting.policy.label-required]
+original=Required
+translation=必要
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=已封鎖
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=貴組織的政策不允許使用外掛「{{name}}」。
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=外掛「{{name}}」v{{version}} 需要較新版本的 Obsidian。
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=貴組織的政策不允許使用。
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=外掛「{{name}}」由貴組織的政策管理。
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=貴組織提供的外掛「{{name}}」副本可用後，才能啟用此外掛。請參閱「顯示除錯資訊」以瞭解詳情。
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=貴組織提供的此外掛副本有問題。詳情請參閱 {{debugInfo}}。
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=外掛程式清單
@@ -1476,23 +1604,15 @@ translation=搜尋核心外掛程式
 
 [setting.core-plugin.option-search-plugin-description]
 original=Filter plugins by name or description.
-translation=以名稱或描述過濾外掛程式。
+translation=以名稱或描述篩選外掛程式。
 
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=搜尋外掛程式……
 
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=已依據貴組織的政策關閉。
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=貴組織的政策要求啟用。
-
 [setting.third-party-plugin.name]
 original=Community plugins
-translation=第三方外掛程式
+translation=社群外掛程式
 
 [setting.third-party-plugin.option-restricted-mode]
 original=Restricted mode
@@ -1504,7 +1624,7 @@ translation=開啟受限模式，即可在不使用社群外掛的情況下使�
 
 [setting.third-party-plugin.button-turn-on]
 original=Turn on and reload
-translation=開啟
+translation=開啟並重新載入
 
 [setting.third-party-plugin.option-automatic-update-check]
 original=Automatically check for plugin updates
@@ -1584,7 +1704,7 @@ translation=允許社群外掛
 
 [setting.third-party-plugin.label-enable-community-plugins-desc]
 original=Plugins can execute arbitrary code on your device. We recommend backing up your data before enabling them.
-translation=外掛可以在你的裝置上執行任意程式碼。建議在啟用前先備份資料。
+translation=外掛可以在您的裝置上執行任意程式碼。建議在啟用前先備份資料。
 
 [setting.third-party-plugin.label-reenable-plugins]
 original=Re-enable installed plugins
@@ -1607,7 +1727,7 @@ original=Enabled plugins
 translation=已啟用的外掛
 
 [setting.third-party-plugin.desc-enabled-plugins-debug]
-original=These plugins will be enabled when leaving Restricted Mode.
+original=These plugins will be enabled when leaving Restricted mode.
 translation=這些外掛會在離開受限模式時啟用。
 
 [setting.third-party-plugin.label-trust-author]
@@ -1623,7 +1743,7 @@ original=If you obtained this vault from someone else, please note that plugins 
 translation=請注意，如果您是從其他人手中取得此儲存庫，來源不明的外掛程式可能會帶來安全風險。
 
 [setting.third-party-plugin.label-trust-author-description-3]
-original=If you do not fully trust the author of this vault, we recommend staying in Restricted Mode, so the plugins in this vault do not run.
+original=If you do not fully trust the author of this vault, we recommend staying in Restricted mode, so the plugins in this vault do not run.
 translation=如果您不完全信任此儲存庫的作者，我們建議停留在受限模式，以阻止此儲存庫的外掛程式執行。
 
 [setting.third-party-plugin.button-enable-plugins]
@@ -1631,12 +1751,8 @@ original=Trust author and enable plugins
 translation=信任作者並啟用外掛程式
 
 [setting.third-party-plugin.button-dont-trust-author]
-original=Browse vault in Restricted Mode
+original=Browse vault in Restricted mode
 translation=在受限模式下瀏覽儲存庫
-
-[setting.third-party-plugin.placeholder-community-plugins]
-original=Search community plugins...
-translation=搜尋社群外掛程式……
 
 [setting.third-party-plugin.msg-failed-load-plugins]
 original=Failed to load community plugins.
@@ -1734,14 +1850,6 @@ translation=正在安裝「{{name}}」外掛程式……
 original=Failed to install plugin “{{name}}”.
 translation=無法安裝「{{name}}」外掛程式。
 
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=貴組織的政策不允許使用外掛「{{name}}」。
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=貴組織的政策不允許使用。
-
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
 translation=已成功安裝「{{name}}」外掛程式。
@@ -1763,8 +1871,8 @@ original=Reload plugins
 translation=重新載入外掛程式
 
 [setting.third-party-plugin.msg-reloaded-third-party-plugins]
-original=Reloaded third-party plugins.
-translation=已重新載入第三方外掛程式。
+original=Reloaded community plugins.
+translation=已重新載入社群外掛程式。
 
 [setting.third-party-plugin.label-uninstall]
 original=Uninstall
@@ -1828,7 +1936,7 @@ translation=搜尋已安裝外掛程式
 
 [setting.third-party-plugin.option-search-installed-plugin-description]
 original=Filter installed plugins by name or description.
-translation=以名稱或描述過濾已安裝外掛程式。
+translation=以名稱或描述篩選已安裝外掛程式。
 
 [setting.third-party-plugin.placeholder-search-installed-plugin]
 original=Search installed plugins...
@@ -1837,6 +1945,10 @@ translation=搜尋已安裝外掛程式…
 [setting.third-party-plugin.show-installed-only]
 original=Show installed only
 translation=僅顯示已安裝
+
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=篩選
 
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
@@ -1864,7 +1976,7 @@ translation=支持此外掛程式：
 
 [setting.third-party-plugin.label-search-summary]
 original=Showing {{pluginCount}}
-translation=顯示 {{pluginCount}}：
+translation=顯示 {{pluginCount}}
 
 [setting.third-party-plugin.label-by-popularity]
 original=Most downloaded
@@ -1886,13 +1998,9 @@ translation=按字母排序
 original=Updated {{time}}
 translation=於 {{time}} 更新
 
-[setting.mobile-toolbar.name]
-original=Toolbar
-translation=行動版工具列
-
 [setting.mobile-toolbar.option-configure-quick-action]
 original=Configure mobile Quick Action
-translation=設定移動裝置的快速操作
+translation=設定行動裝置的快速操作
 
 [setting.mobile-toolbar.option-configure-quick-action-description]
 original=Configure which command to trigger when pulling down from the top. The current command is set to “{{command}}”.
@@ -1905,10 +2013,6 @@ translation=動作尚未設定
 [setting.mobile-toolbar.button-configure]
 original=Configure
 translation=設定
-
-[setting.mobile-toolbar.placeholder-select-quick-action]
-original=Select Quick Action...
-translation=選擇快速操作…
 
 [setting.mobile-toolbar.quick-action-disabled]
 original=None
@@ -1940,7 +2044,7 @@ translation=切換刪除線
 
 [setting.mobile-toolbar.option-highlight]
 original=Toggle highlight
-translation=切換突顯效果
+translation=切換醒目提示
 
 [setting.mobile-toolbar.option-code]
 original=Toggle code
@@ -1964,7 +2068,7 @@ translation=新增 Markdown 連結
 
 [setting.mobile-toolbar.option-bullet-list]
 original=Toggle bullet list
-translation=切換項目清單
+translation=切換項目符號清單
 
 [setting.mobile-toolbar.option-numbered-list]
 original=Toggle numbered list
@@ -2014,6 +2118,70 @@ translation=移動至最後一行
 original=Toggle keyboard
 translation=切換鍵盤
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=格式鍵盤
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=區塊鍵盤
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=系統鍵盤
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=換行
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=退格
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=選取
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=選取區塊
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=取消所有選取
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=已複製
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=醒目提示色彩
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=程式碼區塊語言
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=純文字
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=更多語言
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=加入 {{count}} 張照片
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=加入 {{count}} 張照片
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=所有照片
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=設定行動版工具列
@@ -2022,9 +2190,37 @@ translation=設定行動版工具列
 original=Added options
 translation=已新增選項
 
-[setting.mobile-toolbar.option-more-toolbar-options]
-original=More toolbar options
-translation=更多工具列選項
+[setting.mobile-toolbar.label-more-commands]
+original=More commands
+translation=更多命令
+
+[setting.mobile-toolbar.option-configure-navbar-desc]
+original=Choose the buttons along the bottom of the screen.
+translation=選擇要顯示在螢幕底部的按鈕。
+
+[setting.mobile-toolbar.label-defaults]
+original=Defaults
+translation=預設值
+
+[setting.mobile-toolbar.option-editor-toolbar]
+original=Editor toolbar
+translation=編輯器工具列
+
+[setting.mobile-toolbar.option-configure-toolbar-buttons-desc]
+original=Choose the buttons above the keyboard.
+translation=選擇要顯示在鍵盤上方的按鈕。
+
+[setting.mobile-toolbar.option-contextual-options]
+original=Contextual options
+translation=情境選項
+
+[setting.mobile-toolbar.option-editor-commands]
+original=Editor commands
+translation=編輯器命令
+
+[setting.mobile-toolbar.option-pull-down-command]
+original=Quick Action
+translation=快速操作
 
 [setting.mobile-toolbar.option-attach]
 original=Insert attachment
@@ -2034,9 +2230,145 @@ translation=插入附件
 original=Take photo
 translation=拍照
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=選擇檔案
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=相機
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=照片
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=檔案
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=繪圖
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=掃描
+
+[setting.mobile-toolbar.option-attach-menu-audio]
+original=Audio
+translation=音訊
+
+[setting.mobile-toolbar.action-cancel-dictation]
+original=Cancel dictation
+translation=取消聽寫
+
+[setting.mobile-toolbar.option-dictation-keep]
+original=Keep
+translation=保留內容
+
+[setting.mobile-toolbar.option-dictation-keep-both]
+original=Audio and transcription
+translation=音訊和轉錄文字
+
+[setting.mobile-toolbar.option-dictation-keep-text]
+original=Transcription only
+translation=僅轉錄文字
+
+[setting.mobile-toolbar.option-dictation-keep-audio]
+original=Audio only
+translation=僅音訊
+
+[setting.mobile-toolbar.msg-dictation-quick-capture]
+original=Quick Capture is recording. Stop it to dictate.
+translation=快速擷取正在錄音。請先停止錄音再聽寫。
+
+[setting.mobile-toolbar.msg-dictation-permission]
+original=Obsidian needs microphone access to dictate.
+translation=Obsidian 需要麥克風權限才能聽寫。
+
+[setting.mobile-toolbar.msg-dictation-failed]
+original=Failed to start dictation.
+translation=無法開始聽寫。
+
+[setting.mobile-toolbar.msg-dictation-stopped]
+original=Dictation stopped.
+translation=聽寫已停止。
+
+[setting.mobile-toolbar.label-dictating]
+original=Dictating
+translation=正在聽寫
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=畫筆
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=麥克筆
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=橡皮擦
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=細
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=中
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=粗
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=顏色
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=黑色
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=另存為 PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=無法儲存繪圖
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=無法儲存掃描結果
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=無法開啟掃描功能
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=要捨棄這張繪圖嗎？
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=捨棄
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=另存為圖片
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=另存為圖片
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=切換相機
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=沒有可用的相機。
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=請在「設定」中允許取用相機，以便拍照。
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2070,6 +2402,14 @@ translation=取代
 original=Replace all
 translation=全部取代
 
+[editor.search.label-find-mode]
+original=Find or replace
+translation=尋找或取代
+
+[editor.search.label-mode-replace]
+original=Find and replace
+translation=尋找與取代
+
 [editor.link-suggestion.label-link-heading]
 original=to link heading
 translation=以連結到標題
@@ -2101,6 +2441,10 @@ translation=圖片大小: {{size}}px 寬
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=新註腳...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=註腳
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2202,6 +2546,10 @@ translation=開啟連結
 original=Search tag
 translation=搜尋標籤
 
+[interface.find]
+original=Find
+translation=尋找
+
 [interface.embed-cannot-find]
 original=Cannot find:
 translation=找不到：
@@ -2216,7 +2564,7 @@ translation=在預設應用程式中開啟
 
 [interface.empty-sidebar]
 original=The sidebar is empty, try dragging a tab here.
-translation=側邊欄空白，請嘗試將窗格拖曳至此。
+translation=側邊欄空白，請嘗試將分頁拖曳至此。
 
 [interface.sidebar-expand]
 original=Expand
@@ -2226,13 +2574,29 @@ translation=展開
 original=Collapse
 translation=摺疊
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=展開左側邊欄
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=收合左側邊欄
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=展開右側邊欄
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=收合右側邊欄
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
-translation=「{{filepath}}」檔案儲存失敗。{{message}}。
+translation=「{{filepath}}」檔案儲存失敗。{{message}}。請立即備份此檔案的內容，以免遺失資料。
 
 [interface.msg-failed-to-load-plugin]
 original=Failed to load plugin “{{plugin}}”
-translation=轉入外掛失敗：「{{plugin}}」
+translation=載入外掛失敗：「{{plugin}}」
 
 [interface.msg-plugin-error]
 original=Plugin “{{plugin}}” encountered an error while loading
@@ -2282,6 +2646,10 @@ translation=管理儲存庫...
 original=Help
 translation=說明
 
+[interface.navigation]
+original=Navigation
+translation=導覽
+
 [interface.settings]
 original=Settings
 translation=設定
@@ -2291,15 +2659,19 @@ original=Drag to rearrange
 translation=拖曳調整配置
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=已將預設檢視模式切換為閱讀檢視模式。
+original=Switched default view for new tabs to Read.
+translation=已將新分頁的預設檢視切換為「閱讀」。
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=切換預設檢視至編輯模式。
+original=Switched default view for new tabs to Edit.
+translation=已將新分頁的預設檢視切換為「編輯」。
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=新分頁的預設檢視已切換為原始碼模式。
 
 [interface.msg-upgrade-installer]
-original=To use this feature, please re-install with latest installer available from our website.
+original=To use this feature, please reinstall using the latest installer available from our website.
 translation=欲使用此功能，請由官網下載，並重新安裝最新版本的應用程式。
 
 [interface.msg-slow-boot]
@@ -2336,7 +2708,11 @@ translation=無法複製到系統剪貼簿
 
 [interface.prompt-filter]
 original=Filter...
-translation=過濾...
+translation=篩選...
+
+[interface.prompt-search]
+original=Search...
+translation=搜尋…
 
 [interface.msg-codeblock-render-error]
 original=Encountered an error while rendering code block.
@@ -2364,7 +2740,7 @@ translation=刪除
 
 [interface.msg-indexing]
 original=Indexing vault...
-translation=Obsidian 正在索引您的儲存庫……\n這個動作應只發生一次，\n在索引完成前，可能會有部分功能無法使用。
+translation=正在索引儲存庫……
 
 [interface.msg-indexing-desc]
 original=Some functionality may not be available until this is complete.
@@ -2388,10 +2764,10 @@ translation=如果您正使用iOS的鎖定模式，請將Obsidian由 "Configure 
 
 [interface.label-enter-to-create]
 original=Enter to create
-translation=輸入以建立
+translation=按下 Enter 鍵以建立
 
 [interface.label-update-available]
-original=Update Available
+original=Update available
 translation=有可用更新
 
 [interface.label-debug-info]
@@ -2417,6 +2793,22 @@ translation=管理
 [interface.label-new-tab]
 original=New tab
 translation=新分頁
+
+[interface.label-menu]
+original=Menu
+translation=選單
+
+[interface.label-commands]
+original=Commands
+translation=命令
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=找不到選單項目。
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=搜尋選單…
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2468,15 +2860,15 @@ translation=紫色
 
 [interface.formatting.insert-link]
 original=Add link
-translation=新增鏈接
+translation=新增連結
 
 [interface.formatting.insert-external-link]
 original=Add external link
-translation=新增外部鏈接
+translation=新增外部連結
 
 [interface.formatting.insert-callout]
 original=Callout
-translation=標註塊
+translation=標註
 
 [interface.formatting.insert-horizontal-rule]
 original=Horizontal rule
@@ -2488,7 +2880,7 @@ translation=程式碼區塊
 
 [interface.formatting.insert-math-block]
 original=Math block
-translation=數學區塊
+translation=公式區塊
 
 [interface.formatting.insert-table]
 original=Table
@@ -2512,7 +2904,7 @@ translation=註解
 
 [interface.formatting.toggle-highlight]
 original=Highlight
-translation=高亮
+translation=醒目提示
 
 [interface.formatting.toggle-italics]
 original=Italic
@@ -2528,7 +2920,7 @@ translation=數學
 
 [interface.formatting.toggle-bullet-list]
 original=Bullet list
-translation=無序清單
+translation=項目符號清單
 
 [interface.formatting.toggle-checklist]
 original=Task list
@@ -2536,7 +2928,7 @@ translation=任務清單
 
 [interface.formatting.toggle-numbered-list]
 original=Numbered list
-translation=有序清單
+translation=編號清單
 
 [interface.formatting.set-heading]
 original=Heading {{level}}
@@ -2544,7 +2936,7 @@ translation=標題 {{level}}
 
 [interface.formatting.no-heading]
 original=Body
-translation=內容
+translation=內文
 
 [interface.formatting.clear]
 original=Clear formatting
@@ -2552,7 +2944,35 @@ translation=清除格式
 
 [interface.formatting.toggle-quote]
 original=Quote
-translation=引述
+translation=引用
+
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=選擇日期
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=選擇時間
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=上個月
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=下個月
+
+[interface.date-picker.button-today]
+original=Today
+translation=今天
+
+[interface.date-picker.button-now]
+original=Now
+translation=現在
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=清除
 
 [interface.empty-state.empty]
 original=Empty
@@ -2572,7 +2992,7 @@ translation=查看近期檔案
 
 [interface.empty-state.close]
 original=Close
-translation=關閉窗格
+translation=關閉
 
 [interface.empty-state.close-all]
 original=Close all “{{id}}” tabs ({{count}})
@@ -2584,10 +3004,10 @@ translation=外掛程式已不復活躍
 
 [interface.empty-state.unknown-pane-desc]
 original=The plugin that created this tab ({{type}}) has gone away.
-translation=建立本窗格（{{type}}）的外掛程式已經遠走高飛
+translation=建立本分頁（{{type}}）的外掛程式已經遠走高飛。
 
 [interface.release-notes.tab-title]
-original=Release Notes {{version}}
+original=Release notes {{version}}
 translation=發行記錄 {{version}}
 
 [interface.release-notes.msg-missing-release-notes]
@@ -2608,7 +3028,7 @@ translation={{version}} 的新功能
 
 [interface.menu.edit-view]
 original=Current view: editing
-translation=編輯 (按住 Ctrl/Cmd 開啟新窗格)
+translation=目前檢視：編輯模式
 
 [interface.menu.read-view]
 original=Current view: reading
@@ -2624,7 +3044,7 @@ translation=左側邊欄
 
 [interface.menu.right-sidebar]
 original=Right sidebar
-translation=右側邊欄Right sidebar
+translation=右側邊欄
 
 [interface.menu.switch-to-edit-view]
 original=Click to edit
@@ -2636,7 +3056,7 @@ translation=點一下閱讀
 
 [interface.menu.mod-click-open-new-tab]
 original={{key}}+Click to open to the right
-translation={{key}}+點一下以在新分頁中開啟
+translation={{key}}+點一下以在右側開啟
 
 [interface.menu.msg-markdown-copy-instructions]
 original=Press {{key}}+C to copy source
@@ -2644,11 +3064,15 @@ translation=按下 {{key}}+C 以複製原始碼
 
 [interface.menu.find]
 original=Find...
-translation=查詢…
+translation=尋找…
 
-[interface.menu.replace]
-original=Replace...
-translation=取代…
+[interface.menu.find-in-note]
+original=Find in note
+translation=在筆記中尋找
+
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=複製為 Markdown
 
 [interface.menu.edit]
 original=Edit
@@ -2715,16 +3139,24 @@ original=Link with tab...
 translation=與分頁連結…
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=原始碼模式
+original=Source
+translation=原始碼
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=閱讀檢視模式
+original=Read
+translation=閱讀
 
 [interface.menu.add-property]
 original=Add file property
 translation=新增檔案屬性
+
+[interface.menu.add-property-short]
+original=Property
+translation=屬性
+
+[interface.menu.move]
+original=Move
+translation=移動
 
 [interface.menu.delete]
 original=Delete
@@ -2733,6 +3165,14 @@ translation=刪除
 [interface.menu.delete-file]
 original=Delete file
 translation=刪除檔案
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=建立副本
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=建立副本
 
 [interface.menu.create-file]
 original=Create this file
@@ -2753,6 +3193,10 @@ translation=在右側開啟
 [interface.menu.copy-url]
 original=Copy URL
 translation=複製網址
+
+[interface.menu.copy-link]
+original=Copy link
+translation=複製連結
 
 [interface.menu.copy]
 original=Copy
@@ -2784,7 +3228,7 @@ translation=從系統根目錄
 
 [interface.menu.copy-vault-path]
 original=from vault folder
-translation=從保管庫資料夾
+translation=從儲存庫資料夾
 
 [interface.menu.paste-as-plain-text]
 original=Paste as plain text
@@ -2816,7 +3260,7 @@ translation=移至新視窗
 
 [interface.menu.open-in-browser]
 original=Open external link
-translation=在瀏覽器開啟
+translation=開啟外部連結
 
 [interface.menu.stack-tabs]
 original=Stack tabs
@@ -2872,10 +3316,10 @@ translation=於資料夾內建立新的 Obsidian 儲存庫。
 
 [interface.start-screen.option-connect-obsidian-sync]
 original=Open vault from Obsidian Sync
-translation=連接至 Obsidian Sync
+translation=從 Obsidian Sync 開啟儲存庫
 
 [interface.start-screen.option-connect-obsidian-sync-description]
-original=Set up a synced vault with existing remote vault.
+original=Set up a synced vault with an existing remote vault.
 translation=設定與現有遠端儲存庫同步的儲存庫。
 
 [interface.start-screen.option-new-vault-name]
@@ -2890,13 +3334,25 @@ translation=選擇適當的儲存庫名稱。
 original=Location
 translation=位置
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=選擇置放儲存庫的位置。
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=預設設定
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=您的新儲存庫會放在：
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=其他儲存庫的設定
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=使用預設設定，不包含任何外掛或主題。
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=複製設定、外掛、主題、程式碼片段和快速鍵，但不會複製已開啟的分頁和書籤。
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=無法從其他儲存庫複製部分設定。此儲存庫已使用成功複製的設定開啟。
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2920,7 +3376,7 @@ translation=已存在相同名稱的儲存庫。
 
 [interface.start-screen.msg-error-nested]
 original=Cannot move vault into a subfolder of itself.
-translation=無法將儲存庫移至其子資料夾。
+translation=無法將儲存庫移至其自身的子資料夾。
 
 [interface.start-screen.msg-error-rename-open]
 original=Can't rename a currently open vault.
@@ -2960,7 +3416,7 @@ translation=成功移動儲存庫。
 
 [interface.start-screen.option-remove]
 original=Remove from list
-translation=從列表中移除
+translation=從清單中移除
 
 [interface.start-screen.button-quick-start]
 original=Quick start
@@ -2982,21 +3438,29 @@ translation=連接
 original=Create
 translation=建立
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=建立儲存庫
+
 [interface.start-screen.button-back]
 original=Back
 translation=返回
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=必須輸入儲存庫名稱。
+original=Enter a name for the vault.
+translation=請輸入儲存庫名稱。
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
-translation=儲存庫名稱不以 . 結尾。
+translation=儲存庫名稱不能以 . 結尾。
+
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=此位置已有同名的資料夾。
 
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=請選擇適當的資料夾。
+original=Choose a folder for the vault.
+translation=請為儲存庫選擇資料夾。
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3008,14 +3472,14 @@ translation=指定的位置無法建立儲存庫，請確認存放位置與資�
 
 [interface.start-screen.msg-error-failed-to-open-vault]
 original=Failed to open.
-translation=開啟檔案失敗。
+translation=開啟失敗。
 
 [interface.start-screen.msg-error-remove-current-open-vault]
 original=Can't remove a currently open vault.
 translation=開啟中的儲存庫無法刪除。
 
 [interface.start-screen.option-get-help]
-original=Get Help
+original=Get help
 translation=取得協助
 
 [interface.start-screen.option-user-email]
@@ -3035,12 +3499,12 @@ original=Your password...
 translation=您的密碼……
 
 [interface.start-screen.button-sign-in]
-original=Sign in
+original=Log in
 translation=登入
 
 [interface.start-screen.button-setup]
-original=Setup
-translation=設置
+original=Set up
+translation=設定
 
 [interface.start-screen.option-connect-vault-desc]
 original=Create a synced vault on this device.
@@ -3056,7 +3520,7 @@ translation=這是與您共享的遠端儲存庫。
 
 [interface.start-screen.mobile.label-start-screen]
 original=Your thoughts are yours.
-translation=您的想法是自己的。
+translation=您的想法屬於您自己。
 
 [interface.start-screen.mobile.label-synced]
 original=synced
@@ -3076,7 +3540,7 @@ translation=推薦
 
 [interface.start-screen.mobile.label-start-screen-desc]
 original=Obsidian stores notes on your device, so you can access them quickly and privately, even offline.\nYour data is stored in a secure local folder called a **vault**.
-translation=Obsidian將筆記存放在你的設備裡，因此您可快速且私密的存取，即使在離線狀態下。\n您的資料被安全存放在稱為 **vault** 的本地資料夾裡。
+translation=Obsidian 將筆記存放在您的裝置裡，因此即使在離線狀態下，您也可以快速且私密地存取。\n您的資料存放在稱為 **儲存庫** 的安全本機資料夾裡。
 
 [interface.start-screen.mobile.option-create]
 original=Create a vault
@@ -3088,11 +3552,11 @@ translation=使用已存在的儲存庫
 
 [interface.start-screen.mobile.label-sync-intro]
 original=To access your notes on other devices you need to set up sync.
-translation=若要在其他設備存取筆記，您必須設定同步。
+translation=若要在其他裝置存取筆記，您必須設定同步。
 
 [interface.start-screen.mobile.label-sync-intro-desc]
 original=Because Obsidian stores your notes on your devices, you'll need to set up sync if you want to access your notes on another phone or computer.\nYou can set up sync now, or just start writing and set it up later.
-translation=因為 Obsidian 將筆記存放在您的設備內，如果您想在其他手機或電腦存取筆記時，您必須設定同步。\n您可以馬上設定同步，或先開始寫筆記而稍後再設定同步。
+translation=因為 Obsidian 將筆記存放在您的裝置內，如果您想在其他手機或電腦存取筆記時，您必須設定同步。\n您可以馬上設定同步，或先開始寫筆記而稍後再設定同步。
 
 [interface.start-screen.mobile.option-setup-sync]
 original=Set up sync
@@ -3100,7 +3564,7 @@ translation=設定同步
 
 [interface.start-screen.mobile.option-skip]
 original=Continue without sync
-translation=先行略過
+translation=不使用同步並繼續
 
 [interface.start-screen.mobile.option-skip-short]
 original=Skip
@@ -3108,7 +3572,7 @@ translation=略過
 
 [interface.start-screen.mobile.label-vault-create]
 original=Configure your new vault.
-translation=為儲存庫命名。
+translation=設定您的新儲存庫。
 
 [interface.start-screen.mobile.button-create]
 original=Create vault
@@ -3120,7 +3584,7 @@ translation=同步設定
 
 [interface.start-screen.mobile.label-sync-setup-desc]
 original=Create a synced vault on your Obsidian account so you can access your data from other devices.
-translation=用你的Obsidian帳號建立同步的儲存庫，讓你能在其他設備存取資料。
+translation=用您的 Obsidian 帳號建立同步的儲存庫，讓您能在其他裝置存取資料。
 
 [interface.start-screen.mobile.label-remote-vault-create]
 original=Sync encryption
@@ -3128,11 +3592,11 @@ translation=同步加密
 
 [interface.start-screen.mobile.option-encryption-custom]
 original=End-to-end encryption
-translation=點對點加密
+translation=端對端加密
 
 [interface.start-screen.mobile.option-encryption-custom-desc]
 original=Offers the strongest security but requires you to safely store your encryption password
-translation=提供最強安全性，但需要你妥善保存密碼
+translation=提供最強安全性，但需要您妥善保存加密密碼
 
 [interface.start-screen.mobile.option-encryption-managed]
 original=Standard encryption
@@ -3140,22 +3604,22 @@ translation=標準加密
 
 [interface.start-screen.mobile.option-encryption-managed-desc]
 original=Uses a key managed by Obsidian to protect your data in transit and on our servers.
-translation=使用 Obsidian 管理的金鑰，在與主機傳輸時保護你的資料。
+translation=使用 Obsidian 管理的金鑰，在傳輸過程中及我們的主機上保護您的資料。
 
 [interface.start-screen.mobile.label-sync-settings]
-original=Sync Settings
+original=Sync settings
 translation=同步設定
 
 [interface.start-screen.mobile.label-sync-settings-desc]
 original=Do you want to exclude any folders or files when syncing to this device?
-translation=同步設備時有需要排除的資料或檔案嗎？
+translation=同步至此裝置時，有需要排除的資料夾或檔案嗎？
 
 [interface.start-screen.mobile.button-start]
 original=Start syncing
 translation=開始同步
 
 [interface.start-screen.mobile.label-sign-in-or-sign-up]
-original=Create an Obsidian account or sign in
+original=Create an Obsidian account or log in
 translation=建立 Obsidian 帳號或登入
 
 [interface.start-screen.mobile.option-sign-up]
@@ -3163,24 +3627,24 @@ original=Sign up
 translation=註冊
 
 [interface.start-screen.mobile.option-sign-in]
-original=Sign in
+original=Log in
 translation=登入
 
 [interface.start-screen.mobile.button-resend-email]
-original=Re-send email
-translation=重寄 email
+original=Resend email
+translation=重寄電子郵件
 
 [interface.start-screen.mobile.label-remote-vault-options]
-original=You have existing Sync vaults
-translation=同步的儲存庫已經存在
+original=You have existing remote vaults
+translation=您已有遠端儲存庫
 
 [interface.start-screen.mobile.label-remote-vault-options-desc]
-original=Do you want to create a new vault or connect to an existing synced vault?
-translation=要建立新的儲存庫或連接到已存在的同步儲存庫？
+original=Do you want to create a new vault or connect to an existing remote vault?
+translation=要建立新的儲存庫或連接到現有的遠端儲存庫？
 
 [interface.start-screen.mobile.option-remote-create]
-original=Create new Sync vault
-translation=建立新的同步儲存庫
+original=Create new remote vault
+translation=建立新的遠端儲存庫
 
 [interface.start-screen.mobile.option-remote-choose]
 original=Choose an existing vault
@@ -3220,15 +3684,15 @@ translation=應用程式儲存空間
 
 [interface.start-screen.mobile.label-app-storage-desc1]
 original=Your data will not be accessible to other apps.
-translation=其他應用程式將無法存取你的資料。
+translation=其他應用程式將無法存取您的資料。
 
 [interface.start-screen.mobile.label-app-storage-desc2]
 original=Android will delete your data if you uninstall Obsidian.
-translation=如果你解除安裝 Obsidian，Android 將會刪除你的資料。
+translation=如果您解除安裝 Obsidian，Android 將會刪除您的資料。
 
 [interface.start-screen.mobile.label-vault-location-desc]
 original=Your new vault will be placed in {{vaultLocation}}
-translation=你的新儲存庫將放置於 {{vaultLocation}}
+translation=您的新儲存庫將放置於 {{vaultLocation}}
 
 [interface.start-screen.mobile.label-region-selection]
 original=Region
@@ -3239,8 +3703,8 @@ original=Choose a server region near you to make syncing faster.
 translation=選擇靠近的主機區域以使同步更快速。
 
 [interface.start-screen.mobile.label-encryption-key]
-original=Encryption key
-translation=加密金鑰
+original=Encryption password
+translation=加密密碼
 
 [interface.start-screen.mobile.label-encryption-key-help]
 original=This password cannot be changed later. If you forget your password, any remote data on Sync servers will be inaccessible forever.
@@ -3260,11 +3724,11 @@ translation=選擇儲存庫
 
 [interface.start-screen.mobile.label-remote-vault-selection-desc]
 original=Your account **{{email}}** has existing vaults you can connect to.
-translation=你的帳號 **{{email}}** 能連接的已存在儲存庫
+translation=您的帳號 **{{email}}** 有可以連接的現有儲存庫。
 
 [interface.start-screen.mobile.label-sign-in]
-original=Sign in to your Obsidian account
-translation=用你的 Obsidian 帳號登入
+original=Log in to your Obsidian account
+translation=用您的 Obsidian 帳號登入
 
 [interface.start-screen.mobile.label-forgot-password]
 original=Forgot password
@@ -3276,15 +3740,15 @@ translation=重置密碼
 
 [interface.start-screen.mobile.msg-password-reset]
 original=We have sent an email to {{email}} to reset your password.
-translation=已寄出電子郵件到 {{email}} 以重置你的密碼。
+translation=已寄出電子郵件到 {{email}} 以重置您的密碼。
 
 [interface.start-screen.mobile.label-sync-method-selection]
 original=Choose how to sync your notes
-translation=選擇如何同步你的筆記
+translation=選擇如何同步您的筆記
 
 [interface.start-screen.mobile.label-sync-method-selection-desc]
 original=To use Obsidian on your devices you will need to sync your data.
-translation=要在設備上使用 Obsidian，必須同步你的資料。
+translation=要在裝置上使用 Obsidian，必須同步您的資料。
 
 [interface.start-screen.mobile.label-sync-pro1]
 original=Seamless across every device and OS.
@@ -3292,7 +3756,7 @@ translation=在所有裝置和作業系統上都能無縫運作。
 
 [interface.start-screen.mobile.label-sync-pro2]
 original=Secured with the strongest end-to-end encryption standard.
-translation=使用最強大的點對點加密標準確保安全。
+translation=使用最強大的端對端加密標準確保安全。
 
 [interface.start-screen.mobile.label-sync-pro3]
 original=Requires a paid subscription.
@@ -3312,7 +3776,7 @@ translation=需要第三方外掛或工具。
 
 [interface.start-screen.mobile.label-third-party-desc2]
 original=May not be encrypted by default.
-translation=可能預設無法加密。
+translation=預設可能未加密。
 
 [interface.start-screen.mobile.opt-use-obsidian-sync]
 original=Use Obsidian Sync
@@ -3336,7 +3800,7 @@ translation=使用已支援的同步方法
 
 [interface.start-screen.mobile.label-sync-restore]
 original=Where is your vault located?
-translation=你的儲存庫位置？
+translation=您的儲存庫位於何處？
 
 [interface.start-screen.mobile.label-other]
 original=Other
@@ -3348,7 +3812,7 @@ translation=第三方同步
 
 [interface.start-screen.mobile.label-local-folder]
 original=On this device
-translation=在此設備上
+translation=在此裝置上
 
 [interface.start-screen.mobile.option-connect-icloud]
 original=Connect to iCloud
@@ -3371,20 +3835,20 @@ original=Other syncing methods
 translation=其他同步方法
 
 [interface.start-screen.mobile.label-sync-other-desc]
-original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced set up.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
-translation=Obsidian 正式支援兩種同步方法：**Obsidian Sync** and **iCloud**.\nH不過，由於 Obsidian 讓您控制資料，因此您可以使用其他同步選項。\n這些選項包括可能需要進階設定的第三方外掛程式和其他工具。\n若要使用其他同步方法，請**建立儲存庫**，並遵循外掛程式或第三方同步供應商提供的指示。
+original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced setup.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
+translation=Obsidian 正式支援兩種同步方法：**Obsidian Sync** 與 **iCloud**。\n不過，由於 Obsidian 讓您控制資料，因此您可以使用其他同步選項。\n這些選項包括可能需要進階設定的第三方外掛程式和其他工具。\n若要使用其他同步方法，請**建立儲存庫**，並遵循外掛程式或第三方同步供應商提供的指示。
 
 [interface.start-screen.mobile.label-email-entry]
 original=Enter your email
-translation=輸入你的 email
+translation=輸入您的電子郵件地址
 
 [interface.start-screen.mobile.label-email-entry-desc]
 original=Your email is required to create an Obsidian account.
-translation=需要你的電子郵件以建立 Obsidian 帳號。
+translation=需要您的電子郵件地址以建立 Obsidian 帳號。
 
 [interface.start-screen.mobile.label-signup]
 original=Enter your name and password
-translation=輸入你的名稱與密碼
+translation=輸入您的名稱與密碼
 
 [interface.start-screen.mobile.email-verification]
 original=Connect to Obsidian Sync
@@ -3400,10 +3864,10 @@ translation=未偵測到您的 iCloud 儲存庫。這可能是由於以下任何
 
 [interface.start-screen.mobile.icloud-missing-reason1]
 original=Your vault is on a different iCloud account than the one you are currently signed into on this device.
-translation=您的儲存庫與您目前在此裝置上登入的 iCloud 帳戶不同。
+translation=您的儲存庫所在的 iCloud 帳號，與您目前在此裝置上登入的帳號不同。
 
 [interface.start-screen.mobile.icloud-missing-reason2]
-original=Your vault is not stored on the top-level Obsidian folder of your iCloud Drive.
+original=Your vault is not stored in the top-level Obsidian folder of your iCloud Drive.
 translation=您的儲存庫並非儲存在 iCloud Drive 的頂層 Obsidian 資料夾中。
 
 [interface.start-screen.mobile.i-cloud-unsupported]
@@ -3440,7 +3904,7 @@ translation=儲存庫位置必須是資料夾
 
 [interface.start-screen.mobile.label-icloud-disabled]
 original=You cannot access or create vaults in iCloud because it's disabled for Obsidian.
-translation=由於 Obsidian 的 iCloud 存取功能已停用，您無法存取或建立 iCloud 中的保管庫。
+translation=由於 Obsidian 的 iCloud 存取功能已停用，您無法存取或建立 iCloud 中的儲存庫。
 
 [interface.start-screen.mobile.button-setup-obsidian-sync]
 original=Set up Obsidian Sync
@@ -3448,11 +3912,11 @@ translation=設定 Obsidian Sync
 
 [interface.start-screen.mobile.label-vault-in-app-folder]
 original=This vault is located in the Obsidian app folder.
-translation=此保管庫位於 Obsidian 應用程式資料夾中。
+translation=此儲存庫位於 Obsidian 應用程式資料夾中。
 
 [interface.start-screen.mobile.label-vault-located-at]
 original=This vault is located at {{path}}
-translation=此保管庫位於 {{path}}
+translation=此儲存庫位於 {{path}}
 
 [interface.start-screen.mobile.label-stored-in-i-cloud]
 original=iCloud
@@ -3479,32 +3943,48 @@ original=Disabled
 translation=已停用
 
 [interface.start-screen.mobile.label-slow-community-plugins]
-original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try restricted mode.
-translation=上次載入社群外掛花費了 {{seconds}} 秒。如果此保管庫開啟緩慢，請嘗試使用受限模式。
+original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try Restricted mode.
+translation=上次載入社群外掛花費了 {{seconds}} 秒。如果此儲存庫開啟緩慢，請嘗試使用受限模式。
 
 [interface.start-screen.mobile.label-open-incomplete]
 original=This vault didn't finish opening last time.
-translation=此保管庫上次未完成開啟。
+translation=此儲存庫上次未完成開啟。
 
 [interface.start-screen.mobile.label-open-incomplete-try-restricted]
-original=This vault didn't finish opening last time. If it keeps happening, try restricted mode.
-translation=此保管庫上次未完成開啟。如果持續發生此情況，請嘗試使用受限模式。
+original=This vault didn't finish opening last time. If it keeps happening, try Restricted mode.
+translation=此儲存庫上次未完成開啟。如果持續發生此情況，請嘗試使用受限模式。
 
 [interface.start-screen.mobile.button-open-vault]
 original=Open vault
-translation=開啟保管庫
+translation=開啟儲存庫
 
 [interface.start-screen.mobile.button-open-vault-restricted]
-original=Open vault in restricted mode
-translation=以受限模式開啟保管庫
+original=Open vault in Restricted mode
+translation=以受限模式開啟儲存庫
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=待處理的操作
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation={{vault}} 的待處理操作
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=捨棄操作
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=此連結指向名為「{{vault}}」的儲存庫，但這部裝置上沒有該儲存庫。
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
-translation=重新命名保管庫⋯
+translation=重新命名儲存庫⋯
 
 [interface.start-screen.mobile.menu-opt-forget-vault]
 original=Forget vault...
-translation=忘記保管庫⋯
+translation=忘記儲存庫⋯
 
 [interface.start-screen.mobile.menu-opt-move-to-device-storage]
 original=Move to device storage...
@@ -3512,19 +3992,19 @@ translation=移至裝置儲存空間⋯
 
 [interface.start-screen.mobile.menu-opt-delete-vault]
 original=Delete vault...
-translation=刪除保管庫⋯
+translation=刪除儲存庫⋯
 
 [interface.start-screen.mobile.label-rename-vault]
 original=Rename vault “{{name}}”
-translation=重新命名保管庫「{{name}}」
+translation=重新命名儲存庫「{{name}}」
 
 [interface.start-screen.mobile.label-delete-vault]
 original=Delete vault “{{name}}”
-translation=刪除保管庫「{{name}}」
+translation=刪除儲存庫「{{name}}」
 
 [interface.start-screen.mobile.label-delete-vault-warning]
 original=Deleting this vault will delete all files in it.
-translation=刪除此保管庫將刪除其中的所有檔案。
+translation=刪除此儲存庫將刪除其中的所有檔案。
 
 [interface.start-screen.mobile.label-delete-vault-confirm]
 original=This action is irreversible. Please confirm you want to delete it.
@@ -3532,11 +4012,11 @@ translation=此操作無法復原。請確認您要將其刪除。
 
 [interface.start-screen.mobile.label-forget-vault]
 original=Forget vault “{{name}}”
-translation=忘記保管庫「{{name}}」
+translation=忘記儲存庫「{{name}}」
 
 [interface.start-screen.mobile.label-forget-vault-desc]
 original=Forgetting this vault will remove it from the list of vaults without deleting any files.
-translation=忘記此保管庫會將其從保管庫清單中移除，但不會刪除任何檔案。
+translation=忘記此儲存庫會將其從儲存庫清單中移除，但不會刪除任何檔案。
 
 [interface.start-screen.mobile.button-forget]
 original=Forget
@@ -3552,7 +4032,7 @@ translation=您的 Android 裝置尚未更新至最新版本，必須更新才�
 
 [interface.start-screen.mobile.msg-invalid-vault-name-characters]
 original=Vault name cannot contain any of these characters: 
-translation=保管庫名稱不能包含下列任何字元：
+translation=儲存庫名稱不能包含下列任何字元：
 
 [interface.start-screen.mobile.msg-no-location-permission]
 original=Obsidian does not have permission to access this location
@@ -3560,7 +4040,7 @@ translation=Obsidian 沒有存取此位置的權限
 
 [interface.start-screen.mobile.msg-delete-failed]
 original=Failed to delete vault.
-translation=無法刪除保管庫。
+translation=無法刪除儲存庫。
 
 [interface.start-screen.mobile.msg-moving-vault]
 original=Moving from {{from}} to {{to}}
@@ -3568,7 +4048,7 @@ translation=正在從 {{from}} 移至 {{to}}
 
 [interface.start-screen.mobile.msg-move-old-copy-not-deleted]
 original=The vault was moved, but the old copy in the Obsidian app folder could not be deleted.
-translation=保管庫已移動，但無法刪除 Obsidian 應用程式資料夾中的舊副本。
+translation=儲存庫已移動，但無法刪除 Obsidian 應用程式資料夾中的舊副本。
 
 [interface.starter-content.welcome-filename]
 original=Welcome
@@ -3576,7 +4056,7 @@ translation=歡迎
 
 [interface.starter-content.welcome-file-content]
 original=This is your new *vault*.\n\nMake a note of something, [[create a link]], or try [the Importer](obsidian://show-plugin?id=obsidian-importer)!\n\nWhen you're ready, delete this note and make the vault your own.
-translation=這是你的新*保管庫*。\n\n記下一些內容、[[建立連結]]，或試試[匯入外掛](obsidian://show-plugin?id=obsidian-importer)！\n\n準備好後，請刪除此筆記，讓這個保管庫成為你自己的空間。
+translation=這是您的新*儲存庫*。\n\n記下一些內容、[[建立連結]]，或試試[匯入外掛](obsidian://show-plugin?id=obsidian-importer)！\n\n準備好後，請刪除此筆記，讓這個儲存庫成為您自己的空間。
 
 [interface.drag-and-drop.insert-link-here]
 original=Insert link here
@@ -3589,14 +4069,6 @@ translation=在此插入連結
 [interface.drag-and-drop.move-into-folder]
 original=Move into “{{folder}}”
 translation=搬移至「{{folder}}」
-
-[interface.drag-and-drop.star-this-file]
-original=Star this file
-translation=收藏本檔案
-
-[interface.drag-and-drop.star-these-files]
-original=Star these files
-translation=收藏這些檔案
 
 [interface.drag-and-drop.open-in-this-tab]
 original=Open in this tab
@@ -3635,8 +4107,8 @@ original=Reload app
 translation=重新載入應用程式
 
 [interface.start-up.button-reload-app-in-safe-mode]
-original=Reload app in Restricted Mode
-translation=重新載入應用程式進安全模式
+original=Reload app in Restricted mode
+translation=以受限模式重新載入應用程式
 
 [interface.start-up.button-open-another-vault]
 original=Open another vault
@@ -3647,7 +4119,7 @@ original=Loading plugins...
 translation=正在載入外掛程式……
 
 [interface.start-up.msg-plugin-hang]
-original=Plugin “{{plugin}}” is taking long to load. 
+original=Plugin “{{plugin}}” is taking a long time to load. 
 translation=載入外掛「{{plugin}}」時耗時較久。
 
 [interface.start-up.loading-vault]
@@ -3670,6 +4142,26 @@ translation=正在載入快取……
 original=Loading workspace...
 translation=正在載入工作區……
 
+[interface.mobile.new-menu.title]
+original=New
+translation=新增
+
+[interface.mobile.new-menu.note]
+original=Note
+translation=筆記
+
+[interface.mobile.new-menu.base]
+original=Base
+translation=Base
+
+[interface.mobile.new-menu.canvas]
+original=Canvas
+translation=畫布
+
+[interface.mobile.new-menu.capture]
+original=Capture
+translation=擷取
+
 [interface.mobile.action-import]
 original=Import into vault
 translation=匯入至儲存庫
@@ -3680,11 +4172,11 @@ translation=將文字新增到檔案:
 
 [interface.mobile.action-choose-file-to-insert]
 original=Choose a file...
-translation=選擇檔案以插入
+translation=選擇檔案…
 
 [interface.mobile.action-insert-text-into-file]
 original={{filename}}
-translation=將文字插入 {{filename}}
+translation={{filename}}
 
 [interface.mobile.action-insert-link-into-file]
 original=Insert link into “{{filename}}”
@@ -3699,7 +4191,7 @@ original=Importing...
 translation=匯入中…
 
 [interface.mobile.msg-import-success]
-original=Import success
+original=Import successful
 translation=匯入成功
 
 [interface.mobile.msg-failed-to-import-file]
@@ -3716,7 +4208,7 @@ translation=回饋
 
 [interface.mobile.feedback.label-feedback-desc]
 original=Are you enjoying Obsidian? Help us by giving it a rating.
-translation=您正在享受使用 Obsidian 嗎？幫助我們為它評分。
+translation=您喜歡使用 Obsidian 嗎？請為它評分來幫助我們。
 
 [interface.mobile.feedback.action-rate]
 original=Rate the app
@@ -3816,7 +4308,7 @@ translation=聚焦到右側的分頁群組
 
 [commands.toggle-pin]
 original=Toggle pin
-translation=釘選切換
+translation=切換釘選
 
 [commands.split-right]
 original=Split right
@@ -3856,27 +4348,27 @@ translation=更改主題...
 
 [commands.change-vault]
 original=Change vault...
-translation=變更保管庫…
+translation=變更儲存庫…
 
 [commands.open-vault]
 original=Open vault...
-translation=開啟保管庫…
+translation=開啟儲存庫…
 
 [commands.open-file]
 original=Open file from outside the vault...
-translation=從保管庫外部開啟檔案…
+translation=從儲存庫外部開啟檔案…
 
 [commands.manage-vaults]
 original=Manage vaults
-translation=管理保管庫
+translation=管理儲存庫
 
-[commands.search-current-file]
-original=Search current file
-translation=在目前筆記中查詢
+[commands.find-in-view]
+original=Find in view
+translation=在目前檢視中尋找
 
 [commands.search-replace-current-file]
-original=Search & replace in current file
-translation=在目前筆記中查詢並取代
+original=Find and replace in note
+translation=在筆記中尋找並取代
 
 [commands.add-property]
 original=Add file property
@@ -3911,8 +4403,8 @@ original=Toggle editing/reading view
 translation=切換編輯/閱讀檢視模式
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=切換實際預覽/原始碼模式
+original=Toggle source mode
+translation=切換原始碼模式
 
 [commands.delete-current-file]
 original=Delete current file
@@ -3928,7 +4420,7 @@ translation=新增視窗
 
 [commands.show-trash]
 original=Show trash
-translation=顯示垃圾檔案
+translation=顯示垃圾桶
 
 [commands.close-all-tabs]
 original=Close all tabs
@@ -3963,8 +4455,8 @@ original=Toggle right sidebar
 translation=收合/展開右側邊欄
 
 [commands.toggle-default-new-tab-mode]
-original=Toggle default mode for new tabs
-translation=切換新分頁的預設模式
+original=Toggle default view for new tabs
+translation=切換新分頁的預設檢視模式
 
 [commands.add-cursor-above]
 original=Add cursor above
@@ -3976,11 +4468,11 @@ translation=於下方新增游標
 
 [commands.focus-editor]
 original=Focus on last note
-translation=移至編輯區
+translation=聚焦到最近的筆記
 
 [commands.toggle-fold-properties]
 original=Toggle fold properties in current file
-translation=切換目前檔案的收合屬性
+translation=收合/展開目前檔案的屬性
 
 [commands.toggle-fold]
 original=Toggle fold on the current line
@@ -3988,11 +4480,11 @@ translation=收合/展開目前行
 
 [commands.fold-all]
 original=Fold all headings and lists
-translation=收合所有標題和列表
+translation=收合所有標題和清單
 
 [commands.unfold-all]
 original=Unfold all headings and lists
-translation=展開所有標題和列表
+translation=展開所有標題和清單
 
 [commands.fold-more]
 original=Fold more
@@ -4004,11 +4496,11 @@ translation=收合較少
 
 [commands.swap-line-up]
 original=Move line up
-translation=與上一行互換
+translation=將此行上移
 
 [commands.swap-line-down]
 original=Move line down
-translation=與下一行互換
+translation=將此行下移
 
 [commands.remove-heading]
 original=Remove heading
@@ -4020,23 +4512,23 @@ translation=設為標題 {{level}}
 
 [commands.toggle-bold]
 original=Toggle bold
-translation=切換所選文字的粗體效果
+translation=切換粗體
 
 [commands.toggle-italics]
 original=Toggle italic
-translation=切換所選文字的斜體效果
+translation=切換斜體
 
 [commands.toggle-highlight]
 original=Toggle highlight
-translation=切換所選文字的突顯效果
+translation=切換醒目提示
 
 [commands.toggle-highlight-color]
 original=Toggle {{color, lowercase}} highlight
-translation=切換{{color, lowercase}}反白
+translation=切換{{color, lowercase}}醒目提示
 
 [commands.toggle-comments]
 original=Toggle comment
-translation=切換所選文字的註解
+translation=切換註解
 
 [commands.clear-formatting]
 original=Clear formatting
@@ -4044,11 +4536,11 @@ translation=清除格式
 
 [commands.insert-link]
 original=Insert Markdown link
-translation=插入連結
+translation=插入 Markdown 連結
 
 [commands.toggle-spellcheck]
 original=Toggle spellcheck
-translation=切換拼寫檢查
+translation=切換拼字檢查
 
 [commands.delete-paragraph]
 original=Delete paragraph
@@ -4056,15 +4548,15 @@ translation=刪除段落
 
 [commands.toggle-checklist]
 original=Toggle checkbox status
-translation=切換待辦事項狀態
+translation=切換核取方塊狀態
 
 [commands.cycle-list-checklist]
 original=Cycle bullet/checkbox
-translation=切換要點/核取方塊
+translation=切換項目符號/核取方塊
 
 [commands.insert-callout]
 original=Insert callout
-translation=插入註標 (callout)
+translation=插入標註
 
 [commands.insert-code-block]
 original=Insert code block
@@ -4088,11 +4580,11 @@ translation=插入註腳
 
 [commands.edit-file-title]
 original=Rename file
-translation=編輯檔案標題
+translation=重新命名檔案
 
 [commands.copy-path]
 original=Copy current file path from vault folder
-translation=複製檔案路徑
+translation=從儲存庫資料夾複製目前檔案路徑
 
 [commands.copy-full-path]
 original=Copy current file path from system root
@@ -4100,7 +4592,7 @@ translation=從系統根目錄複製目前檔案路徑
 
 [commands.copy-url]
 original=Copy Obsidian URL for current file
-translation=複製 Obsidian 網址
+translation=複製目前檔案的 Obsidian 網址
 
 [commands.export-pdf]
 original=Export to PDF...
@@ -4116,7 +4608,7 @@ translation=復原已關閉的分頁
 
 [commands.context-menu]
 original=Show context menu under cursor
-translation=顯示游標下的特色選單
+translation=顯示游標下的右鍵選單
 
 [commands.show-debug-info]
 original=Show debug info
@@ -4128,7 +4620,7 @@ translation=開啟沙盒儲存庫
 
 [commands.always-on-top]
 original=Toggle window always on top
-translation=視窗永遠置頂開關
+translation=切換視窗永遠置頂
 
 [commands.increase-font-size]
 original=Increase font size
@@ -4152,15 +4644,15 @@ translation=重設縮放等級
 
 [commands.toggle-preview]
 original=Toggle reading view
-translation=切換編輯/預覽模式
+translation=切換閱讀檢視
 
 [commands.move-to-new-window]
 original=Move current tab to new window
-translation=移動目前窗格至新視窗
+translation=移動目前分頁至新視窗
 
 [commands.open-in-new-window]
 original=Open current tab in new window
-translation=在新視窗開啟目前窗格
+translation=在新視窗開啟目前分頁
 
 [commands.rename-current-file]
 original=Rename current file
@@ -4184,7 +4676,7 @@ translation=前往第 {{n}} 個分頁
 
 [commands.show-release-notes]
 original=Show release notes
-translation=顯示版本資訊
+translation=顯示發行記錄
 
 [dialogue.label-link-affected]
 original=This will affect {{links}} in {{files}}.
@@ -4276,7 +4768,7 @@ translation=本筆記並無外部附件。
 
 [dialogue.label-downloaded-attachments]
 original=Downloaded {{count}} attachment.
-translation=下載 {{count}} 個附件。
+translation=已下載 {{count}} 個附件。
 
 [dialogue.label-downloaded-attachments_plural]
 original=Downloaded {{count}} attachments.
@@ -4364,7 +4856,7 @@ translation=更新
 
 [dialogue.button-undo]
 original=Undo
-translation=放棄變動
+translation=復原
 
 [dialogue.preparing-pdf]
 original=Preparing PDF...
@@ -4372,7 +4864,7 @@ translation=正在準備 PDF……
 
 [dialogue.label-rename-file]
 original=Note title
-translation=重新命名
+translation=筆記標題
 
 [dialogue.label-rename-file-generic]
 original=File name
@@ -4420,7 +4912,7 @@ translation=區塊 ID 不能空白
 
 [dialogue.msg-block-id-invalid]
 original=Block ID can only contain alphanumeric characters or dash
-translation=區塊 ID 只能含有字母或減號
+translation=區塊 ID 只能含有英文字母、數字或連字號
 
 [dialogue.label-rename-heading]
 original=Rename heading
@@ -4486,17 +4978,13 @@ translation=關閉分頁
 original=Close Window
 translation=關閉視窗
 
-[menu-items.find]
-original=Find
-translation=尋找
-
 [menu-items.replace]
 original=Replace
 translation=取代
 
 [menu-items.insert-callout]
 original=Callout
-translation=註標
+translation=標註
 
 [menu-items.insert-markdown-link]
 original=Markdown Link
@@ -4512,11 +5000,11 @@ translation=標題 {{level}}
 
 [menu-items.no-heading]
 original=Body
-translation=無標題
+translation=內文
 
 [menu-items.insert-quote]
 original=Quote
-translation=引文
+translation=引用
 
 [menu-items.export-pdf]
 original=Export To PDF...
@@ -4542,21 +5030,21 @@ translation=表格
 original=Footnote
 translation=註腳
 
-[menu-items.inline-title]
-original=Inline title
-translation=行內標題
+[menu-items.properties]
+original=Properties
+translation=屬性
 
-[menu-items.line-numbers]
-original=Line numbers
-translation=行號
+[menu-items.backlinks]
+original=Backlinks
+translation=反向連結
 
 [menu-items.toggle-bullet-list]
 original=Bullet List
-translation=無序清單
+translation=項目符號清單
 
 [menu-items.toggle-numbered-list]
 original=Numbered List
-translation=有序清單
+translation=編號清單
 
 [menu-items.toggle-checklist]
 original=Task List
@@ -4584,7 +5072,7 @@ translation=公式
 
 [menu-items.toggle-highlight]
 original=Highlight
-translation=反白
+translation=醒目提示
 
 [menu-items.toggle-strikethrough]
 original=Strikethrough
@@ -4615,12 +5103,12 @@ original=Fold Less
 translation=收合較少
 
 [menu-items.source-mode]
-original=Source Mode
-translation=原始碼模式
+original=Source
+translation=原始碼
 
 [menu-items.reading-view]
-original=Reading View
-translation=閱讀檢視模式
+original=Read
+translation=閱讀
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4636,19 +5124,19 @@ translation=移動到新視窗
 
 [menu-items.navigate-back]
 original=Navigate Back
-translation=向後巡覽
+translation=返回
 
 [menu-items.navigate-forward]
 original=Navigate Forward
-translation=向前巡覽
+translation=前進
 
 [menu-items.toggle-left-sidebar]
 original=Left Sidebar
-translation=切換左側邊欄
+translation=左側邊欄
 
 [menu-items.toggle-right-sidebar]
 original=Right Sidebar
-translation=切換右側邊欄
+translation=右側邊欄
 
 [menu-items.toggle-ribbon]
 original=Ribbon
@@ -4664,7 +5152,7 @@ translation=向下分割
 
 [menu-items.release-notes]
 original=Release Notes
-translation=更新日誌
+translation=發行記錄
 
 [plugins.name]
 original=Plugins
@@ -4676,7 +5164,7 @@ translation=檔案瀏覽器
 
 [plugins.file-explorer.desc]
 original=Browse the files and folders in your vault.
-translation=查看儲存庫中的所有檔案。
+translation=瀏覽儲存庫中的檔案與資料夾。
 
 [plugins.file-explorer.action-open]
 original=Open file explorer
@@ -4723,15 +5211,15 @@ original=New folder
 translation=新增資料夾
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
+original=Sort
 translation=排序
 
 [plugins.file-explorer.action-reveal-file]
-original=Reveal file in navigation
+original=Reveal file in file explorer
 translation=在檔案瀏覽器顯示本筆記
 
 [plugins.file-explorer.action-reveal-active-file]
-original=Reveal current file in navigation
+original=Reveal current file in file explorer
 translation=在檔案瀏覽器顯示目前筆記
 
 [plugins.file-explorer.command-make-a-copy]
@@ -4740,19 +5228,19 @@ translation=建立目前檔案的複本
 
 [plugins.file-explorer.command-make-a-copy-mac]
 original=Duplicate current file
-translation=複製當前檔案
+translation=建立目前檔案的副本
 
 [plugins.file-explorer.command-move-file]
 original=Move current file to another folder
-translation=搬移檔案到其他資料夾
+translation=搬移目前檔案到其他資料夾
 
 [plugins.file-explorer.action-new-folder-with-count]
 original=New folder with selection ({{count}} item)
-translation=選取的新資料夾 ({{count}} 個項目)
+translation=以選取項目建立新資料夾 ({{count}} 個項目)
 
 [plugins.file-explorer.action-new-folder-with-count_plural]
 original=New folder with selection ({{count}} items)
-translation=選取的新資料夾 ({{count}} 個項目)
+translation=以選取項目建立新資料夾 ({{count}} 個項目)
 
 [plugins.file-explorer.action-move-file]
 original=Move file to...
@@ -4817,14 +5305,6 @@ translation=重新命名
 [plugins.file-explorer.menu-opt-delete]
 original=Delete
 translation=刪除
-
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=建立副本
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=複製
 
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
@@ -4906,17 +5386,13 @@ translation={{count}} 項結果
 original=Search settings
 translation=搜尋設定
 
-[plugins.search.prompt-start-search]
-original=Search...
-translation=輸入並開始搜尋…
-
 [plugins.search.label-match-text]
 original=Matches text: 
 translation=符合文字：
 
 [plugins.search.label-match-regex]
 original=Matches regex: 
-translation=符合規則表達式：
+translation=符合規則運算式：
 
 [plugins.search.label-match-exact-text]
 original=Contains exact text: 
@@ -4992,7 +5468,7 @@ translation=符合任務 (完成)：
 
 [plugins.search.label-match-line]
 original=Match line: 
-translation=符合行號：
+translation=符合行：
 
 [plugins.search.label-match-block]
 original=Match block: 
@@ -5047,7 +5523,7 @@ original=Link style
 translation=連結樣式
 
 [plugins.search.option-link-style-description]
-original=Optionally turn each file result in to a link.
+original=Optionally turn each file result into a link.
 translation=選擇性的將結果中的每個檔案轉換為連結。
 
 [plugins.search.option-choice-link-style-none]
@@ -5084,7 +5560,7 @@ translation=星號 (*)
 
 [plugins.search.option-choice-list-style-numbered]
 original=Numbered
-translation=數字. 
+translation=編號
 
 [plugins.search.tooltip-clear-search]
 original=Clear search
@@ -5152,7 +5628,7 @@ translation=快速切換
 
 [plugins.quick-switcher.desc]
 original=Jump to other files with your keyboard.
-translation=輸入關鍵字即可跳轉到相應檔案（按下 Ctrl/Cmd+O 啟用此功能）。
+translation=使用鍵盤跳轉到其他檔案。
 
 [plugins.quick-switcher.short-name]
 original=Switcher
@@ -5161,6 +5637,10 @@ translation=切換
 [plugins.quick-switcher.action-open]
 original=Open quick switcher
 translation=開啟快速切換
+
+[plugins.quick-switcher.action-search-current-file-menu]
+original=Search current file menu
+translation=搜尋目前檔案的選單
 
 [plugins.quick-switcher.instruction-open-in-new-tab]
 original=to open in new tab
@@ -5174,13 +5654,29 @@ translation=以在右側開啟
 original=to create
 translation=建立
 
+[plugins.quick-switcher.label-search-file-menu]
+original=Search file menu
+translation=搜尋檔案選單
+
+[plugins.quick-switcher.button-files]
+original=Files
+translation=檔案
+
+[plugins.quick-switcher.instruction-search-menu]
+original=to search menu
+translation=以搜尋選單
+
+[plugins.quick-switcher.label-back-to-files]
+original=Back to file results from {{filename}}
+translation=從 {{filename}} 返回檔案搜尋結果
+
 [plugins.quick-switcher.label-no-note-create-new]
 original=No notes found. Enter to create a new one.
 translation=找不到本筆記。按下 Enter 鍵以建立該筆記。
 
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
-translation=輸入以切換或建立檔案……
+translation=尋找或建立筆記……
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5192,11 +5688,11 @@ translation=尚未建立，請選擇以建立
 
 [plugins.quick-switcher.option-show-existing-only]
 original=Show existing only
-translation=顯示已存在者
+translation=僅顯示已存在者
 
 [plugins.quick-switcher.option-show-existing-only-description]
 original=Only show results from existing files. Links to files that are not yet created will be hidden.
-translation=是否顯示尚未建立的檔案連結。
+translation=僅顯示現有檔案的結果。指向尚未建立檔案的連結將被隱藏。
 
 [plugins.quick-switcher.option-show-attachments]
 original=Show attachments
@@ -5220,7 +5716,7 @@ translation=關聯圖檢視
 
 [plugins.graph-view.local-name]
 original=Local graph
-translation=局部圖譜
+translation=局部關聯圖
 
 [plugins.graph-view.desc]
 original=Visualize the relationships between your notes.
@@ -5244,7 +5740,7 @@ translation={{displayText}} 的關聯圖
 
 [plugins.graph-view.label-filters]
 original=Filters
-translation=過濾設定
+translation=篩選設定
 
 [plugins.graph-view.prompt-filter-nodes]
 original=Search files...
@@ -5308,7 +5804,7 @@ translation=勾選時，不顯示未存在的檔案連結
 
 [plugins.graph-view.option-show-orphans]
 original=Orphans
-translation=孤立連結
+translation=孤立檔案
 
 [plugins.graph-view.option-show-orphans-description]
 original=Show files that are not linked to any other file
@@ -5324,7 +5820,7 @@ translation=方向箭頭
 
 [plugins.graph-view.option-show-arrows-description]
 original=Show arrows when zoomed in
-translation=連接線顯示方向箭頭
+translation=放大時顯示方向箭頭
 
 [plugins.graph-view.option-text-fade]
 original=Text fade threshold
@@ -5404,7 +5900,7 @@ translation=反向連結
 
 [plugins.backlinks.desc]
 original=Show links from other files to the current file. Backlinks can be shown in a separate view or at the bottom of the note.
-translation=在狀態列中顯示反向連結的數量。
+translation=顯示其他檔案指向目前檔案的連結。反向連結可顯示在獨立的檢視中，或顯示在筆記底部。
 
 [plugins.backlinks.action-open]
 original=Open backlinks
@@ -5412,19 +5908,15 @@ translation=開啟反向連結
 
 [plugins.backlinks.action-show]
 original=Show backlinks
-translation=顯示反向連結窗格
+translation=顯示反向連結
 
 [plugins.backlinks.action-open-for-current]
 original=Open backlinks for the current note
-translation=顯示目前筆記的相關連結
+translation=開啟目前筆記的反向連結
 
 [plugins.backlinks.action-toggle-backlinks-in-document]
 original=Toggle backlinks in document
 translation=在文件中切換反向連結
-
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=檔案中的反向連結
 
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
@@ -5440,7 +5932,7 @@ translation=未連結但提及本筆記的檔案
 
 [plugins.backlinks.label-show-search]
 original=Show search filter
-translation=顯示搜尋過濾內容
+translation=顯示搜尋篩選
 
 [plugins.backlinks.label-link-button-text]
 original=Link
@@ -5452,7 +5944,7 @@ translation={{displayText}} 的反向連結
 
 [plugins.backlinks.label-no-unlinked-mentions]
 original=No unlinked mentions found.
-translation=未發現文字。
+translation=找不到未連結的提及。
 
 [plugins.backlinks.ellipsis]
 original=...
@@ -5460,11 +5952,11 @@ translation=……
 
 [plugins.backlinks.option-backlink-in-document]
 original=Show backlinks at the bottom of notes
-translation=文件的反向連結
+translation=在筆記底部顯示反向連結
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=開啟新窗格時，預設顯示文件中的反向連結。
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=變更此設定會在所有已開啟的筆記分頁中顯示或隱藏反向連結，並套用為新分頁的預設值。
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -5480,7 +5972,7 @@ translation=開啟對外連結
 
 [plugins.outgoing-links.action-show]
 original=Show outgoing links
-translation=顯示對外連結窗格
+translation=顯示對外連結
 
 [plugins.outgoing-links.action-open-for-current]
 original=Open outgoing links for the current file
@@ -5500,7 +5992,7 @@ translation=找不到連結。
 
 [plugins.outgoing-links.label-unlinked-mentions]
 original=Unlinked mentions
-translation=提及的未連結
+translation=未連結的提及
 
 [plugins.outgoing-links.tooltip-link-file]
 original=Link this file
@@ -5512,7 +6004,7 @@ translation=尚未建立
 
 [plugins.tag-pane.name]
 original=Tags view
-translation=標籤窗格
+translation=標籤檢視
 
 [plugins.tag-pane.short-name]
 original=Tags
@@ -5524,7 +6016,7 @@ translation=顯示所有標籤及其出現的次數。
 
 [plugins.tag-pane.action-show]
 original=Show tags
-translation=顯示標籤窗格
+translation=顯示標籤
 
 [plugins.tag-pane.label-no-tags]
 original=No tags found.
@@ -5550,13 +6042,109 @@ translation=使用頻率 (低到高)
 original=Show nested tags
 translation=顯示巢狀標籤
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=全部折疊
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=合併標籤
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=全部展開
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} 已存在，{{oldTag}} 將合併至 {{newTag}}。
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=下列巢狀標籤也會合併：
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=下列巢狀標籤已存在，將進行合併：
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=另有 {{count}} 個
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=將變更 {{count}} 則筆記。
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=將變更 {{count}} 則筆記。
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=合併
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=正在重新命名標籤… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=已在 {{count}} 則筆記中重新命名標籤
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=已在 {{count}} 則筆記中重新命名標籤
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=已在 {{count}} 則筆記中合併標籤
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=已在 {{count}} 則筆記中合併標籤
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} 個巢狀標籤
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} 個巢狀標籤
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=無法重新命名標籤：{{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=無法修改以下 {{count}} 則筆記：
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=無法修改以下 {{count}} 則筆記：
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=無法將標籤移到自己的下層。
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=移至…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=輸入要移入的目標標籤
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=移至新標籤下
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=最上層
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=沒有相符的標籤。
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=移至 {{tag}} 下
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=移至最上層
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5584,7 +6172,7 @@ translation=屬性檢視
 
 [plugins.properties.desc]
 original=Show the metadata for your files in the sidebar.
-translation=顯示您的檔案的中繼資料。
+translation=在側邊欄中顯示您的檔案的中繼資料。
 
 [plugins.properties.name-global]
 original=All properties
@@ -5628,7 +6216,7 @@ translation=找不到屬性。
 
 [plugins.properties.label-invalid-properties]
 original=Invalid properties.
-translation=無誤的屬性。
+translation=無效的屬性。
 
 [plugins.properties.label-sort-by-name-a-to-z]
 original=Property name (A to Z)
@@ -5652,7 +6240,7 @@ translation=合併屬性「{{oldKey}}」為「{{newKey}}」?
 
 [plugins.properties.msg-merge-properties-warning-desc]
 original=In case of conflicts, the values will be merged or the value from “{{oldKey}}” will be used.
-translation=當發生衝突時，這些來自「{{oldKey}}」的資料會被使用。
+translation=當發生衝突時，這些值會被合併，或使用來自「{{oldKey}}」的值。
 
 [plugins.properties.action-collapse-all]
 original=Collapse all
@@ -5670,12 +6258,16 @@ translation=開啟檔案屬性
 original=Open daily note
 translation=開啟每日筆記
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=在屬性清單中顯示
+
 [plugins.page-preview.name]
 original=Page preview
 translation=頁面預覽
 
 [plugins.page-preview.desc]
-original=Hover an internal link to preview its content. In editor mode, press Ctrl/Cmd while hovering.
+original=Hover an internal link to preview its content. In editing view, press Ctrl/Cmd while hovering.
 translation=滑鼠懸停在內部連結上顯示預覽視窗。編輯模式時需按住 Ctrl/Cmd 鍵。
 
 [plugins.page-preview.label-empty-attachment]
@@ -5684,19 +6276,19 @@ translation=「{{linktext}}」無法找到。
 
 [plugins.page-preview.label-empty-note]
 original=“{{linktext}}” is not created yet. Click to create.
-translation=「{{linktext}}」未建立成功！請點擊以建立。
+translation=「{{linktext}}」尚未建立。點擊以建立。
 
 [plugins.page-preview.label-missing-footote]
 original=Footnote {{id}} not found. Click to create.
 translation=找不到註腳 {{id}}。點擊以建立。
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=編輯器
+original=Edit and Source
+translation=編輯與原始碼
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=預覽
+original=Read
+translation=閱讀
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5716,15 +6308,11 @@ translation=書籤
 
 [plugins.bookmarks.desc]
 original=Save shortcuts to files, searches, headings, and graphs.
-translation=為常用檔案和搜尋加上書籤。
+translation=儲存檔案、搜尋、標題和關聯圖的捷徑。
 
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=顯示書籤
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=全部折疊
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -5732,7 +6320,7 @@ translation=將使用中的分頁加上書籤……
 
 [plugins.bookmarks.action-new-group]
 original=New group
-translation=建立書籤群組
+translation=新群組
 
 [plugins.bookmarks.action-bookmark]
 original=Bookmark...
@@ -5811,7 +6399,7 @@ original=Untitled group
 translation=未命名群組
 
 [plugins.bookmarks.label-untitled-graph]
-original=Untitled Graph
+original=Untitled graph
 translation=未命名關聯圖
 
 [plugins.bookmarks.menu-opt-edit]
@@ -5864,7 +6452,7 @@ translation=自訂 CSS
 
 [plugins.custom-css.desc]
 original=Read and apply “obsidian.css” in the vault folder.
-translation=讀取並套用保管庫資料夾中的「obsidian.css」。
+translation=讀取並套用儲存庫資料夾中的「obsidian.css」。
 
 [plugins.custom-css.setting-community-themes]
 original=Community themes
@@ -5888,7 +6476,7 @@ translation=只有明亮主題
 
 [plugins.custom-css.label-use]
 original=Use this theme
-translation=使用
+translation=使用此主題
 
 [plugins.custom-css.label-stop-use]
 original=Stop using this theme
@@ -5972,7 +6560,7 @@ translation=正在安裝主題「{{name}}」……
 
 [plugins.custom-css.label-search-summary]
 original=Showing {{themeCount}}
-translation=顯示 {{themeCount}}：
+translation=顯示 {{themeCount}}
 
 [plugins.custom-css.label-update-available]
 original=Update available
@@ -5984,7 +6572,7 @@ translation=命令面板
 
 [plugins.command-palette.desc]
 original=Use Cmd/Ctrl+P and begin typing to invoke a command.
-translation=無需介面或快速鍵操作，輸入一個命令即可完成相應功能。
+translation=按下 Cmd/Ctrl+P 並開始輸入，即可執行命令。
 
 [plugins.command-palette.action-open]
 original=Open command palette
@@ -6006,17 +6594,33 @@ translation=選取命令...
 original=Pinned commands
 translation=已釘選命令
 
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=釘選命令
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=取消釘選命令
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=前往快速鍵設定
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=從「{{command}}」返回命令搜尋結果
+
 [plugins.markdown-format-importer.name]
 original=Format converter
 translation=Markdown 格式轉換器
 
 [plugins.markdown-format-importer.frontmatter-migration]
 original=Frontmatter migration
-translation=Frontmatter 合併
+translation=Frontmatter 遷移
 
 [plugins.markdown-format-importer.frontmatter-migration-description]
 original=Migrate frontmatter tags, aliases, and cssclasses to the strict format required by Obsidian v1.9+
-translation=合併 frontmatter 標籤, 代名, 與 cssclasses 以符合Obsidian v1.9+的嚴格格式
+translation=將 frontmatter 的標籤、別名與 cssclasses 遷移至 Obsidian v1.9+ 要求的嚴格格式
 
 [plugins.markdown-format-importer.msg-all-files-warning]
 original=Warning: the converter will convert all the files in your vault, not just the current file.
@@ -6092,7 +6696,7 @@ translation=開啟下一個每日筆記
 
 [plugins.daily-notes.action-insert-text]
 original=Today's daily note
-translation=插入文字到每日筆記
+translation=今天的每日筆記
 
 [plugins.daily-notes.action-insert-link]
 original=Insert link into daily note
@@ -6108,7 +6712,7 @@ translation=未成功建立每日筆記。找不到「{{folderOption}}」資料�
 
 [plugins.daily-notes.msg-fail-template-file]
 original=Failed to create daily note. Template file “{{template}}” not found.
-translation=未成功建立每日筆記。找不到「{{template}}」模板檔案。
+translation=未成功建立每日筆記。找不到「{{template}}」範本檔案。
 
 [plugins.daily-notes.msg-no-previous]
 original=There's no daily note before this one.
@@ -6123,8 +6727,8 @@ original=Date format
 translation=日期格式
 
 [plugins.daily-notes.option-date-format-desc]
-original=Choose how daily note are named in your vault.
-translation=選擇日記在保管庫中的命名方式。
+original=Choose how daily notes are named in your vault.
+translation=選擇每日筆記在儲存庫中的命名方式。
 
 [plugins.daily-notes.option-custom-date-format]
 original=Custom format
@@ -6140,7 +6744,7 @@ translation=無效的日期格式
 
 [plugins.daily-notes.msg-missing-folder]
 original=Daily note folder not found.
-translation=找不到日記資料夾。
+translation=找不到每日筆記資料夾。
 
 [plugins.daily-notes.label-refer-to-syntax]
 original=For more syntax, refer to 
@@ -6152,7 +6756,7 @@ translation=格式參考
 
 [plugins.daily-notes.label-syntax-live-preview]
 original=Your current syntax looks like this: 
-translation=這是參考樣式：
+translation=您目前的語法顯示為：
 
 [plugins.daily-notes.option-new-file-location]
 original=New file location
@@ -6164,11 +6768,11 @@ translation=儲存每日筆記的資料夾路徑。
 
 [plugins.daily-notes.option-template]
 original=Template file location
-translation=模板檔案位置
+translation=範本檔案位置
 
 [plugins.daily-notes.option-template-description]
 original=Choose the file to use as a template.
-translation=模板檔案的儲存路徑。
+translation=選擇要作為範本的檔案。
 
 [plugins.unique-note-creator.name]
 original=Unique note creator
@@ -6192,7 +6796,7 @@ translation=新增唯一筆記
 
 [plugins.unique-note-creator.action-add-link]
 original=Add unique internal link
-translation=添加唯一的內部鏈接
+translation=新增唯一的內部連結
 
 [plugins.unique-note-creator.option-new-file-location]
 original=New file location
@@ -6208,7 +6812,7 @@ translation=無法建立唯一筆記。找不到資料夾 “{{folderOption}}”
 
 [plugins.unique-note-creator.option-template-file]
 original=Template file location
-translation=範本檔位置
+translation=範本檔案位置
 
 [plugins.unique-note-creator.option-template-file-description]
 original=The file path to use as template.
@@ -6224,7 +6828,7 @@ translation=唯一前綴格式
 
 [plugins.unique-note-creator.msg-template-file-not-found]
 original=Failed to create unique note. Template file “{{template}}” not found.
-translation=無法建立唯一筆記。找不到模板檔案 “{{template}}”。
+translation=無法建立唯一筆記。找不到範本檔案 “{{template}}”。
 
 [plugins.unique-note-creator.msg-failed-to-generate]
 original=Failed to generate a unique note with the format “{{format}}”
@@ -6252,7 +6856,7 @@ translation=大綱
 
 [plugins.outline.desc]
 original=Show the table of contents for the current note.
-translation=顯示目前檔案或連結窗格的大綱標題。
+translation=顯示目前筆記的目錄。
 
 [plugins.outline.action-open]
 original=Open outline
@@ -6260,7 +6864,7 @@ translation=開啟大綱
 
 [plugins.outline.action-show]
 original=Show outline
-translation=顯示大綱窗格
+translation=顯示大綱
 
 [plugins.outline.action-open-for-current]
 original=Open outline of the current file
@@ -6288,15 +6892,15 @@ translation=在狀態列中顯示字數。
 
 [plugins.slides.name]
 original=Slides
-translation=幻燈片
+translation=投影片
 
 [plugins.slides.desc]
 original=Create a presentation by using “---” to separate slides.
-translation=在目前頁面中使用「---」分割出幻燈片頁面內容。
+translation=使用「---」分隔投影片以建立簡報。
 
 [plugins.slides.action-start]
 original=Start presentation
-translation=開始示範
+translation=開始簡報
 
 [plugins.audio-recorder.name]
 original=Audio recorder
@@ -6348,7 +6952,7 @@ translation=分享
 
 [plugins.open-with-default-app.action-show-in-folder]
 original=Show in system explorer
-translation=在資料夾中顯示
+translation=在系統檔案總管中顯示
 
 [plugins.open-with-default-app.action-show-in-folder-mac]
 original=Reveal in Finder
@@ -6356,15 +6960,15 @@ translation=在 Finder 中顯示
 
 [plugins.templates.name]
 original=Templates
-translation=模板
+translation=範本
 
 [plugins.templates.desc]
 original=Insert template content from a folder of template files.
-translation=在模板資料夾裡選擇要插入的模板檔案。
+translation=在範本資料夾裡選擇要插入的範本檔案。
 
 [plugins.templates.action-insert]
 original=Insert template
-translation=插入模板
+translation=插入範本
 
 [plugins.templates.action-insert-current-date]
 original=Insert current date
@@ -6376,11 +6980,11 @@ translation=插入目前時間
 
 [plugins.templates.option-template-folder-location]
 original=Template folder location
-translation=模板資料夾位置
+translation=範本資料夾位置
 
 [plugins.templates.option-template-folder-location-description]
 original=Files in this folder will be available as templates.
-translation=在這個資料夾裡的所有檔案會被視為模板檔案。
+translation=在這個資料夾裡的所有檔案會被視為範本檔案。
 
 [plugins.templates.option-template-date-format]
 original=Date format
@@ -6388,7 +6992,7 @@ translation=日期格式
 
 [plugins.templates.option-template-date-format-description]
 original={{date}} in the template file will be replaced with this value.
-translation=模板檔案內的 {{date}} 會被置換成此值。
+translation=範本檔案內的 {{date}} 會被置換成此值。
 
 [plugins.templates.option-template-date-format-description2]
 original=You can also use {{date:YYYY-MM-DD}} to override the format once.
@@ -6400,7 +7004,7 @@ translation=時間格式
 
 [plugins.templates.option-template-time-format-description]
 original={{time}} in the template file will be replaced with this value.
-translation=模板檔案內的 {{time}} 會被置換成此值。
+translation=範本檔案內的 {{time}} 會被置換成此值。
 
 [plugins.templates.option-template-time-format-description2]
 original=You can also use {{time:HH:mm}} to override the format once.
@@ -6408,27 +7012,27 @@ translation=可使用 {{time:HH:mm}} 來取代設定的時間格式。
 
 [plugins.templates.msg-no-templates-found]
 original=No templates found
-translation=無符合模板
+translation=找不到範本
 
 [plugins.templates.msg-fail-invalid-folder]
 original=Failed to list templates. Template folder is invalid.
-translation=無法列出模板清單。模板資料夾設定錯誤。
+translation=無法列出範本清單。範本資料夾設定錯誤。
 
 [plugins.templates.msg-fail-folder-not-found]
 original=Failed to list templates. Folder “{{folderOption}}” not found.
-translation=無法列出模板清單。無此資料夾：「{{folderOption}}」。
+translation=無法列出範本清單。無此資料夾：「{{folderOption}}」。
 
 [plugins.templates.msg-fail-invalid-template-properties]
 original=Unable to insert template, the properties in the template file could not be read.
-translation=無法插入模板，模板內的屬性無法讀取。
+translation=無法插入範本，範本內的屬性無法讀取。
 
 [plugins.templates.msg-no-folder-set]
 original=Failed to list templates. No template folder configured.
-translation=無法列出模板清單。模板資料夾尚未設定。
+translation=無法列出範本清單。範本資料夾尚未設定。
 
 [plugins.templates.prompt-type-template]
 original=Type name of a template...
-translation=輸入模板檔名……
+translation=輸入範本檔名……
 
 [plugins.translucency.name]
 original=Translucent window
@@ -6448,23 +7052,23 @@ translation=開啟在編輯器輸入斜線 (/) 觸發斜線命令的功能。
 
 [plugins.editor-status.name]
 original=Show editing mode in status bar
-translation=編輯器狀態
+translation=在狀態列中顯示編輯模式
 
 [plugins.editor-status.desc]
 original=Show the editing mode toggle in the status bar.
-translation=加入一個狀態列項目，用來顯示和變更目前的編輯器模式。
+translation=在狀態列中顯示編輯模式的切換按鈕。
 
 [plugins.editor-status.read]
-original=Reading
+original=Read
 translation=閱讀
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=原始碼模式
+original=Source
+translation=原始碼
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=實際預覽
+original=Edit
+translation=編輯
 
 [plugins.publish.name]
 original=Publish
@@ -6472,7 +7076,7 @@ translation=發佈
 
 [plugins.publish.desc]
 original=Host your notes online as a website, wiki or documentation.
-translation=透過 Obsidian Publish 發佈您的筆記。
+translation=將您的筆記以網站、Wiki 或文件的形式發佈到網路上。
 
 [plugins.publish.action-publish-changes]
 original=Publish changes...
@@ -6487,12 +7091,12 @@ original=You need access to the internet to publish changes.
 translation=必須連上網際網路才能發佈變動過的內容。
 
 [plugins.publish.label-publish-service-description]
-original=Obsidian Publish is an add-on paid service that lets you publish your notes online directly from Obsidian.
+original=Obsidian Publish is a paid add-on service that lets you publish your notes online directly from Obsidian.
 translation=Obsidian Publish 是附加的付費服務，讓您可以透過 Obsidian 直接將筆記發佈至網站。
 
 [plugins.publish.label-please-login]
 original=To start publishing, please log in or create a new Obsidian account.
-translation=要開始發佈，請登入或建立新的 Obsidian 帳戶。
+translation=要開始發佈，請登入或建立新的 Obsidian 帳號。
 
 [plugins.publish.label-no-publish-subscription]
 original=You do not have an Obsidian Publish subscription yet.
@@ -6539,8 +7143,8 @@ original=Site ID
 translation=網站 ID
 
 [plugins.publish.option-site-id-description]
-original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lower case letters, numbers, and dashes are allowed.
-translation=您的網站網址將會是 https://publish.obsidian.md/{站台ID}，稍後可再變更。只允許使用小寫英文字母、數字與連接號。
+original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lowercase letters, numbers, and dashes are allowed.
+translation=您的網站網址將會是 https://publish.obsidian.md/{site id}，稍後可再變更。只允許使用小寫英文字母、數字與連接號。
 
 [plugins.publish.option-site-id-placeholder]
 original=Pick a site ID
@@ -6658,10 +7262,6 @@ translation=顯示隱藏項目
 original=Manage
 translation=管理
 
-[plugins.publish.label-navigation-modal-title]
-original=Navigation
-translation=導覽
-
 [plugins.publish.label-navigation-modal-desc]
 original=Drag and drop to customize the order in which navigation items appear on your Publish site.
 translation=拖放以自訂導覽項目在您的 Publish 網站上的顯示順序。
@@ -6708,7 +7308,7 @@ translation=顯示搜尋列
 
 [plugins.publish.option-show-search-description]
 original=Display a search bar that lets the visitors search pages, aliases, and headings on your site.
-translation=在導覽上方顯示搜尋列，讓訪客能搜尋您網站的頁面與標題。
+translation=顯示搜尋列，讓訪客能搜尋您網站的頁面、別名與標題。
 
 [plugins.publish.option-show-graph]
 original=Show graph view
@@ -6716,7 +7316,7 @@ translation=顯示關聯圖
 
 [plugins.publish.option-show-graph-description]
 original=Display a small local graph on each page.
-translation=在每個頁面顯示小型本地關聯圖。
+translation=在每個頁面顯示小型局部關聯圖。
 
 [plugins.publish.option-show-outline]
 original=Show table of contents
@@ -6736,11 +7336,11 @@ translation=在每頁末端顯示反向連結區。
 
 [plugins.publish.option-sliding-window-mode]
 original=Stack pages
-translation=使用捲動 (sliding) 視窗
+translation=堆疊頁面
 
 [plugins.publish.option-sliding-window-mode-description]
 original=Links will open next to the current page in the same window. Scroll horizontally to see stacked pages.
-translation=將頁面開啟於窗格右側。允許水平捲動窗格。
+translation=連結會在同一視窗中目前頁面的旁邊開啟。水平捲動即可查看堆疊的頁面。
 
 [plugins.publish.option-hover-preview-file]
 original=Show hover preview
@@ -6832,11 +7432,11 @@ translation=無任何變動。
 
 [plugins.publish.label-changed-files-to-be-published]
 original=Changed
-translation=變更
+translation=已變更
 
 [plugins.publish.label-unchanged-files-already-published]
 original=Unchanged (select to unpublish)
-translation=未變動 (選取以刪除)
+translation=未變動 (選取以取消發佈)
 
 [plugins.publish.label-file-selected]
 original= selected
@@ -6912,7 +7512,7 @@ translation=已取消
 
 [plugins.publish.button-change]
 original=Change
-translation=變動
+translation=變更
 
 [plugins.publish.label-clear-cache]
 original=It takes up to a few minutes for the changes to show up on your site. If you do not see your latest changes, try clearing the cache in your browser.
@@ -6924,7 +7524,7 @@ translation=可在此參觀您的網站：
 
 [plugins.publish.msg-something-went-wrong]
 original=Something went wrong.
-translation=發生錯誤了，請開啟開發者主控台以查看問題細節。
+translation=發生錯誤了。
 
 [plugins.publish.msg-network-error]
 original=A network error occurred.
@@ -6944,7 +7544,7 @@ translation=新密碼
 
 [plugins.publish.label-no-password]
 original=Your site currently does not have any passwords. Anyone can visit it.
-translation=您的網站目錄沒有設定密碼，任何人皆可瀏覽。
+translation=您的網站目前沒有設定密碼，任何人皆可瀏覽。
 
 [plugins.publish.label-have-password]
 original=Your site is password protected. If you have multiple passwords, visitors can access your site by entering any of them.
@@ -6968,7 +7568,7 @@ translation=暱稱（選填）
 
 [plugins.publish.option-nickname-desc]
 original=Set a nickname to remind yourself what or who the password is for.
-translation=設定暱稱，讓您回憶起自己的密碼。
+translation=設定暱稱，提醒您此密碼的用途或使用者。
 
 [plugins.publish.action-add-password]
 original=Add this password
@@ -6992,7 +7592,7 @@ translation=自訂網域
 
 [plugins.publish.option-custom-domain-desc]
 original=Use your own domain rather than the https://publish.obsidian.md/{site id} URL.
-translation=不使用 https://publish.obsidian.md/{站台 ID} 網址而使用自己的域名。
+translation=不使用 https://publish.obsidian.md/{site id} 網址而使用自己的網域。
 
 [plugins.publish.option-noindex]
 original=Disallow search engine indexing
@@ -7016,7 +7616,7 @@ translation=自訂網址
 
 [plugins.publish.option-custom-url-desc]
 original=Enter the URL of your custom site, do not include “www.”
-translation=您網站所在的網址。
+translation=輸入您自訂網站的網址，請勿包含「www.」。
 
 [plugins.publish.option-custom-url-redirect]
 original=Redirect to your custom domain
@@ -7040,11 +7640,11 @@ translation=自訂網域設定指引
 
 [plugins.publish.label-site-usage]
 original=You're using {{site}} out of your {{limit}}.
-translation=網站 {{site}} 已超過限制 {{limit}}。
+translation=您已使用 {{site}}，上限為 {{limit}}。
 
 [plugins.publish.button-add-more-sites]
 original=Add more sites
-translation=購買更多網站
+translation=新增更多網站
 
 [plugins.publish.label-no-sites-bought]
 original=You haven't bought any sites.
@@ -7104,7 +7704,7 @@ translation=確認停止網站協作
 
 [plugins.publish.label-leave-site-confirmation-details]
 original=This will remove this site from the list of sites shared with you. This action cannot be reverted.
-translation=這將從與您共享的網站列表中移除此網站。此操作無法復原。
+translation=這將從與您共享的網站清單中移除此網站。此操作無法復原。
 
 [plugins.publish.label-leave-site-confirmation-details-2]
 original=Please contact the owner of the site if you wish to collaborate on this site again.
@@ -7123,11 +7723,11 @@ original=Use live version
 translation=使用線上版本
 
 [plugins.publish.label-confirm-override]
-original=Confirm overriding local version
+original=Confirm overwriting local version
 translation=確認覆寫本機版本
 
 [plugins.publish.label-confirm-override-1]
-original=Are you sure you want to override the local version?
+original=Are you sure you want to overwrite the local version?
 translation=您確定要覆寫本機版本嗎？
 
 [plugins.publish.label-confirm-override-2]
@@ -7139,7 +7739,7 @@ original=Proceed
 translation=繼續
 
 [plugins.publish.message-successfully-used-live-version]
-original=Successfully used live version to override your local version.
+original=Successfully overwrote your local version with the live version.
 translation=成功使用線上版本覆寫您的本機版本。
 
 [plugins.publish.label-open-in-live-site]
@@ -7152,7 +7752,7 @@ translation=開啟檔案
 
 [plugins.publish.tooltip-manage-publish-filters]
 original=Manage publish filters
-translation=管理發布篩選器
+translation=管理發佈篩選條件
 
 [plugins.publish.option-included-folders]
 original=Included folders
@@ -7160,7 +7760,7 @@ translation=包含的資料夾
 
 [plugins.publish.option-included-folders-desc]
 original=Files under these folders will automatically be selected when you review changes to publish.
-translation=當您審查要發布的變更時，這些資料夾中的檔案會被自動選取。
+translation=當您審查要發佈的變更時，這些資料夾中的檔案會被自動選取。
 
 [plugins.publish.option-currently-included-folders]
 original= These folders are currently included:
@@ -7172,7 +7772,7 @@ translation=排除的資料夾
 
 [plugins.publish.option-excluded-folders-desc]
 original=Files under these folders won't show up when you review changes to publish. This setting takes priority over included folders above.
-translation=當您審查要發布的變更時，這些資料夾會被隱藏。此設定的優先權大於上述包含的資料夾。
+translation=當您審查要發佈的變更時，這些資料夾中的檔案不會顯示。此設定的優先權大於上述包含的資料夾。
 
 [plugins.publish.label-number-of-folders-included]
 original=Obsidian Publish is currently including {{folders}}.
@@ -7252,7 +7852,7 @@ translation=請輸入新配置的名稱。
 
 [plugins.workspaces.msg-save-layout-success]
 original=Successfully saved layout “{{name}}”
-translation=成功儲存配置。
+translation=成功儲存配置「{{name}}」
 
 [plugins.workspaces.label-no-layout-found]
 original=No saved layout found.
@@ -7276,7 +7876,7 @@ translation=透過 Obsidian Sync 以同步您的檔案。
 
 [plugins.sync.action-view-version-history]
 original=Open version history for the current file
-translation=檢視版本歷史
+translation=開啟目前檔案的版本歷史
 
 [plugins.sync.action-setup-sync]
 original=Set up Sync
@@ -7328,11 +7928,11 @@ translation=經由 {{ device }} 刪除
 
 [plugins.sync.label-file-renamed-from]
 original=Renamed from “{{from}}”
-translation=此檔案從「{{filepath}}」重新命名。
+translation=從「{{from}}」重新命名
 
 [plugins.sync.label-file-renamed-from-to]
 original=Renamed from “{{from}}” to “{{to}}”
-translation=將「{{from}}」重命名為「{{to}}」
+translation=將「{{from}}」重新命名為「{{to}}」
 
 [plugins.sync.label-file-moved-from]
 original=Moved from “{{from}}”
@@ -7344,11 +7944,11 @@ translation=由「{{from}}」搬移到「{{to}}」
 
 [plugins.sync.label-revision]
 original={{count}} revision
-translation=1 個版次
+translation={{count}} 個版次
 
 [plugins.sync.label-revision_plural]
 original={{count}} revisions
-translation={{revisions}} 版次
+translation={{count}} 個版次
 
 [plugins.sync.label-via-device]
 original=via {{device}}
@@ -7360,7 +7960,7 @@ translation=本檔案無同步歷史。
 
 [plugins.sync.label-empty-file]
 original=Empty content
-translation=空
+translation=空白內容
 
 [plugins.sync.label-unable-to-retrieve]
 original=Unable to retrieve version history
@@ -7380,7 +7980,7 @@ translation=版本歷史
 
 [plugins.sync.label-click-to-see-history]
 original=Click on a file to see its history.
-translation=點選已刪除檔案以檢視其歷史。
+translation=點選檔案以檢視其歷史。
 
 [plugins.sync.label-create-remote-vault]
 original=Create remote vault
@@ -7400,7 +8000,7 @@ translation=成功建立遠端儲存庫「{{name}}」。
 
 [plugins.sync.label-remote-vault-explanation]
 original=Remote vaults securely synchronize your vault between devices.
-translation=在不同裝置間安全同步您的遠端儲存庫。
+translation=遠端儲存庫可在不同裝置間安全同步您的儲存庫。
 
 [plugins.sync.option-vault-name]
 original=Vault name
@@ -7420,7 +8020,7 @@ translation=自動
 
 [plugins.sync.option-vault-region-desc]
 original=Select the server region closest to you to store the remote vault. This cannot be changed in the future.
-translation=為你的遠端儲存庫選取最靠近你的主機區域，此設定未來無法變更。
+translation=為您的遠端儲存庫選取最靠近您的主機區域，此設定未來無法變更。
 
 [plugins.sync.option-vault-name-placeholder]
 original=My awesome vault
@@ -7432,7 +8032,7 @@ translation=加密
 
 [plugins.sync.option-encryption-desc]
 original=End-to-end encryption offers the strongest security but requires you to safely store your encryption password. Standard encryption uses a key managed by Obsidian to protect your data in transit and on our servers.
-translation=點對點加密提供了最強的安全性，但需要你安全地保存你的加密密碼。標準加密使用 Obsidian 管理的金鑰與主機的金鑰傳輸以保護你的資料。
+translation=端對端加密提供了最強的安全性，但需要您安全地保存您的加密密碼。標準加密使用 Obsidian 管理的金鑰，在傳輸過程中及我們的主機上保護您的資料。
 
 [plugins.sync.option-encryption-warning]
 original=This option cannot be changed later.
@@ -7440,7 +8040,7 @@ translation=此選項稍後無法變更。
 
 [plugins.sync.option-encryption-end-to-end]
 original=End-to-end encryption
-translation=點對點加密
+translation=端對端加密
 
 [plugins.sync.option-encryption-standard]
 original=Standard encryption
@@ -7464,7 +8064,7 @@ translation=此選項並不影響您的本機資料。
 
 [plugins.sync.label-encryption-password-explanation]
 original=The remote vault “{{name}}” is currently encrypted. Enter your password to unlock.
-translation=遠端儲存庫「{{name}}」已被加密。輸入你的密碼解鎖。
+translation=遠端儲存庫「{{name}}」已被加密。輸入您的密碼解鎖。
 
 [plugins.sync.option-encryption-password-placeholder]
 original=Your password
@@ -7512,7 +8112,7 @@ translation=確認刪除儲存庫
 
 [plugins.sync.label-confirm-delete-remote-vault-question]
 original=Are you sure you want to delete the remote vault "{{name}}"?
-translation=是否確定要刪除這個遠端儲存庫？
+translation=是否確定要刪除遠端儲存庫「{{name}}」？
 
 [plugins.sync.label-confirm-delete-remote-vault-result]
 original=All data on our server, including version history, will be deleted. Your local files will stay intact.
@@ -7528,7 +8128,7 @@ translation={{name}} 已被刪除。
 
 [plugins.sync.msg-disconnect-from-deleted-vault]
 original=Obsidian Sync: The connected remote vault no longer exists.
-translation=Obsidian 同步: 連接的遠端儲存庫已不存在。
+translation=Obsidian Sync：連接的遠端儲存庫已不存在。
 
 [plugins.sync.button-connect-to-remote-vault]
 original=Connect
@@ -7548,7 +8148,7 @@ translation=您沒有任何遠端儲存庫。
 
 [plugins.sync.label-no-subscription]
 original=You don't have an active Obsidian Sync subscription.
-translation=無使用中的 Obsidian 同步訂閱。
+translation=您沒有使用中的 Obsidian Sync 訂閱。
 
 [plugins.sync.label-please-visit]
 original=Please visit
@@ -7565,6 +8165,10 @@ translation=建立新的儲存庫
 [plugins.sync.label-sync-log]
 original=Sync log
 translation=同步紀錄
+
+[plugins.sync.label-filter]
+original=Filter
+translation=篩選
 
 [plugins.sync.option-event-type-all]
 original=All
@@ -7603,12 +8207,12 @@ original=Conflicting file sync service detected
 translation=偵測到檔案同步服務衝突
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=警告：您的儲存庫似乎正在使用 {{service}} 作為第三方同步服務。如果您在此儲存庫使用 Obsidian Sync，可能會發生衝突、檔案損毀，或是資料遺失。
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=此資料夾似乎正在透過 {{service}} 同步。如果也使用 Obsidian Sync 同步此資料夾，可能會發生衝突或資料遺失。
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=如果您正在使用 iCloud 雲碟，您的文件和桌面資料夾可能會透過 iCloud 同步。這可能會與 Obsidian Sync 產生衝突。
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud 雲碟可能會同步您的「文件」和「桌面」資料夾，這可能會與 Obsidian Sync 產生衝突。
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -7648,7 +8252,7 @@ translation=裝置名稱
 
 [plugins.sync.option-device-name-desc]
 original=This name will be displayed in the activity log. Leave empty to use the default name.
-translation=此名稱將顯示在同步記錄，若空白則使用預設名稱。
+translation=此名稱將顯示在活動記錄，若空白則使用預設名稱。
 
 [plugins.sync.button-resume]
 original=Resume
@@ -7668,7 +8272,7 @@ translation=檢視並還原已刪除檔案。
 
 [plugins.sync.option-sync-log]
 original=Activity log
-translation=同步活動
+translation=活動記錄
 
 [plugins.sync.option-sync-log-desc]
 original=View recent sync activities for debugging.
@@ -7700,15 +8304,15 @@ translation=正在還原……
 
 [plugins.sync.msg-restoring-complete]
 original=Restore complete: {{succeeded}} succeeded and {{failed}} failed.
-translation=`還原程序完成：{{succeeded}} 筆成功，{{failed}} 筆失敗。`
+translation=還原程序完成：{{succeeded}} 筆成功，{{failed}} 筆失敗。
 
 [plugins.sync.option-vault-size]
 original=Storage usage
-translation=儲存庫大小
+translation=儲存空間用量
 
 [plugins.sync.option-vault-size-desc]
 original=You are using {{size}} out of {{limit}}
-translation=你已使用 {{size}} / {{limit}}
+translation=您已使用 {{size}} / {{limit}}
 
 [plugins.sync.option-vault-size-unknown]
 original=Unable to retrieve your vault size.
@@ -7716,7 +8320,7 @@ translation=無法取得儲存庫大小。
 
 [plugins.sync.option-vault-size-loading]
 original=Retrieving your vault size...
-translation=正在取儲存庫大小...
+translation=正在取得儲存庫大小...
 
 [plugins.sync.option-over-size]
 original=Vault size over limit
@@ -7840,7 +8444,7 @@ translation=主要設定
 
 [plugins.sync.option-sync-app-desc]
 original=Enable to sync editor settings, files & links settings, etc.
-translation=啟用同步編輯器設定、檔案與連結設定、自訂快速鍵等。
+translation=啟用以同步編輯器設定、檔案與連結設定等。
 
 [plugins.sync.option-sync-appearance]
 original=Appearance settings
@@ -7908,7 +8512,7 @@ translation=Obsidian Sync 無法驗證同步到此裝置的外掛內容，而且
 
 [plugins.sync.label-community-plugin-data-warning-2]
 original=Only enable this if the vault and connected devices are trusted.
-translation=僅在信任此保管庫與已連線裝置時才啟用此選項。
+translation=僅在信任此儲存庫與已連線裝置時才啟用此選項。
 
 [plugins.sync.button-confirm-community-plugin-data-warning]
 original=Yes, turn on plugin sync
@@ -7920,7 +8524,7 @@ translation=同步仍在載入，稍後再重新整理此頁。
 
 [plugins.sync.label-sync-introduction]
 original=Obsidian Sync is Obsidian's add-on sync service with end-to-end encryption and version history.
-translation=Obsidian Sync 是 Obsidian 的附加同步服務，具備點對點加密與版本歷史等功能。
+translation=Obsidian Sync 是 Obsidian 的附加同步服務，具備端對端加密與版本歷史等功能。
 
 [plugins.sync.label-account-required]
 original=To start syncing, please log in or create a new Obsidian account.
@@ -7956,7 +8560,7 @@ translation=最後同步
 
 [plugins.sync.label-more]
 original={{count}} more
-translation=多於 {{count}}
+translation=還有 {{count}} 個
 
 [plugins.sync.button-sign-up]
 original=Sign up
@@ -7972,7 +8576,7 @@ translation=管理已排除資料夾
 
 [plugins.sync.label-number-of-folders-excluded]
 original=Obsidian Sync is currently excluding {{folders}}.
-translation={{folders}} 目前不同步。
+translation=Obsidian Sync 目前已排除 {{folders}}。
 
 [plugins.sync.label-add-excluded-folder]
 original=Exclude a folder
@@ -7984,10 +8588,10 @@ translation=您可以排除現有資料夾或尚未建立的資料夾。
 
 [plugins.sync.tooltip-remove-excluded-folder]
 original=Remove from excluded list
-translation=從排除列表中移除
+translation=從排除清單中移除
 
 [plugins.sync.label-setup-connection]
-original=Setup connection
+original=Set up connection
 translation=設定連線
 
 [plugins.sync.label-connecting-to-vault]
@@ -8011,7 +8615,7 @@ original=Start syncing
 translation=開始同步
 
 [plugins.sync.label-confirm-merge-vault]
-original=Confirm Merge Vault
+original=Confirm merge vault
 translation=確認合併儲存庫
 
 [plugins.sync.msg-vault-has-notes]
@@ -8020,7 +8624,7 @@ translation=您的本機儲存庫已經有一些筆記。
 
 [plugins.sync.msg-vault-merge-warning]
 original=If you connect to the remote vault “{{name}}”, notes in your local vault will be merged with notes from your remote vault. In case of conflicts, the most recent version of the note will be preserved.
-translation=如果您連接至遠端資料庫「{{name}}」，您本機儲存庫中的筆記將與遠端儲存庫中的筆記合併。若發生衝突，將留存該筆記的最新版本。
+translation=如果您連接至遠端儲存庫「{{name}}」，您本機儲存庫中的筆記將與遠端儲存庫中的筆記合併。若發生衝突，將留存該筆記的最新版本。
 
 [plugins.sync.tooltip-update-setting-on-all-devices]
 original=Please update this option and restart app on all the devices where you want it to take effect.
@@ -8048,7 +8652,7 @@ translation=確認停止儲存庫協作
 
 [plugins.sync.label-leave-vault-confirmation-details]
 original=This will remove this vault from the list of vaults shared with you. This action cannot be reverted.
-translation=這將從與您共享的儲存庫列表中移除此儲存庫。此操作無法復原。
+translation=這將從與您共享的儲存庫清單中移除此儲存庫。此操作無法復原。
 
 [plugins.sync.label-leave-vault-confirmation-details-2]
 original=Please contact the owner of the vault if you wish to collaborate on this vault again.
@@ -8076,7 +8680,7 @@ translation=如果您在使用 Obsidian Sync 時遇到任何問題，請聯絡�
 
 [plugins.sync.button-copy-debug]
 original=Copy debug info
-translation=複製偵錯資訊
+translation=複製除錯資訊
 
 [plugins.sync.button-email-support]
 original=Email support
@@ -8088,7 +8692,7 @@ translation=同步尚未連接遠端儲存庫。
 
 [plugins.sync.msg-remote-vault-limit-hit]
 original=You have created the maximum number of remote vaults. In order to create a new remote vault, please upgrade your account or remove an existing one.
-translation=您建立的遠端庫已達數量上限。若要建立新的遠端庫，請升級您的帳戶或移除現有的遠端庫。
+translation=您建立的遠端儲存庫已達數量上限。若要建立新的遠端儲存庫，請升級您的帳號或移除現有的遠端儲存庫。
 
 [plugins.sync.label-upgrade-vault]
 original=Upgrade vault
@@ -8104,7 +8708,7 @@ translation=遠端儲存庫有新的加密版本。
 
 [plugins.sync.label-migrate-remote-vault]
 original=Migrate remote vault
-translation=合併遠端儲存庫
+translation=遷移遠端儲存庫
 
 [plugins.sync.label-remote-vault-configuration]
 original=Remote vault configuration
@@ -8112,31 +8716,31 @@ translation=遠端儲存庫組態
 
 [plugins.sync.button-migrate]
 original=Migrate
-translation=合併
+translation=遷移
 
 [plugins.sync.msg-recreate-remote-vault]
 original=This will delete your remote vault and recreate it with the latest encryption. Local files will not be affected, however your version history will be lost.
-translation=此動作會刪除你的遠端儲存庫並以最新加密密碼重建。本地檔案不受影響，但版本歷史將會遺失。
+translation=此動作會刪除您的遠端儲存庫並以最新加密方式重建。本機檔案不受影響，但版本歷史將會遺失。
 
 [plugins.sync.label-confirm-migrate]
 original=Confirm vault migration
-translation=確認儲存庫合併
+translation=確認儲存庫遷移
 
 [plugins.sync.msg-migrate-pre-confirmation-part1]
 original=To upgrade your encryption, all data in the vault will be re-uploaded to the Obsidian Sync servers using the new encryption method. This process will permanently delete all data encrypted with the old encryption, including the version history for your vault.
-translation=為了升級你的加密，保管庫中的所有資料將使用新的加密方式重新上傳到 Obsidian Sync 伺服器。此流程會永久刪除所有以舊加密方式加密的資料，包括你保管庫的版本歷史記錄。
+translation=為了升級您的加密，儲存庫中的所有資料將使用新的加密方式重新上傳到 Obsidian Sync 伺服器。此流程會永久刪除所有以舊加密方式加密的資料，包括您儲存庫的版本歷史記錄。
 
 [plugins.sync.msg-migrate-pre-confirmation-part2]
 original=Important: we strongly recommend creating a backup of your vault before proceeding to prevent any potential data loss.
-translation=重要：我們強烈建議在繼續之前先建立保管庫的備份，以避免任何可能的資料遺失。
+translation=重要：我們強烈建議在繼續之前先建立儲存庫的備份，以避免任何可能的資料遺失。
 
 [plugins.sync.msg-migrate-pre-confirmation-part3]
 original=After completing the upgrade, you will need to reconnect all your devices to the updated remote vault.
-translation=完成升級後，你需要將所有裝置重新連線至已更新的遠端庫。
+translation=完成升級後，您需要將所有裝置重新連線至已更新的遠端儲存庫。
 
 [plugins.sync.msg-migrate-confirmation]
 original=Migrating your vault may take some time. You will need to keep Obsidian active on this device to re-upload all your notes and attachments. It is best to do this on your primary device.
-translation=合併儲存庫將耗費一些時間，你需要在此設備開啟 Obsidian 並重新上傳你的筆記與附件，你應該在主要設備上執行這個動作。
+translation=遷移儲存庫可能需要一些時間。您需要在此裝置上保持 Obsidian 開啟，以重新上傳您的所有筆記與附件。最好在您的主要裝置上執行這個動作。
 
 [plugins.sync.msg-proceed-prompt]
 original=Do you want to proceed?
@@ -8144,11 +8748,11 @@ translation=是否繼續進行？
 
 [plugins.sync.msg-vault-migration-started]
 original=Vault migration in progress.
-translation=合併儲存庫進行中。
+translation=儲存庫遷移進行中。
 
 [plugins.sync.msg-vault-migration-completed]
 original=Vault migration complete.
-translation=保管庫遷移完成。
+translation=儲存庫遷移完成。
 
 [plugins.sync.label-resolve-conflicts]
 original=Conflict resolution
@@ -8176,14 +8780,14 @@ translation=讓您還原成最近的快照以挽救意外的資料遺失，只�
 
 [plugins.file-recovery.action-open]
 original=Open local history
-translation=開啟儲存的快照
+translation=開啟本機歷史
 
 [plugins.file-recovery.option-interval]
 original=Snapshot interval
 translation=快照間隔
 
 [plugins.file-recovery.option-interval-description]
-original=Minimal interval in minutes between two snapshots.
+original=Minimum interval in minutes between two snapshots.
 translation=兩個快照間的最小間隔分鐘數。
 
 [plugins.file-recovery.option-keep]
@@ -8223,11 +8827,11 @@ original=Are you sure you want to delete all snapshots? Files inside your vault 
 translation=確定要刪除全部快照嗎？注意：只有快照會被刪除，儲存庫裡的所有檔案不受影響。
 
 [plugins.file-recovery.msg-clear-complete]
-original=Local history cleared.
+original=Snapshots cleared.
 translation=快照已清空。
 
 [plugins.file-recovery.label-no-history-found]
-original=Snapshots found.
+original=No snapshots found.
 translation=找不到快照。
 
 [plugins.file-recovery.placeholder-choose-file]
@@ -8244,15 +8848,7 @@ translation=筆記編排器
 
 [plugins.note-composer.desc]
 original=Merge two notes or split one into two.
-translation=合併、切割與重構筆記。
-
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=檔案合併確認
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=合併兩個檔案前提示。
+translation=合併兩則筆記，或將一則筆記拆成兩則。
 
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
@@ -8260,7 +8856,7 @@ translation=擷取後文字
 
 [plugins.note-composer.option-split-replacement-text-description]
 original=What to show in place of the selected text after extracting it.
-translation=擷取後之選用文字要如何顯示。
+translation=擷取選取的文字後，要在原處顯示的內容。
 
 [plugins.note-composer.option-choice-split-replacement-text-link]
 original=Link to new file
@@ -8276,19 +8872,19 @@ translation=無
 
 [plugins.note-composer.option-template-file]
 original=Template file location
-translation=模板檔位置
+translation=範本檔案位置
 
 [plugins.note-composer.option-template-file-description]
 original=Template file to use when merging or extracting. Available variables: {{content}}, {{fromTitle}}, {{newTitle}}, {{date:FORMAT}}, e.g. {{date:YYYY-MM-DD}}.
-translation=當合併或擷取時要使用的模板檔。可使用變數：{{content}}、{{fromTitle}}、{{newTitle}}、{{date:FORMAT}}。例：{{date:YYYY-MM-DD}}。
+translation=當合併或擷取時要使用的範本檔案。可使用變數：{{content}}、{{fromTitle}}、{{newTitle}}、{{date:FORMAT}}。例：{{date:YYYY-MM-DD}}。
 
 [plugins.note-composer.command-merge-file]
 original=Merge current file with another file...
 translation=用目前檔案合併另一個檔案…
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=合併所有檔案內容…
+original=Merge file with...
+translation=將檔案與其他檔案合併…
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8902,65 @@ translation=合併至頂端
 original=Select file to merge into...
 translation=選擇要併入的檔案……
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=合併檔案
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=合併 {{count}} 則筆記
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=確定要將「{{file}}」併入「{{destination}}」？「{{file}}」將被刪除。
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=合併筆記
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=將略過另外 {{count}} 個項目。
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=將略過另外 {{count}} 個項目。
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=合併在「{{file}}」處停止。共 {{total}} 則筆記，其中 {{count}} 則已合併至「{{destination}}」。
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=要將「{{source}}」的內容加入「{{destination}}」嗎？
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=要將 {{count}} 則筆記的內容加入「{{destination}}」嗎？
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=選擇「合併」後，來源筆記將移至系統垃圾桶。
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=選擇「合併」後，來源筆記將移至系統垃圾桶。
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=選擇「合併」後，來源筆記將移至儲存庫中的「.trash」資料夾。
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=選擇「合併」後，來源筆記將移至儲存庫中的「.trash」資料夾。
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=選擇「合併」後，來源筆記將永久刪除。
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=選擇「合併」後，來源筆記將永久刪除。
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=合併
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=合併至新筆記
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -8332,7 +8976,7 @@ translation=移至頂端
 
 [plugins.note-composer.msg-fail-to-fetch-template]
 original=Failed to fetch template file: “{{template}}” not found.
-translation=無法擷取模板檔案：找不到「{{template}}」。
+translation=無法擷取範本檔案：找不到「{{template}}」。
 
 [plugins.note-composer.msg-fail-to-find-heading]
 original=Failed to find heading
@@ -8348,7 +8992,7 @@ translation=網頁歷史
 
 [plugins.web-viewer.desc]
 original=Open external links to web pages inside Obsidian.
-translation=在 Obsidian 裡將外部鏈接開啟為網頁。
+translation=在 Obsidian 裡開啟指向網頁的外部連結。
 
 [plugins.web-viewer.action-open]
 original=Open web viewer
@@ -8360,7 +9004,7 @@ translation=顯示歷史
 
 [plugins.web-viewer.action-toggle-reader-mode]
 original=Toggle reader mode
-translation=切換渲染模式
+translation=切換閱讀模式
 
 [plugins.web-viewer.action-copy-u-r-l]
 original=Copy URL
@@ -8376,23 +9020,23 @@ translation=清除歷史
 
 [plugins.web-viewer.action-open-link]
 original=Open link
-translation=開啟鏈接
+translation=開啟連結
 
 [plugins.web-viewer.action-open-link-new-tab]
 original=Open link in new tab
-translation=於新分頁開啟鏈接
+translation=於新分頁開啟連結
 
 [plugins.web-viewer.action-open-link-new-split]
 original=Open link to the right
-translation=在右側開啟鏈接
+translation=在右側開啟連結
 
 [plugins.web-viewer.action-open-link-new-window]
 original=Open link in new window
-translation=在新視窗開啟鏈接
+translation=在新視窗開啟連結
 
 [plugins.web-viewer.action-open-link-default-browser]
 original=Open link in default browser
-translation=在預設瀏覽器開啟鏈接
+translation=在預設瀏覽器開啟連結
 
 [plugins.web-viewer.action-open-link-web-viewer]
 original=Open link in web viewer
@@ -8400,11 +9044,11 @@ translation=在網頁檢視器中開啟連結
 
 [plugins.web-viewer.action-copy-link-address]
 original=Copy link address
-translation=複製鏈接地址
+translation=複製連結網址
 
 [plugins.web-viewer.action-bookmark-link]
 original=Bookmark link
-translation=將鏈接加入書籤
+translation=將連結加入書籤
 
 [plugins.web-viewer.action-search-for-query]
 original=Search for “{{query}}”
@@ -8420,7 +9064,7 @@ translation=複製
 
 [plugins.web-viewer.action-cut]
 original=Cut
-translation=裁剪
+translation=剪下
 
 [plugins.web-viewer.action-paste]
 original=Paste
@@ -8444,7 +9088,7 @@ translation=儲存圖片到儲存庫
 
 [plugins.web-viewer.action-copy-image-link]
 original=Copy image link
-translation=複製圖片鏈接
+translation=複製圖片連結
 
 [plugins.web-viewer.action-backward]
 original=Backward
@@ -8484,7 +9128,7 @@ translation=Cookie
 
 [plugins.web-viewer.action-clear-data-cookies-desc]
 original=May sign you out of websites.
-translation=可能會離開網站。
+translation=可能會將您從網站登出。
 
 [plugins.web-viewer.action-clear-data-cache]
 original=Cached data
@@ -8500,7 +9144,7 @@ translation=所有網頁檢視器資料
 
 [plugins.web-viewer.action-clear-data-all-desc]
 original=Removes all of the above as well as local storage and active sessions.
-translation=移除上述所有內容以及本機儲存和活動會話。
+translation=移除上述所有內容，以及本機儲存空間和使用中的工作階段。
 
 [plugins.web-viewer.label-new-web-viewer]
 original=New web viewer
@@ -8532,11 +9176,11 @@ translation=清除網頁檢視器資料
 
 [plugins.web-viewer.option-open-external-links]
 original=Open external links
-translation=開啟外部鏈接
+translation=開啟外部連結
 
 [plugins.web-viewer.option-open-external-links-desc]
 original=Open links in Obsidian rather than the system default.
-translation=用 Obsidian 開啟鏈接而不使用系統預設應用。
+translation=用 Obsidian 開啟連結而不使用系統預設應用程式。
 
 [plugins.web-viewer.option-homepage]
 original=Homepage
@@ -8548,27 +9192,27 @@ translation=當網頁檢視器開啟時顯示的網頁
 
 [plugins.web-viewer.option-saved-markdown]
 original=Saved page folder
-translation=網頁資料夾已儲存
+translation=已儲存網頁的資料夾
 
 [plugins.web-viewer.option-saved-markdown-desc]
-original=Websites saved as markdown will be placed here.
+original=Websites saved as Markdown will be placed here.
 translation=以 Markdown 儲存的網站會放置於此處。
 
 [plugins.web-viewer.option-search-engine]
 original=Search engine
-translation=搜索引擎
+translation=搜尋引擎
 
 [plugins.web-viewer.option-search-engine-desc]
 original=Search engine used when searching from the address bar.
-translation=由地址欄搜尋時使用的搜索引擎。
+translation=由位址欄搜尋時使用的搜尋引擎。
 
 [plugins.web-viewer.option-search-engine-custom]
 original=Custom search engine
-translation=自訂搜索引擎
+translation=自訂搜尋引擎
 
 [plugins.web-viewer.option-search-engine-custom-desc]
 original=Use %s in place of the query.
-translation=查詢使用 %s。
+translation=使用 %s 代表查詢內容。
 
 [plugins.web-viewer.option-search-engine-custom-drop-down]
 original=Custom
@@ -8580,7 +9224,7 @@ translation=啟用廣告封鎖程式
 
 [plugins.web-viewer.option-enable-adblock-desc]
 original=If enabled, the filter lists below will be applied to all web viewer tabs.
-translation=如果啟用，下列篩選器清單將會套用至所有網頁檢視器索引標籤。
+translation=如果啟用，下列過濾清單將會套用至所有網頁檢視器分頁。
 
 [plugins.web-viewer.option-adblock-lists]
 original=Ad blocking rules
@@ -8588,7 +9232,7 @@ translation=廣告封鎖程式規則
 
 [plugins.web-viewer.option-adblock-lists-desc]
 original=One ad block list URL per line. Shared by all vaults.
-translation=廣告封鎖程式封鎖每行一個網址，所有儲存庫共用。
+translation=每行一個廣告封鎖清單網址，所有儲存庫共用。
 
 [plugins.web-viewer.option-adblock-frequency]
 original=Ad block update frequency
@@ -8604,7 +9248,7 @@ translation=清除網頁檢視器資料
 
 [plugins.web-viewer.msg-error-extracting-content]
 original=Unexpected error extracting content.
-translation=Unexected error extracting content.
+translation=擷取內容時發生未預期的錯誤。
 
 [plugins.web-viewer.msg-error-finding-content]
 original=Unable to find content to extract.
@@ -8776,7 +9420,7 @@ translation=平均分配
 
 [plugins.canvas.label-justify]
 original=Justify
-translation=左右對齊
+translation=兩端對齊
 
 [plugins.canvas.label-arrange]
 original=Arrange
@@ -8828,7 +9472,7 @@ translation=新畫布檔案將在此資料夾下出現。
 
 [plugins.canvas.option-node-label]
 original=Show card names
-translation=顯示卡片標籤
+translation=顯示卡片名稱
 
 [plugins.canvas.option-snap-to-grid]
 original=Snap to grid
@@ -8848,11 +9492,11 @@ translation=移動和縮放卡片時，貼齊鄰近物件。
 
 [plugins.canvas.option-zoom-breakpoint]
 original=Zoom threshold for hiding card content
-translation=隱藏卡片內容的縮放閥值
+translation=隱藏卡片內容的縮放臨界值
 
 [plugins.canvas.option-zoom-breakpoint-desc]
 original=Lower values will increase performance but hide card content sooner when zooming out.
-translation=較小的數值將提升性能，但在縮小時將更早隱藏卡片內容。
+translation=較小的數值將提升效能，但在縮小時將更早隱藏卡片內容。
 
 [plugins.canvas.option-export-png-show-logo]
 original=Show logo
@@ -8860,7 +9504,7 @@ translation=顯示標誌
 
 [plugins.canvas.option-export-png-show-logo-desc]
 original=This will add an Obsidian logo to the bottom left.
-translation= 此選項將在左下角加上 Obsidian 的標誌。
+translation=此選項將在左下角加上 Obsidian 的標誌。
 
 [plugins.canvas.option-export-png-privacy-mode]
 original=Privacy mode
@@ -8909,10 +9553,6 @@ translation=重複
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=新增畫布
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=建立副本
 
 [plugins.canvas.action-remove]
 original=Remove
@@ -8964,7 +9604,7 @@ translation=轉換成檔案…
 
 [plugins.canvas.prompt-to-narrow]
 original=Type to find file, heading, or block
-translation=輸入標題名稱
+translation=輸入以尋找檔案、標題或區塊
 
 [plugins.canvas.label-enter-url]
 original=Enter URL
@@ -8984,7 +9624,7 @@ translation=輸入以搜尋……
 
 [plugins.canvas.label-canvas-help]
 original=Canvas help
-translation=畫布幫助
+translation=畫布說明
 
 [plugins.canvas.label-canvas-settings]
 original=Canvas settings
@@ -9064,7 +9704,7 @@ translation=空白鍵 + 拖曳以平移
 
 [plugins.canvas.label-scroll-to-zoom]
 original=Scroll to zoom
-translation=滾動以縮放
+translation=捲動以縮放
 
 [plugins.canvas.label-untitled-group]
 original=Untitled group
@@ -9104,27 +9744,27 @@ translation=無法匯出空畫布
 
 [plugins.canvas.msg-updating-links]
 original=Canvas detected file renames affecting {{count}} canvas file, updating...
-translation=Canvas 偵測到 {{count}} 個畫布檔案的重新命名，正在更新中...
+translation=畫布偵測到檔案重新命名，影響 {{count}} 個畫布檔案，正在更新中...
 
 [plugins.canvas.msg-updating-links_plural]
 original=Canvas detected file renames affecting {{count}} canvas files, updating...
-translation=Canvas 偵測到 {{count}} 個畫布檔案的重新命名，正在更新中...
+translation=畫布偵測到檔案重新命名，影響 {{count}} 個畫布檔案，正在更新中...
 
 [plugins.canvas.msg-updated-links]
 original=Canvas updated {{count}} embed card
-translation= Canvas 已更新 {{count}} 個嵌入卡片。
+translation=畫布已更新 {{count}} 個嵌入卡片。
 
 [plugins.canvas.msg-updated-links_plural]
 original=Canvas updated {{count}} embed cards
-translation= Canvas 已更新 {{count}} 個嵌入卡片。
+translation=畫布已更新 {{count}} 個嵌入卡片。
 
 [plugins.bases.name]
 original=Bases
-translation=資料庫
+translation=Bases
 
 [plugins.bases.desc]
 original=Create custom views that let you edit, sort, and filter files using their properties.
-translation=以查詢筆記屬性來建立 bases。
+translation=建立自訂檢視，讓您使用檔案的屬性來編輯、排序和篩選檔案。
 
 [plugins.bases.action-new-base]
 original=New base
@@ -9132,7 +9772,7 @@ translation=新 base
 
 [plugins.bases.action-add-property]
 original=Add "{{name}}" property
-translation=添加屬性
+translation=新增「{{name}}」屬性
 
 [plugins.bases.action-add-summary]
 original=Add "{{name}}" summary
@@ -9140,7 +9780,7 @@ translation=新增「{{name}}」摘要
 
 [plugins.bases.action-add-formula]
 original=Add formula
-translation=添加公式
+translation=新增公式
 
 [plugins.bases.action-hide-all]
 original=Hide all
@@ -9188,27 +9828,27 @@ translation=複製表格到剪貼簿
 
 [plugins.bases.command-change-view]
 original=Switch view...
-translation=變更檢視
+translation=切換檢視...
 
 [plugins.bases.command-add-view]
 original=Add view
-translation=添加檢視
+translation=新增檢視
 
 [plugins.bases.command-add-item]
 original=Add item
-translation=添加項目
+translation=新增項目
 
 [plugins.bases.button-add-view]
 original=Add view
-translation=添加檢視
+translation=新增檢視
 
 [plugins.bases.button-add-filter]
 original=Add filter
-translation=添加過濾
+translation=新增篩選條件
 
 [plugins.bases.button-add-filter-group]
 original=Add filter group
-translation=添加過濾群組
+translation=新增篩選群組
 
 [plugins.bases.button-show-all]
 original=Show all
@@ -9276,15 +9916,15 @@ translation=設定檢視
 
 [plugins.bases.label-view-layout]
 original=Layout
-translation=佈局
+translation=版面配置
 
 [plugins.bases.label-global-filters]
 original=Global filters
-translation=全域過濾
+translation=全域篩選
 
 [plugins.bases.label-view-filters]
 original=View filters
-translation=檢視過濾
+translation=檢視篩選
 
 [plugins.bases.label-view-name]
 original=View name
@@ -9316,7 +9956,7 @@ translation=排序
 
 [plugins.bases.label-filter]
 original=Filter
-translation=過濾
+translation=篩選
 
 [plugins.bases.label-search]
 original=Search
@@ -9336,7 +9976,7 @@ translation=顯示 {{total}} 項中的 {{shown}} 項
 
 [plugins.bases.label-new-item-template-file]
 original=New item template file
-translation=新項目模板檔
+translation=新項目範本檔案
 
 [plugins.bases.label-new-item-folder]
 original=New item folder
@@ -9380,7 +10020,7 @@ translation=檔案
 
 [plugins.bases.label-file-prop-name]
 original=file name
-translation=name
+translation=檔案名稱
 
 [plugins.bases.label-file-prop-base-name]
 original=file base name
@@ -9392,7 +10032,7 @@ translation=檔案完整名稱
 
 [plugins.bases.label-file-prop-path]
 original=file path
-translation=path
+translation=檔案路徑
 
 [plugins.bases.label-file-prop-folder]
 original=folder
@@ -9400,7 +10040,7 @@ translation=資料夾
 
 [plugins.bases.label-file-prop-ext]
 original=file extension
-translation=extension
+translation=副檔名
 
 [plugins.bases.label-file-prop-ctime]
 original=created time
@@ -9432,11 +10072,11 @@ translation=檔案標籤
 
 [plugins.bases.label-add-sort]
 original=Add sort
-translation=添加排序
+translation=新增排序
 
 [plugins.bases.label-group-by]
 original=Group by
-translation=依據分組
+translation=分組依據
 
 [plugins.bases.label-group]
 original=Group
@@ -9504,11 +10144,11 @@ translation=檢視名稱不能為空。
 
 [plugins.bases.msg-filter-simple-unavailable]
 original=This filter cannot be represented by the simple filter builder.
-translation=此過濾條件有誤。
+translation=簡易篩選編輯器無法呈現此篩選條件。
 
 [plugins.bases.msg-filter-cannot-parse]
 original=Filter cannot be parsed. Basic filter builder cannot be used.
-translation=過濾條件無法解析，無法使用過濾編輯器。
+translation=篩選條件無法解析，無法使用簡易篩選編輯器。
 
 [plugins.bases.msg-error-invalid-properties-section]
 original=Invalid properties configuration.
@@ -9520,11 +10160,11 @@ translation="{{ name }}" 的屬性設定無效。
 
 [plugins.bases.msg-error-register-view]
 original=Unable to add new Bases view "{{ viewId }}". A view with this ID already exists.
-translation=無法於檢視 "{{ viewID }}" 添加Bases，檢視代碼已經存在。
+translation=無法新增 Bases 檢視 "{{ viewId }}"，已存在相同 ID 的檢視。
 
 [plugins.bases.msg-error-unable-to-parse]
 original=Unable to parse your base file:
-translation=無法解析你的 base 檔案:
+translation=無法解析您的 base 檔案:
 
 [plugins.bases.msg-error-view-not-found]
 original=View "{{ view }}" not found
@@ -9532,7 +10172,7 @@ translation=找不到檢視 "{{ view }}"
 
 [plugins.bases.msg-error-unknown-view-type]
 original=Unknown view type: {{ viewtype }}
-translation=Base 設定為未知的檢視類型: {{ viewtype }}
+translation=未知的檢視類型：{{ viewtype }}
 
 [plugins.bases.msg-error-unknown-property-type]
 original=Unknown property type: {{ type }}
@@ -9556,15 +10196,15 @@ translation="filters" 必須是字串或物件
 
 [plugins.bases.msg-error-filter-must-be-array]
 original="{{ conjunction }}" filter must be an array
-translation="{{ conjunction }}" 過濾必須是陣列
+translation="{{ conjunction }}" 篩選條件必須是陣列
 
 [plugins.bases.msg-error-filter-allowed-keys]
-original="filters" may only have one of an "and", "or", or "not" keys.
-translation="filters" 可能只有一個 "and", "or", 或 "not" 鍵值。
+original="filters" may only have one of the keys "and", "or", or "not".
+translation="filters" 只能有 "and"、"or" 或 "not" 其中一個鍵。
 
 [plugins.bases.msg-error-filter-failed-to-evaluate]
 original=Failed to evaluate a filter: {{ message }}
-translation=過濾運算失敗: {{ message }}
+translation=篩選條件運算失敗: {{ message }}
 
 [plugins.bases.msg-error-formula-values]
 original=Formula values must be strings. Value for property {{ key }} is not.
@@ -9575,7 +10215,7 @@ original=Failed to compute value of property "{{ key }}": {{ message }}
 translation=屬性 "{{ key }}" 運算失敗: {{ message }}
 
 [plugins.bases.msg-error-invalid-query-format]
-original=Query is an invalid format. It should be a YAML object.
+original=Query has an invalid format. It should be a YAML object.
 translation=查詢格式錯誤，必須是 YAML 物件。
 
 [plugins.bases.msg-error-view-invalid-format]
@@ -9596,11 +10236,11 @@ translation=檢視"{{ viewName }}"的 "{{ key }}" 必須是 {{ type }}
 
 [plugins.bases.msg-error-view-incorrect-value-type]
 original="{{ key }}" values must all be of type {{ type }} in view "{{ viewName }}"
-translation=view "{{ viewName }}" 的 "{{ key }}" 值必須全為 {{ type }}
+translation=檢視 "{{ viewName }}" 的 "{{ key }}" 值必須全為 {{ type }}
 
 [plugins.bases.msg-error-view-parsing-filters]
 original=Unable to parse filters in view "{{ viewName }}": {{ message }}
-translation=檢視 "{{ viewName }}" 無法解析過濾: {{ message }}
+translation=檢視 "{{ viewName }}" 無法解析篩選條件: {{ message }}
 
 [plugins.bases.msg-error-infinite-loop]
 original=Infinite loop detected in formula
@@ -9612,11 +10252,11 @@ translation=無效的屬性
 
 [plugins.bases.msg-new-item-filtered]
 original=This note will be filtered out because it doesn't match your criteria
-translation=此筆記因不符合您的條件，將會被過濾掉。
+translation=此筆記不符合您的篩選條件，因此不會顯示。
 
 [plugins.bases.placeholder-filter-advanced-mode]
 original=Advanced filter
-translation=進階過濾
+translation=進階篩選
 
 [plugins.bases.placeholder-limit]
 original=e.g. 10
@@ -9624,15 +10264,15 @@ translation=例如: 10
 
 [plugins.bases.tooltip-filter-advanced-mode]
 original=Advanced filter
-translation=進階過濾
+translation=進階篩選
 
 [plugins.bases.tooltip-filter-simple-mode]
 original=Simple filter
-translation=簡易過濾
+translation=簡易篩選
 
 [plugins.bases.tooltip-remove-filter]
 original=Remove filter
-translation=移除過濾
+translation=移除篩選條件
 
 [plugins.bases.label-group-key-none]
 original=None
@@ -9892,11 +10532,11 @@ translation=複製註釋
 
 [pdf.action-copy-quote]
 original=Copy as quote
-translation=以引文複製
+translation=複製為引用
 
 [pdf.action-copy-selection-link]
 original=Copy link to selection
-translation=複製所選連結
+translation=複製所選內容的連結
 
 [pdf.action-copy-annot-link]
 original=Copy link to annotation
@@ -9904,15 +10544,15 @@ translation=複製註釋連結
 
 [pdf.action-copy-section-link]
 original=Copy link to section
-translation=複製區塊連結
+translation=複製段落連結
 
 [pdf.action-copy-section-link-title]
 original=Copy link to “{{title}}”
-translation=將連結複製到 “{{title}}”
+translation=複製「{{title}}」的連結
 
 [pdf.action-copy-page-link]
 original=Copy link to page {{page}}
-translation=將連結複製到第 {{page}} 頁
+translation=複製第 {{page}} 頁的連結
 
 [pdf.msg-max-search-results]
 original={{current}} of over {{limit}} matches
@@ -9936,15 +10576,15 @@ translation=密碼無效
 
 [pdf.msg-enter-password]
 original=Enter the password below
-translation=輸入下方密碼
+translation=在下方輸入密碼
 
 [pdf.label-of-pages]
 original=of {{count}}
-translation=之 {{count}}
+translation=/ {{count}}
 
 [pdf.label-page-of-pages]
 original=({{current}} of {{count}})
-translation=({{current}} 之 {{count}})
+translation=({{current}} / {{count}})
 
 [pdf.label-spread-single]
 original=Single page
@@ -10096,7 +10736,7 @@ translation=顯示原始碼
 
 [properties.label-invalid-yaml-marker]
 original=Syntax error. Your frontmatter is invalid.
-translation=語法錯誤，你的 frontmatter 內容有誤。
+translation=語法錯誤，您的 frontmatter 內容有誤。
 
 [properties.label-add-property-button]
 original=Add property
@@ -10116,7 +10756,7 @@ translation=以 {{type}} 顯示?
 
 [properties.label-change-property-type-desc]
 original=Your {{oldType}} data is not compatible. It will be adapted to fit the new format.
-translation=你的 {{oldType}} 資料不相容，將會被調整以符合新格式。
+translation=您的 {{oldType}} 資料不相容，將會被調整以符合新格式。
 
 [table.label-column]
 original=Column
@@ -10140,11 +10780,11 @@ translation=在上方新增橫列
 
 [table.action-row-up]
 original=Move row up
-translation=向上一橫列
+translation=將橫列上移
 
 [table.action-row-down]
 original=Move row down
-translation=向下一橫列
+translation=將橫列下移
 
 [table.action-column-before]
 original=Add column to the left
@@ -10152,11 +10792,11 @@ translation=向左新增直欄
 
 [table.action-column-left]
 original=Move column left
-translation=向左一直欄
+translation=將直欄左移
 
 [table.action-column-right]
 original=Move column right
-translation=向右一直欄
+translation=將直欄右移
 
 [table.action-duplicate-row]
 original=Duplicate row
@@ -10174,6 +10814,10 @@ translation=刪除橫列
 original=Delete column
 translation=刪除直欄
 
+[table.action-delete-table]
+original=Delete table
+translation=刪除表格
+
 [table.action-align-left]
 original=Align left
 translation=左靠
@@ -10186,6 +10830,10 @@ translation=置中
 original=Align right
 translation=右靠
 
+[table.action-align-default]
+original=Reset column alignment
+translation=重設欄位對齊方式
+
 [table.action-delete-selection]
 original=Delete cells
 translation=刪除儲存格
@@ -10196,11 +10844,11 @@ translation=清除儲存格
 
 [table.action-sort-a-z]
 original=Sort by column (A to Z)
-translation=直欄排序 (A to Z)
+translation=直欄排序 (A 到 Z)
 
 [table.action-sort-z-a]
 original=Sort by column (Z to A)
-translation=直欄排序 (Z to A)
+translation=直欄排序 (Z 到 A)
 
 [table.label-command]
 original=Table: {{command}}
@@ -10208,15 +10856,19 @@ translation=表格: {{command}}
 
 [callout.option-type]
 original=Callout type
-translation=Callout 類型
+translation=標註類型
+
+[callout.type.note]
+original=Note
+translation=備註
+
+[callout.type.summary]
+original=Summary
+translation=摘要
 
 [callout.type.info]
 original=Info
 translation=資訊
-
-[callout.type.important]
-original=Important
-translation=重要
 
 [callout.type.tip]
 original=Tip
@@ -10234,9 +10886,17 @@ translation=問題
 original=Warning
 translation=警告
 
+[callout.type.failure]
+original=Failure
+translation=失敗
+
+[callout.type.danger]
+original=Danger
+translation=危險
+
 [callout.type.quote]
 original=Quote
-translation=引述
+translation=引用
 
 [callout.type.example]
 original=Example
@@ -10252,7 +10912,7 @@ translation=其他...
 
 [callout.option-other-placeholder]
 original=Callout type...
-translation=Callout 類型...
+translation=標註類型...
 
 [nouns.count]
 original={{count}}
@@ -10391,7 +11051,7 @@ original=Copy
 translation=複製
 
 [main.button-open-link]
-original=Open Link
+original=Open link
 translation=開啟連結
 
 [main.button-open-file]
@@ -10399,7 +11059,7 @@ original=Open this file
 translation=開啟此檔案
 
 [main.button-run-file]
-original=Run File
+original=Run file
 translation=執行檔案
 
 [main.external-link-title]
@@ -10432,7 +11092,7 @@ translation=網路磁碟機存取
 
 [main.network-drive-message]
 original=This content is requesting data from a network drive. Allowing this may expose your login credentials or other sensitive information to the remote host.
-translation=此內容正在向網路磁碟機要求資料。允許此操作可能會將你的登入憑證或其他敏感資訊暴露給遠端主機。
+translation=此內容正在向網路磁碟機要求資料。允許此操作可能會將您的登入憑證或其他敏感資訊暴露給遠端主機。
 
 [main.network-drive-host]
 original=Host: {{host}}
@@ -10448,7 +11108,7 @@ translation=要執行可執行檔嗎？
 
 [main.executable-file-message]
 original=This link points to an executable file. Running it could harm your computer.
-translation=此連結指向可執行檔。執行它可能會損害你的電腦。
+translation=此連結指向可執行檔。執行它可能會損害您的電腦。
 
 [main.executable-file-location]
 original=File: {{path}}
@@ -10464,27 +11124,27 @@ translation=此檔案將在 Obsidian 以外的應用程式中開啟。某些檔�
 
 [main.vault-not-found-title]
 original=Vault not found.
-translation=找不到保管庫。
+translation=找不到儲存庫。
 
 [main.vault-not-found-message]
 original=Unable to find a vault for the URL {{url}}
-translation=無法找到 URL {{url}} 對應的保管庫
+translation=無法找到 URL {{url}} 對應的儲存庫
 
 [main.vault-in-install-folder-message]
-original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates
-translation=保管庫不能儲存在 Obsidian 的安裝資料夾中，因為 Obsidian 更新時會清除此資料夾
+original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates.
+translation=儲存庫不能儲存在 Obsidian 的安裝資料夾中，因為 Obsidian 更新時會清除此資料夾
 
 [main.vault-in-install-folder-title]
 original=This vault is inside Obsidian's installation folder
-translation=此保管庫位於 Obsidian 的安裝資料夾中
+translation=此儲存庫位於 Obsidian 的安裝資料夾中
 
 [main.vault-in-install-folder-detail]
 original=The installer erases this folder when Obsidian updates, and this vault with it. Choose "Manage vaults" to close the vault, then use "Move vault..." on it to move it somewhere else.\n\n{{path}}
-translation=Obsidian 更新時，安裝程式會清除此資料夾及其中的保管庫。請選擇「管理保管庫」以關閉保管庫，再使用該保管庫的「移動保管庫⋯」將其移至其他位置。\n\n{{path}}
+translation=Obsidian 更新時，安裝程式會清除此資料夾及其中的儲存庫。請選擇「管理儲存庫」以關閉儲存庫，再使用該儲存庫的「移動儲存庫⋯」將其移至其他位置。\n\n{{path}}
 
 [main.button-manage-vaults]
 original=Manage vaults
-translation=管理保管庫
+translation=管理儲存庫
 
 [main.supported-files]
 original=Supported files

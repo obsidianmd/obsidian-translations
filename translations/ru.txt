@@ -30,9 +30,29 @@ translation=Пример: папка/заметка
 original=No file selected
 translation=Файл не выбран
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Папка не выбрана
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Создать папку «{{path}}»
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Не удалось создать папку «{{path}}».
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Имя папки не может начинаться с точки.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Имя папки не может содержать следующие символы: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
-translation=Изменение данного параметра потребует перезапуск приложения.
+translation=Изменение данного параметра потребует перезапуска приложения.
 
 [setting.msg-invalid-number]
 original=Invalid number
@@ -68,7 +88,7 @@ translation=Редактор
 
 [setting.editor.section-behavior]
 original=Behavior
-translation=Режим работы
+translation=Поведение
 
 [setting.editor.section-display]
 original=Display
@@ -107,7 +127,7 @@ original=Inline title
 translation=Встроенный заголовок
 
 [setting.editor.option-show-inline-title-description]
-original=Display the filename as an editable title inline with the file contents.
+original=Display the file name as an editable title inline with the file contents.
 translation=Отображать имя файла в виде редактируемого заголовка в теле файла.
 
 [setting.editor.option-readable-line-length]
@@ -124,7 +144,7 @@ translation=Двойной разделитель строк
 
 [setting.editor.option-strict-line-break-description]
 original=Markdown specs ignore single line breaks in reading view. Turn this off to make single line breaks visible.
-translation=Игнорировать одиночные разделители строк в режиме просмотра в соответствии со стандартом Markdown. Отключите, чтобы одиночные разделители отображались в режиме просмотра.
+translation=Игнорировать одиночные разделители строк в режиме чтения в соответствии со стандартом Markdown. Отключите, чтобы одиночные разделители отображались в режиме чтения.
 
 [setting.editor.option-properties-in-document]
 original=Properties in document
@@ -132,7 +152,7 @@ translation=Свойства в документе
 
 [setting.editor.option-properties-in-document-description]
 original=Choose how properties are displayed at the top of notes. Select “source” to show properties as raw YAML.
-translation=Выберите способ отображения свойств в редакторе. Чтобы свойства отображались в формате YAML, выберите "Исходный".
+translation=Выберите способ отображения свойств в начале заметок. Чтобы свойства отображались в исходном виде (YAML), выберите "Исходный".
 
 [setting.editor.option-properties-hidden]
 original=Hidden
@@ -160,15 +180,15 @@ translation=Закрывать теги Markdown
 
 [setting.editor.option-auto-pair-markdown-description]
 original=Pair symbols automatically for bold, italic, code, and more.
-translation=Автоматически закрывает теги для жирного и курсивного начертаний.
+translation=Автоматически закрывает теги для жирного и курсивного начертаний, кода и другого форматирования.
 
 [setting.editor.option-smart-indent-lists]
 original=Smart lists
-translation=Отступ для списков
+translation=Умные списки
 
 [setting.editor.option-smart-indent-lists-description]
 original=Automatically set indentation and place list items correctly.
-translation=Автоматически добавляет отступы и теги для списков.
+translation=Автоматически добавляет отступы и правильно расставляет пункты списков.
 
 [setting.editor.option-fold-heading]
 original=Fold heading
@@ -195,36 +215,24 @@ original=The default view that a new Markdown tab gets opened in.
 translation=По умолчанию новая вкладка откроется в выбранном режиме.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Редактор
+original=Edit
+translation=Редактирование
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Просмотр
+original=Read
+translation=Чтение
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Режим исходного кода
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
-translation=Фокусировать новые вкладки
+translation=Всегда переключаться на новые вкладки
 
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Переключаться на новые вкладки при их открытии.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Режим редактора по умолчанию
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=По умолчанию редактор откроется в выбранном режиме.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Просмотр исходного кода
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Динамический просмотр
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -248,7 +256,7 @@ translation=Использовать табуляцию
 
 [setting.editor.option-use-tabs-description]
 original=Use tabs to indent by pressing the “Tab” key. Turn this off to indent using 4 spaces.
-translation=Использовать табуляцию для отступов при нажатии клавиши "Tab". Отключите, чтобы вместо табуляции использовались символы пробела.
+translation=Использовать табуляцию для отступов при нажатии клавиши "Tab". Отключите, чтобы вместо табуляции использовались 4 пробела.
 
 [setting.editor.option-tab-size]
 original=Indent visual width
@@ -260,19 +268,19 @@ translation=Количество пробелов, которому соотве
 
 [setting.editor.option-rtl]
 original=Right-to-left (RTL)
-translation=Направления письма (RTL)
+translation=Письмо справа налево (RTL)
 
 [setting.editor.option-rtl-description]
 original=Sets the default text direction of notes to right-to-left.
-translation=Установить отображение направления письма заметок справа налево.
+translation=Установить для заметок направление письма справа налево по умолчанию.
 
 [setting.editor.option-auto-convert-html]
 original=Convert pasted HTML to Markdown
-translation=Конвертировать HTML
+translation=Преобразовывать вставленный HTML в Markdown
 
 [setting.editor.option-auto-convert-html-description]
-original=Automatically convert HTML to Markdown when pasting and drag-and-drop from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
-translation=Автоматически преобразовывать HTML в Markdown при вставке и перетаскивании веб-ссылок. Используйте с Ctrl/Cmd+Shift+V для вставки без конвертации.
+original=Automatically convert HTML to Markdown when pasting or dragging from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
+translation=Автоматически преобразовывать HTML в Markdown при вставке и перетаскивании с веб-страниц. Используйте Ctrl/Cmd+Shift+V для вставки HTML без преобразования.
 
 [setting.editor.option-vim-key-bindings]
 original=Vim key bindings
@@ -300,7 +308,7 @@ translation=Восстановить
 
 [setting.editor.label-confirm-enable-vim]
 original=Confirm entering Vim mode
-translation=Подтвердите выбор Vim режима
+translation=Подтвердите включение режима Vim
 
 [setting.editor.label-vim-warning]
 original=Vim mode is for efficient text editing but can be quite counter-intuitive. If you're not familiar with Vim, this option might make it look like Obsidian has stopped working.
@@ -428,7 +436,7 @@ translation=Всегда обновлять внутренние ссылки
 
 [setting.file.option-always-update-links-description]
 original=Turn off to be prompted to update links after renaming a file.
-translation=Обновляет ссылки автоматически после переименования файла.
+translation=Отключите, чтобы после переименования файла появлялся запрос на обновление ссылок.
 
 [setting.file.option-new-note-location]
 original=Default location for new notes
@@ -436,7 +444,7 @@ translation=Место для новых заметок по умолчанию
 
 [setting.file.option-new-note-location-description]
 original=Where newly created notes are placed.
-translation=Где создавать новую заметку. Настройки плагинов могут переопределить это значение.
+translation=Где создавать новые заметки.
 
 [setting.file.option-choice-vault-root]
 original=Vault folder
@@ -444,7 +452,7 @@ translation=В корне хранилища
 
 [setting.file.option-choice-current-folder]
 original=Same folder as current file
-translation=В той же папке, где расположен файл
+translation=В той же папке, где расположен текущий файл
 
 [setting.file.option-choice-specified-folder]
 original=In the folder specified below
@@ -456,7 +464,19 @@ translation=Папка, в которой создавать новые заме
 
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
-translation=Новые заметки будут создаваться в этой папке. Настройки плагинов могут переопределить это значение.
+translation=Новые заметки будут создаваться в этой папке.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Шаблон по умолчанию для новых заметок
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Применяется при создании пустой заметки: командой «Новая заметка», через файловый менеджер, на холсте или при переходе по ссылке на ещё не созданную заметку. Для ежедневных и уникальных заметок используются отдельные шаблоны.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Файл шаблона «{{template}}» не найден.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -464,15 +484,15 @@ translation=Использовать [[Wiki-ссылки]]
 
 [setting.file.option-use-wiki-links-description]
 original=Auto-generate Wikilinks for [[links]] and ![[images]] instead of Markdown links and images. Disable this option to generate Markdown links instead.
-translation=Автоматически создавать Wiki-ссылки для [[ссылок]] и ![[изображений]] вместо Markdown-ссылок.
+translation=Автоматически создавать Wiki-ссылки для [[ссылок]] и ![[изображений]] вместо ссылок и изображений в формате Markdown. Отключите этот параметр, чтобы вместо них создавались Markdown-ссылки.
 
 [setting.file.option-show-unsupported-files]
 original=Show all file types
-translation=Обнаружение файлов всех расширений
+translation=Показывать файлы всех типов
 
 [setting.file.option-show-unsupported-files-description]
-original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File Explorer and Quick Switcher.
-translation=Показывать файлы с любым расширением, даже если Obsidian не может открыть их самостоятельно. Вы сможете их видеть и ссылаться на них в Файловом менеджере и Быстром переходе.
+original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in the file explorer and Quick switcher.
+translation=Показывать файлы с любым расширением, даже если Obsidian не может открыть их самостоятельно. Вы сможете их видеть и ссылаться на них в файловом менеджере и Быстром переходе.
 
 [setting.file.option-links]
 original=Links
@@ -535,8 +555,8 @@ original=Excluded files
 translation=Исключённые файлы и папки
 
 [setting.file.option-excluded-files-desc]
-original=Excluded files will be hidden in Search, Graph View, and Unlinked Mentions, less noticeable in Quick Switcher and link suggestions.
-translation=Исключённые файлы и папки будут скрыты или менее заметны в результатах поиска, в автозаполнении ссылок, в Быстром переключении и на Графе.
+original=Excluded files will be hidden in Search, Graph view, and Unlinked mentions, and less noticeable in Quick switcher and link suggestions.
+translation=Исключённые файлы и папки будут скрыты в поиске, на графе и в упоминаниях без ссылки, а в быстром переходе и подсказках ссылок будут менее заметны.
 
 [setting.file.label-add-excluded-filter]
 original=Add exclusion...
@@ -580,7 +600,7 @@ translation=Оформление
 
 [setting.appearance.option-base-theme]
 original=Base color scheme
-translation=Основная тема
+translation=Основная цветовая схема
 
 [setting.appearance.option-base-theme-description]
 original=Choose Obsidian's default color scheme.
@@ -648,7 +668,7 @@ translation=Шрифт текста
 
 [setting.appearance.option-text-font-description]
 original=Set font for editing and reading views.
-translation=Выбор шрифта для областей редактирования и просмотра.
+translation=Выбор шрифта для режимов редактирования и чтения.
 
 [setting.appearance.option-monospace-font]
 original=Monospace font
@@ -656,7 +676,7 @@ translation=Моноширинный шрифт
 
 [setting.appearance.option-monospace-font-description]
 original=Set font for places like code blocks and frontmatter.
-translation=Выбор шрифта для блоков с кодом и для frontmatter.
+translation=Выбор шрифта для блоков кода и начальных метаданных.
 
 [setting.appearance.label-font-count]
 original={{count}} font
@@ -692,7 +712,7 @@ translation=Имя шрифта
 
 [setting.appearance.option-community-themes]
 original=Community themes
-translation=Посмотреть темы сообщества
+translation=Темы сообщества
 
 [setting.appearance.option-community-themes-description]
 original=Preview and use amazing themes created by the community.
@@ -708,7 +728,7 @@ translation=Размер шрифта
 
 [setting.appearance.option-font-size-description]
 original=Font size in pixels that affects editing and reading views.
-translation=Размер шрифта в пикселях в области редактирования и предварительного просмотра.
+translation=Размер шрифта в пикселях в режимах редактирования и чтения.
 
 [setting.appearance.alias-font-size]
 original=text size zoom
@@ -720,7 +740,7 @@ translation=Быстрое изменение размера шрифта
 
 [setting.appearance.option-font-size-action-description]
 original=Adjust the font size using Ctrl + Scroll, or using the trackpad pinch-zoom gesture.
-translation=Позволяет изменить размер шрифта используя Ctrl + колесо прокрутки мыши или жест масштабирования на тачпаде.
+translation=Позволяет изменить размер шрифта, используя Ctrl + колесо прокрутки мыши или жест масштабирования на тачпаде.
 
 [setting.appearance.option-themes]
 original=Themes
@@ -750,13 +770,25 @@ translation=Системное контекстное меню
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Отображение контекстных меню приложения в соответствии с операционной системой, независимо от выбранной темы оформления.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Системный интерфейс
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Использовать системные кнопки, меню и поля поиска iOS. Тема на них не влияет.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Использовать системные панели, меню и диалоговые окна Android в цветах вашей темы.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Открыть папку с темами
 
 [setting.appearance.option-css-snippets]
 original=CSS snippets
-translation=Фрагменты CSS кода
+translation=Фрагменты CSS-кода
 
 [setting.appearance.option-css-snippets-description]
 original=Manage your collection of CSS files for tweaking the app's appearance.
@@ -764,7 +796,7 @@ translation=Управляйте коллекцией CSS-файлов для н
 
 [setting.appearance.label-no-css-snippets-found]
 original=No CSS snippets found.
-translation=В папке фрагментов CSS кода ничего не обнаружено.
+translation=Фрагменты CSS-кода не найдены.
 
 [setting.appearance.label-enabled-snippets-count]
 original={{count}} enabled
@@ -784,7 +816,7 @@ translation=Открыть папку с фрагментами
 
 [setting.appearance.msg-reloaded-snippets]
 original=Reloaded CSS snippets.
-translation=Обновлён список CSS фрагментов.
+translation=Обновлён список CSS-фрагментов.
 
 [setting.appearance.placeholder-search-snippet]
 original=Search snippets...
@@ -820,7 +852,7 @@ translation=Заголовок окна
 
 [setting.appearance.option-frame-description]
 original=Determines the styling of the title bar of Obsidian windows. Requires a full restart to take effect.
-translation=Выбор оформления заголовка окна Obsidian. Изменение данного параметра потребует перезапуск приложения.
+translation=Выбор оформления заголовка окна Obsidian. Изменение данного параметра потребует полного перезапуска приложения.
 
 [setting.appearance.option-frame-hidden]
 original=Hidden (default)
@@ -856,11 +888,11 @@ translation=Выбор команд для отображения в верти�
 
 [setting.appearance.option-mobile-quick-ribbon-item]
 original=Quick access ribbon item
-translation=Быстрый доступ к вертикальной панели
+translation=Элемент вертикальной панели для быстрого доступа
 
 [setting.appearance.option-mobile-quick-ribbon-item-desc]
 original=Choose the behavior of tapping the ribbon button in the navigation menu. By default, this will open a menu showing all your ribbon items.
-translation=Нажатие активирует команду. При нажатии и удержании отображается меню.
+translation=Выберите, что происходит при нажатии на кнопку вертикальной панели в меню навигации. По умолчанию открывается меню со всеми элементами вертикальной панели.
 
 [setting.appearance.option-mobile-quick-ribbon-default]
 original=Open ribbon menu
@@ -958,9 +990,9 @@ translation=Открывать настройки в отдельном окне
 original=Interface
 translation=Интерфейс
 
-[setting.interface.option-mobile]
-original=Mobile
-translation=Мобильный
+[setting.interface.option-controls]
+original=Controls
+translation=Элементы управления
 
 [setting.interface.option-advanced]
 original=Advanced
@@ -1004,7 +1036,7 @@ translation=Конфликты
 
 [setting.hotkeys.label-show-unassigned]
 original=Unassigned
-translation=Не назначенные
+translation=Неназначенные
 
 [setting.hotkeys.label-show-assigned]
 original=Assigned
@@ -1013,6 +1045,14 @@ translation=Назначенные
 [setting.hotkeys.label-show-user-assigned]
 original=Assigned by me
 translation=Назначены мной
+
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Фильтр
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Фильтр по сочетанию клавиш
 
 [setting.hotkeys.label-no-results-found]
 original=No results found.
@@ -1158,10 +1198,6 @@ translation=Общие
 original=Commercial license
 translation=Коммерческая лицензия
 
-[setting.about.label-license-key]
-original=License key
-translation=Лицензионный ключ
-
 [setting.about.license-key-placeholder]
 original=Your license key...
 translation=Ваш лицензионный ключ...
@@ -1196,7 +1232,7 @@ translation=Для работы с новейшими функциями и по
 
 [setting.about.label-new-version-ready]
 original=A new version is ready to be installed. 
-translation=Новая версия доступна для установки.
+translation=Новая версия доступна для установки. 
 
 [setting.about.label-disabled-updates]
 original=Updates are disabled.
@@ -1252,11 +1288,11 @@ translation=Зарегистрировать
 
 [setting.about.option-get-help]
 original=Help
-translation=Получить помощь
+translation=Справка
 
 [setting.about.option-get-help-description]
 original=Learn how to use Obsidian and get help from the community.
-translation=Получить помощь по использованию Obsidian.
+translation=Узнайте, как пользоваться Obsidian, и получите помощь от сообщества.
 
 [setting.about.button-open]
 original=Open
@@ -1269,6 +1305,50 @@ translation=Язык
 [setting.about.option-language-description]
 original=Change the display language.
 translation=Изменяет язык интерфейса.
+
+[setting.about.option-date-format]
+original=Date format
+translation=Формат даты
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Выберите, как отображаются даты в приложении.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=По умолчанию (по региональным настройкам)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Первый день недели
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Выберите, с какого дня начинается неделя в календарях.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=По умолчанию ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24-часовой формат времени
+
+[setting.about.option-digits]
+original=Digits
+translation=Цифры
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Выберите, какими цифрами записываются даты в названиях ежедневных заметок, в шаблонах и в других местах, где применяется форматирование дат.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=По умолчанию ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Форматы
 
 [setting.about.option-insider-build]
 original=Receive early access versions
@@ -1300,11 +1380,11 @@ translation=Место хранения конфигурации хранили�
 
 [setting.about.option-config-location-description]
 original=Use a different config folder than the default one. Must start with a dot.
-translation=Использовать папку конфигурации отличную от папки конфигурации по умолчанию. Название папки должно начинаться с точки.
+translation=Использовать папку конфигурации, отличную от папки по умолчанию. Название папки должно начинаться с точки.
 
 [setting.about.option-config-location-warning]
 original=Config location must be a valid folder name that starts with a dot.
-translation=Имя папки конфигурации должно быть свободно и начинаться с точки.
+translation=Имя папки конфигурации должно быть допустимым и начинаться с точки.
 
 [setting.about.label-license]
 original=License
@@ -1316,7 +1396,7 @@ translation=Ключ вашей коммерческой лицензии "{{key
 
 [setting.about.label-commercial-license-info]
 original=Registered to “{{company}}” for {{seats}} users. Valid until {{expiry}}.
-translation=Зарегистрирована на "{{company}}" для {{seats}} пользователей. Действительна до {{expiry}}.
+translation=Зарегистрирована на "{{company}}", количество пользователей: {{seats}}. Действительна до {{expiry}}.
 
 [setting.about.label-validating-commercial-license]
 original=Validating...
@@ -1325,6 +1405,10 @@ translation=Проверка...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Лицензия недействительна: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Не удалось проверить лицензию: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1340,7 +1424,7 @@ translation=У вас лицензия Catalyst уровня {{tier}}. Спас�
 
 [setting.about.option-catalyst-desc-no-license]
 original=You don't have a Catalyst license. Catalyst is a one-time donation that helps Obsidian remain 100% user-supported and gives you early access to new features.
-translation=У вас нет лицензии Catalyst. Лицензия Catalyst является единовременным пожертвованием на поддержку разработки Obsidian.
+translation=У вас нет лицензии Catalyst. Catalyst — это единовременное пожертвование, которое помогает Obsidian на 100% существовать за счёт поддержки пользователей и даёт вам ранний доступ к новым функциям.
 
 [setting.about.label-app]
 original=App
@@ -1359,7 +1443,7 @@ original=Your account
 translation=Ваш аккаунт
 
 [setting.account.option-your-account-desc]
-original=You're currently signed in as {{name}} ({{email}}).
+original=You're currently logged in as {{name}} ({{email}}).
 translation=Вы вошли как {{name}} ({{email}}).
 
 [setting.account.option-your-account-desc-no-login]
@@ -1376,7 +1460,7 @@ translation=Коммерческая лицензия
 
 [setting.account.option-commercial-license-desc]
 original=Help keep Obsidian 100% user-supported.
-translation=Помогите обеспечить 100 процентную поддержку Obsidian пользователями.
+translation=Помогите Obsidian и дальше на 100% существовать за счёт поддержки пользователей.
 
 [setting.account.button-purchase]
 original=Purchase
@@ -1442,6 +1526,10 @@ translation=Пароль не может быть пустым.
 original=Login failed, please double check your email and password.
 translation=Неправильный адрес электронной почты или пароль.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Выполняется вход…
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Не удалось зарегистрироваться
@@ -1466,6 +1554,46 @@ translation=Код двухфакторной аутентификации до�
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Код двухфакторной аутентификации неверен, пожалуйста, перепроверьте приложение аутентификации ещё раз.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Отключено политикой вашей организации.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Обязательно согласно политике вашей организации.
+
+[setting.policy.label-required]
+original=Required
+translation=Обязательно
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Заблокировано
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Плагин «{{name}}» запрещён политикой вашей организации.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Для плагина «{{name}}» версии {{version}} нужна более новая версия Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Запрещено политикой вашей организации.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Плагин «{{name}}» управляется политикой вашей организации.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Плагин «{{name}}» нельзя включить, пока не станет доступна копия, предоставленная вашей организацией. Подробнее — в разделе «Показать отладочную информацию».
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Возникла проблема с копией этого плагина, предоставленной вашей организацией. Подробнее: {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Управление плагинами
@@ -1482,21 +1610,13 @@ translation=Поиск встроенных плагинов по наимено
 original=Search plugins...
 translation=Поиск встроенных плагинов...
 
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Отключено политикой вашей организации.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Обязательно по политике вашей организации.
-
 [setting.third-party-plugin.name]
 original=Community plugins
-translation=Сторонние плагины
+translation=Плагины сообщества
 
 [setting.third-party-plugin.option-restricted-mode]
 original=Restricted mode
-translation=Безопасный режим
+translation=Ограниченный режим
 
 [setting.third-party-plugin.option-restricted-mode-description]
 original=Turn on Restricted mode to use the app without community plugins.
@@ -1504,7 +1624,7 @@ translation=Включите ограниченный режим, чтобы и�
 
 [setting.third-party-plugin.button-turn-on]
 original=Turn on and reload
-translation=Включить
+translation=Включить и перезапустить
 
 [setting.third-party-plugin.option-automatic-update-check]
 original=Automatically check for plugin updates
@@ -1568,7 +1688,7 @@ translation=У нас большое сообщество разработчик
 
 [setting.third-party-plugin.label-report-mechanism]
 original=Report mechanism
-translation=Механизм отчётности
+translation=Механизм жалоб
 
 [setting.third-party-plugin.label-report-mechanism-desc]
 original=We follow up and remove faulty plugins upon user report.
@@ -1607,7 +1727,7 @@ original=Enabled plugins
 translation=Включённые плагины
 
 [setting.third-party-plugin.desc-enabled-plugins-debug]
-original=These plugins will be enabled when leaving Restricted Mode.
+original=These plugins will be enabled when leaving Restricted mode.
 translation=Эти плагины будут включены после выхода из ограниченного режима.
 
 [setting.third-party-plugin.label-trust-author]
@@ -1623,20 +1743,16 @@ original=If you obtained this vault from someone else, please note that plugins 
 translation=Если вы получили это хранилище от кого-то другого, обратите внимание, что плагины неизвестного происхождения могут представлять угрозу безопасности.
 
 [setting.third-party-plugin.label-trust-author-description-3]
-original=If you do not fully trust the author of this vault, we recommend staying in Restricted Mode, so the plugins in this vault do not run.
-translation=Если вы не полностью доверяете автору этого хранилища, мы рекомендуем оставаться в Безопасном режиме, чтобы плагины из этого хранилища не запускались.
+original=If you do not fully trust the author of this vault, we recommend staying in Restricted mode, so the plugins in this vault do not run.
+translation=Если вы не полностью доверяете автору этого хранилища, мы рекомендуем оставаться в ограниченном режиме, чтобы плагины из этого хранилища не запускались.
 
 [setting.third-party-plugin.button-enable-plugins]
 original=Trust author and enable plugins
 translation=Довериться автору и включить плагины
 
 [setting.third-party-plugin.button-dont-trust-author]
-original=Browse vault in Restricted Mode
-translation=Просмотр хранилища в Безопасном режиме
-
-[setting.third-party-plugin.placeholder-community-plugins]
-original=Search community plugins...
-translation=Поиск плагина...
+original=Browse vault in Restricted mode
+translation=Просмотр хранилища в ограниченном режиме
 
 [setting.third-party-plugin.msg-failed-load-plugins]
 original=Failed to load community plugins.
@@ -1660,7 +1776,7 @@ translation=Отключить
 
 [setting.third-party-plugin.button-copy-share-link]
 original=Copy share link
-translation=Поделиться ссылкой
+translation=Скопировать ссылку
 
 [setting.third-party-plugin.action-view-details]
 original=View details
@@ -1676,7 +1792,7 @@ translation=Настройки
 
 [setting.third-party-plugin.button-donate]
 original=Donate
-translation=Поблагодарить
+translation=Пожертвовать
 
 [setting.third-party-plugin.label-no-results-found]
 original=No results found.
@@ -1734,14 +1850,6 @@ translation=Устанавливается плагин "{{name}}"...
 original=Failed to install plugin “{{name}}”.
 translation=Не удалось установить плагин "{{name}}".
 
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Плагин «{{name}}» запрещён политикой вашей организации.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Запрещено политикой вашей организации.
-
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
 translation=Установлен плагин "{{name}}".
@@ -1763,8 +1871,8 @@ original=Reload plugins
 translation=Перезагрузить плагины
 
 [setting.third-party-plugin.msg-reloaded-third-party-plugins]
-original=Reloaded third-party plugins.
-translation=Сторонние плагины перезагружены.
+original=Reloaded community plugins.
+translation=Плагины сообщества перезагружены.
 
 [setting.third-party-plugin.label-uninstall]
 original=Uninstall
@@ -1838,6 +1946,10 @@ translation=Поиск установленных плагинов...
 original=Show installed only
 translation=Показать только установленные
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Фильтр
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Нет установленных плагинов.
@@ -1852,7 +1964,7 @@ translation=Разработка плагина ведётся на добров
 
 [setting.third-party-plugin.label-donate-modal-text2]
 original=100% of your contribution will go to the plugin developer; Obsidian does not take a cut. The funding platform they choose might charge a fee.
-translation=100% взноса пойдёт разработчику плагина. Платформа для сбора средств, выбранная разработчиком, может взимать дополнительную плату.
+translation=100% вашего взноса пойдёт разработчику плагина; Obsidian не берёт комиссию. Платформа для сбора средств, выбранная разработчиком, может взимать дополнительную плату.
 
 [setting.third-party-plugin.label-donate-modal-text3]
 original=Thanks for your generous support!
@@ -1860,7 +1972,7 @@ translation=Спасибо за поддержку!
 
 [setting.third-party-plugin.label-support-this-plugin]
 original=Support this plugin:
-translation=Поблагодарить:
+translation=Поддержать плагин:
 
 [setting.third-party-plugin.label-search-summary]
 original=Showing {{pluginCount}}
@@ -1884,11 +1996,7 @@ translation=По названию
 
 [setting.third-party-plugin.label-last-updated]
 original=Updated {{time}}
-translation=Обновление {{time}}
-
-[setting.mobile-toolbar.name]
-original=Toolbar
-translation=Мобильный инструментарий
+translation=Обновлено {{time}}
 
 [setting.mobile-toolbar.option-configure-quick-action]
 original=Configure mobile Quick Action
@@ -1896,7 +2004,7 @@ translation=Настроить быстрое действие
 
 [setting.mobile-toolbar.option-configure-quick-action-description]
 original=Configure which command to trigger when pulling down from the top. The current command is set to “{{command}}”.
-translation=Определите какую команду вызвать, потянув экран сверху вниз. Текущий выбор: "{{command}}".
+translation=Определите, какую команду вызвать, потянув экран сверху вниз. Текущий выбор: "{{command}}".
 
 [setting.mobile-toolbar.msg-missing-quick-action]
 original=Action not configured
@@ -1906,17 +2014,13 @@ translation=Действие не настроено
 original=Configure
 translation=Настроить
 
-[setting.mobile-toolbar.placeholder-select-quick-action]
-original=Select Quick Action...
-translation=Выберите быстрое действие...
-
 [setting.mobile-toolbar.quick-action-disabled]
 original=None
 translation=Отсутствие действий
 
 [setting.mobile-toolbar.manage-toolbar-options]
 original=Manage toolbar options
-translation=Инструментарий
+translation=Параметры панели инструментов
 
 [setting.mobile-toolbar.option-internal-link]
 original=Add internal link
@@ -1924,7 +2028,7 @@ translation=Добавить внутреннюю ссылку
 
 [setting.mobile-toolbar.option-internal-embed]
 original=Add embed
-translation=Добавить вставку
+translation=Добавить встраивание
 
 [setting.mobile-toolbar.option-tag]
 original=Add tag
@@ -1940,11 +2044,11 @@ translation=Зачёркивание
 
 [setting.mobile-toolbar.option-highlight]
 original=Toggle highlight
-translation=Выделение
+translation=Подсветка
 
 [setting.mobile-toolbar.option-code]
 original=Toggle code
-translation=Блок кода
+translation=Код
 
 [setting.mobile-toolbar.option-blockquote]
 original=Toggle blockquote
@@ -1952,11 +2056,11 @@ translation=Цитата
 
 [setting.mobile-toolbar.option-inline-math]
 original=Toggle inline math
-translation=Показать/скрыть математические выражения
+translation=Математическое выражение в строке
 
 [setting.mobile-toolbar.option-math-block]
 original=Toggle math block
-translation=Показать/скрыть блок с математическими выражениями
+translation=Блок математических выражений
 
 [setting.mobile-toolbar.option-markdown-link]
 original=Add Markdown link
@@ -1984,23 +2088,23 @@ translation=Отменить
 
 [setting.mobile-toolbar.option-redo]
 original=Redo
-translation=Применить
+translation=Повторить
 
 [setting.mobile-toolbar.option-move-caret-up]
 original=Move caret up
-translation=Каретка вверх
+translation=Курсор вверх
 
 [setting.mobile-toolbar.option-move-caret-down]
 original=Move caret down
-translation=Каретка вниз
+translation=Курсор вниз
 
 [setting.mobile-toolbar.option-move-caret-left]
 original=Move caret left
-translation=Каретка влево
+translation=Курсор влево
 
 [setting.mobile-toolbar.option-move-caret-right]
 original=Move caret right
-translation=Каретка вправо
+translation=Курсор вправо
 
 [setting.mobile-toolbar.option-first-line]
 original=Go to first line
@@ -2014,17 +2118,109 @@ translation=К последней строке
 original=Toggle keyboard
 translation=Клавиатура
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Клавиатура форматирования
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Клавиатура блоков
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Системная клавиатура
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Ввод
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Удалить слева
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Выделить
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Выделить блок
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Снять выделение
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Скопировано
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Цвет подсветки
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Язык блока кода
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Обычный текст
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Другие языки
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Добавить {{count}} фото
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Добавить {{count}} фото
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Все фото
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
-translation=Настройка инструментария
+translation=Настройка мобильной панели инструментов
 
 [setting.mobile-toolbar.option-added-options]
 original=Added options
 translation=Добавленные опции
 
-[setting.mobile-toolbar.option-more-toolbar-options]
-original=More toolbar options
-translation=Другие настройки
+[setting.mobile-toolbar.label-more-commands]
+original=More commands
+translation=Другие команды
+
+[setting.mobile-toolbar.option-configure-navbar-desc]
+original=Choose the buttons along the bottom of the screen.
+translation=Выберите кнопки, которые будут отображаться внизу экрана.
+
+[setting.mobile-toolbar.label-defaults]
+original=Defaults
+translation=По умолчанию
+
+[setting.mobile-toolbar.option-editor-toolbar]
+original=Editor toolbar
+translation=Панель инструментов редактора
+
+[setting.mobile-toolbar.option-configure-toolbar-buttons-desc]
+original=Choose the buttons above the keyboard.
+translation=Выберите кнопки, которые будут отображаться над клавиатурой.
+
+[setting.mobile-toolbar.option-contextual-options]
+original=Contextual options
+translation=Контекстные параметры
+
+[setting.mobile-toolbar.option-editor-commands]
+original=Editor commands
+translation=Команды редактора
+
+[setting.mobile-toolbar.option-pull-down-command]
+original=Quick Action
+translation=Быстрое действие
 
 [setting.mobile-toolbar.option-attach]
 original=Insert attachment
@@ -2034,9 +2230,145 @@ translation=Вложение
 original=Take photo
 translation=Сделать фото
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Выбрать файл
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Камера
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Фото
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Файлы
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Рисунок
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Сканировать
+
+[setting.mobile-toolbar.option-attach-menu-audio]
+original=Audio
+translation=Аудио
+
+[setting.mobile-toolbar.action-cancel-dictation]
+original=Cancel dictation
+translation=Отменить диктовку
+
+[setting.mobile-toolbar.option-dictation-keep]
+original=Keep
+translation=Сохранять
+
+[setting.mobile-toolbar.option-dictation-keep-both]
+original=Audio and transcription
+translation=Аудио и текст
+
+[setting.mobile-toolbar.option-dictation-keep-text]
+original=Transcription only
+translation=Только текст
+
+[setting.mobile-toolbar.option-dictation-keep-audio]
+original=Audio only
+translation=Только аудио
+
+[setting.mobile-toolbar.msg-dictation-quick-capture]
+original=Quick Capture is recording. Stop it to dictate.
+translation=Идёт запись быстрого захвата. Остановите её, чтобы диктовать.
+
+[setting.mobile-toolbar.msg-dictation-permission]
+original=Obsidian needs microphone access to dictate.
+translation=Для диктовки Obsidian нужен доступ к микрофону.
+
+[setting.mobile-toolbar.msg-dictation-failed]
+original=Failed to start dictation.
+translation=Не удалось начать диктовку.
+
+[setting.mobile-toolbar.msg-dictation-stopped]
+original=Dictation stopped.
+translation=Диктовка остановлена.
+
+[setting.mobile-toolbar.label-dictating]
+original=Dictating
+translation=Идёт диктовка
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Перо
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Маркер
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Ластик
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Тонкая линия
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Средняя линия
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Толстая линия
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Цвет
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Чёрный
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Сохранить как PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Не удалось сохранить рисунок
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Не удалось сохранить скан
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Не удалось открыть сканер
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Удалить рисунок без сохранения?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Не сохранять
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Сохранить как изображение
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Сохранить как изображения
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Переключить камеру
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Нет доступных камер.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Чтобы сделать фото, разрешите доступ к камере в настройках.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2070,6 +2402,14 @@ translation=Заменить
 original=Replace all
 translation=Заменить все
 
+[editor.search.label-find-mode]
+original=Find or replace
+translation=Найти или заменить
+
+[editor.search.label-mode-replace]
+original=Find and replace
+translation=Найти и заменить
+
 [editor.link-suggestion.label-link-heading]
 original=to link heading
 translation=, чтобы сослаться на заголовок
@@ -2101,6 +2441,10 @@ translation=Размер изображения: {{size}} px
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Новая сноска...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Сноска
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2168,19 +2512,19 @@ translation=Альбомная
 
 [editor.print-modal.setting-margin]
 original=Margin
-translation=Отступ
+translation=Поля
 
 [editor.print-modal.setting-margin-default]
 original=Default
-translation=Обычный
+translation=Обычные
 
 [editor.print-modal.setting-margin-minimal]
 original=Minimal
-translation=Минимальный
+translation=Минимальные
 
 [editor.print-modal.setting-margin-none]
 original=None
-translation=Без отступа
+translation=Без полей
 
 [editor.print-modal.setting-downscale-percent]
 original=Downscale percent
@@ -2202,6 +2546,10 @@ translation=Открыть ссылку
 original=Search tag
 translation=Искать тег
 
+[interface.find]
+original=Find
+translation=Найти
+
 [interface.embed-cannot-find]
 original=Cannot find:
 translation=Не удалось найти:
@@ -2216,7 +2564,7 @@ translation=Открыть в программе по умолчанию
 
 [interface.empty-sidebar]
 original=The sidebar is empty, try dragging a tab here.
-translation=Передвиньте панель, чтобы расположить её в другом месте.
+translation=Боковая панель пуста, попробуйте перетащить сюда вкладку.
 
 [interface.sidebar-expand]
 original=Expand
@@ -2226,9 +2574,25 @@ translation=Развернуть
 original=Collapse
 translation=Свернуть
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Развернуть левую боковую панель
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Свернуть левую боковую панель
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Развернуть правую боковую панель
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Свернуть правую боковую панель
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
-translation=Не удалось сохранить файл "{{filepath}}". {{message}}.
+translation=Не удалось сохранить файл "{{filepath}}". {{message}}. Сделайте резервную копию содержимого этого файла прямо сейчас, чтобы не потерять данные.
 
 [interface.msg-failed-to-load-plugin]
 original=Failed to load plugin “{{plugin}}”
@@ -2236,7 +2600,7 @@ translation=Не удалось загрузить плагин “{{plugin}}”
 
 [interface.msg-plugin-error]
 original=Plugin “{{plugin}}” encountered an error while loading
-translation=Плагин “{{plugin}}” столкнулся с ошибка при загрузке
+translation=Плагин “{{plugin}}” столкнулся с ошибкой при загрузке
 
 [interface.msg-plugin-incompatible]
 original={{plugin}} was not loaded. This plugin is not compatible with Obsidian v{{version}}.
@@ -2282,6 +2646,10 @@ translation=Управление хранилищами...
 original=Help
 translation=Справка
 
+[interface.navigation]
+original=Navigation
+translation=Навигация
+
 [interface.settings]
 original=Settings
 translation=Настройки
@@ -2291,20 +2659,24 @@ original=Drag to rearrange
 translation=Перетащить
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Режим просмотра включён по умолчанию.
+original=Switched default view for new tabs to Read.
+translation=Для новых вкладок по умолчанию включён режим чтения.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Режим редактирования включён по умолчанию.
+original=Switched default view for new tabs to Edit.
+translation=Для новых вкладок по умолчанию включён режим редактирования.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Теперь новые вкладки по умолчанию открываются в режиме исходного кода.
 
 [interface.msg-upgrade-installer]
-original=To use this feature, please re-install with latest installer available from our website.
+original=To use this feature, please reinstall using the latest installer available from our website.
 translation=Скачайте актуальную версию с сайта и переустановите Obsidian, чтобы включить эту функцию.
 
 [interface.msg-slow-boot]
 original=Slow startup time detected.
-translation=Обнаружено медленное время запуска.
+translation=Обнаружен медленный запуск.
 
 [interface.msg-desktop-only-feature]
 original=This feature is only available in the desktop app.
@@ -2337,6 +2709,10 @@ translation=Не удаётся скопировать в буфер обмен�
 [interface.prompt-filter]
 original=Filter...
 translation=Фильтр...
+
+[interface.prompt-search]
+original=Search...
+translation=Поиск...
 
 [interface.msg-codeblock-render-error]
 original=Encountered an error while rendering code block.
@@ -2388,10 +2764,10 @@ translation=Если вы используете iOS в режиме Lockdown, �
 
 [interface.label-enter-to-create]
 original=Enter to create
-translation=Enter чтобы создать новый файл
+translation=Enter, чтобы создать новый файл
 
 [interface.label-update-available]
-original=Update Available
+original=Update available
 translation=Доступно обновление
 
 [interface.label-debug-info]
@@ -2417,6 +2793,22 @@ translation=Настроить
 [interface.label-new-tab]
 original=New tab
 translation=Новая вкладка
+
+[interface.label-menu]
+original=Menu
+translation=Меню
+
+[interface.label-commands]
+original=Commands
+translation=Команды
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Пункты меню не найдены.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Поиск по меню…
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2476,7 +2868,7 @@ translation=Вставить внешнюю ссылку
 
 [interface.formatting.insert-callout]
 original=Callout
-translation=Выносной блок
+translation=Выноска
 
 [interface.formatting.insert-horizontal-rule]
 original=Horizontal rule
@@ -2544,7 +2936,7 @@ translation=Заголовок уровня {{level}}
 
 [interface.formatting.no-heading]
 original=Body
-translation=Убрать заголовок
+translation=Текст
 
 [interface.formatting.clear]
 original=Clear formatting
@@ -2553,6 +2945,34 @@ translation=Очистить форматирование
 [interface.formatting.toggle-quote]
 original=Quote
 translation=Цитата
+
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Выбрать дату
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Выбрать время
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Предыдущий месяц
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Следующий месяц
+
+[interface.date-picker.button-today]
+original=Today
+translation=Сегодня
+
+[interface.date-picker.button-now]
+original=Now
+translation=Сейчас
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Очистить
 
 [interface.empty-state.empty]
 original=Empty
@@ -2584,11 +3004,11 @@ translation=Плагин больше не активен
 
 [interface.empty-state.unknown-pane-desc]
 original=The plugin that created this tab ({{type}}) has gone away.
-translation=Плагин, который создал эту панель ({{type}}) исчез
+translation=Плагин, который создал эту вкладку ({{type}}), исчез.
 
 [interface.release-notes.tab-title]
-original=Release Notes {{version}}
-translation=примечания к выпуску {{version}}
+original=Release notes {{version}}
+translation=Примечания к выпуску {{version}}
 
 [interface.release-notes.msg-missing-release-notes]
 original=No release notes available for {{version}}.
@@ -2612,7 +3032,7 @@ translation=Текущий режим: редактор
 
 [interface.menu.read-view]
 original=Current view: reading
-translation=Текущий режим: просмотр
+translation=Текущий режим: чтение
 
 [interface.menu.ribbon]
 original=Ribbon
@@ -2620,11 +3040,11 @@ translation=Вертикальная панель
 
 [interface.menu.left-sidebar]
 original=Left sidebar
-translation=Левая панель
+translation=Левая боковая панель
 
 [interface.menu.right-sidebar]
 original=Right sidebar
-translation=Правая панель
+translation=Правая боковая панель
 
 [interface.menu.switch-to-edit-view]
 original=Click to edit
@@ -2632,11 +3052,11 @@ translation=Нажмите для редактирования
 
 [interface.menu.switch-to-read-view]
 original=Click to read
-translation=Нажмите для просмотра
+translation=Нажмите для чтения
 
 [interface.menu.mod-click-open-new-tab]
 original={{key}}+Click to open to the right
-translation={{key}}+Click чтобы открыть в новой вкладке
+translation={{key}}+Click, чтобы открыть справа
 
 [interface.menu.msg-markdown-copy-instructions]
 original=Press {{key}}+C to copy source
@@ -2646,9 +3066,13 @@ translation=Нажмите {{key}}+C, чтобы скопировать исхо
 original=Find...
 translation=Найти...
 
-[interface.menu.replace]
-original=Replace...
-translation=Заменить...
+[interface.menu.find-in-note]
+original=Find in note
+translation=Найти в заметке
+
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Копировать как Markdown
 
 [interface.menu.edit]
 original=Edit
@@ -2715,16 +3139,24 @@ original=Link with tab...
 translation=Связать со вкладкой...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Просмотр исходного кода
+original=Source
+translation=Исходный код
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Просмотр
+original=Read
+translation=Чтение
 
 [interface.menu.add-property]
 original=Add file property
 translation=Добавить свойство файла
+
+[interface.menu.add-property-short]
+original=Property
+translation=Свойство
+
+[interface.menu.move]
+original=Move
+translation=Переместить
 
 [interface.menu.delete]
 original=Delete
@@ -2733,6 +3165,14 @@ translation=Удалить
 [interface.menu.delete-file]
 original=Delete file
 translation=Удалить файл
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Создать копию
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Дублировать
 
 [interface.menu.create-file]
 original=Create this file
@@ -2752,6 +3192,10 @@ translation=Открыть в области справа
 
 [interface.menu.copy-url]
 original=Copy URL
+translation=Копировать ссылку
+
+[interface.menu.copy-link]
+original=Copy link
 translation=Копировать ссылку
 
 [interface.menu.copy]
@@ -2816,7 +3260,7 @@ translation=Переместить в новое окно
 
 [interface.menu.open-in-browser]
 original=Open external link
-translation=Открыть в браузере
+translation=Открыть внешнюю ссылку
 
 [interface.menu.stack-tabs]
 original=Stack tabs
@@ -2844,7 +3288,7 @@ translation=Псевдоним
 
 [interface.tooltip.not-created-yet]
 original=Not created yet, select to create
-translation=Ещё не создан, выбрать чтобы создать
+translation=Ещё не создано, выберите, чтобы создать
 
 [interface.start-screen.label-version]
 original=Version
@@ -2872,11 +3316,11 @@ translation=Создайте новое хранилище Obsidian внутри
 
 [interface.start-screen.option-connect-obsidian-sync]
 original=Open vault from Obsidian Sync
-translation=Подключить к Obsidian Sync
+translation=Открыть хранилище из Obsidian Sync
 
 [interface.start-screen.option-connect-obsidian-sync-description]
-original=Set up a synced vault with existing remote vault.
-translation=Настройте синхронизацию с облачным хранилищем.
+original=Set up a synced vault with an existing remote vault.
+translation=Настройте синхронизацию с существующим удалённым хранилищем.
 
 [interface.start-screen.option-new-vault-name]
 original=Vault name
@@ -2890,13 +3334,25 @@ translation=Укажите имя нового хранилища.
 original=Location
 translation=Расположение
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Укажите расположение нового хранилища.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Настройки по умолчанию
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Ваше новое хранилище будет расположено в: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Настройки из другого хранилища
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Хранилище откроется с настройками по умолчанию, без плагинов и тем.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Настройки, плагины, темы, фрагменты и сочетания клавиш будут скопированы. Открытые вкладки и закладки останутся в исходном хранилище.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Не удалось скопировать часть настроек из другого хранилища. Это хранилище открыто с настройками, которые удалось скопировать.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2924,7 +3380,7 @@ translation=Не удалось переместить хранилище в с�
 
 [interface.start-screen.msg-error-rename-open]
 original=Can't rename a currently open vault.
-translation=Не удалось переименовать хранилище открытое в данный момент.
+translation=Не удалось переименовать хранилище, открытое в данный момент.
 
 [interface.start-screen.msg-rename-failed]
 original=Failed to rename vault.
@@ -2948,7 +3404,7 @@ translation=В папке назначения уже есть хранилищ�
 
 [interface.start-screen.msg-error-move-open]
 original=Can't move a currently open vault.
-translation=Не удалось переместить хранилище открытое в данный момент..
+translation=Не удалось переместить хранилище, открытое в данный момент.
 
 [interface.start-screen.msg-move-failed]
 original=Failed to move vault.
@@ -2972,7 +3428,7 @@ translation=Открыть
 
 [interface.start-screen.button-browse]
 original=Browse
-translation=Просмотр
+translation=Обзор
 
 [interface.start-screen.button-connect]
 original=Connect
@@ -2982,21 +3438,29 @@ translation=Подключить
 original=Create
 translation=Создать
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Создать хранилище
+
 [interface.start-screen.button-back]
 original=Back
 translation=Назад
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Имя хранилища не может быть пустым.
+original=Enter a name for the vault.
+translation=Введите имя хранилища.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Имя хранилища не может заканчиваться точкой.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=В этом расположении уже есть папка с таким именем.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Пожалуйста, выберите существующую папку.
+original=Choose a folder for the vault.
+translation=Выберите папку для хранилища.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3015,7 +3479,7 @@ original=Can't remove a currently open vault.
 translation=Невозможно удалить открытое хранилище.
 
 [interface.start-screen.option-get-help]
-original=Get Help
+original=Get help
 translation=Получить помощь
 
 [interface.start-screen.option-user-email]
@@ -3035,11 +3499,11 @@ original=Your password...
 translation=Ваш пароль...
 
 [interface.start-screen.button-sign-in]
-original=Sign in
+original=Log in
 translation=Войти
 
 [interface.start-screen.button-setup]
-original=Setup
+original=Set up
 translation=Настроить
 
 [interface.start-screen.option-connect-vault-desc]
@@ -3048,11 +3512,11 @@ translation=Создать синхронизированное хранилищ
 
 [interface.start-screen.tooltip-own-vault]
 original=This is a remote vault owned by you.
-translation=Это внешнее хранилище, принадлежащее вам.
+translation=Это удалённое хранилище, принадлежащее вам.
 
 [interface.start-screen.tooltip-shared-vault]
 original=This is a remote vault shared with you.
-translation=Это внешнее хранилище, доступ к которому вам предоставлен.
+translation=Это удалённое хранилище, доступ к которому вам предоставлен.
 
 [interface.start-screen.mobile.label-start-screen]
 original=Your thoughts are yours.
@@ -3092,7 +3556,7 @@ translation=Чтобы получить доступ к вашим заметк�
 
 [interface.start-screen.mobile.label-sync-intro-desc]
 original=Because Obsidian stores your notes on your devices, you'll need to set up sync if you want to access your notes on another phone or computer.\nYou can set up sync now, or just start writing and set it up later.
-translation=Поскольку Obsidian хранит ваши заметки на ваших устройствах, вам необходимо настроить синхронизацию, если вы хотите получить доступ к своим заметкам на другом телефоне или компьютере.\nВы можете настроить синхронизацию сейчас или просто начать запись и настроить ее позже.Вы можете настроить синхронизацию сейчас или просто начать запись и настроить её позже.
+translation=Поскольку Obsidian хранит ваши заметки на ваших устройствах, вам необходимо настроить синхронизацию, если вы хотите получить доступ к своим заметкам на другом телефоне или компьютере.\nВы можете настроить синхронизацию сейчас или просто начать писать и настроить её позже.
 
 [interface.start-screen.mobile.option-setup-sync]
 original=Set up sync
@@ -3100,7 +3564,7 @@ translation=Настроить синхронизацию
 
 [interface.start-screen.mobile.option-skip]
 original=Continue without sync
-translation=Пока пропустить
+translation=Продолжить без синхронизации
 
 [interface.start-screen.mobile.option-skip-short]
 original=Skip
@@ -3108,7 +3572,7 @@ translation=Пропустить
 
 [interface.start-screen.mobile.label-vault-create]
 original=Configure your new vault.
-translation=Выберите имя для вашего хранилища.
+translation=Настройте новое хранилище.
 
 [interface.start-screen.mobile.button-create]
 original=Create vault
@@ -3143,7 +3607,7 @@ original=Uses a key managed by Obsidian to protect your data in transit and on o
 translation=Использует ключ, управляемый Obsidian, для защиты ваших данных при передаче и на наших серверах.
 
 [interface.start-screen.mobile.label-sync-settings]
-original=Sync Settings
+original=Sync settings
 translation=Настройки синхронизации
 
 [interface.start-screen.mobile.label-sync-settings-desc]
@@ -3155,7 +3619,7 @@ original=Start syncing
 translation=Начать синхронизацию
 
 [interface.start-screen.mobile.label-sign-in-or-sign-up]
-original=Create an Obsidian account or sign in
+original=Create an Obsidian account or log in
 translation=Создайте аккаунт Obsidian или войдите в систему
 
 [interface.start-screen.mobile.option-sign-up]
@@ -3163,24 +3627,24 @@ original=Sign up
 translation=Зарегистрироваться
 
 [interface.start-screen.mobile.option-sign-in]
-original=Sign in
+original=Log in
 translation=Войти
 
 [interface.start-screen.mobile.button-resend-email]
-original=Re-send email
+original=Resend email
 translation=Отправить письмо ещё раз
 
 [interface.start-screen.mobile.label-remote-vault-options]
-original=You have existing Sync vaults
-translation=У вас есть существующие хранилища синхронизации
+original=You have existing remote vaults
+translation=У вас уже есть удалённые хранилища
 
 [interface.start-screen.mobile.label-remote-vault-options-desc]
-original=Do you want to create a new vault or connect to an existing synced vault?
-translation=Вы хотите создать новое хранилище или подключиться к существующему синхронизированному хранилищу?
+original=Do you want to create a new vault or connect to an existing remote vault?
+translation=Вы хотите создать новое хранилище или подключиться к существующему удалённому хранилищу?
 
 [interface.start-screen.mobile.option-remote-create]
-original=Create new Sync vault
-translation=Создать новое хранилище синхронизации
+original=Create new remote vault
+translation=Создать новое удалённое хранилище
 
 [interface.start-screen.mobile.option-remote-choose]
 original=Choose an existing vault
@@ -3188,7 +3652,7 @@ translation=Выбрать существующее хранилище
 
 [interface.start-screen.mobile.button-logout]
 original=Log out
-translation=выйти из системы
+translation=Выйти из системы
 
 [interface.start-screen.mobile.button-forgot-password]
 original=Forgot password
@@ -3239,12 +3703,12 @@ original=Choose a server region near you to make syncing faster.
 translation=Выберите ближайший к вам регион сервера, чтобы ускорить синхронизацию.
 
 [interface.start-screen.mobile.label-encryption-key]
-original=Encryption key
-translation=Ключ шифрования
+original=Encryption password
+translation=Пароль шифрования
 
 [interface.start-screen.mobile.label-encryption-key-help]
 original=This password cannot be changed later. If you forget your password, any remote data on Sync servers will be inaccessible forever.
-translation=Этот пароль впоследствии нельзя будет изменить. Если вы забудете свой пароль, любые удалённые данные на серверах синхронизации будут недоступны навсегда.
+translation=Этот пароль впоследствии нельзя будет изменить. Если вы забудете свой пароль, любые данные, хранящиеся на серверах синхронизации, будут недоступны навсегда.
 
 [interface.start-screen.mobile.placeholder-vault-name]
 original=My vault
@@ -3263,7 +3727,7 @@ original=Your account **{{email}}** has existing vaults you can connect to.
 translation=В вашем аккаунте **{{email}}** есть существующие хранилища, к которым вы можете подключиться.
 
 [interface.start-screen.mobile.label-sign-in]
-original=Sign in to your Obsidian account
+original=Log in to your Obsidian account
 translation=Войдите в свой аккаунт Obsidian
 
 [interface.start-screen.mobile.label-forgot-password]
@@ -3276,7 +3740,7 @@ translation=Сброс пароля
 
 [interface.start-screen.mobile.msg-password-reset]
 original=We have sent an email to {{email}} to reset your password.
-translation=Мы отправили электронное письмо по адресу {{email}} чтобы сбросить ваш пароль.
+translation=Мы отправили электронное письмо по адресу {{email}}, чтобы сбросить ваш пароль.
 
 [interface.start-screen.mobile.label-sync-method-selection]
 original=Choose how to sync your notes
@@ -3371,8 +3835,8 @@ original=Other syncing methods
 translation=Другие методы синхронизации
 
 [interface.start-screen.mobile.label-sync-other-desc]
-original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced set up.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
-translation=Obsidian официально поддерживает два метода синхронизации: **Obsidian Sync** и **iCloud**.\nОднако, поскольку Obsidian даёт вам контроль над вашими данными, вы можете использовать и другие варианты синхронизации.\nЭти варианты включают сторонние плагины и другие инструменты, для настройки которых может потребоваться более сложная настройка.\nЧтобы использовать альтернативный метод синхронизации, **создайте хранилище** и следуйте инструкциям, предоставленным плагином или сторонним поставщиком синхронизации.
+original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced setup.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
+translation=Obsidian официально поддерживает два метода синхронизации: **Obsidian Sync** и **iCloud**.\nОднако, поскольку Obsidian даёт вам контроль над вашими данными, вы можете использовать и другие варианты синхронизации.\nЭти варианты включают сторонние плагины и другие инструменты, для которых может потребоваться более сложная настройка.\nЧтобы использовать альтернативный метод синхронизации, **создайте хранилище** и следуйте инструкциям, предоставленным плагином или сторонним поставщиком синхронизации.
 
 [interface.start-screen.mobile.label-email-entry]
 original=Enter your email
@@ -3400,10 +3864,10 @@ translation=Ваше хранилище iCloud не было обнаружен�
 
 [interface.start-screen.mobile.icloud-missing-reason1]
 original=Your vault is on a different iCloud account than the one you are currently signed into on this device.
-translation=Ваше хранилище находится в другом аккаунте iCloud, отличного от того, в который вы в данный момент вошли на этом устройстве.
+translation=Ваше хранилище находится в аккаунте iCloud, отличном от того, в который вы в данный момент вошли на этом устройстве.
 
 [interface.start-screen.mobile.icloud-missing-reason2]
-original=Your vault is not stored on the top-level Obsidian folder of your iCloud Drive.
+original=Your vault is not stored in the top-level Obsidian folder of your iCloud Drive.
 translation=Ваше хранилище не хранится в папке Obsidian верхнего уровня на вашем iCloud Drive.
 
 [interface.start-screen.mobile.i-cloud-unsupported]
@@ -3479,7 +3943,7 @@ original=Disabled
 translation=Отключены
 
 [interface.start-screen.mobile.label-slow-community-plugins]
-original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try restricted mode.
+original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try Restricted mode.
 translation=В прошлый раз загрузка плагинов сообщества заняла {{seconds}} с. Если это хранилище открывается медленно, попробуйте ограниченный режим.
 
 [interface.start-screen.mobile.label-open-incomplete]
@@ -3487,7 +3951,7 @@ original=This vault didn't finish opening last time.
 translation=В прошлый раз открытие этого хранилища не было завершено.
 
 [interface.start-screen.mobile.label-open-incomplete-try-restricted]
-original=This vault didn't finish opening last time. If it keeps happening, try restricted mode.
+original=This vault didn't finish opening last time. If it keeps happening, try Restricted mode.
 translation=В прошлый раз открытие этого хранилища не было завершено. Если это повторяется, попробуйте ограниченный режим.
 
 [interface.start-screen.mobile.button-open-vault]
@@ -3495,8 +3959,24 @@ original=Open vault
 translation=Открыть хранилище
 
 [interface.start-screen.mobile.button-open-vault-restricted]
-original=Open vault in restricted mode
+original=Open vault in Restricted mode
 translation=Открыть хранилище в ограниченном режиме
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Действие ожидает выполнения
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Действие для хранилища «{{vault}}» ожидает выполнения
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Отменить действие
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Ссылка ведёт в хранилище «{{vault}}», которого нет на этом устройстве.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -3576,7 +4056,7 @@ translation=Добро пожаловать
 
 [interface.starter-content.welcome-file-content]
 original=This is your new *vault*.\n\nMake a note of something, [[create a link]], or try [the Importer](obsidian://show-plugin?id=obsidian-importer)!\n\nWhen you're ready, delete this note and make the vault your own.
-translation=Это ваше новое *хранилище*.\n\nЗапишите что-нибудь, [[создайте ссылку]] или попробуйте [плагин Импорта Markdown-файлов](obsidian://show-plugin?id=obsidian-importer)!\n\nКогда вы будете готовы, удалите эту заметку и сделайте хранилище своим собственным.
+translation=Это ваше новое *хранилище*.\n\nЗапишите что-нибудь, [[создайте ссылку]] или попробуйте [плагин Importer](obsidian://show-plugin?id=obsidian-importer)!\n\nКогда вы будете готовы, удалите эту заметку и сделайте хранилище своим собственным.
 
 [interface.drag-and-drop.insert-link-here]
 original=Insert link here
@@ -3589,14 +4069,6 @@ translation=Вставить ссылки
 [interface.drag-and-drop.move-into-folder]
 original=Move into “{{folder}}”
 translation=Переместить в "{{folder}}"
-
-[interface.drag-and-drop.star-this-file]
-original=Star this file
-translation=Пометить этот файл
-
-[interface.drag-and-drop.star-these-files]
-original=Star these files
-translation=Пометить эти файлы
 
 [interface.drag-and-drop.open-in-this-tab]
 original=Open in this tab
@@ -3635,19 +4107,19 @@ original=Reload app
 translation=Перезапустить
 
 [interface.start-up.button-reload-app-in-safe-mode]
-original=Reload app in Restricted Mode
-translation=Перезапустить в безопасном режиме
+original=Reload app in Restricted mode
+translation=Перезапустить в ограниченном режиме
 
 [interface.start-up.button-open-another-vault]
 original=Open another vault
-translation=Открыть хранилище
+translation=Открыть другое хранилище
 
 [interface.start-up.loading-plugins]
 original=Loading plugins...
 translation=Плагины загружаются...
 
 [interface.start-up.msg-plugin-hang]
-original=Plugin “{{plugin}}” is taking long to load. 
+original=Plugin “{{plugin}}” is taking a long time to load. 
 translation=Плагин “{{plugin}}” слишком долго загружается. 
 
 [interface.start-up.loading-vault]
@@ -3670,6 +4142,26 @@ translation=Кэш загружается...
 original=Loading workspace...
 translation=Рабочее пространство загружается...
 
+[interface.mobile.new-menu.title]
+original=New
+translation=Создать
+
+[interface.mobile.new-menu.note]
+original=Note
+translation=Заметка
+
+[interface.mobile.new-menu.base]
+original=Base
+translation=База
+
+[interface.mobile.new-menu.canvas]
+original=Canvas
+translation=Холст
+
+[interface.mobile.new-menu.capture]
+original=Capture
+translation=Захват
+
 [interface.mobile.action-import]
 original=Import into vault
 translation=Импортировать в хранилище
@@ -3680,11 +4172,11 @@ translation=Вставить текст в файл:
 
 [interface.mobile.action-choose-file-to-insert]
 original=Choose a file...
-translation=Выберите файл для вставки
+translation=Выберите файл...
 
 [interface.mobile.action-insert-text-into-file]
 original={{filename}}
-translation=Вставить текст в {{filename}}
+translation={{filename}}
 
 [interface.mobile.action-insert-link-into-file]
 original=Insert link into “{{filename}}”
@@ -3692,14 +4184,14 @@ translation=Вставить ссылку в {{filename}}
 
 [interface.mobile.action-show-switcher]
 original=Show tab overview
-translation=Показать обзор вкладки
+translation=Показать обзор вкладок
 
 [interface.mobile.msg-importing]
 original=Importing...
 translation=Импортирование...
 
 [interface.mobile.msg-import-success]
-original=Import success
+original=Import successful
 translation=Импорт успешно завершён
 
 [interface.mobile.msg-failed-to-import-file]
@@ -3816,7 +4308,7 @@ translation=Перейти к группе вкладок справа
 
 [commands.toggle-pin]
 original=Toggle pin
-translation=Включить/отключить закрепление области
+translation=Включить/отключить закрепление вкладки
 
 [commands.split-right]
 original=Split right
@@ -3870,13 +4362,13 @@ translation=Открыть файл за пределами хранилища..
 original=Manage vaults
 translation=Управление хранилищами
 
-[commands.search-current-file]
-original=Search current file
-translation=Поиск в текущем файле
+[commands.find-in-view]
+original=Find in view
+translation=Найти в текущей вкладке
 
 [commands.search-replace-current-file]
-original=Search & replace in current file
-translation=Поиск и замена в текущем файле
+original=Find and replace in note
+translation=Найти и заменить в заметке
 
 [commands.add-property]
 original=Add file property
@@ -3908,11 +4400,11 @@ translation=Открыть справку
 
 [commands.toggle-edit]
 original=Toggle editing/reading view
-translation=Переключиться между режимами редактирования и просмотра
+translation=Переключиться между режимами редактирования и чтения
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Переключиться между режимами Динамический просмотр/Исходный код
+original=Toggle source mode
+translation=Переключить режим исходного кода
 
 [commands.delete-current-file]
 original=Delete current file
@@ -3952,7 +4444,7 @@ translation=Закрыть текущую группу вкладок
 
 [commands.toggle-left-sidebar]
 original=Toggle left sidebar
-translation=Свернуть/развернуть левую панель
+translation=Свернуть/развернуть левую боковую панель
 
 [commands.toggle-ribbon]
 original=Toggle ribbon
@@ -3960,11 +4452,11 @@ translation=Свернуть/развернуть вертикальную па�
 
 [commands.toggle-right-sidebar]
 original=Toggle right sidebar
-translation=Свернуть/развернуть правую панель
+translation=Свернуть/развернуть правую боковую панель
 
 [commands.toggle-default-new-tab-mode]
-original=Toggle default mode for new tabs
-translation=Поменять исходный режим новой вкладки редактор/просмотр
+original=Toggle default view for new tabs
+translation=Переключить режим по умолчанию для новых вкладок
 
 [commands.add-cursor-above]
 original=Add cursor above
@@ -3976,7 +4468,7 @@ translation=Добавить курсор снизу
 
 [commands.focus-editor]
 original=Focus on last note
-translation=Вернуться в редактор
+translation=Перейти к последней заметке
 
 [commands.toggle-fold-properties]
 original=Toggle fold properties in current file
@@ -4004,11 +4496,11 @@ translation=Свернуть меньше
 
 [commands.swap-line-up]
 original=Move line up
-translation=Поменять местами с верхней строкой
+translation=Переместить строку вверх
 
 [commands.swap-line-down]
 original=Move line down
-translation=Поменять местами с нижней строкой
+translation=Переместить строку вниз
 
 [commands.remove-heading]
 original=Remove heading
@@ -4020,23 +4512,23 @@ translation=Установить заголовок уровня {{level}}
 
 [commands.toggle-bold]
 original=Toggle bold
-translation=Включить/отключить жирное начертание для выделения
+translation=Включить/отключить жирное начертание
 
 [commands.toggle-italics]
 original=Toggle italic
-translation=Включить/отключить курсивное начертание для выделения
+translation=Включить/отключить курсивное начертание
 
 [commands.toggle-highlight]
 original=Toggle highlight
-translation=Включить/отключить тег подсветки для выделения
+translation=Включить/отключить подсветку
 
 [commands.toggle-highlight-color]
 original=Toggle {{color, lowercase}} highlight
-translation=Переключить {{color, lowercase}} выделение
+translation=Включить/отключить подсветку ({{color, lowercase}})
 
 [commands.toggle-comments]
 original=Toggle comment
-translation=Включить/отключить комментарии для выделения
+translation=Включить/отключить комментарий
 
 [commands.clear-formatting]
 original=Clear formatting
@@ -4044,7 +4536,7 @@ translation=Очистить форматирование
 
 [commands.insert-link]
 original=Insert Markdown link
-translation=Вставить ссылку
+translation=Вставить Markdown-ссылку
 
 [commands.toggle-spellcheck]
 original=Toggle spellcheck
@@ -4064,7 +4556,7 @@ translation=Переключить состояние маркер/флажок
 
 [commands.insert-callout]
 original=Insert callout
-translation=Вставить выносной блок
+translation=Вставить выноску
 
 [commands.insert-code-block]
 original=Insert code block
@@ -4088,11 +4580,11 @@ translation=Вставить сноску
 
 [commands.edit-file-title]
 original=Rename file
-translation=Редактировать заголовок файла
+translation=Переименовать файл
 
 [commands.copy-path]
 original=Copy current file path from vault folder
-translation=Скопировать путь к файлу
+translation=Скопировать путь к текущему файлу от папки хранилища
 
 [commands.copy-full-path]
 original=Copy current file path from system root
@@ -4100,7 +4592,7 @@ translation=Копировать путь к текущему файлу от к
 
 [commands.copy-url]
 original=Copy Obsidian URL for current file
-translation=Скопировать Obsidian URL
+translation=Скопировать URL Obsidian для текущего файла
 
 [commands.export-pdf]
 original=Export to PDF...
@@ -4152,15 +4644,15 @@ translation=Исходный размер
 
 [commands.toggle-preview]
 original=Toggle reading view
-translation=Переключиться между режимами редактирования и просмотра
+translation=Переключиться между режимами редактирования и чтения
 
 [commands.move-to-new-window]
 original=Move current tab to new window
-translation=Переместить область в новое окно
+translation=Переместить текущую вкладку в новое окно
 
 [commands.open-in-new-window]
 original=Open current tab in new window
-translation=Открыть область в новом окне
+translation=Открыть текущую вкладку в новом окне
 
 [commands.rename-current-file]
 original=Rename current file
@@ -4232,7 +4724,7 @@ translation=Файл будет удалён безвозвратно.
 
 [dialogue.msg-failed-to-move-to-system-trash]
 original=Failed to move {{item}} to the system trash. To delete anyway, change the “Deleted files” setting.
-translation=Не удалось переместить {{item}} в системную корзину. Чтобы всё равно удалить, измените настройку «Удалённые файлы».
+translation=Не удалось переместить в системную корзину: {{item}}. Чтобы всё равно удалить, измените настройку «Удалённые файлы».
 
 [dialogue.label-non-empty-folder]
 original=This folder is not empty.
@@ -4360,7 +4852,7 @@ translation=Повторить попытку
 
 [dialogue.button-update]
 original=Update
-translation=Обновление
+translation=Обновить
 
 [dialogue.button-undo]
 original=Undo
@@ -4372,7 +4864,7 @@ translation=Подготовка PDF...
 
 [dialogue.label-rename-file]
 original=Note title
-translation=Переименовать файл
+translation=Название заметки
 
 [dialogue.label-rename-file-generic]
 original=File name
@@ -4420,7 +4912,7 @@ translation=ID блока не может быть пустым
 
 [dialogue.msg-block-id-invalid]
 original=Block ID can only contain alphanumeric characters or dash
-translation=ID блока может содержать только буквы, цифры  или тире
+translation=ID блока может содержать только буквы, цифры и дефис
 
 [dialogue.label-rename-heading]
 original=Rename heading
@@ -4464,7 +4956,7 @@ translation=Новая вкладка
 
 [menu-items.new-window]
 original=New Window
-translation=Открыть в новом окне
+translation=Новое окно
 
 [menu-items.open-switcher]
 original=Open Quickly...
@@ -4486,17 +4978,13 @@ translation=Закрыть вкладку
 original=Close Window
 translation=Закрыть окно
 
-[menu-items.find]
-original=Find
-translation=Найти
-
 [menu-items.replace]
 original=Replace
 translation=Заменить
 
 [menu-items.insert-callout]
 original=Callout
-translation=Вставить выносной блок
+translation=Вставить выноску
 
 [menu-items.insert-markdown-link]
 original=Markdown Link
@@ -4512,7 +5000,7 @@ translation=Заголовок уровня {{level}}
 
 [menu-items.no-heading]
 original=Body
-translation=Убрать заголовок
+translation=Текст
 
 [menu-items.insert-quote]
 original=Quote
@@ -4542,13 +5030,13 @@ translation=Таблица
 original=Footnote
 translation=Сноска
 
-[menu-items.inline-title]
-original=Inline title
-translation=Встроенный заголовок
+[menu-items.properties]
+original=Properties
+translation=Свойства
 
-[menu-items.line-numbers]
-original=Line numbers
-translation=Номера строк
+[menu-items.backlinks]
+original=Backlinks
+translation=Обратные ссылки
 
 [menu-items.toggle-bullet-list]
 original=Bullet List
@@ -4615,12 +5103,12 @@ original=Fold Less
 translation=Свернуть меньше
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Просмотр исходного кода
+original=Source
+translation=Исходный код
 
 [menu-items.reading-view]
-original=Reading View
-translation=Просмотр
+original=Read
+translation=Чтение
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4644,11 +5132,11 @@ translation=Перейти вперёд
 
 [menu-items.toggle-left-sidebar]
 original=Left Sidebar
-translation=Свернуть/развернуть левую панель
+translation=Левая боковая панель
 
 [menu-items.toggle-right-sidebar]
 original=Right Sidebar
-translation=Свернуть/развернуть правую панель
+translation=Правая боковая панель
 
 [menu-items.toggle-ribbon]
 original=Ribbon
@@ -4672,11 +5160,11 @@ translation=Плагины
 
 [plugins.file-explorer.name]
 original=Files
-translation=Файловый менеджер
+translation=Файлы
 
 [plugins.file-explorer.desc]
 original=Browse the files and folders in your vault.
-translation=Показывает все файлы вашего хранилища.
+translation=Просмотр файлов и папок в вашем хранилище.
 
 [plugins.file-explorer.action-open]
 original=Open file explorer
@@ -4723,15 +5211,15 @@ original=New folder
 translation=Новая папка
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Порядок сортировки
+original=Sort
+translation=Сортировать
 
 [plugins.file-explorer.action-reveal-file]
-original=Reveal file in navigation
+original=Reveal file in file explorer
 translation=Показать в файловом менеджере
 
 [plugins.file-explorer.action-reveal-active-file]
-original=Reveal current file in navigation
+original=Reveal current file in file explorer
 translation=Показать текущий файл в файловом менеджере
 
 [plugins.file-explorer.command-make-a-copy]
@@ -4744,7 +5232,7 @@ translation=Дублировать текущий файл
 
 [plugins.file-explorer.command-move-file]
 original=Move current file to another folder
-translation=Переместить файл в другую папку
+translation=Переместить текущий файл в другую папку
 
 [plugins.file-explorer.action-new-folder-with-count]
 original=New folder with selection ({{count}} item)
@@ -4764,7 +5252,7 @@ translation=Переместить папку в...
 
 [plugins.file-explorer.action-move-items]
 original=Move {{count}} items to...
-translation=Переместить {{count}} в...
+translation=Переместить {{count}} элементов в...
 
 [plugins.file-explorer.prompt-type-folder]
 original=Type a folder
@@ -4817,14 +5305,6 @@ translation=Переименовать
 [plugins.file-explorer.menu-opt-delete]
 original=Delete
 translation=Удалить
-
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Создать копию
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Дублировать
 
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
@@ -4905,10 +5385,6 @@ translation=Найдено: {{count}}
 [plugins.search.label-toggle-search-settings]
 original=Search settings
 translation=Настройки поиска
-
-[plugins.search.prompt-start-search]
-original=Search...
-translation=Введите поисковый запрос...
 
 [plugins.search.label-match-text]
 original=Matches text: 
@@ -5000,7 +5476,7 @@ translation=Совпадает с блоком:
 
 [plugins.search.label-match-section]
 original=Match section: 
-translation=Совпадает с заголовком: 
+translation=Совпадает с разделом: 
 
 [plugins.search.label-match-tag]
 original=Match tag: 
@@ -5047,7 +5523,7 @@ original=Link style
 translation=Стиль ссылок
 
 [plugins.search.option-link-style-description]
-original=Optionally turn each file result in to a link.
+original=Optionally turn each file result into a link.
 translation=Оформлять результаты в виде ссылок.
 
 [plugins.search.option-choice-link-style-none]
@@ -5152,7 +5628,7 @@ translation=Быстрый переход
 
 [plugins.quick-switcher.desc]
 original=Jump to other files with your keyboard.
-translation=Быстро переходите к любому файлу, не отрывая рук от клавиатуры. Вызывается по сочетанию клавиш Ctrl/Cmd+O.
+translation=Быстро переходите к другим файлам с помощью клавиатуры.
 
 [plugins.quick-switcher.short-name]
 original=Switcher
@@ -5161,6 +5637,10 @@ translation=Переключатель
 [plugins.quick-switcher.action-open]
 original=Open quick switcher
 translation=Меню быстрого перехода
+
+[plugins.quick-switcher.action-search-current-file-menu]
+original=Search current file menu
+translation=Поиск по меню текущего файла
 
 [plugins.quick-switcher.instruction-open-in-new-tab]
 original=to open in new tab
@@ -5173,6 +5653,22 @@ translation=открыть в области справа
 [plugins.quick-switcher.instruction-create]
 original=to create
 translation=создать
+
+[plugins.quick-switcher.label-search-file-menu]
+original=Search file menu
+translation=Поиск по меню файла
+
+[plugins.quick-switcher.button-files]
+original=Files
+translation=Файлы
+
+[plugins.quick-switcher.instruction-search-menu]
+original=to search menu
+translation=для поиска по меню
+
+[plugins.quick-switcher.label-back-to-files]
+original=Back to file results from {{filename}}
+translation=Вернуться из меню файла {{filename}} к результатам поиска файлов
 
 [plugins.quick-switcher.label-no-note-create-new]
 original=No notes found. Enter to create a new one.
@@ -5196,7 +5692,7 @@ translation=Отображать только существующие файл�
 
 [plugins.quick-switcher.option-show-existing-only-description]
 original=Only show results from existing files. Links to files that are not yet created will be hidden.
-translation=Отображать ли ссылки на файлы, которые пока не созданы.
+translation=Отображать только существующие файлы. Ссылки на файлы, которые пока не созданы, будут скрыты.
 
 [plugins.quick-switcher.option-show-attachments]
 original=Show attachments
@@ -5236,7 +5732,7 @@ translation=Открыть локальный граф
 
 [plugins.graph-view.action-copy-screenshot]
 original=Copy screenshot
-translation=Скопировать скриншот
+translation=Скопировать снимок экрана
 
 [plugins.graph-view.tab-title]
 original=Graph of {{displayText}}
@@ -5248,7 +5744,7 @@ translation=Фильтры
 
 [plugins.graph-view.prompt-filter-nodes]
 original=Search files...
-translation=Искать в...
+translation=Поиск файлов...
 
 [plugins.graph-view.option-depth]
 original=Depth
@@ -5404,7 +5900,7 @@ translation=Обратные ссылки
 
 [plugins.backlinks.desc]
 original=Show links from other files to the current file. Backlinks can be shown in a separate view or at the bottom of the note.
-translation=Показывает количество обратных ссылок в статусной строке.
+translation=Показывает ссылки из других файлов на текущий файл. Обратные ссылки можно отображать в отдельной панели или внизу заметки.
 
 [plugins.backlinks.action-open]
 original=Open backlinks
@@ -5421,10 +5917,6 @@ translation=Показать обратные ссылки для текущег
 [plugins.backlinks.action-toggle-backlinks-in-document]
 original=Toggle backlinks in document
 translation=Включить/отключить обратные ссылки в документе
-
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Показывать обратные ссылки
 
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
@@ -5444,7 +5936,7 @@ translation=Показать фильтр поиска
 
 [plugins.backlinks.label-link-button-text]
 original=Link
-translation=Ссылка
+translation=Связать
 
 [plugins.backlinks.tab-title]
 original=Backlinks for {{displayText}}
@@ -5460,11 +5952,11 @@ translation=...
 
 [plugins.backlinks.option-backlink-in-document]
 original=Show backlinks at the bottom of notes
-translation=Обратные ссылки в документе
+translation=Показывать обратные ссылки внизу заметок
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Показать обратные ссылки в документе при открытии в новой области по умолчанию.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Изменение этой настройки показывает или скрывает обратные ссылки во всех открытых вкладках с заметками и задаёт значение по умолчанию для новых вкладок.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -5472,7 +5964,7 @@ translation=Исходящие ссылки
 
 [plugins.outgoing-links.desc]
 original=Show outgoing links and detect unlinked mentions of other notes in the current note.
-translation=Показывает исходящие ссылки и обнаруживает в заметке упоминания, не связанные с другими заметками.
+translation=Показывает исходящие ссылки и обнаруживает в текущей заметке упоминания других заметок без ссылки.
 
 [plugins.outgoing-links.action-open]
 original=Open outgoing links
@@ -5550,13 +6042,109 @@ translation=По частоте (редко -> часто)
 original=Show nested tags
 translation=Отображать вложенные теги
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Свернуть все
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Объединить теги
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Развернуть все
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation=Тег {{newTag}} уже существует. Тег {{oldTag}} будет объединён с ним.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Эти вложенные теги также будут объединены:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Эти вложенные теги уже существуют и будут объединены:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=и ещё {{count}}
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=Изменится {{count}} заметка.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=Количество заметок, которые изменятся: {{count}}.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Объединить
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Переименование тегов… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Тег переименован в заметке ({{count}})
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Тег переименован в заметках ({{count}})
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Теги объединены в заметке ({{count}})
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Теги объединены в заметках ({{count}})
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} вложенный тег
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation=Вложенные теги: {{count}}
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Не удалось переименовать тег: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Не удалось изменить заметку ({{count}}):
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Не удалось изменить заметки ({{count}}):
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Нельзя переместить тег внутрь самого себя.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Переместить в…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Введите тег, в который нужно переместить
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=чтобы переместить в новый тег
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Верхний уровень
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Подходящих тегов нет.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Переместить в {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Переместить на верхний уровень
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5584,7 +6172,7 @@ translation=Просмотр свойств
 
 [plugins.properties.desc]
 original=Show the metadata for your files in the sidebar.
-translation=Показать метаданные ваших файлов.
+translation=Показывает метаданные ваших файлов в боковой панели.
 
 [plugins.properties.name-global]
 original=All properties
@@ -5670,17 +6258,21 @@ translation=Открыть свойства файла
 original=Open daily note
 translation=Открыть ежедневную заметку
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Показать в списке свойств
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Предпросмотр страницы
 
 [plugins.page-preview.desc]
-original=Hover an internal link to preview its content. In editor mode, press Ctrl/Cmd while hovering.
+original=Hover an internal link to preview its content. In editing view, press Ctrl/Cmd while hovering.
 translation=Предварительный просмотр заметки при наведении курсора на внутреннюю ссылку. Наведение + Ctrl/Cmd в режиме редактирования.
 
 [plugins.page-preview.label-empty-attachment]
 original=“{{linktext}}” could not be found.
-translation=“{{linktext}}” не может быть найдена.
+translation=Не удалось найти “{{linktext}}”.
 
 [plugins.page-preview.label-empty-note]
 original=“{{linktext}}” is not created yet. Click to create.
@@ -5691,12 +6283,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Сноска {{id}} не найдена. Нажмите, чтобы создать.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Редактор
+original=Edit and Source
+translation=Редактирование и исходный код
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Просмотр
+original=Read
+translation=Чтение
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5716,15 +6308,11 @@ translation=Закладки
 
 [plugins.bookmarks.desc]
 original=Save shortcuts to files, searches, headings, and graphs.
-translation=Добавляйте в закладки часто используемые файлы и поисковые запросы.
+translation=Добавляйте в закладки файлы, поисковые запросы, заголовки и графы.
 
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Показать закладки
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Свернуть все
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -5756,7 +6344,7 @@ translation=Добавить в закладки заголовок под ку�
 
 [plugins.bookmarks.action-bookmark-search]
 original=Bookmark current search...
-translation=Добавить в закладки текущий поисковой запрос...
+translation=Добавить в закладки текущий поисковый запрос...
 
 [plugins.bookmarks.action-remove-bookmark]
 original=Remove bookmark for the current file
@@ -5811,7 +6399,7 @@ original=Untitled group
 translation=Группа без названия
 
 [plugins.bookmarks.label-untitled-graph]
-original=Untitled Graph
+original=Untitled graph
 translation=Граф без названия
 
 [plugins.bookmarks.menu-opt-edit]
@@ -5832,7 +6420,7 @@ translation=Добавить этот блок в закладки...
 
 [plugins.bookmarks.menu-opt-bookmark-heading]
 original=Bookmark this heading...
-translation=Добавить в закладки этот заголовок ...
+translation=Добавить в закладки этот заголовок...
 
 [plugins.bookmarks.msg-no-search-query]
 original=No search query to bookmark.
@@ -5984,7 +6572,7 @@ translation=Палитра команд
 
 [plugins.command-palette.desc]
 original=Use Cmd/Ctrl+P and begin typing to invoke a command.
-translation=Введите команду, которую хотите запустить. Позволяет обращаться к функциям Obsidian без взаимодействия с интерфейсом и запоминания сочетаний клавиш.
+translation=Нажмите Cmd/Ctrl+P и начните вводить название команды, чтобы вызвать её.
 
 [plugins.command-palette.action-open]
 original=Open command palette
@@ -6006,9 +6594,25 @@ translation=Выберите команду...
 original=Pinned commands
 translation=Закреплённые команды
 
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Закрепить команду
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Открепить команду
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Перейти к сочетаниям клавиш
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Вернуться от команды «{{command}}» к результатам поиска команд
+
 [plugins.markdown-format-importer.name]
 original=Format converter
-translation=Импорт Markdown-файлов
+translation=Конвертер форматов
 
 [plugins.markdown-format-importer.frontmatter-migration]
 original=Frontmatter migration
@@ -6024,7 +6628,7 @@ translation=Внимание: плагин преобразует все фай�
 
 [plugins.markdown-format-importer.msg-override-files-warning]
 original=Your files will be overwritten. Back up all your files before attempting conversion.
-translation=Ваши файлы будут перезаписаны. Сделайте бекап всех файлов перед тем, как начать конвертацию.
+translation=Ваши файлы будут перезаписаны. Сделайте резервную копию всех файлов перед тем, как начать конвертацию.
 
 [plugins.markdown-format-importer.label-start-conversion]
 original=Start conversion
@@ -6092,7 +6696,7 @@ translation=Открыть следующую ежедневную заметк�
 
 [plugins.daily-notes.action-insert-text]
 original=Today's daily note
-translation=Вставить текст в ежедневную заметку
+translation=Сегодняшняя ежедневная заметка
 
 [plugins.daily-notes.action-insert-link]
 original=Insert link into daily note
@@ -6123,7 +6727,7 @@ original=Date format
 translation=Формат даты
 
 [plugins.daily-notes.option-date-format-desc]
-original=Choose how daily note are named in your vault.
+original=Choose how daily notes are named in your vault.
 translation=Выберите, как будут называться ежедневные заметки в вашем хранилище.
 
 [plugins.daily-notes.option-custom-date-format]
@@ -6172,7 +6776,7 @@ translation=Путь к файлу, который будет использов
 
 [plugins.unique-note-creator.name]
 original=Unique note creator
-translation=Уникальный идентификатор
+translation=Создание уникальных заметок
 
 [plugins.unique-note-creator.desc]
 original=Create notes with unique timestamp prefixes, for workflows like zettelkasten or slip box.
@@ -6228,7 +6832,7 @@ translation=Не удалось создать заметку с уникаль�
 
 [plugins.unique-note-creator.msg-failed-to-generate]
 original=Failed to generate a unique note with the format “{{format}}”
-translation=Не удалось создать заметку с уникальным идентификатором. Неверный формат "{{format}}
+translation=Не удалось создать заметку с уникальным идентификатором в формате "{{format}}"
 
 [plugins.random-note.name]
 original=Random note
@@ -6252,7 +6856,7 @@ translation=Структура
 
 [plugins.outline.desc]
 original=Show the table of contents for the current note.
-translation=Показывает структуру текущего файла или связанной области.
+translation=Показывает оглавление текущей заметки.
 
 [plugins.outline.action-open]
 original=Open outline
@@ -6292,7 +6896,7 @@ translation=Слайды
 
 [plugins.slides.desc]
 original=Create a presentation by using “---” to separate slides.
-translation=Приятный сюрприз от Мarkdown. Чтобы разделить слайды, используйте "---".
+translation=Создайте презентацию, используя "---" для разделения слайдов.
 
 [plugins.slides.action-start]
 original=Start presentation
@@ -6448,23 +7052,23 @@ translation=Включить выбор команд в редакторе пр�
 
 [plugins.editor-status.name]
 original=Show editing mode in status bar
-translation=Статус редактора
+translation=Показывать режим редактирования в строке состояния
 
 [plugins.editor-status.desc]
 original=Show the editing mode toggle in the status bar.
-translation=Добавить в строку состояния элемент отображающий текущий режим редактора.
+translation=Показывать переключатель режима редактирования в строке состояния.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Просмотр
+original=Read
+translation=Чтение
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Просмотр исходного кода
+original=Source
+translation=Исходный код
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Динамический просмотр
+original=Edit
+translation=Редактирование
 
 [plugins.publish.name]
 original=Publish
@@ -6472,7 +7076,7 @@ translation=Публикация
 
 [plugins.publish.desc]
 original=Host your notes online as a website, wiki or documentation.
-translation=Публикуйте свои заметки с помощью Obsidian Publish.
+translation=Публикуйте свои заметки в интернете в виде сайта, вики или документации.
 
 [plugins.publish.action-publish-changes]
 original=Publish changes...
@@ -6487,8 +7091,8 @@ original=You need access to the internet to publish changes.
 translation=Для публикации изменений требуется доступ к интернету
 
 [plugins.publish.label-publish-service-description]
-original=Obsidian Publish is an add-on paid service that lets you publish your notes online directly from Obsidian.
-translation=Obsidian Publish это дополнительный платный сервис для публикации заметок в интернет напрямую из Obsidian.
+original=Obsidian Publish is a paid add-on service that lets you publish your notes online directly from Obsidian.
+translation=Obsidian Publish — это дополнительный платный сервис для публикации заметок в интернете напрямую из Obsidian.
 
 [plugins.publish.label-please-login]
 original=To start publishing, please log in or create a new Obsidian account.
@@ -6539,8 +7143,8 @@ original=Site ID
 translation=ID сайта
 
 [plugins.publish.option-site-id-description]
-original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lower case letters, numbers, and dashes are allowed.
-translation=Сайт будет доступен по адресу https://publish.obsidian.md/{site id}. Его можно изменить позднее. Допускаются только строчные буквы, цифры и тире.
+original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lowercase letters, numbers, and dashes are allowed.
+translation=Сайт будет доступен по адресу https://publish.obsidian.md/{site id}. Его можно изменить позднее. Допускаются только строчные буквы, цифры и дефисы.
 
 [plugins.publish.option-site-id-placeholder]
 original=Pick a site ID
@@ -6552,7 +7156,7 @@ translation=Создать
 
 [plugins.publish.msg-invalid-site-id]
 original=Site ID can only contain lowercase letters, numbers, and dashes.
-translation=В ID сайта допускаются только строчные буквы, цифры и тире.
+translation=В ID сайта допускаются только строчные буквы, цифры и дефисы.
 
 [plugins.publish.msg-site-id-in-use]
 original=This site ID is in use, please try another one.
@@ -6658,10 +7262,6 @@ translation=Показать скрытые
 original=Manage
 translation=Управление
 
-[plugins.publish.label-navigation-modal-title]
-original=Navigation
-translation=Навигация
-
 [plugins.publish.label-navigation-modal-desc]
 original=Drag and drop to customize the order in which navigation items appear on your Publish site.
 translation=Перетаскивайте и упорядочивайте элементы навигации, чтобы задать порядок их отображения на вашем сайте Publish.
@@ -6708,7 +7308,7 @@ translation=Отображение строки поиска
 
 [plugins.publish.option-show-search-description]
 original=Display a search bar that lets the visitors search pages, aliases, and headings on your site.
-translation=Отображать строку поиска над навигацией, чтобы посетители могли искать по содержимому и заголовкам вашего сайта.
+translation=Отображать строку поиска, чтобы посетители могли искать страницы, псевдонимы и заголовки на вашем сайте.
 
 [plugins.publish.option-show-graph]
 original=Show graph view
@@ -6736,11 +7336,11 @@ translation=Отображать раздел с обратными ссылка
 
 [plugins.publish.option-sliding-window-mode]
 original=Stack pages
-translation=Использование сдвижных окон
+translation=Складывать страницы стопкой
 
 [plugins.publish.option-sliding-window-mode-description]
 original=Links will open next to the current page in the same window. Scroll horizontally to see stacked pages.
-translation=Открывать страницы в новых областях справа. Позволяет передвигаться по областям горизонтально.
+translation=Ссылки будут открываться рядом с текущей страницей в том же окне. Прокручивайте по горизонтали, чтобы увидеть сложенные страницы.
 
 [plugins.publish.option-hover-preview-file]
 original=Show hover preview
@@ -6836,7 +7436,7 @@ translation=Изменён
 
 [plugins.publish.label-unchanged-files-already-published]
 original=Unchanged (select to unpublish)
-translation=Без изменений (выделите для удаления)
+translation=Без изменений (выделите, чтобы снять с публикации)
 
 [plugins.publish.label-file-selected]
 original= selected
@@ -6844,7 +7444,7 @@ translation= выделено
 
 [plugins.publish.button-select-all-files]
 original=Select all
-translation=Выделить всe
+translation=Выделить все
 
 [plugins.publish.label-custom-navigation-title]
 original=Navigation items
@@ -6924,11 +7524,11 @@ translation=Ваш сайт доступен по адресу
 
 [plugins.publish.msg-something-went-wrong]
 original=Something went wrong.
-translation=Что-то пошло не так. Подробности в консоли для разработчиков.
+translation=Что-то пошло не так.
 
 [plugins.publish.msg-network-error]
 original=A network error occurred.
-translation=Произошла сетевая ошибка. 
+translation=Произошла сетевая ошибка.
 
 [plugins.publish.label-manage-passwords]
 original=Manage passwords
@@ -6948,7 +7548,7 @@ translation=Ваш сайт не защищен паролем и виден в�
 
 [plugins.publish.label-have-password]
 original=Your site is password protected. If you have multiple passwords, visitors can access your site by entering any of them.
-translation=Ваш сайт защищен паролем. Если вы установили несколько паролей, посетили могут получить доступ к сайту с любым из них.
+translation=Ваш сайт защищен паролем. Если вы установили несколько паролей, посетители могут получить доступ к сайту с любым из них.
 
 [plugins.publish.option-password-name]
 original=Password
@@ -7016,7 +7616,7 @@ translation=Личный URL
 
 [plugins.publish.option-custom-url-desc]
 original=Enter the URL of your custom site, do not include “www.”
-translation=URL-адрес по которому будет доступен ваш сайт.
+translation=Введите URL-адрес вашего личного сайта без «www.»
 
 [plugins.publish.option-custom-url-redirect]
 original=Redirect to your custom domain
@@ -7060,7 +7660,7 @@ translation=Настроить доступ для "{{name}}"
 
 [plugins.publish.label-sharing-with-users]
 original=This site is currently shared with the following people:
-translation=Сейчас общий доступ к этому сайту есть у следующих людей.
+translation=Сейчас общий доступ к этому сайту есть у следующих людей:
 
 [plugins.publish.label-not-sharing]
 original=This site is not currently shared with anyone.
@@ -7068,7 +7668,7 @@ translation=Сейчас ни у кого нет общего доступа к 
 
 [plugins.publish.label-invite-pending]
 original=Pending
-translation=Ожидание приглашения
+translation=Ожидает подтверждения
 
 [plugins.publish.tooltip-remove-user]
 original=Remove user
@@ -7092,7 +7692,7 @@ translation=Ваши сайты
 
 [plugins.publish.label-sites-shared-with-you]
 original=Sites shared with you
-translation=Сайты к которым у вас есть общий доступ
+translation=Сайты, к которым у вас есть общий доступ
 
 [plugins.publish.tooltip-leave-site-sharing]
 original=Stop collaborating on this site
@@ -7123,11 +7723,11 @@ original=Use live version
 translation=Использовать публичную версию
 
 [plugins.publish.label-confirm-override]
-original=Confirm overriding local version
+original=Confirm overwriting local version
 translation=Подтвердите перезапись локальной версии
 
 [plugins.publish.label-confirm-override-1]
-original=Are you sure you want to override the local version?
+original=Are you sure you want to overwrite the local version?
 translation=Вы уверены, что хотите перезаписать локальную версию?
 
 [plugins.publish.label-confirm-override-2]
@@ -7139,7 +7739,7 @@ original=Proceed
 translation=Продолжить
 
 [plugins.publish.message-successfully-used-live-version]
-original=Successfully used live version to override your local version.
+original=Successfully overwrote your local version with the live version.
 translation=Публичная версия использована для перезаписи вашей локальной версии.
 
 [plugins.publish.label-open-in-live-site]
@@ -7164,7 +7764,7 @@ translation=Файлы в этих папках будут автоматиче�
 
 [plugins.publish.option-currently-included-folders]
 original= These folders are currently included:
-translation=Папки, включённые в данный момент:
+translation= Папки, включённые в данный момент:
 
 [plugins.publish.option-excluded-folders]
 original=Excluded folders
@@ -7276,7 +7876,7 @@ translation=Синхронизируйте файлы с помощью Obsidian
 
 [plugins.sync.action-view-version-history]
 original=Open version history for the current file
-translation=Показать историю версий
+translation=Открыть историю версий текущего файла
 
 [plugins.sync.action-setup-sync]
 original=Set up Sync
@@ -7376,11 +7976,11 @@ translation=Удалённые файлы
 
 [plugins.sync.label-version-history]
 original=Version history
-translation=Историю версий
+translation=История версий
 
 [plugins.sync.label-click-to-see-history]
 original=Click on a file to see its history.
-translation=Нажмите на удалённый файл, чтобы просмотреть его историю.
+translation=Нажмите на файл, чтобы просмотреть его историю.
 
 [plugins.sync.label-create-remote-vault]
 original=Create remote vault
@@ -7420,7 +8020,7 @@ translation=Автоматически
 
 [plugins.sync.option-vault-region-desc]
 original=Select the server region closest to you to store the remote vault. This cannot be changed in the future.
-translation=Выберите ближайшее к вам местоположение сервера для размещения внешнего хранилища. Это не может быть изменено в будущем.
+translation=Выберите ближайшее к вам местоположение сервера для размещения удалённого хранилища. Это не может быть изменено в будущем.
 
 [plugins.sync.option-vault-name-placeholder]
 original=My awesome vault
@@ -7464,7 +8064,7 @@ translation=Эта настройка никак не влияет на ваши
 
 [plugins.sync.label-encryption-password-explanation]
 original=The remote vault “{{name}}” is currently encrypted. Enter your password to unlock.
-translation=Внешнее хранилище “{{name}}” зашифровано. Введите свой пароль для разблокировки.
+translation=Удалённое хранилище “{{name}}” зашифровано. Введите свой пароль для разблокировки.
 
 [plugins.sync.option-encryption-password-placeholder]
 original=Your password
@@ -7472,11 +8072,11 @@ translation=Ваш пароль
 
 [plugins.sync.label-unlock-encrypted-vault]
 original=Unlock your remote vault
-translation=Разблокировать ваше внешнее хранилище
+translation=Разблокировать ваше удалённое хранилище
 
 [plugins.sync.button-unlock-vault]
 original=Unlock vault
-translation=Открыть
+translation=Разблокировать
 
 [plugins.sync.label-remote-vaults]
 original=Your remote vaults
@@ -7496,11 +8096,11 @@ translation=Переименовать
 
 [plugins.sync.label-rename-remote-vault]
 original=Rename remote vault “{{name}}”
-translation=Переименовать внешнее хранилище "{{name}}"
+translation=Переименовать удалённое хранилище "{{name}}"
 
 [plugins.sync.label-rename-remote-vault-desc]
 original=Enter a new name for this remote vault.
-translation=Введите новое имя для этого внешнего хранилища.
+translation=Введите новое имя для этого удалённого хранилища.
 
 [plugins.sync.tooltip-manage-sharing]
 original=Manage sharing
@@ -7564,7 +8164,11 @@ translation=Новое хранилище
 
 [plugins.sync.label-sync-log]
 original=Sync log
-translation=История синхронизации
+translation=Журнал синхронизации
+
+[plugins.sync.label-filter]
+original=Filter
+translation=Фильтр
 
 [plugins.sync.option-event-type-all]
 original=All
@@ -7588,7 +8192,7 @@ translation=Скопировать
 
 [plugins.sync.msg-successfully-copied-sync-log]
 original=Successfully copied sync log.
-translation=История синхронизации скопирована.
+translation=Журнал синхронизации скопирован.
 
 [plugins.sync.button-retry]
 original=Retry
@@ -7603,16 +8207,16 @@ original=Conflicting file sync service detected
 translation=Обнаружена конфликтующая служба синхронизации
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Предупреждение: Похоже, что ваше хранилище использует {{service}} в качестве сторонней службы синхронизации. Если вы используете Obsidian Sync с этим хранилищем, вы можете столкнуться с конфликтами, повреждением файлов или потерей данных.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Похоже, что эта папка синхронизируется через {{service}}. Если вы также используете Obsidian Sync для этой папки, это может привести к конфликтам или потере данных.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Если вы используете iCloud Drive, ваши папки Документы и Рабочий стол могут быть синхронизированы iCloud. Это может привести к конфликтам с Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive может синхронизировать папки «Документы» и «Рабочий стол», что может привести к конфликтам с Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
-translation=Внешнее хранилище
+translation=Удалённое хранилище
 
 [plugins.sync.button-choose-remote-vault]
 original=Choose
@@ -7624,11 +8228,11 @@ translation=Настроить
 
 [plugins.sync.option-remote-vault-desc-connected]
 original=Currently connected to the “{{name}}” remote vault.
-translation=Установлено соединение с внешним хранилищем "{{name}}".
+translation=Установлено соединение с удалённым хранилищем "{{name}}".
 
 [plugins.sync.option-remote-vault-desc-not-connected]
 original=Currently not connected to any remote vault.
-translation=Нет соединения ни с одним внешним хранилищем.
+translation=Нет соединения ни с одним удалённым хранилищем.
 
 [plugins.sync.option-sync-status]
 original=Sync status
@@ -7648,7 +8252,7 @@ translation=Имя устройства
 
 [plugins.sync.option-device-name-desc]
 original=This name will be displayed in the activity log. Leave empty to use the default name.
-translation=Это имя будет отображаться в журнале синхронизации. Оставьте пустым для использования имени по умолчанию.
+translation=Это имя будет отображаться в журнале событий. Оставьте пустым для использования имени по умолчанию.
 
 [plugins.sync.button-resume]
 original=Resume
@@ -7668,7 +8272,7 @@ translation=Просмотр и восстановление удалённых 
 
 [plugins.sync.option-sync-log]
 original=Activity log
-translation=История
+translation=Журнал событий
 
 [plugins.sync.option-sync-log-desc]
 original=View recent sync activities for debugging.
@@ -7700,11 +8304,11 @@ translation=Восстановление...
 
 [plugins.sync.msg-restoring-complete]
 original=Restore complete: {{succeeded}} succeeded and {{failed}} failed.
-translation=`Восстановление завершено: {{succeeded}} успешно, {{failed}} с ошибками.`
+translation=Восстановление завершено: {{succeeded}} успешно, {{failed}} с ошибками.
 
 [plugins.sync.option-vault-size]
 original=Storage usage
-translation=Размер хранилища
+translation=Использование хранилища
 
 [plugins.sync.option-vault-size-desc]
 original=You are using {{size}} out of {{limit}}
@@ -7732,7 +8336,7 @@ translation=Большие файлы
 
 [plugins.sync.msg-largest-files-desc]
 original=These are the remote files that are taking the most space. After deleting attachments, use the purge button to free up remote vault space.
-translation=Это файлы, занимающие наибольшее количество места. После удаления вложений нажмите Очистить для освобождения места в связанных хранилищах.
+translation=Это файлы на сервере, занимающие больше всего места. После удаления вложений нажмите «Очистить», чтобы освободить место в удалённом хранилище.
 
 [plugins.sync.button-upgrade-storage]
 original=Upgrade storage
@@ -7748,7 +8352,7 @@ translation=Скрыть свои изменения
 
 [plugins.sync.tooltip-purge-remote]
 original=Permanently purge deleted attachments from remote vault to save space.
-translation=Безвозвратно удалить стертые вложения из связанных хранилищ для освобождения места.
+translation=Безвозвратно удалить стёртые вложения из удалённого хранилища, чтобы освободить место.
 
 [plugins.sync.msg-purge-complete]
 original=Purge complete.
@@ -7824,7 +8428,7 @@ translation=Синхронизировать неподдерживаемые т
 
 [plugins.sync.option-vault-config-sync]
 original=Vault configuration sync
-translation=Настройка синхронизации хранилища
+translation=Синхронизация настроек хранилища
 
 [plugins.sync.option-view-config-files]
 original=Settings version history
@@ -7840,7 +8444,7 @@ translation=Основные настройки
 
 [plugins.sync.option-sync-app-desc]
 original=Enable to sync editor settings, files & links settings, etc.
-translation=Включить синхронизацию настроек из разделов Редактор, Файлы и ссылки, Сочетания клавиш и т.д.
+translation=Включить синхронизацию настроек из разделов Редактор, Файлы и ссылки и т.д.
 
 [plugins.sync.option-sync-appearance]
 original=Appearance settings
@@ -7872,7 +8476,7 @@ translation=Список встроенных плагинов, активных
 
 [plugins.sync.option-sync-core-plugin-desc]
 original=Sync which core plugins are enabled.
-translation=Синхронизировать встроенные плагины, которые активны.
+translation=Синхронизировать список включённых встроенных плагинов.
 
 [plugins.sync.option-sync-core-plugin-data]
 original=Core plugin settings
@@ -7884,19 +8488,19 @@ translation=Синхронизировать настройки встроенн
 
 [plugins.sync.option-sync-community-plugin]
 original=Active community plugin list
-translation=Список сторонних плагинов, активных на данный момент
+translation=Список плагинов сообщества, активных на данный момент
 
 [plugins.sync.option-sync-community-plugin-desc]
 original=Sync which community plugins are enabled.
-translation=Синхронизировать сторонние плагины, которые активны.
+translation=Синхронизировать список включённых плагинов сообщества.
 
 [plugins.sync.option-sync-community-plugin-data]
 original=Installed community plugins
-translation=Установленные сторонние плагины
+translation=Установленные плагины сообщества
 
 [plugins.sync.option-sync-community-plugin-data-desc]
 original=Sync installed community plugins (.js, .css, and manifest.json files) and their settings.
-translation=Синхронизировать установленные сторонние плагины (файлы .js, .css и manifest.json) и их настройки.
+translation=Синхронизировать установленные плагины сообщества (файлы .js, .css и manifest.json) и их настройки.
 
 [plugins.sync.label-community-plugin-data-warning-title]
 original=Allow synced plugins to run on this device?
@@ -7916,11 +8520,11 @@ translation=Да, включить синхронизацию плагинов
 
 [plugins.sync.label-sync-loading]
 original=Sync is still loading, please refresh this page later.
-translation=Синхронизация ещё Выполняется, пожалуйста, обновите эту страницу позже.
+translation=Синхронизация ещё загружается, пожалуйста, обновите эту страницу позже.
 
 [plugins.sync.label-sync-introduction]
 original=Obsidian Sync is Obsidian's add-on sync service with end-to-end encryption and version history.
-translation=Obsidian Sync — сервис для синхронизации хранилищ с поддержкой сквозного шифрования и версионности.
+translation=Obsidian Sync — дополнительный сервис синхронизации от Obsidian со сквозным шифрованием и историей версий.
 
 [plugins.sync.label-account-required]
 original=To start syncing, please log in or create a new Obsidian account.
@@ -7948,7 +8552,7 @@ translation=Эта неделя
 
 [plugins.sync.label-older]
 original=Older
-translation=Более ранний
+translation=Ранее
 
 [plugins.sync.label-last-sync]
 original=Last sync
@@ -7972,7 +8576,7 @@ translation=Настройки исключений
 
 [plugins.sync.label-number-of-folders-excluded]
 original=Obsidian Sync is currently excluding {{folders}}.
-translation={{folders}} не будут синхронизированы.
+translation=Obsidian Sync исключает {{folders}}.
 
 [plugins.sync.label-add-excluded-folder]
 original=Exclude a folder
@@ -7987,8 +8591,8 @@ original=Remove from excluded list
 translation=Удалить из списка исключенных
 
 [plugins.sync.label-setup-connection]
-original=Setup connection
-translation=Настройки соединения
+original=Set up connection
+translation=Настроить соединение
 
 [plugins.sync.label-connecting-to-vault]
 original=Connecting...
@@ -8011,7 +8615,7 @@ original=Start syncing
 translation=Начать синхронизацию
 
 [plugins.sync.label-confirm-merge-vault]
-original=Confirm Merge Vault
+original=Confirm merge vault
 translation=Подтвердить объединение хранилищ
 
 [plugins.sync.msg-vault-has-notes]
@@ -8020,23 +8624,23 @@ translation=Ваше локальное хранилище уже содержи
 
 [plugins.sync.msg-vault-merge-warning]
 original=If you connect to the remote vault “{{name}}”, notes in your local vault will be merged with notes from your remote vault. In case of conflicts, the most recent version of the note will be preserved.
-translation=Если вы подключитесь к облачному хранилищу "{{name}}", заметки в вашем локальном хранилище будут объединены с заметками из вашего внешнего хранилища. В случае конфликтов будет сохранена самая последняя версия заметки.
+translation=Если вы подключитесь к удалённому хранилищу "{{name}}", заметки в вашем локальном хранилище будут объединены с заметками из вашего удалённого хранилища. В случае конфликтов будет сохранена самая последняя версия заметки.
 
 [plugins.sync.tooltip-update-setting-on-all-devices]
 original=Please update this option and restart app on all the devices where you want it to take effect.
-translation=Пожалуйста, обновите данный параметр и перезапустите приложение на устройствах чтобы изменения вступили в силу.
+translation=Пожалуйста, обновите данный параметр и перезапустите приложение на всех устройствах, на которых он должен вступить в силу.
 
 [plugins.sync.label-sharing-with-users]
 original=This remote vault is currently shared with the following people:
-translation=Сейчас общий доступ к этому внешнему хранилищу есть у следующих людей.
+translation=Сейчас общий доступ к этому удалённому хранилищу есть у следующих людей:
 
 [plugins.sync.label-not-sharing]
 original=This remote vault is not currently shared with anyone.
-translation=Сейчас ни у кого нет общего доступа к этому внешнему хранилищу.
+translation=Сейчас ни у кого нет общего доступа к этому удалённому хранилищу.
 
 [plugins.sync.label-vaults-shared-with-you]
 original=Vaults shared with you
-translation=Хранилища к которым у вас есть общий доступ
+translation=Хранилища, к которым у вас есть общий доступ
 
 [plugins.sync.tooltip-leave-vault-sharing]
 original=Stop collaborating on this vault
@@ -8060,7 +8664,7 @@ translation=Покинуть
 
 [plugins.sync.msg-error-failed-to-fetch]
 original=Failed to load remote vaults.
-translation=Не удалось загрузить внешние хранилища.
+translation=Не удалось загрузить удалённые хранилища.
 
 [plugins.sync.label-require-subscription-to-connect]
 original=You need an Obsidian Sync subscription to connect to this vault.
@@ -8084,7 +8688,7 @@ translation=Отправить сообщение
 
 [plugins.sync.label-sync-disconnected]
 original=Sync is not connected to a remote vault.
-translation=Sync не подключён к удалённому хранилищу.
+translation=Синхронизация не подключена к удалённому хранилищу.
 
 [plugins.sync.msg-remote-vault-limit-hit]
 original=You have created the maximum number of remote vaults. In order to create a new remote vault, please upgrade your account or remove an existing one.
@@ -8136,7 +8740,7 @@ translation=После завершения обновления вам необ
 
 [plugins.sync.msg-migrate-confirmation]
 original=Migrating your vault may take some time. You will need to keep Obsidian active on this device to re-upload all your notes and attachments. It is best to do this on your primary device.
-translation=Перенос вашего хранилища может занять некоторое время. Вам нужно будет удержать Obsidian активным на этом устройстве, чтобы повторно загрузить все свои заметки и вложения. Лучше всего это делать на вашем основном устройстве.
+translation=Перенос вашего хранилища может занять некоторое время. Вам нужно будет держать Obsidian активным на этом устройстве, чтобы повторно загрузить все свои заметки и вложения. Лучше всего это делать на вашем основном устройстве.
 
 [plugins.sync.msg-proceed-prompt]
 original=Do you want to proceed?
@@ -8183,12 +8787,12 @@ original=Snapshot interval
 translation=Интервал создания снимков
 
 [plugins.file-recovery.option-interval-description]
-original=Minimal interval in minutes between two snapshots.
+original=Minimum interval in minutes between two snapshots.
 translation=Минимальный интервал между созданием снимков в минутах.
 
 [plugins.file-recovery.option-keep]
 original=History length
-translation=История хранения снимков
+translation=Срок хранения истории
 
 [plugins.file-recovery.option-keep-description]
 original=Number of days the snapshots are kept for.
@@ -8220,14 +8824,14 @@ translation=Очистить
 
 [plugins.file-recovery.label-clear-warning]
 original=Are you sure you want to delete all snapshots? Files inside your vault will not be affected.
-translation=Вы уверены что хотите удалить все снимки? Обратите внимание, что будут удалены только снимки. Файлы в вашем хранилище не будут затронуты.
+translation=Вы уверены, что хотите удалить все снимки? Файлы в вашем хранилище не будут затронуты.
 
 [plugins.file-recovery.msg-clear-complete]
-original=Local history cleared.
+original=Snapshots cleared.
 translation=Снимки удалены.
 
 [plugins.file-recovery.label-no-history-found]
-original=Snapshots found.
+original=No snapshots found.
 translation=Снимки не найдены.
 
 [plugins.file-recovery.placeholder-choose-file]
@@ -8236,7 +8840,7 @@ translation=Выберите файл...
 
 [plugins.file-recovery.label-select-file]
 original=Please select a file on the left to view snapshots.
-translation=Пожалуйста выберите файл снимка слева для просмотра его содержимого.
+translation=Пожалуйста, выберите файл слева, чтобы просмотреть снимки.
 
 [plugins.note-composer.name]
 original=Note composer
@@ -8244,15 +8848,7 @@ translation=Компоновщик заметок
 
 [plugins.note-composer.desc]
 original=Merge two notes or split one into two.
-translation=Объединяет, извлекает или преобразовывает заметки.
-
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Подтверждать объединение файлов
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Отображать окно с подтверждением объединения файлов.
+translation=Объединяет две заметки или разделяет одну на две.
 
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
@@ -8268,7 +8864,7 @@ translation=Ссылка на новый файл
 
 [plugins.note-composer.option-choice-split-replacement-text-embed]
 original=Embed new file
-translation=Вложение нового файла
+translation=Встраивание нового файла
 
 [plugins.note-composer.option-choice-split-replacement-text-none]
 original=None
@@ -8287,8 +8883,8 @@ original=Merge current file with another file...
 translation=Объединить текущий файл с другим файлом...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Объединить весь файл с...
+original=Merge file with...
+translation=Объединить файл с...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8902,65 @@ translation=поместить в начало
 original=Select file to merge into...
 translation=Выберите файл для объединения...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Объединение файла
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Объединить заметки ({{count}})
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Вы уверены, что хотите объединить «{{file}}» с «{{destination}}»? Файл «{{file}}» будет удалён.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Объединить заметки
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=Будет пропущен ещё {{count}} элемент.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=Другие элементы будут пропущены ({{count}}).
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Объединение остановилось на файле «{{file}}». В заметку «{{destination}}» добавлено заметок: {{count}} из {{total}}.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Добавить содержимое заметки «{{source}}» в заметку «{{destination}}»?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Добавить содержимое выбранных заметок ({{count}}) в заметку «{{destination}}»?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Если выбрать «Объединить», исходная заметка будет перемещена в системную корзину.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Если выбрать «Объединить», исходные заметки будут перемещены в системную корзину.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Если выбрать «Объединить», исходная заметка будет перемещена в папку «.trash» в вашем хранилище.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Если выбрать «Объединить», исходные заметки будут перемещены в папку «.trash» в вашем хранилище.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Если выбрать «Объединить», исходная заметка будет удалена без возможности восстановления.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Если выбрать «Объединить», исходные заметки будут удалены без возможности восстановления.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Объединить
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=В новую заметку
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -8404,7 +9048,7 @@ translation=Скопировать адрес ссылки
 
 [plugins.web-viewer.action-bookmark-link]
 original=Bookmark link
-translation=Ссылка на закладку
+translation=Добавить ссылку в закладки
 
 [plugins.web-viewer.action-search-for-query]
 original=Search for “{{query}}”
@@ -8424,7 +9068,7 @@ translation=Вырезать
 
 [plugins.web-viewer.action-paste]
 original=Paste
-translation=вставить
+translation=Вставить
 
 [plugins.web-viewer.action-delete]
 original=Delete
@@ -8460,7 +9104,7 @@ translation=Перезагрузить
 
 [plugins.web-viewer.action-bookmark-page]
 original=Bookmark page
-translation=Закладки
+translation=Добавить страницу в закладки
 
 [plugins.web-viewer.action-open-default-browser]
 original=Open in default browser
@@ -8484,7 +9128,7 @@ translation=Файлы Cookie
 
 [plugins.web-viewer.action-clear-data-cookies-desc]
 original=May sign you out of websites.
-translation=Может лишить вас доступа к веб-сайтам.
+translation=Может привести к выходу из аккаунтов на веб-сайтах.
 
 [plugins.web-viewer.action-clear-data-cache]
 original=Cached data
@@ -8548,10 +9192,10 @@ translation=Какую страницу открывать при открыти
 
 [plugins.web-viewer.option-saved-markdown]
 original=Saved page folder
-translation=Папка с сохранённой страницей
+translation=Папка для сохранённых страниц
 
 [plugins.web-viewer.option-saved-markdown-desc]
-original=Websites saved as markdown will be placed here.
+original=Websites saved as Markdown will be placed here.
 translation=Веб-сайты, сохранённые как markdown, будут размещены здесь.
 
 [plugins.web-viewer.option-search-engine]
@@ -8588,7 +9232,7 @@ translation=Правила блокировки рекламы
 
 [plugins.web-viewer.option-adblock-lists-desc]
 original=One ad block list URL per line. Shared by all vaults.
-translation=Один URL-адрес из списка запрещённой рекламы в строке. Общий для всех хранилищ.
+translation=По одному URL-адресу списка блокировки рекламы в строке. Общие для всех хранилищ.
 
 [plugins.web-viewer.option-adblock-frequency]
 original=Ad block update frequency
@@ -8596,7 +9240,7 @@ translation=Частота обновления блокировщика рек�
 
 [plugins.web-viewer.option-adblock-frequency-desc]
 original=Days between updating filter lists. 0 indicates disabled. Shared by all vaults.
-translation=Дней между обновлениями списков фильтров. 0 означает отключение. Общий доступ для всех хранилищ.
+translation=Дней между обновлениями списков фильтров. 0 означает отключение. Общее значение для всех хранилищ.
 
 [plugins.web-viewer.title-clear-data-modal]
 original=Clear web viewer data
@@ -8604,7 +9248,7 @@ translation=Очистить данные веб-просмотра
 
 [plugins.web-viewer.msg-error-extracting-content]
 original=Unexpected error extracting content.
-translation=Невыявленная ошибка при извлечении содержимого.
+translation=Непредвиденная ошибка при извлечении содержимого.
 
 [plugins.web-viewer.msg-error-finding-content]
 original=Unable to find content to extract.
@@ -8712,11 +9356,11 @@ translation=Выровнять интервалы по вертикали
 
 [plugins.canvas.action-justify-horizontally]
 original=Justify horizontally
-translation=Выровнять по горизонтали
+translation=Выровнять по ширине
 
 [plugins.canvas.action-justify-vertically]
 original=Justify vertically
-translation=Выровнять по вертикали
+translation=Выровнять по высоте
 
 [plugins.canvas.action-arrange-horizontally]
 original=Arrange in a row
@@ -8760,7 +9404,7 @@ translation=Изображения не найдены.
 
 [plugins.canvas.label-no-media]
 original=No media found.
-translation=медиафайлы найдены.
+translation=Медиафайлы не найдены.
 
 [plugins.canvas.label-export-png-desc]
 original=Export “{{title}}” as a PNG file with the settings below.
@@ -8772,11 +9416,11 @@ translation=Расчетные размеры изображения: {{dimensio
 
 [plugins.canvas.label-distribute]
 original=Distribute
-translation=Выровнять
+translation=Выровнять интервалы
 
 [plugins.canvas.label-justify]
 original=Justify
-translation=Выровнять
+translation=Выровнять по размеру
 
 [plugins.canvas.label-arrange]
 original=Arrange
@@ -8796,7 +9440,7 @@ translation=Никогда
 
 [plugins.canvas.label-no-section-found]
 original=No section found
-translation=Блок не найден
+translation=Раздел не найден
 
 [plugins.canvas.option-wheel-behavior]
 original=Default mouse wheel behavior
@@ -8848,7 +9492,7 @@ translation=Привязка карточек к близлежащим объе
 
 [plugins.canvas.option-zoom-breakpoint]
 original=Zoom threshold for hiding card content
-translation=Порог масштабирования для скрытия содержимого карты
+translation=Порог масштабирования для скрытия содержимого карточки
 
 [plugins.canvas.option-zoom-breakpoint-desc]
 original=Lower values will increase performance but hide card content sooner when zooming out.
@@ -8896,7 +9540,7 @@ translation=Область просмотра
 
 [plugins.canvas.option-background-cover]
 original=Cover
-translation=Растянуть
+translation=Заполнить
 
 [plugins.canvas.option-background-ratio]
 original=Keep aspect ratio
@@ -8909,10 +9553,6 @@ translation=Замостить
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Новый холст
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Дублировать
 
 [plugins.canvas.action-remove]
 original=Remove
@@ -8928,7 +9568,7 @@ translation=Сузить до блока...
 
 [plugins.canvas.action-narrow-bases-view]
 original=Pin view...
-translation=Закрепить вид...
+translation=Закрепить представление...
 
 [plugins.canvas.action-swap-file]
 original=Swap file...
@@ -8964,7 +9604,7 @@ translation=Конвертировать в файл...
 
 [plugins.canvas.prompt-to-narrow]
 original=Type to find file, heading, or block
-translation=Введите имя блока
+translation=Введите текст, чтобы найти файл, заголовок или блок
 
 [plugins.canvas.label-enter-url]
 original=Enter URL
@@ -8972,7 +9612,7 @@ translation=Введите ссылку
 
 [plugins.canvas.label-empty-embed]
 original=“{{linktext}}” could not be found.
-translation="{{linktext}}" не может быть найдена.
+translation=Не удалось найти "{{linktext}}".
 
 [plugins.canvas.prompt-add-text]
 original=Add text...
@@ -8996,7 +9636,7 @@ translation=Показать весь файл
 
 [plugins.canvas.label-show-default-view]
 original=Show default view
-translation=Показать вид по умолчанию
+translation=Показать представление по умолчанию
 
 [plugins.canvas.label-readonly]
 original=Read-only
@@ -9004,15 +9644,15 @@ translation=Только для чтения
 
 [plugins.canvas.label-disable-readonly]
 original=Disable read-only
-translation=Отключить только для чтения
+translation=Отключить режим «Только для чтения»
 
 [plugins.canvas.label-pan]
 original=Pan
-translation=Позиционировать по вертикали
+translation=Перемещать холст по вертикали
 
 [plugins.canvas.label-pan-horizontal]
 original=Pan horizontally
-translation=Позиционировать по горизонтали
+translation=Перемещать холст по горизонтали
 
 [plugins.canvas.label-zoom]
 original=Zoom
@@ -9032,7 +9672,7 @@ translation=Скопировать карточку
 
 [plugins.canvas.label-constrain-movement-axis]
 original=Constrain card movement to axis
-translation=Перемещать по направлениям
+translation=Перемещать карточку только вдоль оси
 
 [plugins.canvas.label-disable-drag-snapping]
 original=Disable snapping while dragging
@@ -9052,7 +9692,7 @@ translation=Нажмите и удерживайте, чтобы добавит�
 
 [plugins.canvas.label-drag-pan]
 original=Drag to pan
-translation=Перетаскивайте для позиционирования
+translation=Перетаскивайте, чтобы перемещать холст
 
 [plugins.canvas.label-pinch-zoom]
 original=Pinch to zoom
@@ -9060,7 +9700,7 @@ translation=Разведите пальцы для масштабировани�
 
 [plugins.canvas.label-space-drag-pan]
 original=Space + Drag to pan
-translation=Пробел + перетаскивание для позиционирования
+translation=Пробел + перетаскивание, чтобы перемещать холст
 
 [plugins.canvas.label-scroll-to-zoom]
 original=Scroll to zoom
@@ -9124,7 +9764,7 @@ translation=Базы данных
 
 [plugins.bases.desc]
 original=Create custom views that let you edit, sort, and filter files using their properties.
-translation=Создавайте базы данных, запрашивая свойства заметок.
+translation=Создавайте собственные представления, в которых можно редактировать, сортировать и фильтровать файлы по их свойствам.
 
 [plugins.bases.action-new-base]
 original=New base
@@ -9156,7 +9796,7 @@ translation=Удалить формулу
 
 [plugins.bases.action-set-default-view]
 original=Default view
-translation=Вид по умолчанию
+translation=Представление по умолчанию
 
 [plugins.bases.action-duplicate-view]
 original=Duplicate view
@@ -9188,7 +9828,7 @@ translation=Скопировать таблицу в буфер обмена
 
 [plugins.bases.command-change-view]
 original=Switch view...
-translation=Изменить представление
+translation=Переключить представление...
 
 [plugins.bases.command-add-view]
 original=Add view
@@ -9276,7 +9916,7 @@ translation=Настройка представления
 
 [plugins.bases.label-view-layout]
 original=Layout
-translation=Расположение
+translation=Макет
 
 [plugins.bases.label-global-filters]
 original=Global filters
@@ -9292,7 +9932,7 @@ translation=Название представления
 
 [plugins.bases.label-default-view]
 original=View
-translation=представление
+translation=Представление
 
 [plugins.bases.label-display-name]
 original=Display name
@@ -9308,7 +9948,7 @@ translation=Формула
 
 [plugins.bases.label-views]
 original=Views
-translation=Виды
+translation=Представления
 
 [plugins.bases.label-sort]
 original=Sort
@@ -9336,11 +9976,11 @@ translation=Показано: {{shown}} из {{total}}
 
 [plugins.bases.label-new-item-template-file]
 original=New item template file
-translation=Создать шаблон
+translation=Файл шаблона для новых элементов
 
 [plugins.bases.label-new-item-folder]
 original=New item folder
-translation=Создать папку
+translation=Папка для новых элементов
 
 [plugins.bases.label-any-of-the-following]
 original=Any of the following are true
@@ -9384,7 +10024,7 @@ translation=имя
 
 [plugins.bases.label-file-prop-base-name]
 original=file base name
-translation=имя базы данных
+translation=имя файла без расширения
 
 [plugins.bases.label-file-prop-full-name]
 original=file full name
@@ -9392,7 +10032,7 @@ translation=полное имя файла
 
 [plugins.bases.label-file-prop-path]
 original=file path
-translation=расположение
+translation=путь к файлу
 
 [plugins.bases.label-file-prop-folder]
 original=folder
@@ -9420,15 +10060,15 @@ translation=обратные ссылки файла
 
 [plugins.bases.label-file-prop-links]
 original=file links
-translation=ссылки на файлы
+translation=ссылки файла
 
 [plugins.bases.label-file-prop-embeds]
 original=file embeds
-translation=встраивание файлов
+translation=встраивания файла
 
 [plugins.bases.label-file-prop-tags]
 original=file tags
-translation=теги файлов
+translation=теги файла
 
 [plugins.bases.label-add-sort]
 original=Add sort
@@ -9484,7 +10124,7 @@ translation=От нового к старому
 
 [plugins.bases.label-sort01]
 original=0 → 1
-translation=от 0 до 1
+translation=От 0 до 1
 
 [plugins.bases.label-sort10]
 original=1 → 0
@@ -9496,11 +10136,11 @@ translation=Имя представления не может содержать
 
 [plugins.bases.msg-duplicate-view-name]
 original=View name already exists.
-translation=Название вида уже существует.
+translation=Название представления уже существует.
 
 [plugins.bases.msg-empty-view-name]
 original=View name cannot be empty.
-translation=Название вида не может быть пустым.
+translation=Название представления не может быть пустым.
 
 [plugins.bases.msg-filter-simple-unavailable]
 original=This filter cannot be represented by the simple filter builder.
@@ -9520,11 +10160,11 @@ translation=Недопустимая конфигурация свойства "
 
 [plugins.bases.msg-error-register-view]
 original=Unable to add new Bases view "{{ viewId }}". A view with this ID already exists.
-translation=Не удаётся добавить новое представление Bases «{{ viewId }}». Представление с таким идентификатором уже существует.
+translation=Не удаётся добавить новое представление базы «{{ viewId }}». Представление с таким ID уже существует.
 
 [plugins.bases.msg-error-unable-to-parse]
 original=Unable to parse your base file:
-translation=Не удаётся обработать файл базы данных:
+translation=Не удаётся обработать файл базы:
 
 [plugins.bases.msg-error-view-not-found]
 original=View "{{ view }}" not found
@@ -9532,7 +10172,7 @@ translation=Представление "{{ view }}" не найдено
 
 [plugins.bases.msg-error-unknown-view-type]
 original=Unknown view type: {{ viewtype }}
-translation=База настроена с неизвестным типом представления: {{ viewtype }}
+translation=Неизвестный тип представления: {{ viewtype }}
 
 [plugins.bases.msg-error-unknown-property-type]
 original=Unknown property type: {{ type }}
@@ -9544,7 +10184,7 @@ translation=Представления должны быть массивом
 
 [plugins.bases.msg-error-display-values]
 original=Display values must be strings. Value for property {{ key }} is not.
-translation=Отображаемые значения должны быть строками. Значение  свойства {{ key }} - нет.
+translation=Отображаемые значения должны быть строками. Значение свойства {{ key }} — нет.
 
 [plugins.bases.msg-error-must-be-a-type]
 original="{{ key }}" must be a {{ type }}
@@ -9552,19 +10192,19 @@ translation="{{ key }}" должен быть {{ type }}
 
 [plugins.bases.msg-error-filter-type]
 original="filters" must be a string or an object
-translation="фильтры" должны быть строкой или объектом
+translation="filters" должно быть строкой или объектом
 
 [plugins.bases.msg-error-filter-must-be-array]
 original="{{ conjunction }}" filter must be an array
 translation=Фильтр «{{ conjunction }}» должен быть массивом
 
 [plugins.bases.msg-error-filter-allowed-keys]
-original="filters" may only have one of an "and", "or", or "not" keys.
-translation="фильтры" могут содержать только один из ключей "и", "или" или "не".
+original="filters" may only have one of the keys "and", "or", or "not".
+translation="filters" может содержать только один из ключей "and", "or" или "not".
 
 [plugins.bases.msg-error-filter-failed-to-evaluate]
 original=Failed to evaluate a filter: {{ message }}
-translation=Не удалось оценить фильтр: {{ message }}
+translation=Не удалось вычислить фильтр: {{ message }}
 
 [plugins.bases.msg-error-formula-values]
 original=Formula values must be strings. Value for property {{ key }} is not.
@@ -9575,12 +10215,12 @@ original=Failed to compute value of property "{{ key }}": {{ message }}
 translation=Не удалось вычислить значение свойства "{{ key }}": {{ message }}
 
 [plugins.bases.msg-error-invalid-query-format]
-original=Query is an invalid format. It should be a YAML object.
+original=Query has an invalid format. It should be a YAML object.
 translation=Недопустимый формат запроса. Запрос должен быть объектом YAML.
 
 [plugins.bases.msg-error-view-invalid-format]
 original="view" items must be a YAML object, however item {{ index }} is not
-translation=элементы "представления" должны быть объектом YAML, однако элемент {{ index }} - нет
+translation=Элементы "view" должны быть объектами YAML, однако элемент {{ index }} им не является
 
 [plugins.bases.msg-error-view-name-invalid]
 original=Missing or invalid "name" in view {{ index }}
@@ -9592,7 +10232,7 @@ translation="{{ key }}" требуется в представлении "{{ vie
 
 [plugins.bases.msg-error-view-incorrect-type]
 original="{{ key }}" must be a {{ type }} in view "{{ viewName }}"
-translation=В представлении "{{ viewName }}" "{{ key }}" должны быть типа {{ type }}
+translation=В представлении "{{ viewName }}" значение "{{ key }}" должно быть типа {{ type }}
 
 [plugins.bases.msg-error-view-incorrect-value-type]
 original="{{ key }}" values must all be of type {{ type }} in view "{{ viewName }}"
@@ -9620,7 +10260,7 @@ translation=Расширенный фильтр
 
 [plugins.bases.placeholder-limit]
 original=e.g. 10
-translation=Например 10
+translation=Например, 10
 
 [plugins.bases.tooltip-filter-advanced-mode]
 original=Advanced filter
@@ -9668,15 +10308,15 @@ translation=Нет
 
 [plugins.bases.cards.name]
 original=Cards
-translation=Карты
+translation=Карточки
 
 [plugins.bases.cards.label-card-size]
 original=Card size
-translation=Размер карты
+translation=Размер карточки
 
 [plugins.bases.cards.label-image-property]
 original=Image property
-translation=Свойство изображения
+translation=Свойство с изображением
 
 [plugins.bases.cards.label-image-fit]
 original=Image fit
@@ -9684,11 +10324,11 @@ translation=Подгонка изображения
 
 [plugins.bases.cards.option-image-fit-cover]
 original=Cover
-translation=Обложка
+translation=Заполнить
 
 [plugins.bases.cards.option-image-fit-contain]
 original=Contain
-translation=Содержит
+translation=Вписать
 
 [plugins.bases.cards.label-image-aspect-ratio]
 original=Image aspect ratio
@@ -9756,7 +10396,7 @@ translation=Сортировка от А до Я
 
 [plugins.bases.table.action-sort-z-a]
 original=Sort Z → A
-translation=Сортировка  от Я до А
+translation=Сортировка от Я до А
 
 [plugins.bases.table.label-row-height]
 original=Row height
@@ -9840,7 +10480,7 @@ translation=Не удаётся найти {{ index }} для типа {{ type }
 
 [pdf.action-highlight-all]
 original=Highlight all
-translation=Выделить все
+translation=Подсветить все
 
 [pdf.action-match-diacritics]
 original=Match diacritics
@@ -9920,15 +10560,15 @@ translation={{current}} из более чем {{limit}} совпадений
 
 [pdf.msg-search-count]
 original={{current}} of {{total}} match
-translation={{current}} из {{total}} совпадения
+translation=Совпадение {{current}} из {{total}}
 
 [pdf.msg-search-count_plural]
 original={{current}} of {{total}} matches
-translation={{current}} из {{total}} совпадений
+translation=Совпадение {{current}} из {{total}}
 
 [pdf.msg-password-protected]
 original=This PDF is password protected
-translation=Этот PDF файл защищён паролем
+translation=Этот PDF-файл защищён паролем
 
 [pdf.msg-invalid-password]
 original=Invalid password
@@ -9988,7 +10628,7 @@ translation=Страница {{page}}
 
 [pdf.text_annotation_type]
 original=[{{type}} Annotation]
-translation=[{{type}} Аннотация]
+translation=[Аннотация: {{type}}]
 
 [pdf.annotation_date_string]
 original={{date}}, {{time}}
@@ -10036,7 +10676,7 @@ translation=Дата и время
 
 [properties.types.option-number]
 original=Number
-translation=Числа
+translation=Число
 
 [properties.types.option-checkbox]
 original=Checkbox
@@ -10092,7 +10732,7 @@ translation=Недопустимые свойства
 
 [properties.label-show-source]
 original=Show source
-translation=Показать источник
+translation=Показать исходный код
 
 [properties.label-invalid-yaml-marker]
 original=Syntax error. Your frontmatter is invalid.
@@ -10116,7 +10756,7 @@ translation=Отобразить как {{type}}?
 
 [properties.label-change-property-type-desc]
 original=Your {{oldType}} data is not compatible. It will be adapted to fit the new format.
-translation={{oldType}} данные несовместимы. Они будут адаптированы в соответствии с новым форматом.
+translation=Данные типа «{{oldType}}» несовместимы. Они будут адаптированы в соответствии с новым форматом.
 
 [table.label-column]
 original=Column
@@ -10174,6 +10814,10 @@ translation=Удалить строку
 original=Delete column
 translation=Удалить столбец
 
+[table.action-delete-table]
+original=Delete table
+translation=Удалить таблицу
+
 [table.action-align-left]
 original=Align left
 translation=Выровнять по левому краю
@@ -10185,6 +10829,10 @@ translation=Выровнять по середине
 [table.action-align-right]
 original=Align right
 translation=Выровнять по правому краю
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Сбросить выравнивание столбца
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10208,15 +10856,19 @@ translation=Таблица: {{command}}
 
 [callout.option-type]
 original=Callout type
-translation=Тип выносного блока
+translation=Тип выноски
+
+[callout.type.note]
+original=Note
+translation=Примечание
+
+[callout.type.summary]
+original=Summary
+translation=Краткое изложение
 
 [callout.type.info]
 original=Info
 translation=Информация
-
-[callout.type.important]
-original=Important
-translation=Важно
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10885,14 @@ translation=Вопрос
 [callout.type.warning]
 original=Warning
 translation=Предупреждение
+
+[callout.type.failure]
+original=Failure
+translation=Сбой
+
+[callout.type.danger]
+original=Danger
+translation=Опасность
 
 [callout.type.quote]
 original=Quote
@@ -10252,7 +10912,7 @@ translation=Другие...
 
 [callout.option-other-placeholder]
 original=Callout type...
-translation=Введите тип выносного блока...
+translation=Введите тип выноски...
 
 [nouns.count]
 original={{count}}
@@ -10391,7 +11051,7 @@ original=Copy
 translation=Копировать
 
 [main.button-open-link]
-original=Open Link
+original=Open link
 translation=Открыть ссылку
 
 [main.button-open-file]
@@ -10399,7 +11059,7 @@ original=Open this file
 translation=Открыть этот файл
 
 [main.button-run-file]
-original=Run File
+original=Run file
 translation=Запустить файл
 
 [main.external-link-title]
@@ -10471,7 +11131,7 @@ original=Unable to find a vault for the URL {{url}}
 translation=Не удалось найти хранилище для URL {{url}}
 
 [main.vault-in-install-folder-message]
-original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates
+original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates.
 translation=Хранилища нельзя размещать в папке установки Obsidian, поскольку она очищается при обновлении Obsidian
 
 [main.vault-in-install-folder-title]

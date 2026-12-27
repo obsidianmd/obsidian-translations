@@ -30,6 +30,26 @@ translation=예시: 폴더/노트
 original=No file selected
 translation=선택된 파일 없음
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=선택한 폴더 없음
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=‘{{path}}’ 폴더 만들기
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=‘{{path}}’ 폴더를 만들 수 없습니다.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=폴더 이름은 점(.)으로 시작할 수 없습니다.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=폴더 이름에는 다음 문자를 사용할 수 없습니다: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=해당 옵션을 변경 후 적용하려면 앱을 재시작 해야 합니다.
@@ -100,14 +120,14 @@ translation=맞춤법 검사 사전
 
 [setting.editor.spellcheck-dict-empty]
 original=The spellcheck dictionary is empty.
-translation=맞춤법 검사 사전이 지정되지 않았습니다.
+translation=맞춤법 검사 사전이 비어 있습니다.
 
 [setting.editor.option-show-inline-title]
 original=Inline title
 translation=인라인 제목
 
 [setting.editor.option-show-inline-title-description]
-original=Display the filename as an editable title inline with the file contents.
+original=Display the file name as an editable title inline with the file contents.
 translation=파일 이름을 파일 내용과 함께 수정 가능한 인라인 제목으로 표시합니다.
 
 [setting.editor.option-readable-line-length]
@@ -124,7 +144,7 @@ translation=엄격한 줄 바꿈
 
 [setting.editor.option-strict-line-break-description]
 original=Markdown specs ignore single line breaks in reading view. Turn this off to make single line breaks visible.
-translation=미리보기 화면에서는 마크다운 사양에 따라 단일 줄 바꿈을 무시합니다. 미리보기 화면에서 단일 줄 바꿈을 표시하고 싶다면 비활성화해주세요.
+translation=Markdown 사양에 따라 읽기 화면에서는 단일 줄 바꿈을 무시합니다. 단일 줄 바꿈을 표시하려면 비활성화해주세요.
 
 [setting.editor.option-properties-in-document]
 original=Properties in document
@@ -132,7 +152,7 @@ translation=문서 내 속성
 
 [setting.editor.option-properties-in-document-description]
 original=Choose how properties are displayed at the top of notes. Select “source” to show properties as raw YAML.
-translation=편집기 내에서 속성이 표시되는 방식을 선택합니다. 속성들을 YAML 형식으로 표시하려면 "원본"을 선택해주세요.
+translation=노트 상단에 속성을 표시하는 방식을 선택합니다. 속성을 YAML 원문으로 보려면 "원본"을 선택하세요.
 
 [setting.editor.option-properties-hidden]
 original=Hidden
@@ -156,19 +176,19 @@ translation=괄호와 따옴표를 자동으로 닫습니다.
 
 [setting.editor.option-auto-pair-markdown]
 original=Auto-pair Markdown syntax
-translation=마크다운 문법 자동 닫기
+translation=Markdown 문법 자동 닫기
 
 [setting.editor.option-auto-pair-markdown-description]
 original=Pair symbols automatically for bold, italic, code, and more.
-translation=볼드체, 이탤릭체, 하이라이트, 취소선, 코드에 사용되는 영역을 자동으로 닫아줍니다.
+translation=볼드체, 이탤릭체, 코드 등에 사용되는 기호를 자동으로 닫아줍니다.
 
 [setting.editor.option-smart-indent-lists]
 original=Smart lists
-translation=스마트 들여쓰기
+translation=스마트 목록
 
 [setting.editor.option-smart-indent-lists-description]
 original=Automatically set indentation and place list items correctly.
-translation=들여쓰기와 목록들을 앱이 알아서 정리해줍니다.
+translation=들여쓰기를 자동으로 설정하고 목록 항목을 올바르게 배치합니다.
 
 [setting.editor.option-fold-heading]
 original=Fold heading
@@ -192,15 +212,19 @@ translation=새 탭에 사용하는 기본 화면
 
 [setting.editor.option-default-new-tab-view-description]
 original=The default view that a new Markdown tab gets opened in.
-translation=새 마크다운 탭을 열 때 기본적으로 사용되는 화면.
+translation=새 Markdown 탭을 열 때 기본적으로 사용되는 화면.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=편집 화면
+original=Edit
+translation=편집
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=읽기 화면
+original=Read
+translation=읽기
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=원본
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +233,6 @@ translation=항상 새 탭으로 전환
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=링크를 새 탭에서 열 경우, 즉시 해당 탭으로 전환합니다.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=기본 편집 모드
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=새 패널이 시작되는 기본 편집 모드.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=원본 모드
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=실시간 미리보기
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -240,7 +248,7 @@ translation=들여쓰기 가이드
 
 [setting.editor.option-indentation-guide-description]
 original=Show vertical relationship lines between list items.
-translation=시각적 안내를 위해 글머리 기호 사이의 수직 관계선을 표시합니다.
+translation=목록 항목의 들여쓰기 관계를 세로선으로 표시합니다.
 
 [setting.editor.option-use-tabs]
 original=Indent using tabs
@@ -248,7 +256,7 @@ translation=들여쓰기로 탭 사용
 
 [setting.editor.option-use-tabs-description]
 original=Use tabs to indent by pressing the “Tab” key. Turn this off to indent using 4 spaces.
-translation="Tab" 키를 누를 때 탭을 사용하여 들여쓰도록 합니다. 이 옵션을 비활성화 하면 띄어쓰기가 대신 사용됩니다.
+translation="Tab" 키를 누를 때 탭을 사용하여 들여쓰도록 합니다. 이 옵션을 비활성화하면 공백 4칸으로 들여씁니다.
 
 [setting.editor.option-tab-size]
 original=Indent visual width
@@ -264,15 +272,15 @@ translation=오른쪽-왼쪽 방향
 
 [setting.editor.option-rtl-description]
 original=Sets the default text direction of notes to right-to-left.
-translation=텍스트를 오른쪽에서 왼쪽 방향으로 표시하도록 설정합니다.
+translation=노트의 기본 텍스트 방향을 오른쪽에서 왼쪽으로 설정합니다.
 
 [setting.editor.option-auto-convert-html]
 original=Convert pasted HTML to Markdown
-translation=HTML 자동 변환
+translation=붙여넣은 HTML을 Markdown으로 변환
 
 [setting.editor.option-auto-convert-html-description]
-original=Automatically convert HTML to Markdown when pasting and drag-and-drop from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
-translation=웹페이지에서 붙여넣기 및 드래그 앤드 드롭할 때 HTML을 마크다운으로 자동 변환합니다. 변환하지 않고 붙여넣으려면 Ctrl/Cmd+Shift+V 단축키를 사용해주세요.
+original=Automatically convert HTML to Markdown when pasting or dragging from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
+translation=웹페이지에서 붙여넣기 및 드래그 앤 드롭할 때 HTML을 Markdown으로 자동 변환합니다. 변환하지 않고 붙여넣으려면 Ctrl/Cmd+Shift+V 단축키를 사용해주세요.
 
 [setting.editor.option-vim-key-bindings]
 original=Vim key bindings
@@ -304,7 +312,7 @@ translation=Vim 모드 시작 이전에...
 
 [setting.editor.label-vim-warning]
 original=Vim mode is for efficient text editing but can be quite counter-intuitive. If you're not familiar with Vim, this option might make it look like Obsidian has stopped working.
-translation=Vim 모드는 더 효율적으로 텍스트 수정 작업을 진행할 수 있도록 추가된 기능이지만 어떤 사람들에게는 오히려 더 불편하게 느껴질 수도 있습니다. Vim에 익숙하시지 않으시다면 Obsidian이 망가졌다고 느끼실수도 있습니다.
+translation=Vim 모드는 텍스트를 효율적으로 편집할 수 있지만 조작법이 직관적이지 않을 수 있습니다. Vim에 익숙하지 않다면 Obsidian이 응답하지 않는 것처럼 보일 수 있습니다.
 
 [setting.editor.label-vim-test]
 original=To verify that you know your way around Vim, please enter the command to quit Vim without saving below:
@@ -312,7 +320,7 @@ translation=Vim 사용법을 알고 있는지 확인할 수 있도록 저장하�
 
 [setting.editor.label-vim-your-answer]
 original=Your answer
-translation=정답
+translation=내 답변
 
 [setting.editor.placeholder-enter-command]
 original=Enter command...
@@ -436,7 +444,7 @@ translation=새 노트를 생성하는 위치
 
 [setting.file.option-new-note-location-description]
 original=Where newly created notes are placed.
-translation=새로 생성하는 노트의 위치를 결정합니다. 이 옵션은 개별 플러그인 설정으로 덮어씌어집니다.
+translation=새로 생성하는 노트의 위치를 결정합니다.
 
 [setting.file.option-choice-vault-root]
 original=Vault folder
@@ -456,7 +464,19 @@ translation=새 노트가 생성되는 폴더
 
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
-translation=새로 생성하는 노트들이 이 폴더에 저장됩니다. 이 옵션은 개별 플러그인 설정으로 덮어씌어집니다.
+translation=새로 생성하는 노트들이 이 폴더에 저장됩니다.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=새 노트의 기본 템플릿
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=‘새 노트’ 명령, 파일 탐색기, 캔버스 또는 아직 존재하지 않는 노트로 연결되는 링크 등을 통해 빈 노트를 만들 때 사용합니다. 일일 노트와 고유 노트는 각각 자체 템플릿을 사용합니다.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=템플릿 파일 ‘{{template}}’을 찾을 수 없습니다.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -468,10 +488,10 @@ translation=Markdown 링크나 이미지 대신 [[링크]] 및 ![[이미지]] �
 
 [setting.file.option-show-unsupported-files]
 original=Show all file types
-translation=모든 파일 확장명 인식
+translation=모든 파일 유형 표시
 
 [setting.file.option-show-unsupported-files-description]
-original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File Explorer and Quick Switcher.
+original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in the file explorer and Quick switcher.
 translation=Obsidian이 기본적으로 열지 못하는 파일들이라도 파일 목록에 포함하게 합니다. 파일을 링크하고 파일 탐색기나 빠른 전환기로 확인할 때 유용합니다.
 
 [setting.file.option-links]
@@ -492,11 +512,11 @@ translation=가능한 최단 경로
 
 [setting.file.option-choice-relative-path]
 original=Path from current file
-translation=파일에 대한 상대 경로
+translation=현재 파일 기준 경로
 
 [setting.file.option-choice-absolute-path]
 original=Path from vault folder
-translation=보관함에서의 절대 경로
+translation=보관함 폴더 기준 경로
 
 [setting.file.option-new-attachment-location]
 original=Default location for new attachments
@@ -504,7 +524,7 @@ translation=새 첨부 파일을 생성할 위치
 
 [setting.file.option-new-attachment-location-description]
 original=Where newly added attachments are placed.
-translation=새로 추가한 첨부 파일들이 이 폴더에 위치되게 됩니다.
+translation=새로 추가하는 첨부 파일의 위치를 결정합니다.
 
 [setting.file.option-new-attachment-location-default]
 original=Attachments
@@ -535,8 +555,8 @@ original=Excluded files
 translation=제외 파일
 
 [setting.file.option-excluded-files-desc]
-original=Excluded files will be hidden in Search, Graph View, and Unlinked Mentions, less noticeable in Quick Switcher and link suggestions.
-translation=제외 파일로 지정하면 검색, 그래프 뷰, 링크되지 않은 언급에서는 숨겨지며, 빠른 전환기와 링크 제안에서는 확인하기 어려워질수도 있습니다.
+original=Excluded files will be hidden in Search, Graph view, and Unlinked mentions, and less noticeable in Quick switcher and link suggestions.
+translation=제외 파일로 지정하면 검색, 그래프 뷰, 링크되지 않은 언급에서는 숨겨지며, 빠른 전환기와 링크 제안에서는 눈에 덜 띄게 됩니다.
 
 [setting.file.label-add-excluded-filter]
 original=Add exclusion...
@@ -580,11 +600,11 @@ translation=외형
 
 [setting.appearance.option-base-theme]
 original=Base color scheme
-translation=기본 테마
+translation=기본 색 구성표
 
 [setting.appearance.option-base-theme-description]
 original=Choose Obsidian's default color scheme.
-translation=앱의 기본 테마를 선택합니다.
+translation=Obsidian의 기본 색 구성표를 선택합니다.
 
 [setting.appearance.alias-base-theme]
 original=dark light system night mode color scheme
@@ -656,7 +676,7 @@ translation=모노스페이스 폰트
 
 [setting.appearance.option-monospace-font-description]
 original=Set font for places like code blocks and frontmatter.
-translation=코드 블럭이나 Frontmatter 등의 도구들을 사용 할 때 적용되는 폰트를 설정합니다.
+translation=코드 블록이나 Frontmatter 등에 적용되는 폰트를 설정합니다.
 
 [setting.appearance.label-font-count]
 original={{count}} font
@@ -692,11 +712,11 @@ translation=폰트 이름
 
 [setting.appearance.option-community-themes]
 original=Community themes
-translation=커뮤니티 테마 목록 열기
+translation=커뮤니티 테마
 
 [setting.appearance.option-community-themes-description]
 original=Preview and use amazing themes created by the community.
-translation=커뮤니티에서 개발한 테마를 찾아보고 사용해볼수 있습니다.
+translation=커뮤니티에서 개발한 테마를 찾아보고 사용해볼 수 있습니다.
 
 [setting.appearance.button-browse-community-themes]
 original=Browse
@@ -708,7 +728,7 @@ translation=폰트 크기
 
 [setting.appearance.option-font-size-description]
 original=Font size in pixels that affects editing and reading views.
-translation=픽셀 단위로 표기되는 폰트 크기는 편집 화면 및 미리보기 화면에 영향을 줍니다.
+translation=픽셀 단위로 표기되는 폰트 크기는 편집 화면 및 읽기 화면에 영향을 줍니다.
 
 [setting.appearance.alias-font-size]
 original=text size zoom
@@ -749,6 +769,18 @@ translation=네이티브 메뉴
 [setting.appearance.option-native-menus-desc]
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=앱 전체에서 사용되는 메뉴를 운영체제와 일치시킵니다. 일치된 메뉴는 테마의 영향을 받지 않습니다.
+
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=네이티브 인터페이스
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=iOS 기본 버튼, 메뉴, 검색 필드를 사용합니다. 이 요소에는 테마가 적용되지 않습니다.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Android 기본 표시줄, 메뉴, 대화 상자에 테마 색상을 적용해 사용합니다.
 
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
@@ -848,15 +880,15 @@ translation=커스텀 아이콘 선택
 
 [setting.appearance.option-configure-ribbon]
 original=Ribbon menu configuration
-translation=리본 메뉴
+translation=리본 메뉴 설정
 
 [setting.appearance.option-configure-ribbon-desc]
 original=Configure what commands appear in the ribbon menu.
-translation=내비게이션바에 위치한 리본 메뉴에 어떤 명령어들을 표시할지 설정합니다.
+translation=리본 메뉴에 어떤 명령어들을 표시할지 설정합니다.
 
 [setting.appearance.option-mobile-quick-ribbon-item]
 original=Quick access ribbon item
-translation=리본 아이템으로 빠른 접근
+translation=빠른 접근용 리본 항목
 
 [setting.appearance.option-mobile-quick-ribbon-item-desc]
 original=Choose the behavior of tapping the ribbon button in the navigation menu. By default, this will open a menu showing all your ribbon items.
@@ -884,7 +916,7 @@ translation=다른 리본 아이템
 
 [setting.appearance.label-modal-configuration]
 original=Ribbon menu
-translation=리본 설정
+translation=리본 메뉴
 
 [setting.appearance.label-modal-configuration-desc]
 original=Choose what items you want to be active in the ribbon. Drag and drop to change the order.
@@ -900,11 +932,11 @@ translation=모든 탭 상단에 헤더를 표시합니다.
 
 [setting.appearance.option-floating-navigation]
 original=Floating navigation
-translation=떠다니는 탐색
+translation=플로팅 내비게이션 버튼
 
 [setting.appearance.option-floating-navigation-desc]
 original=Navigation buttons float over the content instead of being anchored.
-translation=탐색 버튼이 고정되지 않고 콘텐츠 위에 떠서 표시됩니다.
+translation=내비게이션 버튼이 고정되지 않고 콘텐츠 위에 떠서 표시됩니다.
 
 [setting.appearance.option-auto-full-screen]
 original=Full screen
@@ -958,9 +990,9 @@ translation=앱에 임베드하지 않고 별도의 창에서 설정을 엽니�
 original=Interface
 translation=인터페이스
 
-[setting.interface.option-mobile]
-original=Mobile
-translation=모바일
+[setting.interface.option-controls]
+original=Controls
+translation=조작
 
 [setting.interface.option-advanced]
 original=Advanced
@@ -1014,6 +1046,14 @@ translation=할당됨
 original=Assigned by me
 translation=내가 할당한 단축키들
 
+[setting.hotkeys.label-filter]
+original=Filter
+translation=필터
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=키보드 단축키로 필터링
+
 [setting.hotkeys.label-no-results-found]
 original=No results found.
 translation=결과를 찾을 수 없습니다.
@@ -1028,11 +1068,11 @@ translation=명령어 사용자 지정하기
 
 [setting.hotkeys.tooltip-hotkey-single-conflict]
 original=This hotkey conflicts with “{{command}}”
-translation=해당 단축키는 "{{command}}"와 중복합니다
+translation=해당 단축키는 "{{command}}" 명령과 충돌합니다
 
 [setting.hotkeys.tooltip-hotkey-multiple-conflicts]
 original=This hotkey conflicts with {{count}} other commands
-translation=해당 단축키는 {{count}}개의 명령과 중복합니다
+translation=해당 단축키는 다른 명령 {{count}}개와 충돌합니다
 
 [setting.hotkeys.label-blank-hotkey]
 original=Blank
@@ -1072,7 +1112,7 @@ translation=비밀
 
 [setting.keychain.placeholder-secret-id]
 original=secret-name
-translation=비밀-이름
+translation=secret-name
 
 [setting.keychain.option-secret-id-description]
 original=Lowercase letters, numbers and dashes only.
@@ -1158,10 +1198,6 @@ translation=일반
 original=Commercial license
 translation=상용 라이선스
 
-[setting.about.label-license-key]
-original=License key
-translation=라이선스 키
-
 [setting.about.license-key-placeholder]
 original=Your license key...
 translation=라이선스 키를 입력해주세요...
@@ -1176,7 +1212,7 @@ translation=인증
 
 [setting.about.label-unknown-version]
 original=Unknown
-translation=알수없음
+translation=알 수 없음
 
 [setting.about.label-version]
 original=Version {{version}}
@@ -1192,11 +1228,11 @@ translation=변경된 내용 확인하기.
 
 [setting.about.label-manual-update-required]
 original=To support the latest features and to receive the latest security patches, Obsidian needs a major installer update. You need to manually download and reinstall Obsidian.
-translation=최신 기능 지원 및 최신 보안 패치를 받는데 설치 프로그램 재설치가 요구됩니다. Obsidian을 수동으로 재다운로드 해주세요.
+translation=최신 기능과 최신 보안 패치를 지원하려면 설치 프로그램의 주요 업데이트가 필요합니다. Obsidian을 수동으로 다운로드하여 다시 설치해주세요.
 
 [setting.about.label-new-version-ready]
 original=A new version is ready to be installed. 
-translation=최신 버전을 설치할 준비가 됐습니다.
+translation=새 버전을 설치할 준비가 됐습니다. 
 
 [setting.about.label-disabled-updates]
 original=Updates are disabled.
@@ -1252,11 +1288,11 @@ translation=등록
 
 [setting.about.option-get-help]
 original=Help
-translation=도움 받기
+translation=도움말
 
 [setting.about.option-get-help-description]
 original=Learn how to use Obsidian and get help from the community.
-translation=Obsidian 사용에 대해 도움을 받습니다.
+translation=Obsidian 사용법을 알아보고 커뮤니티에서 도움을 받아 보세요.
 
 [setting.about.button-open]
 original=Open
@@ -1269,6 +1305,50 @@ translation=언어
 [setting.about.option-language-description]
 original=Change the display language.
 translation=표시 언어 변경.
+
+[setting.about.option-date-format]
+original=Date format
+translation=날짜 형식
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=앱 전체에서 날짜를 표시하는 형식을 선택합니다.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=기본값(언어 및 지역 설정 기준)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=한 주의 시작 요일
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=달력에서 한 주를 시작할 요일을 선택합니다.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=기본값({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24시간제
+
+[setting.about.option-digits]
+original=Digits
+translation=숫자 표기
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=일일 노트 이름, 템플릿 및 기타 날짜 표기에 사용할 숫자 표기 방식을 선택합니다.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=기본값({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=표시 형식
 
 [setting.about.option-insider-build]
 original=Receive early access versions
@@ -1296,7 +1376,7 @@ translation=해당 옵션을 사용 중지할 경우 앱 성능이 크게 저하
 
 [setting.about.option-config-location]
 original=Override config folder
-translation=설정 폴더 우선순위 전환
+translation=설정 폴더 재정의
 
 [setting.about.option-config-location-description]
 original=Use a different config folder than the default one. Must start with a dot.
@@ -1312,11 +1392,11 @@ translation=라이선스
 
 [setting.about.label-your-commercial-license-key]
 original=Your commercial license key is “{{key}}”.
-translation=당신의 상용 라이선스 키는 "{{key}}"입니다.
+translation=상용 라이선스 키는 "{{key}}"입니다.
 
 [setting.about.label-commercial-license-info]
 original=Registered to “{{company}}” for {{seats}} users. Valid until {{expiry}}.
-translation="{{company}}"에서 {{seats}}명을 등록했습니다. {{expiry}}까지 유효합니다.
+translation="{{company}}" 명의로 사용자 {{seats}}명까지 등록되었습니다. {{expiry}}까지 유효합니다.
 
 [setting.about.label-validating-commercial-license]
 original=Validating...
@@ -1324,7 +1404,11 @@ translation=검증 중...
 
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
-translation=해당 라이선스는 유효하지 않습니다:
+translation=유효하지 않은 라이선스: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=라이선스를 확인할 수 없습니다: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1336,11 +1420,11 @@ translation=Catalyst 라이선스
 
 [setting.about.option-catalyst-desc]
 original=You currently have the {{tier}} Catalyst license. Thanks for your support!
-translation=현재 {{tier}} Catalyst 라이선스를 사용하고 있습니다. Obsidian에 지원해 주셔서 감사합니다!
+translation=현재 {{tier}} Catalyst 라이선스를 사용하고 있습니다. Obsidian을 후원해 주셔서 감사합니다!
 
 [setting.about.option-catalyst-desc-no-license]
 original=You don't have a Catalyst license. Catalyst is a one-time donation that helps Obsidian remain 100% user-supported and gives you early access to new features.
-translation=현재 Catalyst 라이선스가 없습니다. Catalyst 라이선스는 일회성 기부로, Obsidian이 100% 사용자 지원으로 운영될 수 있도록 하고 새로운 기능을 얼리 액세스로 제공할 수 있습니다.
+translation=Catalyst 라이선스가 없습니다. 한 번만 기부하면 Obsidian이 전적으로 사용자 후원으로 운영되는 데 도움이 되며, 새 기능도 미리 이용할 수 있습니다.
 
 [setting.about.label-app]
 original=App
@@ -1348,7 +1432,7 @@ translation=앱
 
 [setting.about.label-add-own-language]
 original=Learn how to add a new language to Obsidian.
-translation=Obsidian 번역에 기여하는 방법에 대해 알아보기.
+translation=Obsidian에 새 언어를 추가하는 방법에 대해 알아보기.
 
 [setting.account.name]
 original=Account
@@ -1359,7 +1443,7 @@ original=Your account
 translation=내 계정
 
 [setting.account.option-your-account-desc]
-original=You're currently signed in as {{name}} ({{email}}).
+original=You're currently logged in as {{name}} ({{email}}).
 translation=현재 다음 계정으로 로그인되어 있습니다. {{name}} ({{email}})
 
 [setting.account.option-your-account-desc-no-login]
@@ -1376,7 +1460,7 @@ translation=상용 라이선스
 
 [setting.account.option-commercial-license-desc]
 original=Help keep Obsidian 100% user-supported.
-translation=Obsidian이 계속 100% 사용자 지원 하에 운영될수 있도록 돕습니다.
+translation=Obsidian이 계속 100% 사용자 후원으로 운영될 수 있도록 돕습니다.
 
 [setting.account.button-purchase]
 original=Purchase
@@ -1442,13 +1526,17 @@ translation=비밀번호 항목은 비어있을 수 없습니다.
 original=Login failed, please double check your email and password.
 translation=로그인에 실패했습니다. 이메일과 비밀번호를 다시 확인해주세요.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=로그인 중...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=회원가입에 실패하였습니다.
 
 [setting.account.label-no-account]
 original=Don't have an account? 
-translation=계정이 없으신가요?
+translation=계정이 없으신가요? 
 
 [setting.account.link-sign-up-now]
 original=Sign up now
@@ -1456,15 +1544,55 @@ translation=회원가입
 
 [setting.account.label-mfa-code]
 original=6-digit 2FA code
-translation=6자리 이중인증 코드
+translation=6자리 2단계 인증 코드
 
 [setting.account.mfa-wrong-format]
 original=The 2FA authenticator code must be 6 digits.
-translation=이중인증 코드는 반드시 6자이어야 합니다.
+translation=2단계 인증 코드는 6자리여야 합니다.
 
 [setting.account.mfa-verification-failed]
 original=2FA code is incorrect, please double check your authenticator app.
-translation=이중인증 코드가 일치하지 않습니다. 인증 앱을 다시 확인해주세요.
+translation=2단계 인증 코드가 일치하지 않습니다. 인증 앱을 다시 확인해주세요.
+
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=조직 정책에 따라 비활성화되었습니다.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=조직 정책에 따라 필수입니다.
+
+[setting.policy.label-required]
+original=Required
+translation=필수
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=차단됨
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=조직 정책에서 ‘{{name}}’ 플러그인을 허용하지 않습니다.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=‘{{name}}’ 플러그인 v{{version}}에는 더 최신 버전의 Obsidian이 필요합니다.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=조직 정책에서 허용하지 않습니다.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=‘{{name}}’ 플러그인은 조직 정책에 따라 관리됩니다.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=조직에서 제공하는 "{{name}}" 플러그인을 사용할 수 있게 되기 전에는 활성화할 수 없습니다. 자세한 내용은 "디버그 정보 보기"에서 확인하세요.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=조직에서 제공하는 이 플러그인에 문제가 있습니다. 자세한 내용은 {{debugInfo}}를 참조하세요.
 
 [setting.core-plugin.plugin-list]
 original=Plugin list
@@ -1482,14 +1610,6 @@ translation=플러그인 이름이나 설명으로 플러그인을 찾습니다.
 original=Search plugins...
 translation=플러그인 검색하기...
 
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=조직의 정책에 따라 비활성화되었습니다.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=조직의 정책에 따라 필수입니다.
-
 [setting.third-party-plugin.name]
 original=Community plugins
 translation=커뮤니티 플러그인
@@ -1504,7 +1624,7 @@ translation=커뮤니티 플러그인 없이 앱을 사용하려면 제한 모�
 
 [setting.third-party-plugin.button-turn-on]
 original=Turn on and reload
-translation=활성화
+translation=활성화 후 새로고침
 
 [setting.third-party-plugin.option-automatic-update-check]
 original=Automatically check for plugin updates
@@ -1556,7 +1676,7 @@ translation=오픈 소스
 
 [setting.third-party-plugin.label-open-source-desc]
 original=Most plugins are open source on GitHub, so you can inspect the code yourself.
-translation=대부분의 플러그인은 Github에서 오픈 소스로 게시되어 사용자가 코드를 직접 확인할 수 있습니다.
+translation=대부분의 플러그인은 GitHub에서 오픈 소스로 게시되어 사용자가 코드를 직접 확인할 수 있습니다.
 
 [setting.third-party-plugin.label-peer-audit]
 original=Peer audit
@@ -1607,7 +1727,7 @@ original=Enabled plugins
 translation=활성화된 플러그인
 
 [setting.third-party-plugin.desc-enabled-plugins-debug]
-original=These plugins will be enabled when leaving Restricted Mode.
+original=These plugins will be enabled when leaving Restricted mode.
 translation=제한 모드를 종료하면 이 플러그인들이 활성화됩니다.
 
 [setting.third-party-plugin.label-trust-author]
@@ -1620,10 +1740,10 @@ translation=이 보관함을 처음 열고 있는데 플러그인이 몇 가지 
 
 [setting.third-party-plugin.label-trust-author-description-2]
 original=If you obtained this vault from someone else, please note that plugins of unknown origin might pose security risks.
-translation=이 보관함을 다른 사람으로부터 받았다면 출처가 불분명한 플러그인들이 보안 이슈를 일으킬수도 있다는 내용을 확인해주세요.
+translation=다른 사람에게서 이 보관함을 받았다면, 출처를 알 수 없는 플러그인이 보안 위험을 초래할 수 있다는 점에 유의해 주세요.
 
 [setting.third-party-plugin.label-trust-author-description-3]
-original=If you do not fully trust the author of this vault, we recommend staying in Restricted Mode, so the plugins in this vault do not run.
+original=If you do not fully trust the author of this vault, we recommend staying in Restricted mode, so the plugins in this vault do not run.
 translation=이 보관함의 작성자를 완전히 신뢰하지 않는 경우 제한 모드 상태를 계속 유지해서 이 보관함에서 플러그인이 실행되지 않도록 하는 것이 좋습니다.
 
 [setting.third-party-plugin.button-enable-plugins]
@@ -1631,12 +1751,8 @@ original=Trust author and enable plugins
 translation=작성자를 신뢰하고 플러그인 사용하기
 
 [setting.third-party-plugin.button-dont-trust-author]
-original=Browse vault in Restricted Mode
+original=Browse vault in Restricted mode
 translation=보관함을 제한 모드로 탐색하기
-
-[setting.third-party-plugin.placeholder-community-plugins]
-original=Search community plugins...
-translation=플러그인 검색...
 
 [setting.third-party-plugin.msg-failed-load-plugins]
 original=Failed to load community plugins.
@@ -1734,14 +1850,6 @@ translation="{{name}}" 플러그인 설치 중...
 original=Failed to install plugin “{{name}}”.
 translation="{{name}}" 플러그인 설치에 실패했습니다.
 
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=조직의 정책에 따라 “{{name}}” 플러그인이 허용되지 않습니다.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=조직의 정책에 따라 허용되지 않습니다.
-
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
 translation="{{name}}" 플러그인을 설치했습니다.
@@ -1763,7 +1871,7 @@ original=Reload plugins
 translation=플러그인 새로고침하기
 
 [setting.third-party-plugin.msg-reloaded-third-party-plugins]
-original=Reloaded third-party plugins.
+original=Reloaded community plugins.
 translation=커뮤니티 플러그인을 다시 로드했습니다.
 
 [setting.third-party-plugin.label-uninstall]
@@ -1838,6 +1946,10 @@ translation=플러그인 검색...
 original=Show installed only
 translation=설치된 플러그인만 보기
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=필터
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=설치된 플러그인이 없습니다.
@@ -1864,7 +1976,7 @@ translation=이 플러그인을 후원해 보세요:
 
 [setting.third-party-plugin.label-search-summary]
 original=Showing {{pluginCount}}
-translation={{pluginCount}}:
+translation={{pluginCount}} 표시 중
 
 [setting.third-party-plugin.label-by-popularity]
 original=Most downloaded
@@ -1886,10 +1998,6 @@ translation=알파벳 순
 original=Updated {{time}}
 translation=업데이트된 시간: {{time}}
 
-[setting.mobile-toolbar.name]
-original=Toolbar
-translation=모바일 툴바
-
 [setting.mobile-toolbar.option-configure-quick-action]
 original=Configure mobile Quick Action
 translation=모바일 빠른 작업 설정
@@ -1905,10 +2013,6 @@ translation=액션이 설정되지 않았음
 [setting.mobile-toolbar.button-configure]
 original=Configure
 translation=설정
-
-[setting.mobile-toolbar.placeholder-select-quick-action]
-original=Select Quick Action...
-translation=빠른 작업 선택...
 
 [setting.mobile-toolbar.quick-action-disabled]
 original=None
@@ -1948,7 +2052,7 @@ translation=코드 활성화/비활성화
 
 [setting.mobile-toolbar.option-blockquote]
 original=Toggle blockquote
-translation=블럭 인용구 활성화/비활성화
+translation=인용 블록 활성화/비활성화
 
 [setting.mobile-toolbar.option-inline-math]
 original=Toggle inline math
@@ -1956,19 +2060,19 @@ translation=인라인 수식 활성화/비활성화
 
 [setting.mobile-toolbar.option-math-block]
 original=Toggle math block
-translation=블럭 수식 활성화/비활성화
+translation=수식 블록 활성화/비활성화
 
 [setting.mobile-toolbar.option-markdown-link]
 original=Add Markdown link
-translation=마크다운 링크 추가
+translation=Markdown 링크 추가
 
 [setting.mobile-toolbar.option-bullet-list]
 original=Toggle bullet list
-translation=글머리 목록 활성화/비활성화
+translation=글머리 기호 목록 활성화/비활성화
 
 [setting.mobile-toolbar.option-numbered-list]
 original=Toggle numbered list
-translation=숫자 목록 활성화/비활성화
+translation=번호 매기기 목록 활성화/비활성화
 
 [setting.mobile-toolbar.option-indent-list]
 original=Indent list item
@@ -2014,6 +2118,70 @@ translation=마지막 행으로 이동
 original=Toggle keyboard
 translation=키보드 활성화/비활성화
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=서식 키보드
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=블록 키보드
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=시스템 키보드
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=줄바꿈
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=백스페이스
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=선택
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=블록 선택
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=모두 선택 해제
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=복사됨
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=하이라이트 색상
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=코드 블록 언어
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=일반 텍스트
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=더 많은 언어
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=사진 {{count}}장 추가
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=사진 {{count}}장 추가
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=모든 사진
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=모바일 툴바 설정하기
@@ -2022,9 +2190,37 @@ translation=모바일 툴바 설정하기
 original=Added options
 translation=추가한 옵션
 
-[setting.mobile-toolbar.option-more-toolbar-options]
-original=More toolbar options
-translation=다른 툴바 옵션
+[setting.mobile-toolbar.label-more-commands]
+original=More commands
+translation=더 많은 명령
+
+[setting.mobile-toolbar.option-configure-navbar-desc]
+original=Choose the buttons along the bottom of the screen.
+translation=화면 하단에 표시할 버튼을 선택합니다.
+
+[setting.mobile-toolbar.label-defaults]
+original=Defaults
+translation=기본값
+
+[setting.mobile-toolbar.option-editor-toolbar]
+original=Editor toolbar
+translation=편집기 툴바
+
+[setting.mobile-toolbar.option-configure-toolbar-buttons-desc]
+original=Choose the buttons above the keyboard.
+translation=키보드 위에 표시할 버튼을 선택합니다.
+
+[setting.mobile-toolbar.option-contextual-options]
+original=Contextual options
+translation=상황별 옵션
+
+[setting.mobile-toolbar.option-editor-commands]
+original=Editor commands
+translation=편집기 명령
+
+[setting.mobile-toolbar.option-pull-down-command]
+original=Quick Action
+translation=빠른 작업
 
 [setting.mobile-toolbar.option-attach]
 original=Insert attachment
@@ -2034,9 +2230,145 @@ translation=첨부 파일 추가
 original=Take photo
 translation=사진 촬영
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=파일 선택
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=카메라
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=사진
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=파일
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=그리기
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=스캔
+
+[setting.mobile-toolbar.option-attach-menu-audio]
+original=Audio
+translation=오디오
+
+[setting.mobile-toolbar.action-cancel-dictation]
+original=Cancel dictation
+translation=받아쓰기 취소
+
+[setting.mobile-toolbar.option-dictation-keep]
+original=Keep
+translation=보관할 항목
+
+[setting.mobile-toolbar.option-dictation-keep-both]
+original=Audio and transcription
+translation=오디오 및 받아쓰기 텍스트
+
+[setting.mobile-toolbar.option-dictation-keep-text]
+original=Transcription only
+translation=받아쓰기 텍스트만
+
+[setting.mobile-toolbar.option-dictation-keep-audio]
+original=Audio only
+translation=오디오만
+
+[setting.mobile-toolbar.msg-dictation-quick-capture]
+original=Quick Capture is recording. Stop it to dictate.
+translation=빠른 캡처가 녹음 중입니다. 받아쓰기를 하려면 녹음을 중지하세요.
+
+[setting.mobile-toolbar.msg-dictation-permission]
+original=Obsidian needs microphone access to dictate.
+translation=받아쓰기를 하려면 Obsidian에 마이크 권한이 필요합니다.
+
+[setting.mobile-toolbar.msg-dictation-failed]
+original=Failed to start dictation.
+translation=받아쓰기를 시작하지 못했습니다.
+
+[setting.mobile-toolbar.msg-dictation-stopped]
+original=Dictation stopped.
+translation=받아쓰기가 중지되었습니다.
+
+[setting.mobile-toolbar.label-dictating]
+original=Dictating
+translation=받아쓰는 중
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=펜
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=마커
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=지우개
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=얇게
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=보통
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=굵게
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=색상
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=검정
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=PDF로 저장
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=그림을 저장할 수 없습니다.
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=스캔한 내용을 저장할 수 없습니다.
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=스캐너를 열 수 없습니다.
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=이 그림을 버리시겠습니까?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=버리기
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=이미지로 저장
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=이미지로 저장
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=카메라 전환
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=사용할 수 있는 카메라가 없습니다.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=사진을 찍으려면 설정에서 카메라 접근을 허용하세요.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2070,13 +2402,21 @@ translation=바꾸기
 original=Replace all
 translation=모두 바꾸기
 
+[editor.search.label-find-mode]
+original=Find or replace
+translation=찾기 또는 바꾸기
+
+[editor.search.label-mode-replace]
+original=Find and replace
+translation=찾기 및 바꾸기
+
 [editor.link-suggestion.label-link-heading]
 original=to link heading
 translation=제목에 연결할 수 있습니다
 
 [editor.link-suggestion.label-link-block]
 original=to link blocks
-translation=블럭에 연결할 수 있습니다
+translation=블록에 연결할 수 있습니다
 
 [editor.link-suggestion.label-change-display-text]
 original=to change display text
@@ -2084,7 +2424,7 @@ translation=표시되는 텍스트를 변경할 수 있습니다
 
 [editor.link-suggestion.label-no-alias]
 original=Display text
-translation=텍스트 표시하기
+translation=표시할 텍스트
 
 [editor.link-suggestion.label-no-heading]
 original=Heading
@@ -2102,6 +2442,10 @@ translation=이미지 크기: 가로 {{size}}px
 original=New footnote...
 translation=새 각주...
 
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=각주
+
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
 translation=제안이 없습니다...
@@ -2112,7 +2456,7 @@ translation=사전에 추가
 
 [editor.menu.edit-link]
 original=Edit link
-translation=편집 링크
+translation=링크 편집
 
 [editor.menu.edit-tag]
 original=Edit tag
@@ -2120,7 +2464,7 @@ translation=태그 수정
 
 [editor.menu.label-edit-block]
 original=Edit this block
-translation=이 블럭 수정
+translation=이 블록 수정
 
 [editor.menu.label-delete-footref-and-note]
 original=Delete footnote and reference
@@ -2202,6 +2546,10 @@ translation=링크 열기
 original=Search tag
 translation=태그 찾기
 
+[interface.find]
+original=Find
+translation=찾기
+
 [interface.embed-cannot-find]
 original=Cannot find:
 translation=찾을 수 없음:
@@ -2216,7 +2564,7 @@ translation=기본 앱으로 열기
 
 [interface.empty-sidebar]
 original=The sidebar is empty, try dragging a tab here.
-translation=사이드바가 비어있습니다, 패널을 여기로 끌어주세요.
+translation=사이드바가 비어 있습니다. 탭을 여기로 끌어와 보세요.
 
 [interface.sidebar-expand]
 original=Expand
@@ -2225,6 +2573,22 @@ translation=펴기
 [interface.sidebar-collapse]
 original=Collapse
 translation=접기
+
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=왼쪽 사이드바 펼치기
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=왼쪽 사이드바 접기
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=오른쪽 사이드바 펼치기
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=오른쪽 사이드바 접기
 
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
@@ -2260,7 +2624,7 @@ translation=“{{filename}}” 내보내기 실패
 
 [interface.msg-failed-to-close-view]
 original=The “{{name}}” view encountered an error while closing
-translation=“{{name}}” 보기를 닫는 중 오류가 발생했습니다
+translation=“{{name}}” 뷰를 닫는 중 오류가 발생했습니다
 
 [interface.msg-failed-to-open-href]
 original=Cannot open location “{{href}}”
@@ -2282,6 +2646,10 @@ translation=보관함 관리하기...
 original=Help
 translation=도움말
 
+[interface.navigation]
+original=Navigation
+translation=내비게이션
+
 [interface.settings]
 original=Settings
 translation=설정
@@ -2291,15 +2659,19 @@ original=Drag to rearrange
 translation=드래그하여 순서 변경
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=기본 화면 모드를 읽기 화면으로 전환했습니다.
+original=Switched default view for new tabs to Read.
+translation=새 탭의 기본 화면을 읽기로 전환했습니다.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=기본 화면 모드를 편집 화면으로 전환했습니다.
+original=Switched default view for new tabs to Edit.
+translation=새 탭의 기본 화면을 편집으로 전환했습니다.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=새 탭의 기본 화면을 원본 모드로 전환했습니다.
 
 [interface.msg-upgrade-installer]
-original=To use this feature, please re-install with latest installer available from our website.
+original=To use this feature, please reinstall using the latest installer available from our website.
 translation=해당 기능을 사용하려면 Obsidian 웹 사이트에서 제공하는 최신 설치 프로그램을 사용하여 다시 설치해주세요.
 
 [interface.msg-slow-boot]
@@ -2338,9 +2710,13 @@ translation=클립보드에 복사하지 못했습니다.
 original=Filter...
 translation=필터...
 
+[interface.prompt-search]
+original=Search...
+translation=검색...
+
 [interface.msg-codeblock-render-error]
 original=Encountered an error while rendering code block.
-translation=코드 블럭을 렌더하는 중 오류가 발생하였습니다.
+translation=코드 블록을 렌더링하는 중 오류가 발생하였습니다.
 
 [interface.msg-open-file-through-uri]
 original=Opened file “{{path}}”
@@ -2364,7 +2740,7 @@ translation=삭제
 
 [interface.msg-indexing]
 original=Indexing vault...
-translation=Obsidian이 보관함을 인덱싱하고 있습니다.\n이 작업은 한 번만 수행됩니다.\n일부 기능은 이 작업이 완료될 때까지 사용할 수 없을 수도 있습니다.
+translation=보관함 인덱싱 중...
 
 [interface.msg-indexing-desc]
 original=Some functionality may not be available until this is complete.
@@ -2384,14 +2760,14 @@ translation=IndexedDB가 이 기능을 사용하는데 필요하지만 현재 �
 
 [interface.msg-indexed-db-i-o-s]
 original=If you are using iOS in Lockdown Mode, please exclude Obsidian from the "Configure Web Browsing" setting of Lockdown Mode.
-translation=락다운 모드에서 iOS를 사용하고 계시다면 락다운 모드 설정의 "웹 브라우징 설정"에서 Obsidian을 제외해주세요.
+translation=iOS에서 차단 모드를 사용 중이라면 차단 모드 설정의 "웹사이트 사용자화"에서 Obsidian을 제외해 주세요.
 
 [interface.label-enter-to-create]
 original=Enter to create
 translation=Enter 키를 눌러 생성
 
 [interface.label-update-available]
-original=Update Available
+original=Update available
 translation=업데이트 확인됨
 
 [interface.label-debug-info]
@@ -2417,6 +2793,22 @@ translation=관리
 [interface.label-new-tab]
 original=New tab
 translation=새 탭
+
+[interface.label-menu]
+original=Menu
+translation=메뉴
+
+[interface.label-commands]
+original=Commands
+translation=명령
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=메뉴 항목을 찾을 수 없습니다.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=메뉴 검색...
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2484,11 +2876,11 @@ translation=수평선
 
 [interface.formatting.insert-code-block]
 original=Code block
-translation=코드 블럭
+translation=코드 블록
 
 [interface.formatting.insert-math-block]
 original=Math block
-translation=수식 블럭
+translation=수식 블록
 
 [interface.formatting.insert-table]
 original=Table
@@ -2516,7 +2908,7 @@ translation=하이라이트
 
 [interface.formatting.toggle-italics]
 original=Italic
-translation=기울이기
+translation=이탤릭체
 
 [interface.formatting.toggle-strikethrough]
 original=Strikethrough
@@ -2528,7 +2920,7 @@ translation=수식
 
 [interface.formatting.toggle-bullet-list]
 original=Bullet list
-translation=글머리 목록
+translation=글머리 기호 목록
 
 [interface.formatting.toggle-checklist]
 original=Task list
@@ -2536,7 +2928,7 @@ translation=체크박스
 
 [interface.formatting.toggle-numbered-list]
 original=Numbered list
-translation=숫자 목록
+translation=번호 매기기 목록
 
 [interface.formatting.set-heading]
 original=Heading {{level}}
@@ -2553,6 +2945,34 @@ translation=서식 지우기
 [interface.formatting.toggle-quote]
 original=Quote
 translation=인용
+
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=날짜 선택
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=시간 선택
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=이전 달
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=다음 달
+
+[interface.date-picker.button-today]
+original=Today
+translation=오늘
+
+[interface.date-picker.button-now]
+original=Now
+translation=지금
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=지우기
 
 [interface.empty-state.empty]
 original=Empty
@@ -2584,10 +3004,10 @@ translation=플러그인이 더 이상 활성화돼있지 않음
 
 [interface.empty-state.unknown-pane-desc]
 original=The plugin that created this tab ({{type}}) has gone away.
-translation={{type}} 패널을 생성한 플러그인이 사라졌습니다
+translation=이 탭({{type}})을 만든 플러그인을 더 이상 사용할 수 없습니다.
 
 [interface.release-notes.tab-title]
-original=Release Notes {{version}}
+original=Release notes {{version}}
 translation=릴리즈 노트 {{version}}
 
 [interface.release-notes.msg-missing-release-notes]
@@ -2596,7 +3016,7 @@ translation={{version}} 버전에 해당하는 릴리즈 노트가 존재하지 
 
 [interface.release-notes.msg-failed-to-load]
 original=Could not load release notes for {{version}}.
-translation={{version}} 버전에 해당하는 릴리즈 노트를 불러오지 못했습니다..
+translation={{version}} 버전에 해당하는 릴리즈 노트를 불러오지 못했습니다.
 
 [interface.release-notes.msg-release-date]
 original=Released on {{date}}
@@ -2646,9 +3066,13 @@ translation={{key}}+C를 눌러 소스 복사
 original=Find...
 translation=검색...
 
-[interface.menu.replace]
-original=Replace...
-translation=바꾸기...
+[interface.menu.find-in-note]
+original=Find in note
+translation=노트에서 찾기
+
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Markdown으로 복사
 
 [interface.menu.edit]
 original=Edit
@@ -2684,11 +3108,11 @@ translation=모두 닫기
 
 [interface.menu.close-tabs-with-count]
 original=Close {{count}} tab
-translation={{count}} 탭 닫기
+translation=탭 {{count}}개 닫기
 
 [interface.menu.close-tabs-with-count_plural]
 original=Close {{count}} tabs
-translation={{count}} 탭 닫기
+translation=탭 {{count}}개 닫기
 
 [interface.menu.close-others]
 original=Close others
@@ -2712,19 +3136,27 @@ translation=탭 링크 해제
 
 [interface.menu.link-tab]
 original=Link with tab...
-translation=탭으로 링크...
+translation=다른 탭과 연결...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=원본 모드
+original=Source
+translation=원본
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=읽기 화면
+original=Read
+translation=읽기
 
 [interface.menu.add-property]
 original=Add file property
 translation=파일 속성 추가
+
+[interface.menu.add-property-short]
+original=Property
+translation=속성
+
+[interface.menu.move]
+original=Move
+translation=이동
 
 [interface.menu.delete]
 original=Delete
@@ -2733,6 +3165,14 @@ translation=삭제
 [interface.menu.delete-file]
 original=Delete file
 translation=파일 삭제
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=사본 만들기
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=복제
 
 [interface.menu.create-file]
 original=Create this file
@@ -2753,6 +3193,10 @@ translation=우측 화면에서 열기
 [interface.menu.copy-url]
 original=Copy URL
 translation=URL 복사
+
+[interface.menu.copy-link]
+original=Copy link
+translation=링크 복사
 
 [interface.menu.copy]
 original=Copy
@@ -2804,7 +3248,7 @@ translation=이 제목 이름 변경하기...
 
 [interface.menu.rename-blockid]
 original=Rename this block ID...
-translation=이 블럭 ID 이름 변경하기...
+translation=이 블록 ID 이름 변경하기...
 
 [interface.menu.open-in-new-window]
 original=Open in new window
@@ -2816,11 +3260,11 @@ translation=새 창으로 이동
 
 [interface.menu.open-in-browser]
 original=Open external link
-translation=브라우저에서 열기
+translation=외부 링크 열기
 
 [interface.menu.stack-tabs]
 original=Stack tabs
-translation=스택 탭
+translation=탭 스택
 
 [interface.menu.unstack-tabs]
 original=Unstack tabs
@@ -2828,7 +3272,7 @@ translation=탭 스택 해제
 
 [interface.menu.open-linked-view]
 original=Open linked view
-translation=링크된 화면 열기
+translation=링크된 뷰 열기
 
 [interface.tooltip.click-to-expand]
 original=Click to expand
@@ -2856,11 +3300,11 @@ translation=로컬 보관함 생성
 
 [interface.start-screen.option-open-folder-as-vault]
 original=Open folder as vault
-translation=보관함 폴더 열기
+translation=폴더를 보관함으로 열기
 
 [interface.start-screen.option-open-folder-as-vault-description]
 original=Choose an existing folder of Markdown files.
-translation=마크다운 파일의 폴더를 선택합니다.
+translation=Markdown 파일이 있는 기존 폴더를 선택합니다.
 
 [interface.start-screen.option-create-vault]
 original=Create new vault
@@ -2875,7 +3319,7 @@ original=Open vault from Obsidian Sync
 translation=Obsidian Sync 보관함 열기
 
 [interface.start-screen.option-connect-obsidian-sync-description]
-original=Set up a synced vault with existing remote vault.
+original=Set up a synced vault with an existing remote vault.
 translation=기존에 사용하는 원격 보관함과 함께 보관함 동기화를 설정합니다.
 
 [interface.start-screen.option-new-vault-name]
@@ -2890,13 +3334,25 @@ translation=멋진 보관함의 이름을 지어보세요.
 original=Location
 translation=위치
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=새 보관함의 위치를 지정합니다.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=기본 설정
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=새 보관함이 다음 위치에 생성될 예정입니다.
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=기존 보관함의 설정
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=플러그인이나 테마 없이 기본 설정으로 시작합니다.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=설정, 플러그인, 테마, 스니펫, 키보드 단축키를 복사합니다. 열려 있는 탭과 북마크는 복사하지 않습니다.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=다른 보관함의 일부 설정을 복사할 수 없었습니다. 복사할 수 있었던 설정만 적용해 이 보관함을 열었습니다.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3438,29 @@ translation=연결
 original=Create
 translation=생성
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=보관함 만들기
+
 [interface.start-screen.button-back]
 original=Back
 translation=이전으로 돌아가기
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=보관함 이름은 비어있을 수 없습니다.
+original=Enter a name for the vault.
+translation=보관함 이름을 입력하세요.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=보관함 이름은 온점(.)으로 끝날 수 없습니다
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=이 위치에 같은 이름의 폴더가 이미 있습니다.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=유효한 폴더를 지정해주세요.
+original=Choose a folder for the vault.
+translation=보관함에 사용할 폴더를 선택하세요.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3015,7 +3479,7 @@ original=Can't remove a currently open vault.
 translation=현재 열려 있는 보관함은 삭제할 수 없습니다.
 
 [interface.start-screen.option-get-help]
-original=Get Help
+original=Get help
 translation=도움 받기
 
 [interface.start-screen.option-user-email]
@@ -3035,11 +3499,11 @@ original=Your password...
 translation=비밀번호 입력...
 
 [interface.start-screen.button-sign-in]
-original=Sign in
+original=Log in
 translation=로그인
 
 [interface.start-screen.button-setup]
-original=Setup
+original=Set up
 translation=설정
 
 [interface.start-screen.option-connect-vault-desc]
@@ -3100,7 +3564,7 @@ translation=동기화 설정
 
 [interface.start-screen.mobile.option-skip]
 original=Continue without sync
-translation=나중에 설정
+translation=동기화 없이 계속하기
 
 [interface.start-screen.mobile.option-skip-short]
 original=Skip
@@ -3108,7 +3572,7 @@ translation=건너뛰기
 
 [interface.start-screen.mobile.label-vault-create]
 original=Configure your new vault.
-translation=보관함의 이름을 입력해주세요.
+translation=새 보관함을 설정하세요.
 
 [interface.start-screen.mobile.button-create]
 original=Create vault
@@ -3124,7 +3588,7 @@ translation=다른 기기에서 데이터에 접근할 수 있도록 Obsidian �
 
 [interface.start-screen.mobile.label-remote-vault-create]
 original=Sync encryption
-translation=암호화 동기화
+translation=동기화 암호화
 
 [interface.start-screen.mobile.option-encryption-custom]
 original=End-to-end encryption
@@ -3143,7 +3607,7 @@ original=Uses a key managed by Obsidian to protect your data in transit and on o
 translation=이동 중일 때 혹은 Obsidian 서버에서 데이터를 보호하는 데 Obsidian이 관리하는 키를 사용합니다.
 
 [interface.start-screen.mobile.label-sync-settings]
-original=Sync Settings
+original=Sync settings
 translation=동기화 설정
 
 [interface.start-screen.mobile.label-sync-settings-desc]
@@ -3155,32 +3619,32 @@ original=Start syncing
 translation=동기화 시작
 
 [interface.start-screen.mobile.label-sign-in-or-sign-up]
-original=Create an Obsidian account or sign in
-translation=Obsidian 계정을 생성하거나 회원가입합니다.
+original=Create an Obsidian account or log in
+translation=Obsidian 계정을 만들거나 로그인하세요.
 
 [interface.start-screen.mobile.option-sign-up]
 original=Sign up
 translation=회원가입
 
 [interface.start-screen.mobile.option-sign-in]
-original=Sign in
+original=Log in
 translation=로그인
 
 [interface.start-screen.mobile.button-resend-email]
-original=Re-send email
+original=Resend email
 translation=이메일 재전송
 
 [interface.start-screen.mobile.label-remote-vault-options]
-original=You have existing Sync vaults
-translation=사용하던 동기화 보관함이 존재합니다.
+original=You have existing remote vaults
+translation=기존 원격 보관함이 있습니다
 
 [interface.start-screen.mobile.label-remote-vault-options-desc]
-original=Do you want to create a new vault or connect to an existing synced vault?
-translation=새 보관함을 생성하시고 싶으신가요 아니면 동기화 보관함에 연결하시고 싶으신가요?
+original=Do you want to create a new vault or connect to an existing remote vault?
+translation=새 보관함을 생성하시겠습니까, 아니면 기존 원격 보관함에 연결하시겠습니까?
 
 [interface.start-screen.mobile.option-remote-create]
-original=Create new Sync vault
-translation=새 동기화 보관함 생성하기
+original=Create new remote vault
+translation=새 원격 보관함 생성하기
 
 [interface.start-screen.mobile.option-remote-choose]
 original=Choose an existing vault
@@ -3239,8 +3703,8 @@ original=Choose a server region near you to make syncing faster.
 translation=더 빠르게 동기화시키려면 자신과 가까운 서버 지역을 선택해주세요.
 
 [interface.start-screen.mobile.label-encryption-key]
-original=Encryption key
-translation=암호화 키
+original=Encryption password
+translation=암호화 비밀번호
 
 [interface.start-screen.mobile.label-encryption-key-help]
 original=This password cannot be changed later. If you forget your password, any remote data on Sync servers will be inaccessible forever.
@@ -3263,7 +3727,7 @@ original=Your account **{{email}}** has existing vaults you can connect to.
 translation=**{{email}}** 계정이 연결할 수 있는 보관함을 가지고 있습니다.
 
 [interface.start-screen.mobile.label-sign-in]
-original=Sign in to your Obsidian account
+original=Log in to your Obsidian account
 translation=Obsidian 계정에 로그인
 
 [interface.start-screen.mobile.label-forgot-password]
@@ -3371,7 +3835,7 @@ original=Other syncing methods
 translation=다른 동기화 방법
 
 [interface.start-screen.mobile.label-sync-other-desc]
-original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced set up.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
+original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced setup.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
 translation=Obsidian은 공식적으로 두가지 동기화 방법을 지원합니다: **Obsidian Sync**와 **iCloud**.\n하지만 Obsidian이 사용자에게 데이터에 대한 통제권을 주기 때문에, 다른 동기화 방법들도 사용할 수 있습니다.\n이 옵션들은 써드파티 플러그인과 다른 툴들을 포함하는데, 이런 옵션들은 더 고급적인 설정이 필요할 수도 있습니다.\n다른 동기화 방법을 사용하려면, **보관함을 생성**하고 플러그인이나 써드파티 동기화 서비스 제공자가 제공하는 지침을 따라주세요.
 
 [interface.start-screen.mobile.label-email-entry]
@@ -3403,7 +3867,7 @@ original=Your vault is on a different iCloud account than the one you are curren
 translation=보관함이 이 기기에서 로그인된 계정과 다른 iCloud 계정에 있는 경우.
 
 [interface.start-screen.mobile.icloud-missing-reason2]
-original=Your vault is not stored on the top-level Obsidian folder of your iCloud Drive.
+original=Your vault is not stored in the top-level Obsidian folder of your iCloud Drive.
 translation=보관함이 iCloud Drive의 Obsidian 폴더 최상단에 위치해 있지 않는 경우.
 
 [interface.start-screen.mobile.i-cloud-unsupported]
@@ -3440,7 +3904,7 @@ translation=보관함의 위치는 폴더이어야만 합니다.
 
 [interface.start-screen.mobile.label-icloud-disabled]
 original=You cannot access or create vaults in iCloud because it's disabled for Obsidian.
-translation=Obsidian에서 iCloud가 비활성화되어 있어 iCloud의 보관함에 접근하거나 보관함을 생성할 수 없습니다.
+translation=Obsidian에서 iCloud가 비활성화되어 있어 iCloud에 있는 보관함을 열거나 새 보관함을 만들 수 없습니다.
 
 [interface.start-screen.mobile.button-setup-obsidian-sync]
 original=Set up Obsidian Sync
@@ -3479,7 +3943,7 @@ original=Disabled
 translation=비활성화됨
 
 [interface.start-screen.mobile.label-slow-community-plugins]
-original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try restricted mode.
+original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try Restricted mode.
 translation=지난번에 커뮤니티 플러그인을 불러오는 데 {{seconds}}초가 걸렸습니다. 이 보관함이 열리는 속도가 느리면 제한 모드를 사용해 보세요.
 
 [interface.start-screen.mobile.label-open-incomplete]
@@ -3487,7 +3951,7 @@ original=This vault didn't finish opening last time.
 translation=지난번에 이 보관함을 완전히 열지 못했습니다.
 
 [interface.start-screen.mobile.label-open-incomplete-try-restricted]
-original=This vault didn't finish opening last time. If it keeps happening, try restricted mode.
+original=This vault didn't finish opening last time. If it keeps happening, try Restricted mode.
 translation=지난번에 이 보관함을 완전히 열지 못했습니다. 이 문제가 계속되면 제한 모드를 사용해 보세요.
 
 [interface.start-screen.mobile.button-open-vault]
@@ -3495,8 +3959,24 @@ original=Open vault
 translation=보관함 열기
 
 [interface.start-screen.mobile.button-open-vault-restricted]
-original=Open vault in restricted mode
+original=Open vault in Restricted mode
 translation=제한 모드로 보관함 열기
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=대기 중인 작업
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation={{vault}} 보관함의 대기 중인 작업
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=작업 폐기
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=이 링크는 ‘{{vault}}’ 보관함을 가리키지만, 이 기기에 해당 보관함이 없습니다.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -3590,14 +4070,6 @@ translation=여기에 링크 삽입
 original=Move into “{{folder}}”
 translation="{{folder}}" 폴더로 이동
 
-[interface.drag-and-drop.star-this-file]
-original=Star this file
-translation=해당 파일 즐겨찾기 추가
-
-[interface.drag-and-drop.star-these-files]
-original=Star these files
-translation=해당 파일 즐겨찾기 추가
-
 [interface.drag-and-drop.open-in-this-tab]
 original=Open in this tab
 translation=현재 탭에서 열기
@@ -3616,7 +4088,7 @@ translation=최소화
 
 [interface.window.restore-down]
 original=Restore down
-translation=원본 크기로 되돌리기
+translation=이전 크기로 복원
 
 [interface.window.close-window]
 original=Close window
@@ -3635,7 +4107,7 @@ original=Reload app
 translation=앱 새로고침
 
 [interface.start-up.button-reload-app-in-safe-mode]
-original=Reload app in Restricted Mode
+original=Reload app in Restricted mode
 translation=제한 모드로 앱 새로고침
 
 [interface.start-up.button-open-another-vault]
@@ -3647,7 +4119,7 @@ original=Loading plugins...
 translation=플러그인 불러오는 중...
 
 [interface.start-up.msg-plugin-hang]
-original=Plugin “{{plugin}}” is taking long to load. 
+original=Plugin “{{plugin}}” is taking a long time to load. 
 translation=“{{plugin}}” 플러그인이 로드되는데 많은 시간이 소요되고 있습니다. 
 
 [interface.start-up.loading-vault]
@@ -3670,6 +4142,26 @@ translation=캐시 불러오는 중...
 original=Loading workspace...
 translation=작업 공간 불러오는 중...
 
+[interface.mobile.new-menu.title]
+original=New
+translation=새로 만들기
+
+[interface.mobile.new-menu.note]
+original=Note
+translation=노트
+
+[interface.mobile.new-menu.base]
+original=Base
+translation=베이스
+
+[interface.mobile.new-menu.canvas]
+original=Canvas
+translation=캔버스
+
+[interface.mobile.new-menu.capture]
+original=Capture
+translation=캡처
+
 [interface.mobile.action-import]
 original=Import into vault
 translation=보관함으로 가져오기
@@ -3680,11 +4172,11 @@ translation=파일에 텍스트 추가하기:
 
 [interface.mobile.action-choose-file-to-insert]
 original=Choose a file...
-translation=삽입할 파일 선택
+translation=파일 선택...
 
 [interface.mobile.action-insert-text-into-file]
 original={{filename}}
-translation={{filename}} 파일에 텍스트 삽입
+translation={{filename}}
 
 [interface.mobile.action-insert-link-into-file]
 original=Insert link into “{{filename}}”
@@ -3699,7 +4191,7 @@ original=Importing...
 translation=가져오는 중...
 
 [interface.mobile.msg-import-success]
-original=Import success
+original=Import successful
 translation=가져오기에 성공했습니다
 
 [interface.mobile.msg-failed-to-import-file]
@@ -3784,19 +4276,19 @@ translation=현재 파일의 첨부파일 다운로드하기
 
 [commands.follow-cursor-link]
 original=Follow link under cursor
-translation=커서 뒤 링크 따라가기
+translation=커서 위치의 링크 따라가기
 
 [commands.open-cursor-link-in-new-tab]
 original=Open link under cursor in new tab
-translation=새 탭에서 커서 뒤 링크 열기
+translation=새 탭에서 커서 위치의 링크 열기
 
 [commands.open-cursor-link-to-the-right]
 original=Open link under cursor to the right
-translation=우측 화면에서 커서 뒤 링크 열기
+translation=우측 화면에서 커서 위치의 링크 열기
 
 [commands.open-cursor-link-in-new-window]
 original=Open link under cursor in new window
-translation=새 창에서 커서 뒤 링크 열기
+translation=새 창에서 커서 위치의 링크 열기
 
 [commands.navigate-tab-above]
 original=Focus on tab group above
@@ -3870,13 +4362,13 @@ translation=보관함 외부의 파일 열기...
 original=Manage vaults
 translation=보관함 관리
 
-[commands.search-current-file]
-original=Search current file
-translation=현재 파일 내 검색
+[commands.find-in-view]
+original=Find in view
+translation=현재 뷰에서 찾기
 
 [commands.search-replace-current-file]
-original=Search & replace in current file
-translation=현재 파일 내 검색 및 바꾸기
+original=Find and replace in note
+translation=노트 내 찾기 및 바꾸기
 
 [commands.add-property]
 original=Add file property
@@ -3911,8 +4403,8 @@ original=Toggle editing/reading view
 translation=편집/읽기 화면 전환
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=실시간 미리보기/원본 모드 전환
+original=Toggle source mode
+translation=원본 모드 전환
 
 [commands.delete-current-file]
 original=Delete current file
@@ -3963,8 +4455,8 @@ original=Toggle right sidebar
 translation=오른쪽 사이드바 열기/닫기
 
 [commands.toggle-default-new-tab-mode]
-original=Toggle default mode for new tabs
-translation=새 탭 기본 모드 전환
+original=Toggle default view for new tabs
+translation=새 탭 기본 화면 전환
 
 [commands.add-cursor-above]
 original=Add cursor above
@@ -3976,7 +4468,7 @@ translation=아래에 커서 추가
 
 [commands.focus-editor]
 original=Focus on last note
-translation=에디터에 포커스
+translation=마지막 노트로 포커스 이동
 
 [commands.toggle-fold-properties]
 original=Toggle fold properties in current file
@@ -3996,19 +4488,19 @@ translation=모든 제목 및 목록 펼치기
 
 [commands.fold-more]
 original=Fold more
-translation=접기
+translation=한 단계 접기
 
 [commands.fold-less]
 original=Fold less
-translation=펼치기
+translation=한 단계 펼치기
 
 [commands.swap-line-up]
 original=Move line up
-translation=윗줄과 바꾸기
+translation=줄을 위로 이동
 
 [commands.swap-line-down]
 original=Move line down
-translation=아랫줄과 바꾸기
+translation=줄을 아래로 이동
 
 [commands.remove-heading]
 original=Remove heading
@@ -4020,15 +4512,15 @@ translation=제목 {{level}} 설정
 
 [commands.toggle-bold]
 original=Toggle bold
-translation=선택된 텍스트 볼드체 활성화/비활성화
+translation=볼드체 활성화/비활성화
 
 [commands.toggle-italics]
 original=Toggle italic
-translation=선택된 텍스트 이탤릭체 활성화/비활성화
+translation=이탤릭체 활성화/비활성화
 
 [commands.toggle-highlight]
 original=Toggle highlight
-translation=선택된 텍스트 하이라이트 활성화/비활성화
+translation=하이라이트 활성화/비활성화
 
 [commands.toggle-highlight-color]
 original=Toggle {{color, lowercase}} highlight
@@ -4044,7 +4536,7 @@ translation=서식 지우기
 
 [commands.insert-link]
 original=Insert Markdown link
-translation=링크 삽입
+translation=Markdown 링크 삽입
 
 [commands.toggle-spellcheck]
 original=Toggle spellcheck
@@ -4060,7 +4552,7 @@ translation=체크박스 체크/해제
 
 [commands.cycle-list-checklist]
 original=Cycle bullet/checkbox
-translation=글머리 목록/체크박스 순환
+translation=글머리 기호/체크박스 순환
 
 [commands.insert-callout]
 original=Insert callout
@@ -4068,11 +4560,11 @@ translation=콜아웃 삽입
 
 [commands.insert-code-block]
 original=Insert code block
-translation=코드 블럭 삽입
+translation=코드 블록 삽입
 
 [commands.insert-math-block]
 original=Insert math block
-translation=수식 블럭 삽입
+translation=수식 블록 삽입
 
 [commands.insert-horizontal-rule]
 original=Insert horizontal rule
@@ -4088,11 +4580,11 @@ translation=각주 삽입
 
 [commands.edit-file-title]
 original=Rename file
-translation=파일 제목 편집
+translation=파일 이름 변경
 
 [commands.copy-path]
 original=Copy current file path from vault folder
-translation=파일 경로 복사
+translation=보관함 폴더 기준 현재 파일 경로 복사
 
 [commands.copy-full-path]
 original=Copy current file path from system root
@@ -4100,7 +4592,7 @@ translation=시스템 루트에서 현재 파일 경로 복사
 
 [commands.copy-url]
 original=Copy Obsidian URL for current file
-translation=Obsidian URL 복사
+translation=현재 파일의 Obsidian URL 복사
 
 [commands.export-pdf]
 original=Export to PDF...
@@ -4116,7 +4608,7 @@ translation=탭 닫기 실행 취소
 
 [commands.context-menu]
 original=Show context menu under cursor
-translation=컨텍스트 메뉴를 커서 뒤에 열기
+translation=커서 위치에 컨텍스트 메뉴 표시
 
 [commands.show-debug-info]
 original=Show debug info
@@ -4152,15 +4644,15 @@ translation=화면 비율 초기화
 
 [commands.toggle-preview]
 original=Toggle reading view
-translation=편집/미리보기 화면 전환
+translation=읽기 화면 전환
 
 [commands.move-to-new-window]
 original=Move current tab to new window
-translation=현재 패널을 새 창으로 이동
+translation=현재 탭을 새 창으로 이동
 
 [commands.open-in-new-window]
 original=Open current tab in new window
-translation=현재 패널을 새 창에서 열기
+translation=현재 탭을 새 창에서 열기
 
 [commands.rename-current-file]
 original=Rename current file
@@ -4188,11 +4680,11 @@ translation=릴리즈 노트 열기
 
 [dialogue.label-link-affected]
 original=This will affect {{links}} in {{files}}.
-translation=이 작업이 {{files}} 의 {{links}} 링크에 영향을 끼칠 수도 있습니다.
+translation=이 작업은 {{files}}에 있는 {{links}}에 영향을 줍니다.
 
 [dialogue.msg-updated-links]
 original=Updated {{links}} in {{files}}.
-translation={{files}} 의 {{links}} 링크를 업데이트했습니다.
+translation={{files}}에 있는 {{links}}를 업데이트했습니다.
 
 [dialogue.label-update-links]
 original=Update links
@@ -4232,7 +4724,7 @@ translation=이 파일을 영구적으로 삭제합니다.
 
 [dialogue.msg-failed-to-move-to-system-trash]
 original=Failed to move {{item}} to the system trash. To delete anyway, change the “Deleted files” setting.
-translation={{item}}을(를) 시스템 휴지통으로 이동하지 못했습니다. 그래도 삭제하려면 “삭제된 파일” 설정을 변경하세요.
+translation={{item}}을(를) 시스템 휴지통으로 이동하지 못했습니다. 그래도 삭제하려면 “파일 삭제” 설정을 변경하세요.
 
 [dialogue.label-non-empty-folder]
 original=This folder is not empty.
@@ -4372,7 +4864,7 @@ translation=PDF 파일 준비중...
 
 [dialogue.label-rename-file]
 original=Note title
-translation=파일 이름 변경
+translation=노트 제목
 
 [dialogue.label-rename-file-generic]
 original=File name
@@ -4416,11 +4908,11 @@ translation=파일에서 “{{heading}}” 제목을 찾을 수 없습니다.
 
 [dialogue.msg-block-id-empty]
 original=Block ID cannot be empty
-translation=블럭 ID는 비어있을 수 없습니다.
+translation=블록 ID는 비어있을 수 없습니다.
 
 [dialogue.msg-block-id-invalid]
 original=Block ID can only contain alphanumeric characters or dash
-translation=블럭 ID는 영숫자 문자나 대시(-)만을 포함할 수 있습니다.
+translation=블록 ID는 영숫자 문자나 대시(-)만을 포함할 수 있습니다.
 
 [dialogue.label-rename-heading]
 original=Rename heading
@@ -4428,11 +4920,11 @@ translation=제목 이름 변경
 
 [dialogue.label-rename-blockid]
 original=Rename block ID
-translation=블럭 ID 이름 변경
+translation=블록 ID 이름 변경
 
 [dialogue.orphan-attachments-title]
 original=Delete file attachments?
-translation=파일 첨부 파일을 삭제할까요?
+translation=파일의 첨부 파일을 삭제할까요?
 
 [dialogue.orphan-attachments-desc]
 original=This attachment is no longer used in any notes. Would you like to delete it?
@@ -4486,10 +4978,6 @@ translation=탭 닫기
 original=Close Window
 translation=창 닫기
 
-[menu-items.find]
-original=Find
-translation=찾기
-
 [menu-items.replace]
 original=Replace
 translation=바꾸기
@@ -4500,7 +4988,7 @@ translation=콜아웃
 
 [menu-items.insert-markdown-link]
 original=Markdown Link
-translation=마크다운 링크
+translation=Markdown 링크
 
 [menu-items.insert-wikilink]
 original=Link
@@ -4512,7 +5000,7 @@ translation=제목 {{level}}
 
 [menu-items.no-heading]
 original=Body
-translation=제목 서식 지우기
+translation=본문
 
 [menu-items.insert-quote]
 original=Quote
@@ -4528,11 +5016,11 @@ translation=첨부 파일 삽입...
 
 [menu-items.insert-codeblock]
 original=Code Block
-translation=코드 블럭
+translation=코드 블록
 
 [menu-items.insert-math-block]
 original=Math Block
-translation=수식 블럭
+translation=수식 블록
 
 [menu-items.insert-table]
 original=Table
@@ -4542,21 +5030,21 @@ translation=표
 original=Footnote
 translation=각주
 
-[menu-items.inline-title]
-original=Inline title
-translation=인라인 제목
+[menu-items.properties]
+original=Properties
+translation=속성
 
-[menu-items.line-numbers]
-original=Line numbers
-translation=줄 번호
+[menu-items.backlinks]
+original=Backlinks
+translation=백링크
 
 [menu-items.toggle-bullet-list]
 original=Bullet List
-translation=글머리 목록
+translation=글머리 기호 목록
 
 [menu-items.toggle-numbered-list]
 original=Numbered List
-translation=숫자 목록
+translation=번호 매기기 목록
 
 [menu-items.toggle-checklist]
 original=Task List
@@ -4564,7 +5052,7 @@ translation=작업 목록
 
 [menu-items.toggle-bold]
 original=Bold
-translation=굵기
+translation=볼드체
 
 [menu-items.toggle-code]
 original=Code
@@ -4608,19 +5096,19 @@ translation=모두 펼치기
 
 [menu-items.fold-more]
 original=Fold More
-translation=접기
+translation=한 단계 접기
 
 [menu-items.fold-less]
 original=Fold Less
-translation=펼치기
+translation=한 단계 펼치기
 
 [menu-items.source-mode]
-original=Source Mode
-translation=원본 모드
+original=Source
+translation=원본
 
 [menu-items.reading-view]
-original=Reading View
-translation=읽기 화면
+original=Read
+translation=읽기
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4644,11 +5132,11 @@ translation=앞으로가기
 
 [menu-items.toggle-left-sidebar]
 original=Left Sidebar
-translation=왼쪽 사이드바 열기/닫기
+translation=왼쪽 사이드바
 
 [menu-items.toggle-right-sidebar]
 original=Right Sidebar
-translation=오른쪽 사이드바 열기/닫기
+translation=오른쪽 사이드바
 
 [menu-items.toggle-ribbon]
 original=Ribbon
@@ -4672,11 +5160,11 @@ translation=플러그인
 
 [plugins.file-explorer.name]
 original=Files
-translation=파일 탐색기
+translation=파일
 
 [plugins.file-explorer.desc]
 original=Browse the files and folders in your vault.
-translation=보관함의 모든 파일을 보여줍니다.
+translation=보관함의 파일과 폴더를 탐색합니다.
 
 [plugins.file-explorer.action-open]
 original=Open file explorer
@@ -4723,16 +5211,16 @@ original=New folder
 translation=새 폴더
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=정렬 순서 변경
+original=Sort
+translation=정렬
 
 [plugins.file-explorer.action-reveal-file]
-original=Reveal file in navigation
+original=Reveal file in file explorer
 translation=파일 탐색기에서 파일 보기
 
 [plugins.file-explorer.action-reveal-active-file]
-original=Reveal current file in navigation
-translation=파일 탐색기에서 파일 보기
+original=Reveal current file in file explorer
+translation=파일 탐색기에서 현재 파일 보기
 
 [plugins.file-explorer.command-make-a-copy]
 original=Make a copy of the current file
@@ -4744,7 +5232,7 @@ translation=현재 파일 복제하기
 
 [plugins.file-explorer.command-move-file]
 original=Move current file to another folder
-translation=다른 폴더로 파일 이동
+translation=현재 파일을 다른 폴더로 이동
 
 [plugins.file-explorer.action-new-folder-with-count]
 original=New folder with selection ({{count}} item)
@@ -4818,14 +5306,6 @@ translation=이름 변경
 original=Delete
 translation=삭제
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=복사본 생성
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=복제
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=파일 이름에는 다음 문자들을 사용할 수 없습니다: 
@@ -4876,7 +5356,7 @@ translation=모든 노트에서 키워드를 검색합니다.
 
 [plugins.search.action-open-search]
 original=Search in all files
-translation=모든 파일 찾기
+translation=모든 파일에서 검색
 
 [plugins.search.label-collapse-results]
 original=Collapse results
@@ -4906,10 +5386,6 @@ translation={{count}} 개의 결과
 original=Search settings
 translation=검색 설정
 
-[plugins.search.prompt-start-search]
-original=Search...
-translation=입력하여 검색하기...
-
 [plugins.search.label-match-text]
 original=Matches text: 
 translation=일치시킨 텍스트: 
@@ -4932,15 +5408,15 @@ translation=미만:
 
 [plugins.search.label-match-true]
 original=Is true
-translation=참 여부
+translation=참임
 
 [plugins.search.label-match-false]
 original=Is false
-translation=거짓 여부
+translation=거짓임
 
 [plugins.search.label-match-empty]
 original=Is empty
-translation=비어있는지 여부
+translation=비어 있음
 
 [plugins.search.label-match-property]
 original=Contains property:
@@ -4984,7 +5460,7 @@ translation=일치시킨 체크박스:
 
 [plugins.search.label-match-task-todo]
 original=Match task (todo): 
-translation=일치시킨 체크박스 (미완료):
+translation=일치하는 체크박스(미완료): 
 
 [plugins.search.label-match-task-done]
 original=Match task (done): 
@@ -4996,7 +5472,7 @@ translation=일치시킨 행:
 
 [plugins.search.label-match-block]
 original=Match block: 
-translation=일치시킨 블럭: 
+translation=일치시킨 블록: 
 
 [plugins.search.label-match-section]
 original=Match section: 
@@ -5047,7 +5523,7 @@ original=Link style
 translation=링크 스타일
 
 [plugins.search.option-link-style-description]
-original=Optionally turn each file result in to a link.
+original=Optionally turn each file result into a link.
 translation=선택사항으로 각 결과를 링크로 변환합니다.
 
 [plugins.search.option-choice-link-style-none]
@@ -5152,7 +5628,7 @@ translation=빠른 전환기
 
 [plugins.quick-switcher.desc]
 original=Jump to other files with your keyboard.
-translation=키보드에서 손가락을 떼지 않고 다른 파일로 이동할 수 있습니다. Ctrl/Cmd+O로 시작할 수 있습니다.
+translation=키보드로 다른 파일로 이동합니다.
 
 [plugins.quick-switcher.short-name]
 original=Switcher
@@ -5161,6 +5637,10 @@ translation=전환
 [plugins.quick-switcher.action-open]
 original=Open quick switcher
 translation=빠른 전환기 열기
+
+[plugins.quick-switcher.action-search-current-file-menu]
+original=Search current file menu
+translation=현재 파일 메뉴 검색
 
 [plugins.quick-switcher.instruction-open-in-new-tab]
 original=to open in new tab
@@ -5174,13 +5654,29 @@ translation=오른쪽에 열기
 original=to create
 translation=생성하기
 
+[plugins.quick-switcher.label-search-file-menu]
+original=Search file menu
+translation=파일 메뉴 검색
+
+[plugins.quick-switcher.button-files]
+original=Files
+translation=파일
+
+[plugins.quick-switcher.instruction-search-menu]
+original=to search menu
+translation=메뉴 검색
+
+[plugins.quick-switcher.label-back-to-files]
+original=Back to file results from {{filename}}
+translation={{filename}}에서 파일 검색 결과로 돌아가기
+
 [plugins.quick-switcher.label-no-note-create-new]
 original=No notes found. Enter to create a new one.
 translation=노트를 찾지 못했습니다. Enter 키를 눌러 새 노트를 만들어보세요.
 
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
-translation=이동하거나 생성하려는 파일 이름 입력...
+translation=노트 찾기 또는 생성...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5296,7 +5792,7 @@ translation=첨부 파일
 
 [plugins.graph-view.option-show-attachments-description]
 original=Show attachments
-translation=파일에 포함된 첨부 파일 보기
+translation=첨부 파일을 표시합니다.
 
 [plugins.graph-view.option-show-existing-files-only]
 original=Existing files only
@@ -5404,7 +5900,7 @@ translation=백링크
 
 [plugins.backlinks.desc]
 original=Show links from other files to the current file. Backlinks can be shown in a separate view or at the bottom of the note.
-translation=다른 파일에서 현재 파일을 가리키는 링크들을 표시합니다. 백링크는 다른 화면이나 노트 밑에 표시됩니다.
+translation=다른 파일에서 현재 파일을 가리키는 링크들을 표시합니다. 백링크는 별도의 뷰나 노트 아래쪽에 표시할 수 있습니다.
 
 [plugins.backlinks.action-open]
 original=Open backlinks
@@ -5421,10 +5917,6 @@ translation=현재 파일의 백링크 열기
 [plugins.backlinks.action-toggle-backlinks-in-document]
 original=Toggle backlinks in document
 translation=현재 파일의 백링크 활성화/비활성화
-
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=문서 내 백링크
 
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
@@ -5460,11 +5952,11 @@ translation=...
 
 [plugins.backlinks.option-backlink-in-document]
 original=Show backlinks at the bottom of notes
-translation=문서 내 백링크
+translation=노트 하단에 백링크 표시
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=새 패널을 열 때 기본값으로 문서 내 백링크를 표시합니다.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=이 설정을 변경하면 열려 있는 모든 노트 탭에서 백링크를 표시하거나 숨기며, 새 탭에도 이 설정이 기본값으로 적용됩니다.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -5500,7 +5992,7 @@ translation=링크를 찾지 못했습니다.
 
 [plugins.outgoing-links.label-unlinked-mentions]
 original=Unlinked mentions
-translation=링크되지 않은 호출
+translation=링크되지 않은 언급
 
 [plugins.outgoing-links.tooltip-link-file]
 original=Link this file
@@ -5550,13 +6042,109 @@ translation=빈도 (낮은 것부터 높은 것까지)
 original=Show nested tags
 translation=중첩된 태그 표시
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=모두 접기
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=태그 병합
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=모두 펼치기
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} 태그가 이미 있습니다. {{oldTag}} 태그는 {{newTag}} 태그로 병합됩니다.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=다음 하위 태그도 병합됩니다:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=다음 하위 태그는 이미 존재하므로 병합됩니다:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=외 {{count}}개
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=노트 {{count}}개가 변경됩니다.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=노트 {{count}}개가 변경됩니다.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=병합
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=태그 이름 바꾸는 중... {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=노트 {{count}}개에서 태그 이름을 바꿨습니다.
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=노트 {{count}}개에서 태그 이름을 바꿨습니다.
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=노트 {{count}}개에서 태그를 병합했습니다.
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=노트 {{count}}개에서 태그를 병합했습니다.
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation=하위 태그 {{count}}개
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation=하위 태그 {{count}}개
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=태그 이름을 바꾸지 못했습니다: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=변경하지 못한 노트 {{count}}개:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=변경하지 못한 노트 {{count}}개:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=태그를 자기 자신의 하위로 이동할 수 없습니다.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=이동...
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=대상 태그를 입력하세요
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=새 태그 아래로 이동
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=최상위
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=일치하는 태그가 없습니다.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation={{tag}} 아래로 이동
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=최상위로 이동
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5580,11 +6168,11 @@ translation=각주를 찾을 수 없음.
 
 [plugins.properties.name]
 original=Properties view
-translation=속성 화면
+translation=속성 뷰
 
 [plugins.properties.desc]
 original=Show the metadata for your files in the sidebar.
-translation=파일의 메타데이터를 표시합니다.
+translation=사이드바에 파일의 메타데이터를 표시합니다.
 
 [plugins.properties.name-global]
 original=All properties
@@ -5670,13 +6258,17 @@ translation=파일 속성 열기
 original=Open daily note
 translation=일일 노트 열기
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=속성 목록에서 보기
+
 [plugins.page-preview.name]
 original=Page preview
 translation=페이지 미리보기
 
 [plugins.page-preview.desc]
-original=Hover an internal link to preview its content. In editor mode, press Ctrl/Cmd while hovering.
-translation=내부 링크에 마우스를 오버할 때 노트 미리보기를 표시합니다. 편집 모드에서는 Ctrl/Cmd + 마우스 오버를 통해 표시할 수 있습니다.
+original=Hover an internal link to preview its content. In editing view, press Ctrl/Cmd while hovering.
+translation=내부 링크에 마우스를 올리면 연결된 노트를 미리 볼 수 있습니다. 편집 화면에서는 Ctrl/Cmd 키를 누른 채 링크에 마우스를 올리세요.
 
 [plugins.page-preview.label-empty-attachment]
 original=“{{linktext}}” could not be found.
@@ -5684,19 +6276,19 @@ translation=“{{linktext}}” 을 찾지 못했습니다.
 
 [plugins.page-preview.label-empty-note]
 original=“{{linktext}}” is not created yet. Click to create.
-translation="{{linktext}}" 링크가 아직 생성되지 않았습니다. 클릭해서 생성해보세요.
+translation="{{linktext}}" 노트가 아직 없습니다. 클릭하여 만드세요.
 
 [plugins.page-preview.label-missing-footote]
 original=Footnote {{id}} not found. Click to create.
 translation={{id}} 각주를 찾지 못했습니다. 클릭하여 생성해보세요.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=편집기
+original=Edit and Source
+translation=편집 및 원본
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=미리보기
+original=Read
+translation=읽기
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5716,15 +6308,11 @@ translation=북마크
 
 [plugins.bookmarks.desc]
 original=Save shortcuts to files, searches, headings, and graphs.
-translation=자주 사용하는 파일이나 검색들을 북마크합니다.
+translation=파일, 검색, 제목, 그래프의 바로가기를 저장합니다.
 
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=북마크 표시
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=모두 접기
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -5748,11 +6336,11 @@ translation=북마크 수정
 
 [plugins.bookmarks.action-bookmark-block]
 original=Bookmark block under cursor...
-translation=마우스 커서 뒤 블럭 북마크...
+translation=커서 위치의 블록 북마크...
 
 [plugins.bookmarks.action-bookmark-heading]
 original=Bookmark heading under cursor...
-translation=마우스 커서 뒤 제목 북마크...
+translation=커서 위치의 제목 북마크...
 
 [plugins.bookmarks.action-bookmark-search]
 original=Bookmark current search...
@@ -5811,7 +6399,7 @@ original=Untitled group
 translation=무제 그룹
 
 [plugins.bookmarks.label-untitled-graph]
-original=Untitled Graph
+original=Untitled graph
 translation=무제 그래프
 
 [plugins.bookmarks.menu-opt-edit]
@@ -5828,7 +6416,7 @@ translation=이름 변경
 
 [plugins.bookmarks.menu-opt-bookmark-block]
 original=Bookmark this block...
-translation=이 블럭 북마크...
+translation=이 블록 북마크...
 
 [plugins.bookmarks.menu-opt-bookmark-heading]
 original=Bookmark this heading...
@@ -5888,7 +6476,7 @@ translation=라이트 테마만 보기
 
 [plugins.custom-css.label-use]
 original=Use this theme
-translation=사용
+translation=이 테마 사용
 
 [plugins.custom-css.label-stop-use]
 original=Stop using this theme
@@ -5972,7 +6560,7 @@ translation="{{name}}" 테마 설치 중...
 
 [plugins.custom-css.label-search-summary]
 original=Showing {{themeCount}}
-translation={{themeCount}} 개의 테마 표시중:
+translation={{themeCount}} 표시 중
 
 [plugins.custom-css.label-update-available]
 original=Update available
@@ -6004,27 +6592,43 @@ translation=명령 선택...
 
 [plugins.command-palette.label-pinned-commands]
 original=Pinned commands
-translation=즐겨찾기된 명령어
+translation=고정된 명령어
+
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=명령 고정
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=명령 고정 해제
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=키보드 단축키 설정으로 이동
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation={{command}}에서 명령 검색 결과로 돌아가기
 
 [plugins.markdown-format-importer.name]
 original=Format converter
-translation=마크다운 형식 불러오기
+translation=형식 변환기
 
 [plugins.markdown-format-importer.frontmatter-migration]
 original=Frontmatter migration
-translation=Frontmatter 이전
+translation=Frontmatter 마이그레이션
 
 [plugins.markdown-format-importer.frontmatter-migration-description]
 original=Migrate frontmatter tags, aliases, and cssclasses to the strict format required by Obsidian v1.9+
-translation=Frontmatter 태그, 별칭, CSS들을 Obsidian 버전 1.9 이상부터 요구하는 더 엄격한 형식으로 이전시킵니다.
+translation=Frontmatter의 태그, 별칭, cssclasses를 Obsidian 1.9 이상에서 요구하는 엄격한 형식으로 변환합니다.
 
 [plugins.markdown-format-importer.msg-all-files-warning]
 original=Warning: the converter will convert all the files in your vault, not just the current file.
-translation=경고: 가져오기는 현재 파일 뿐 아니라 보관함 내의 모든 파일들을 변환합니다.
+translation=경고: 변환기는 현재 파일뿐 아니라 보관함 내의 모든 파일들을 변환합니다.
 
 [plugins.markdown-format-importer.msg-override-files-warning]
 original=Your files will be overwritten. Back up all your files before attempting conversion.
-translation=파일들이 덮어씌어집니다. 변환하기 전에 모든 파일을 백업해주세요.
+translation=기존 파일을 덮어씁니다. 변환하기 전에 모든 파일을 백업해주세요.
 
 [plugins.markdown-format-importer.label-start-conversion]
 original=Start conversion
@@ -6084,15 +6688,15 @@ translation=오늘의 일일 노트 열기
 
 [plugins.daily-notes.action-open-previous]
 original=Open previous daily note
-translation=어제의 일일 노트 열기
+translation=이전 일일 노트 열기
 
 [plugins.daily-notes.action-open-next]
 original=Open next daily note
-translation=내일의 일일 노트 열기
+translation=다음 일일 노트 열기
 
 [plugins.daily-notes.action-insert-text]
 original=Today's daily note
-translation=일일 노트에 텍스트 삽입
+translation=오늘의 일일 노트
 
 [plugins.daily-notes.action-insert-link]
 original=Insert link into daily note
@@ -6123,7 +6727,7 @@ original=Date format
 translation=날짜 형식
 
 [plugins.daily-notes.option-date-format-desc]
-original=Choose how daily note are named in your vault.
+original=Choose how daily notes are named in your vault.
 translation=보관함에서 일일 노트의 이름 지정 방식을 선택하세요.
 
 [plugins.daily-notes.option-custom-date-format]
@@ -6152,7 +6756,7 @@ translation=형식 참조
 
 [plugins.daily-notes.label-syntax-live-preview]
 original=Your current syntax looks like this: 
-translation=다음과 같이 표시될 예정입니다: 
+translation=현재 문법은 다음과 같이 표시됩니다: 
 
 [plugins.daily-notes.option-new-file-location]
 original=New file location
@@ -6176,7 +6780,7 @@ translation=고유 노트 생성
 
 [plugins.unique-note-creator.desc]
 original=Create notes with unique timestamp prefixes, for workflows like zettelkasten or slip box.
-translation=ZetteKasten이나 slip box 등에 사용할 수 있도록 고유한 타임스탬프 접두사를 포함해서 노트를 생성합니다.
+translation=Zettelkasten이나 slip box 등에 사용할 수 있도록 고유한 타임스탬프 접두사를 포함해서 노트를 생성합니다.
 
 [plugins.unique-note-creator.short-name]
 original=Unique
@@ -6252,7 +6856,7 @@ translation=개요
 
 [plugins.outline.desc]
 original=Show the table of contents for the current note.
-translation=현재 파일 혹은 링크된 패널의 개요를 표시합니다.
+translation=현재 노트의 목차를 표시합니다.
 
 [plugins.outline.action-open]
 original=Open outline
@@ -6292,7 +6896,7 @@ translation=슬라이드
 
 [plugins.slides.desc]
 original=Create a presentation by using “---” to separate slides.
-translation=마크다운으로 슬라이드를 만듭니다."---"로 슬라이드를 분리해보세요.
+translation="---"로 슬라이드를 구분하여 프레젠테이션을 만듭니다.
 
 [plugins.slides.action-start]
 original=Start presentation
@@ -6348,7 +6952,7 @@ translation=공유
 
 [plugins.open-with-default-app.action-show-in-folder]
 original=Show in system explorer
-translation=폴더에서 보기
+translation=시스템 탐색기에서 보기
 
 [plugins.open-with-default-app.action-show-in-folder-mac]
 original=Reveal in Finder
@@ -6448,51 +7052,51 @@ translation=편집기에서 슬래시를 입력하여 앞 슬래시 (/) 명령�
 
 [plugins.editor-status.name]
 original=Show editing mode in status bar
-translation=편집기 상태 보기
+translation=상태바에 편집 모드 표시
 
 [plugins.editor-status.desc]
 original=Show the editing mode toggle in the status bar.
 translation=상태바에서 현재 편집 모드를 표시하고 바꿀 수 있도록 항목을 추가합니다.
 
 [plugins.editor-status.read]
-original=Reading
-translation=읽기 모드
+original=Read
+translation=읽기
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=원본 모드
+original=Source
+translation=원본
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=실시간 미리보기
+original=Edit
+translation=편집
 
 [plugins.publish.name]
 original=Publish
-translation=게재
+translation=게시
 
 [plugins.publish.desc]
 original=Host your notes online as a website, wiki or documentation.
-translation=Obsidian Publish를 사용하여 인터넷에 노트를 게재합니다.
+translation=노트를 웹사이트, 위키 또는 문서로 온라인에 호스팅합니다.
 
 [plugins.publish.action-publish-changes]
 original=Publish changes...
-translation=변경사항 게재
+translation=변경사항 게시
 
 [plugins.publish.action-publish-file]
 original=Publish current file
-translation=현재 파일 게재
+translation=현재 파일 게시
 
 [plugins.publish.label-no-internet-access]
 original=You need access to the internet to publish changes.
-translation=변경사항을 게재하려면 인터넷 접속이 필요합니다.
+translation=변경사항을 게시하려면 인터넷 접속이 필요합니다.
 
 [plugins.publish.label-publish-service-description]
-original=Obsidian Publish is an add-on paid service that lets you publish your notes online directly from Obsidian.
-translation=Obsidian Publish는 Obsidian에서 바로 온라인으로 노트를 게재할 수 있는 부가 유료 서비스입니다.
+original=Obsidian Publish is a paid add-on service that lets you publish your notes online directly from Obsidian.
+translation=Obsidian Publish는 Obsidian에서 바로 온라인으로 노트를 게시할 수 있는 부가 유료 서비스입니다.
 
 [plugins.publish.label-please-login]
 original=To start publishing, please log in or create a new Obsidian account.
-translation=게재를 시작하려면 로그인하거나 새 Obsidian 계정을 생성해 주세요.
+translation=게시를 시작하려면 로그인하거나 새 Obsidian 계정을 생성해 주세요.
 
 [plugins.publish.label-no-publish-subscription]
 original=You do not have an Obsidian Publish subscription yet.
@@ -6539,8 +7143,8 @@ original=Site ID
 translation=사이트 ID
 
 [plugins.publish.option-site-id-description]
-original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lower case letters, numbers, and dashes are allowed.
-translation=사이트가 https://publish.obsidian.md/{site id} 로 게재될 예정입니다. 사이트 이름은 나중에 변경할 수 있으며, 소문자, 숫자, 대시(-)만 포함할 수 있습니다.
+original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lowercase letters, numbers, and dashes are allowed.
+translation=https://publish.obsidian.md/{site id} 주소에서 사이트를 열 수 있습니다. 사이트 ID는 나중에 바꿀 수 있으며 소문자, 숫자, 하이픈(-)만 사용할 수 있습니다.
 
 [plugins.publish.option-site-id-placeholder]
 original=Pick a site ID
@@ -6592,11 +7196,11 @@ translation=사이트 이름
 
 [plugins.publish.option-site-name-description]
 original=Name of your published site. It will show up in the page title of your site.
-translation=게재되는 사이트의 이름. 사이트의 페이지 제목으로 표시됩니다.
+translation=게시되는 사이트의 이름. 사이트의 페이지 제목으로 표시됩니다.
 
 [plugins.publish.option-site-name-placeholder]
 original=Name of your site
-translation=게재되는 사이트의 이름
+translation=게시되는 사이트의 이름
 
 [plugins.publish.option-home-page-file]
 original=Homepage file
@@ -6608,7 +7212,7 @@ translation=사이트에 처음 방문 시 사용자가 보게 되는 페이지�
 
 [plugins.publish.option-home-page-file-placeholder]
 original=Pick a published file
-translation=게재된 파일 선택
+translation=게시된 파일 선택
 
 [plugins.publish.option-logo]
 original=Logo
@@ -6632,7 +7236,7 @@ translation=해당 사이트의 공동 작업자를 관리합니다.
 
 [plugins.publish.option-customize-navigation]
 original=Customize navigation
-translation=사용자 지정 내비게이션
+translation=내비게이션 사용자 지정
 
 [plugins.publish.option-customize-navigation-desc]
 original=Override the order of navigation items and hide pages or folders from showing.
@@ -6657,10 +7261,6 @@ translation=숨겨진 항목 표시
 [plugins.publish.button-customize-sidebar]
 original=Manage
 translation=관리
-
-[plugins.publish.label-navigation-modal-title]
-original=Navigation
-translation=내비게이션
 
 [plugins.publish.label-navigation-modal-desc]
 original=Drag and drop to customize the order in which navigation items appear on your Publish site.
@@ -6700,7 +7300,7 @@ translation=내비게이션 표시
 
 [plugins.publish.option-show-navigation-description]
 original=Display a list of all published pages on the left side of your published site.
-translation=여러분의 사이트 왼쪽에 게재한 모든 페이지를 목록으로 표시합니다.
+translation=여러분의 사이트 왼쪽에 게시한 모든 페이지를 목록으로 표시합니다.
 
 [plugins.publish.option-show-search]
 original=Show search bar
@@ -6708,11 +7308,11 @@ translation=검색바 표시
 
 [plugins.publish.option-show-search-description]
 original=Display a search bar that lets the visitors search pages, aliases, and headings on your site.
-translation=방문자가 사이트에 있는 페이지와 제목을 검색할 수 있도록 내비게이션 최상단에 검색바를 표시합니다.
+translation=방문자가 사이트에 있는 페이지, 별칭, 제목을 검색할 수 있는 검색바를 표시합니다.
 
 [plugins.publish.option-show-graph]
 original=Show graph view
-translation=그래프 화면 표시
+translation=그래프 뷰 표시
 
 [plugins.publish.option-show-graph-description]
 original=Display a small local graph on each page.
@@ -6736,7 +7336,7 @@ translation=각 페이지 끝에 백링크 영역을 표시합니다.
 
 [plugins.publish.option-sliding-window-mode]
 original=Stack pages
-translation=슬라이딩 창 사용
+translation=페이지 스택
 
 [plugins.publish.option-sliding-window-mode-description]
 original=Links will open next to the current page in the same window. Scroll horizontally to see stacked pages.
@@ -6800,7 +7400,7 @@ translation=뒤로
 
 [plugins.publish.label-publishing-to]
 original=Publishing to
-translation=다음 링크로 게재합니다: 
+translation=다음 링크로 게시합니다: 
 
 [plugins.publish.tooltip-switch-site]
 original=Switch site
@@ -6836,7 +7436,7 @@ translation=변경된 사항
 
 [plugins.publish.label-unchanged-files-already-published]
 original=Unchanged (select to unpublish)
-translation=변경 없음 (선택하여 삭제)
+translation=변경 없음 (선택하여 게시 취소)
 
 [plugins.publish.label-file-selected]
 original= selected
@@ -6860,11 +7460,11 @@ translation=신규
 
 [plugins.publish.button-publish]
 original=Publish
-translation=게재
+translation=게시
 
 [plugins.publish.msg-no-permission-to-publish-to-site]
 original=You do not have permissions to publish to the current site.
-translation=해당 사이트에 게재할 권한이 없습니다.
+translation=해당 사이트에 게시할 권한이 없습니다.
 
 [plugins.publish.msg-select-at-least-one-file]
 original=Please select at least one file.
@@ -6888,7 +7488,7 @@ translation=업로드 중
 
 [plugins.publish.label-status-to-publish]
 original=To publish
-translation=게재
+translation=게시
 
 [plugins.publish.label-status-to-delete]
 original=To delete
@@ -6896,7 +7496,7 @@ translation=삭제
 
 [plugins.publish.label-status-published]
 original=Published
-translation=게재 완료
+translation=게시 완료
 
 [plugins.publish.label-status-deleted]
 original=Deleted
@@ -6924,7 +7524,7 @@ translation=이곳에서 사이트를 방문할 수 있습니다:
 
 [plugins.publish.msg-something-went-wrong]
 original=Something went wrong.
-translation=오류가 발생했습니다. 자세한 내용은 개발자 콘솔을 확인해주세요.
+translation=오류가 발생했습니다.
 
 [plugins.publish.msg-network-error]
 original=A network error occurred.
@@ -6956,7 +7556,7 @@ translation=비밀번호
 
 [plugins.publish.option-password-desc]
 original=A hash of your password will be stored securely. Once the password is set, it cannot be revealed in plaintext.
-translation=비밀번호 해시가 안전하게 저장됩니다. 비밀번호가 한 번 설정되면 원본 텍스트로 해시를 볼 수 없게 됩니다.
+translation=비밀번호 해시가 안전하게 저장됩니다. 비밀번호가 한 번 설정되면 일반 텍스트로 다시 볼 수 없습니다.
 
 [plugins.publish.option-password-placeholder]
 original=Your password
@@ -7016,7 +7616,7 @@ translation=사용자 지정 URL
 
 [plugins.publish.option-custom-url-desc]
 original=Enter the URL of your custom site, do not include “www.”
-translation=사이트가 위치하게 될 URL 입니다.
+translation=사용자 지정 사이트의 URL을 입력하세요. “www.”는 포함하지 마세요.
 
 [plugins.publish.option-custom-url-redirect]
 original=Redirect to your custom domain
@@ -7040,11 +7640,11 @@ translation=사용자 지정 도메인 설정 가이드
 
 [plugins.publish.label-site-usage]
 original=You're using {{site}} out of your {{limit}}.
-translation=현재 {{limit}}개의 사이트 중 {{site}}개를 사용 중입니다.
+translation=사이트 사용량: {{site}} / {{limit}}
 
 [plugins.publish.button-add-more-sites]
 original=Add more sites
-translation=더 많은 사이트 구매
+translation=사이트 추가
 
 [plugins.publish.label-no-sites-bought]
 original=You haven't bought any sites.
@@ -7104,7 +7704,7 @@ translation=공동 작업 중단 확인
 
 [plugins.publish.label-leave-site-confirmation-details]
 original=This will remove this site from the list of sites shared with you. This action cannot be reverted.
-translation=이 사이트를 공유하는 사이트 목록에서 제거합니다. 이 작업은 되돌릴 수 없습니다.
+translation=이 사이트를 나에게 공유된 사이트 목록에서 제거합니다. 이 작업은 되돌릴 수 없습니다.
 
 [plugins.publish.label-leave-site-confirmation-details-2]
 original=Please contact the owner of the site if you wish to collaborate on this site again.
@@ -7112,7 +7712,7 @@ translation=해당 사이트에서 공동 작업을 다시 시작하고 싶다�
 
 [plugins.publish.button-leave]
 original=Leave
-translation=떠나기
+translation=나가기
 
 [plugins.publish.label-compare-with-live]
 original=Compare with live version
@@ -7123,11 +7723,11 @@ original=Use live version
 translation=라이브 버전 사용
 
 [plugins.publish.label-confirm-override]
-original=Confirm overriding local version
+original=Confirm overwriting local version
 translation=로컬 버전 덮어쓰기 확인
 
 [plugins.publish.label-confirm-override-1]
-original=Are you sure you want to override the local version?
+original=Are you sure you want to overwrite the local version?
 translation=정말로 로컬 버전을 덮어쓰시겠습니까?
 
 [plugins.publish.label-confirm-override-2]
@@ -7139,8 +7739,8 @@ original=Proceed
 translation=계속
 
 [plugins.publish.message-successfully-used-live-version]
-original=Successfully used live version to override your local version.
-translation=성공적으로 라이브 버전을 사용하고 로컬 버전을 덮어씌었습니다.
+original=Successfully overwrote your local version with the live version.
+translation=라이브 버전으로 로컬 버전을 덮어썼습니다.
 
 [plugins.publish.label-open-in-live-site]
 original=Open in live site
@@ -7152,7 +7752,7 @@ translation=파일 열기
 
 [plugins.publish.tooltip-manage-publish-filters]
 original=Manage publish filters
-translation=게재 필터 관리
+translation=게시 필터 관리
 
 [plugins.publish.option-included-folders]
 original=Included folders
@@ -7164,7 +7764,7 @@ translation=해당 폴더 아래에 있는 파일들은 변경 사항을 검토�
 
 [plugins.publish.option-currently-included-folders]
 original= These folders are currently included:
-translation=현재 포함되는 폴더:
+translation= 현재 포함되는 폴더:
 
 [plugins.publish.option-excluded-folders]
 original=Excluded folders
@@ -7172,15 +7772,15 @@ translation=제외되는 폴더
 
 [plugins.publish.option-excluded-folders-desc]
 original=Files under these folders won't show up when you review changes to publish. This setting takes priority over included folders above.
-translation=해당 폴더 아래에 있는 파일들은 게재 시 변경 사항을 검토할 때 나타나지 않습니다. 이 설정은 상단의 포함되는 폴더 설정보다 우선권을 가집니다.
+translation=해당 폴더 아래에 있는 파일들은 게시 시 변경 사항을 검토할 때 나타나지 않습니다. 이 설정은 상단의 포함되는 폴더 설정보다 우선권을 가집니다.
 
 [plugins.publish.label-number-of-folders-included]
 original=Obsidian Publish is currently including {{folders}}.
-translation=현재 Obsidian Publish가 {{folders}}개를 포함하고 있습니다.
+translation=현재 Obsidian Publish가 {{folders}}를 포함하고 있습니다.
 
 [plugins.publish.label-number-of-folders-excluded]
 original=Obsidian Publish is currently excluding {{folders}}.
-translation=현재 Obsidian Publish가 {{folders}}개를 제외하고 있습니다.
+translation=현재 Obsidian Publish가 {{folders}}를 제외하고 있습니다.
 
 [plugins.publish.label-manage-included-folders]
 original=Manage included folders
@@ -7252,7 +7852,7 @@ translation=새 레이아웃의 이름을 입력해주세요.
 
 [plugins.workspaces.msg-save-layout-success]
 original=Successfully saved layout “{{name}}”
-translation=레이아웃이 성공적으로 저장되었습니다.
+translation=“{{name}}” 레이아웃이 성공적으로 저장되었습니다.
 
 [plugins.workspaces.label-no-layout-found]
 original=No saved layout found.
@@ -7276,7 +7876,7 @@ translation=Obsidian Sync를 통해 파일을 동기화합니다.
 
 [plugins.sync.action-view-version-history]
 original=Open version history for the current file
-translation=버전 내역 보기
+translation=현재 파일의 버전 기록 열기
 
 [plugins.sync.action-setup-sync]
 original=Set up Sync
@@ -7284,7 +7884,7 @@ translation=동기화 설정하기
 
 [plugins.sync.menu-opt-view-version-history]
 original=Open version history
-translation=버전 내역 열기
+translation=버전 기록 열기
 
 [plugins.sync.action-view-sync-sidebar]
 original=Show Sync history
@@ -7300,7 +7900,7 @@ translation=더 불러오기
 
 [plugins.sync.label-show-diff]
 original=Show changes
-translation=diff 표시
+translation=변경 사항 표시
 
 [plugins.sync.label-copy-to-clipboard]
 original=Copy to clipboard
@@ -7308,7 +7908,7 @@ translation=클립보드에 복사
 
 [plugins.sync.label-restore-this-version]
 original=Restore
-translation=이 버전 복원
+translation=복원
 
 [plugins.sync.msg-already-latest-version]
 original=This version is already the latest version.
@@ -7380,7 +7980,7 @@ translation=버전 기록
 
 [plugins.sync.label-click-to-see-history]
 original=Click on a file to see its history.
-translation=버전 기록을 보려면 삭제된 파일을 클릭해주세요.
+translation=버전 기록을 보려면 파일을 클릭해주세요.
 
 [plugins.sync.label-create-remote-vault]
 original=Create remote vault
@@ -7512,7 +8112,7 @@ translation=보관함 삭제 확인
 
 [plugins.sync.label-confirm-delete-remote-vault-question]
 original=Are you sure you want to delete the remote vault "{{name}}"?
-translation=정말로 해당 원격 보관함을 삭제하시겠습니까?
+translation="{{name}}" 원격 보관함을 정말로 삭제하시겠습니까?
 
 [plugins.sync.label-confirm-delete-remote-vault-result]
 original=All data on our server, including version history, will be deleted. Your local files will stay intact.
@@ -7566,6 +8166,10 @@ translation=새 원격 보관함 생성하기
 original=Sync log
 translation=Sync 기록
 
+[plugins.sync.label-filter]
+original=Filter
+translation=필터
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=모두
@@ -7603,12 +8207,12 @@ original=Conflicting file sync service detected
 translation=충돌되는 파일 동기화 서비스가 감지되었습니다.
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=경고: 보관함이 외부 동기화 서비스 {{service}}(을)를 사용하는 것 같습니다. 해당 보관함에 Obsidian Sync를 사용할 경우 충돌로 인해 파일손상 및 데이터 손실이 발생할 수도 있습니다.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=이 폴더는 {{service}}에서 동기화 중인 것 같습니다. 이 폴더에 Obsidian Sync도 사용하면 충돌이나 데이터 손실이 발생할 수 있습니다.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=iCloud Drive를 사용하고 있다면, 문서와 폴더들이 iCloud 에 의해 동기화되고 있을 수도 있습니다. 이 경우 Obsidian Sync와 충돌될 수도 있습니다.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive가 문서 및 데스크탑 폴더를 동기화할 수 있으며, 이 경우 Obsidian Sync와 충돌할 수 있습니다.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -7636,7 +8240,7 @@ translation=동기화 상태
 
 [plugins.sync.option-sync-status-desc-paused]
 original=Obsidian Sync is currently paused.
-translation=현재 Obsidian Sync가 중지된 상태입니다.
+translation=현재 Obsidian Sync가 일시 중지된 상태입니다.
 
 [plugins.sync.option-sync-status-desc-running]
 original=Obsidian Sync is currently running.
@@ -7644,11 +8248,11 @@ translation=현재 Obsidian Sync가 실행 중입니다.
 
 [plugins.sync.option-device-name]
 original=Device name
-translation=장치 이름
+translation=기기 이름
 
 [plugins.sync.option-device-name-desc]
 original=This name will be displayed in the activity log. Leave empty to use the default name.
-translation=이 이름이 동기화 기록에 표시될 예정입니다. 기본 이름을 사용하려면 공백으로 둬주세요.
+translation=이 이름은 활동 기록에 표시됩니다. 기본 이름을 사용하려면 비워 두세요.
 
 [plugins.sync.button-resume]
 original=Resume
@@ -7656,7 +8260,7 @@ translation=재개
 
 [plugins.sync.button-pause]
 original=Pause
-translation=중지
+translation=일시 중지
 
 [plugins.sync.option-view-deleted-files]
 original=Deleted files
@@ -7668,7 +8272,7 @@ translation=삭제된 파일을 확인하고 복원합니다.
 
 [plugins.sync.option-sync-log]
 original=Activity log
-translation=동기화 활동
+translation=활동 기록
 
 [plugins.sync.option-sync-log-desc]
 original=View recent sync activities for debugging.
@@ -7700,11 +8304,11 @@ translation=복원 중...
 
 [plugins.sync.msg-restoring-complete]
 original=Restore complete: {{succeeded}} succeeded and {{failed}} failed.
-translation=`복원이 완료되었습니다: {{succeeded}}개 성공했고 {{failed}}개 실패했습니다.`
+translation=복원이 완료되었습니다: {{succeeded}}개 성공했고 {{failed}}개 실패했습니다.
 
 [plugins.sync.option-vault-size]
 original=Storage usage
-translation=보관함 크기
+translation=저장 공간 사용량
 
 [plugins.sync.option-vault-size-desc]
 original=You are using {{size}} out of {{limit}}
@@ -7732,7 +8336,7 @@ translation=큰 파일 보기
 
 [plugins.sync.msg-largest-files-desc]
 original=These are the remote files that are taking the most space. After deleting attachments, use the purge button to free up remote vault space.
-translation=다음은 대부분의 공간을 차지하고 있는 원격 파일들입니다. 첨부 파일을 삭제한 다음 퍼지 버튼을 눌러 원격 보관함의 공간을 비워보세요.
+translation=다음은 가장 많은 공간을 차지하고 있는 원격 파일들입니다. 첨부 파일을 삭제한 다음 영구 삭제 버튼을 눌러 원격 보관함의 공간을 비워보세요.
 
 [plugins.sync.button-upgrade-storage]
 original=Upgrade storage
@@ -7740,19 +8344,19 @@ translation=저장 공간 업그레이드하기
 
 [plugins.sync.button-purge-remote]
 original=Purge
-translation=퍼지
+translation=영구 삭제
 
 [plugins.sync.button-hide-my-changes]
 original=Hide my changes
-translation=변경 사항 숨기기
+translation=내 변경 사항 숨기기
 
 [plugins.sync.tooltip-purge-remote]
 original=Permanently purge deleted attachments from remote vault to save space.
-translation=공간 확보를 위해 원격 보관함에서 삭제된 첨부 파일을 영구적으로 퍼지합니다.
+translation=공간 확보를 위해 삭제된 첨부 파일을 원격 보관함에서 영구적으로 삭제합니다.
 
 [plugins.sync.msg-purge-complete]
 original=Purge complete.
-translation=퍼지가 완료되었습니다.
+translation=영구 삭제가 완료되었습니다.
 
 [plugins.sync.option-prevent-sleep]
 original=Prevent device sleep
@@ -7840,7 +8444,7 @@ translation=기본 설정
 
 [plugins.sync.option-sync-app-desc]
 original=Enable to sync editor settings, files & links settings, etc.
-translation=편집기 설정, 파일 및 링크 설정, 사용자 지정 단축키 등을 동기화하려면 활성화해주세요.
+translation=편집기 설정, 파일 및 링크 설정 등을 동기화하려면 활성화해주세요.
 
 [plugins.sync.option-sync-appearance]
 original=Appearance settings
@@ -7948,7 +8552,7 @@ translation=이번 주
 
 [plugins.sync.label-older]
 original=Older
-translation=오래된 순
+translation=이전 기록
 
 [plugins.sync.label-last-sync]
 original=Last sync
@@ -7972,7 +8576,7 @@ translation=제외되는 폴더 관리
 
 [plugins.sync.label-number-of-folders-excluded]
 original=Obsidian Sync is currently excluding {{folders}}.
-translation=현재 {{folders}}개의 폴더가 동기화에서 제외되었습니다.
+translation=현재 Obsidian Sync가 {{folders}}를 제외하고 있습니다.
 
 [plugins.sync.label-add-excluded-folder]
 original=Exclude a folder
@@ -7987,7 +8591,7 @@ original=Remove from excluded list
 translation=제외하는 목록에서 제거
 
 [plugins.sync.label-setup-connection]
-original=Setup connection
+original=Set up connection
 translation=연결 설정
 
 [plugins.sync.label-connecting-to-vault]
@@ -8011,7 +8615,7 @@ original=Start syncing
 translation=동기화 시작
 
 [plugins.sync.label-confirm-merge-vault]
-original=Confirm Merge Vault
+original=Confirm merge vault
 translation=보관함 병합 확인
 
 [plugins.sync.msg-vault-has-notes]
@@ -8048,7 +8652,7 @@ translation=보관함 공동 작업 중지 확인
 
 [plugins.sync.label-leave-vault-confirmation-details]
 original=This will remove this vault from the list of vaults shared with you. This action cannot be reverted.
-translation=이 보관함을 공유하는 보관함 목록에서 제거합니다. 이 작업은 되돌릴 수 없습니다.
+translation=이 보관함을 나에게 공유된 보관함 목록에서 제거합니다. 이 작업은 되돌릴 수 없습니다.
 
 [plugins.sync.label-leave-vault-confirmation-details-2]
 original=Please contact the owner of the vault if you wish to collaborate on this vault again.
@@ -8056,7 +8660,7 @@ translation=해당 보관함에서 공동 작업을 다시 시작하고 싶다�
 
 [plugins.sync.button-leave]
 original=Leave
-translation=떠나기
+translation=나가기
 
 [plugins.sync.msg-error-failed-to-fetch]
 original=Failed to load remote vaults.
@@ -8080,7 +8684,7 @@ translation=디버그 정보 복사
 
 [plugins.sync.button-email-support]
 original=Email support
-translation=이메일 지원
+translation=지원팀에 이메일 보내기
 
 [plugins.sync.label-sync-disconnected]
 original=Sync is not connected to a remote vault.
@@ -8104,7 +8708,7 @@ translation=원격 보관함에 이용할 수 있는 새 버전의 암호화가 
 
 [plugins.sync.label-migrate-remote-vault]
 original=Migrate remote vault
-translation=원격 보관함 이동시키기
+translation=원격 보관함 마이그레이션
 
 [plugins.sync.label-remote-vault-configuration]
 original=Remote vault configuration
@@ -8112,7 +8716,7 @@ translation=원격 보관함 설정
 
 [plugins.sync.button-migrate]
 original=Migrate
-translation=이동시키기
+translation=마이그레이션
 
 [plugins.sync.msg-recreate-remote-vault]
 original=This will delete your remote vault and recreate it with the latest encryption. Local files will not be affected, however your version history will be lost.
@@ -8120,7 +8724,7 @@ translation=현재 원격 보관함이 삭제되고 제일 최신인 암호화�
 
 [plugins.sync.label-confirm-migrate]
 original=Confirm vault migration
-translation=보관함 이동 확인하기
+translation=보관함 마이그레이션 확인
 
 [plugins.sync.msg-migrate-pre-confirmation-part1]
 original=To upgrade your encryption, all data in the vault will be re-uploaded to the Obsidian Sync servers using the new encryption method. This process will permanently delete all data encrypted with the old encryption, including the version history for your vault.
@@ -8136,7 +8740,7 @@ translation=업그레이드를 완료한 이후, 모든 기기를 업데이트�
 
 [plugins.sync.msg-migrate-confirmation]
 original=Migrating your vault may take some time. You will need to keep Obsidian active on this device to re-upload all your notes and attachments. It is best to do this on your primary device.
-translation=보관함을 이동시키는 작업이 어느 정도 시간을 소요할 수도 있습니다. 모든 노트와 첨부 파일들을 재업로드 하기 위해서 Obsidian을 켜둔 상태로 유지해야 합니다. 주로 사용하는 기기에서 하는 것이 가장 좋습니다.
+translation=보관함을 마이그레이션하는 데 어느 정도 시간이 걸릴 수 있습니다. 모든 노트와 첨부 파일들을 재업로드하기 위해서 이 기기에서 Obsidian을 켜둔 상태로 유지해야 합니다. 주로 사용하는 기기에서 하는 것이 가장 좋습니다.
 
 [plugins.sync.msg-proceed-prompt]
 original=Do you want to proceed?
@@ -8144,7 +8748,7 @@ translation=계속 진행하시겠습니까?
 
 [plugins.sync.msg-vault-migration-started]
 original=Vault migration in progress.
-translation=보관함 이동 진행 중.
+translation=보관함 마이그레이션 진행 중.
 
 [plugins.sync.msg-vault-migration-completed]
 original=Vault migration complete.
@@ -8172,18 +8776,18 @@ translation=파일 복원
 
 [plugins.file-recovery.desc]
 original=Restore recent snapshots to recover from accidental data loss. Snapshots are only saved for Markdown files.
-translation=예기치 않은 데이터 손실에서 복구하기 위해 최근 스냅샷을 복원할 수 있습니다. 스냅샷은 마크다운 파일에만 저장됩니다.
+translation=예기치 않은 데이터 손실에서 복구하기 위해 최근 스냅샷을 복원할 수 있습니다. 스냅샷은 Markdown 파일에만 저장됩니다.
 
 [plugins.file-recovery.action-open]
 original=Open local history
-translation=저장된 스냅샷 열기
+translation=로컬 기록 열기
 
 [plugins.file-recovery.option-interval]
 original=Snapshot interval
 translation=스냅샷 간격
 
 [plugins.file-recovery.option-interval-description]
-original=Minimal interval in minutes between two snapshots.
+original=Minimum interval in minutes between two snapshots.
 translation=두 개의 스냅샷 사이의 분 단위의 최소 간격.
 
 [plugins.file-recovery.option-keep]
@@ -8204,7 +8808,7 @@ translation=저장된 스냅샷을 보고 복원합니다.
 
 [plugins.file-recovery.button-view-history]
 original=View
-translation=뷰
+translation=보기
 
 [plugins.file-recovery.option-clear]
 original=Clear history
@@ -8223,11 +8827,11 @@ original=Are you sure you want to delete all snapshots? Files inside your vault 
 translation=모든 스냅샷을 삭제하시겠습니까? 스냅샷만 삭제됩니다. 보관함의 파일에는 영향을 주지 않습니다.
 
 [plugins.file-recovery.msg-clear-complete]
-original=Local history cleared.
+original=Snapshots cleared.
 translation=스냅샷이 지워졌습니다.
 
 [plugins.file-recovery.label-no-history-found]
-original=Snapshots found.
+original=No snapshots found.
 translation=스냅샷을 찾을 수 없습니다.
 
 [plugins.file-recovery.placeholder-choose-file]
@@ -8244,15 +8848,7 @@ translation=노트 작성기
 
 [plugins.note-composer.desc]
 original=Merge two notes or split one into two.
-translation=노트를 통합하고 분할하고 리팩토링합니다.
-
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=파일 병합 확인
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=두 파일을 병합하기 전에 확인 메세지를 띄웁니다.
+translation=두 노트를 병합하거나 하나의 노트를 둘로 분할합니다.
 
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
@@ -8287,8 +8883,8 @@ original=Merge current file with another file...
 translation=현재 파일을 다음 파일로 합치기...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=전체 파일을 다음으로 합치기...
+original=Merge file with...
+translation=다른 파일과 병합...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8902,65 @@ translation=최상단에 병합하기
 original=Select file to merge into...
 translation=병합할 파일 선택...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=파일 병합
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=노트 {{count}}개 병합
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=정말로 "{{file}}" 파일을 "{{destination}}"에 병합하시겠습니까? "{{file}}" 제목이 삭제됩니다.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=노트 병합
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=그 외 항목 {{count}}개는 건너뜁니다.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=그 외 항목 {{count}}개는 건너뜁니다.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=“{{file}}”에서 병합을 중단했습니다. 노트 {{total}}개 중 {{count}}개를 “{{destination}}”에 병합했습니다.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=“{{source}}”의 내용을 “{{destination}}”에 추가할까요?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=노트 {{count}}개의 내용을 “{{destination}}”에 추가할까요?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=‘병합’을 선택하면 원본 노트가 시스템 휴지통으로 이동합니다.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=‘병합’을 선택하면 원본 노트들을 시스템 휴지통으로 옮깁니다.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=‘병합’을 선택하면 원본 노트가 보관함의 “.trash” 폴더로 이동합니다.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=‘병합’을 선택하면 원본 노트들을 보관함의 “.trash” 폴더로 옮깁니다.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=‘병합’을 선택하면 원본 노트가 영구적으로 삭제됩니다.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=‘병합’을 선택하면 원본 노트들이 영구적으로 삭제됩니다.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=병합
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=새 노트로
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -8404,7 +9048,7 @@ translation=링크 주소 복사
 
 [plugins.web-viewer.action-bookmark-link]
 original=Bookmark link
-translation=북마크 링크
+translation=링크 북마크
 
 [plugins.web-viewer.action-search-for-query]
 original=Search for “{{query}}”
@@ -8420,11 +9064,11 @@ translation=복사
 
 [plugins.web-viewer.action-cut]
 original=Cut
-translation=자르기
+translation=잘라내기
 
 [plugins.web-viewer.action-paste]
 original=Paste
-translation=붙여놓기
+translation=붙여넣기
 
 [plugins.web-viewer.action-delete]
 original=Delete
@@ -8460,7 +9104,7 @@ translation=새로고침
 
 [plugins.web-viewer.action-bookmark-page]
 original=Bookmark page
-translation=북마크 페이지
+translation=페이지 북마크
 
 [plugins.web-viewer.action-open-default-browser]
 original=Open in default browser
@@ -8516,7 +9160,7 @@ translation=정확한 주소를 입력했는지 다시 확인해주세요.
 
 [plugins.web-viewer.action-reader-view]
 original=Reader view
-translation=리더 보기
+translation=읽기 모드
 
 [plugins.web-viewer.label-search-the-web]
 original=Search the web
@@ -8551,8 +9195,8 @@ original=Saved page folder
 translation=저장된 페이지 폴더
 
 [plugins.web-viewer.option-saved-markdown-desc]
-original=Websites saved as markdown will be placed here.
-translation=마크다운으로 저장된 웹사이트들이 이곳에 저장됩니다.
+original=Websites saved as Markdown will be placed here.
+translation=Markdown으로 저장된 웹사이트들이 이곳에 저장됩니다.
 
 [plugins.web-viewer.option-search-engine]
 original=Search engine
@@ -8560,7 +9204,7 @@ translation=검색 엔진
 
 [plugins.web-viewer.option-search-engine-desc]
 original=Search engine used when searching from the address bar.
-translation=검색바에서 검색할 때 사용할 검색 엔진.
+translation=주소 바에서 검색할 때 사용할 검색 엔진.
 
 [plugins.web-viewer.option-search-engine-custom]
 original=Custom search engine
@@ -8776,7 +9420,7 @@ translation=균등 배치
 
 [plugins.canvas.label-justify]
 original=Justify
-translation=일치
+translation=크기 일치
 
 [plugins.canvas.label-arrange]
 original=Arrange
@@ -8828,7 +9472,7 @@ translation=새롭게 생성되는 캔버스 파일이 이 폴더 아래에 나�
 
 [plugins.canvas.option-node-label]
 original=Show card names
-translation=카드 라벨 표시
+translation=카드 이름 표시
 
 [plugins.canvas.option-snap-to-grid]
 original=Snap to grid
@@ -8910,10 +9554,6 @@ translation=반복
 original=New canvas
 translation=새 캔버스
 
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=복제
-
 [plugins.canvas.action-remove]
 original=Remove
 translation=제거
@@ -8924,7 +9564,7 @@ translation=제목으로 좁히기...
 
 [plugins.canvas.action-narrow-block]
 original=Narrow to block...
-translation=블럭으로 좁히기...
+translation=블록으로 좁히기...
 
 [plugins.canvas.action-narrow-bases-view]
 original=Pin view...
@@ -8964,7 +9604,7 @@ translation=파일로 변환...
 
 [plugins.canvas.prompt-to-narrow]
 original=Type to find file, heading, or block
-translation=파일, 제목 또는 블럭을 찾으려면 입력하세요
+translation=파일, 제목 또는 블록을 찾으려면 입력하세요
 
 [plugins.canvas.label-enter-url]
 original=Enter URL
@@ -9124,7 +9764,7 @@ translation=베이스
 
 [plugins.bases.desc]
 original=Create custom views that let you edit, sort, and filter files using their properties.
-translation=노트 속성을 쿼리하여 베이스를 생성해보세요.
+translation=속성을 사용해 파일을 편집, 정렬, 필터링할 수 있는 사용자 지정 뷰를 만드세요.
 
 [plugins.bases.action-new-base]
 original=New base
@@ -9132,7 +9772,7 @@ translation=새 베이스
 
 [plugins.bases.action-add-property]
 original=Add "{{name}}" property
-translation=속성 추가하기
+translation="{{name}}" 속성 추가하기
 
 [plugins.bases.action-add-summary]
 original=Add "{{name}}" summary
@@ -9156,7 +9796,7 @@ translation=수식 삭제
 
 [plugins.bases.action-set-default-view]
 original=Default view
-translation=기본 보기
+translation=기본 뷰
 
 [plugins.bases.action-duplicate-view]
 original=Duplicate view
@@ -9172,7 +9812,7 @@ translation=요약 삭제
 
 [plugins.bases.action-export-c-s-v]
 original=Export CSV...
-translation=CSV 추출하기...
+translation=CSV로 내보내기...
 
 [plugins.bases.command-create-new]
 original=Create new base
@@ -9236,11 +9876,11 @@ translation=해당 뷰
 
 [plugins.bases.action-move-to-all-views]
 original=Move to all views
-translation=모든 보기로 이동
+translation=모든 뷰로 이동
 
 [plugins.bases.action-move-to-this-view]
 original=Move to this view
-translation=이 보기로 이동
+translation=이 뷰로 이동
 
 [plugins.bases.placeholder-search-property]
 original=Find or create...
@@ -9308,7 +9948,7 @@ translation=수식
 
 [plugins.bases.label-views]
 original=Views
-translation=보기
+translation=뷰
 
 [plugins.bases.label-sort]
 original=Sort
@@ -9356,15 +9996,15 @@ translation=다음 중 참인 것이 존재하지 않음
 
 [plugins.bases.label-where]
 original=where
-translation=where
+translation=조건
 
 [plugins.bases.label-or]
 original=or
-translation=or
+translation=또는
 
 [plugins.bases.label-and]
 original=and
-translation=and
+translation=그리고
 
 [plugins.bases.label-property-key]
 original=Property
@@ -9380,7 +10020,7 @@ translation=파일
 
 [plugins.bases.label-file-prop-name]
 original=file name
-translation=이름
+translation=파일 이름
 
 [plugins.bases.label-file-prop-base-name]
 original=file base name
@@ -9392,7 +10032,7 @@ translation=전체 파일 이름
 
 [plugins.bases.label-file-prop-path]
 original=file path
-translation=경로
+translation=파일 경로
 
 [plugins.bases.label-file-prop-folder]
 original=folder
@@ -9400,7 +10040,7 @@ translation=폴더
 
 [plugins.bases.label-file-prop-ext]
 original=file extension
-translation=확장자
+translation=파일 확장자
 
 [plugins.bases.label-file-prop-ctime]
 original=created time
@@ -9496,11 +10136,11 @@ translation=뷰 이름은 다음을 포함할 수 없습니다:
 
 [plugins.bases.msg-duplicate-view-name]
 original=View name already exists.
-translation=보기 이름이 이미 존재합니다.
+translation=뷰 이름이 이미 존재합니다.
 
 [plugins.bases.msg-empty-view-name]
 original=View name cannot be empty.
-translation=보기 이름은 비워 둘 수 없습니다.
+translation=뷰 이름은 비워 둘 수 없습니다.
 
 [plugins.bases.msg-filter-simple-unavailable]
 original=This filter cannot be represented by the simple filter builder.
@@ -9512,15 +10152,15 @@ translation=필터를 읽어들일 수 없습니다. 간단한 필터 빌더가 
 
 [plugins.bases.msg-error-invalid-properties-section]
 original=Invalid properties configuration.
-translation=유효하지 않는 속성 설정.
+translation=유효하지 않은 속성 설정.
 
 [plugins.bases.msg-error-invalid-property-config]
 original=Invalid property config for "{{ name }}".
-translation="{{ name }}" 에 유효하지 않는 속성 설정.
+translation="{{ name }}"의 속성 설정이 유효하지 않습니다.
 
 [plugins.bases.msg-error-register-view]
 original=Unable to add new Bases view "{{ viewId }}". A view with this ID already exists.
-translation="{{ viewID }}" 베이스 뷰를 추가하지 못했습니다. 이 ID를 가진 뷰가 이미 존재합니다.
+translation="{{ viewId }}" 베이스 뷰를 추가하지 못했습니다. 이 ID를 가진 뷰가 이미 존재합니다.
 
 [plugins.bases.msg-error-unable-to-parse]
 original=Unable to parse your base file:
@@ -9532,7 +10172,7 @@ translation="{{ view }}" 뷰를 찾을 수 없음
 
 [plugins.bases.msg-error-unknown-view-type]
 original=Unknown view type: {{ viewtype }}
-translation=알 수 없는 뷰 유형으로 뷰가 설정됨 {{ viewtype }}
+translation=알 수 없는 뷰 유형: {{ viewtype }}
 
 [plugins.bases.msg-error-unknown-property-type]
 original=Unknown property type: {{ type }}
@@ -9552,15 +10192,15 @@ translation="{{ key }}" 키는 반드시 {{ type }} 유형이어야 함
 
 [plugins.bases.msg-error-filter-type]
 original="filters" must be a string or an object
-translation="필터" 는 반드시 문자열이거나 객체이어야 함
+translation="filters"는 문자열 또는 객체여야 합니다.
 
 [plugins.bases.msg-error-filter-must-be-array]
 original="{{ conjunction }}" filter must be an array
 translation="{{ conjunction }}" 필터는 반드시 배열이어야 함
 
 [plugins.bases.msg-error-filter-allowed-keys]
-original="filters" may only have one of an "and", "or", or "not" keys.
-translation="필터" 는 "and", "or", or "not" 키중 하나만을 가질 수 있습니다.
+original="filters" may only have one of the keys "and", "or", or "not".
+translation="filters"는 "and", "or", "not" 키 중 하나만 가질 수 있습니다.
 
 [plugins.bases.msg-error-filter-failed-to-evaluate]
 original=Failed to evaluate a filter: {{ message }}
@@ -9575,16 +10215,16 @@ original=Failed to compute value of property "{{ key }}": {{ message }}
 translation=속성 "{{ key }}" 의 값을 계산하지 못함: {{ message }}
 
 [plugins.bases.msg-error-invalid-query-format]
-original=Query is an invalid format. It should be a YAML object.
+original=Query has an invalid format. It should be a YAML object.
 translation=쿼리문의 형태가 유효하지 않습니다. 쿼리문은 YAML 객체이어야 합니다.
 
 [plugins.bases.msg-error-view-invalid-format]
 original="view" items must be a YAML object, however item {{ index }} is not
-translation="뷰" 항목은 반드시 YAML 객체이어야 하지만 {{ index }} 항목은 그렇지 않음
+translation="view" 항목은 반드시 YAML 객체이어야 하지만 {{ index }} 항목은 그렇지 않음
 
 [plugins.bases.msg-error-view-name-invalid]
 original=Missing or invalid "name" in view {{ index }}
-translation=뷰 {{ index }} 에서 "이름"이 없거나 유효하지 않음
+translation={{ index }} 뷰에서 "name"이 없거나 값이 유효하지 않습니다.
 
 [plugins.bases.msg-error-view-missing-required-key]
 original="{{ key }}" is required in view "{{ viewName }}"
@@ -9592,11 +10232,11 @@ translation="{{ viewName }}" 뷰에서 "{{ key }}" 키가 필요함
 
 [plugins.bases.msg-error-view-incorrect-type]
 original="{{ key }}" must be a {{ type }} in view "{{ viewName }}"
-translation="{{ key }}" 는 반드시 "{{ viewName }}" 뷰의 {{ type }} 이어야 함
+translation="{{ viewName }}" 뷰의 "{{ key }}" 는 반드시 {{ type }} 유형이어야 함
 
 [plugins.bases.msg-error-view-incorrect-value-type]
 original="{{ key }}" values must all be of type {{ type }} in view "{{ viewName }}"
-translation="{{ key }}" 값들은 모두 반드시 "{{ viewName }}" 뷰의 {{ type }} 유형이어야 함
+translation="{{ viewName }}" 뷰의 "{{ key }}" 값들은 모두 반드시 {{ type }} 유형이어야 함
 
 [plugins.bases.msg-error-view-parsing-filters]
 original=Unable to parse filters in view "{{ viewName }}": {{ message }}
@@ -9608,7 +10248,7 @@ translation=수식에서 무한 루프가 감지됨
 
 [plugins.bases.msg-error-invalid-property]
 original=Invalid property
-translation=유효하지 않는 속성
+translation=유효하지 않은 속성
 
 [plugins.bases.msg-new-item-filtered]
 original=This note will be filtered out because it doesn't match your criteria
@@ -9844,11 +10484,11 @@ translation=모두 하이라이트하기
 
 [pdf.action-match-diacritics]
 original=Match diacritics
-translation=다이어크리틱 일치시키기
+translation=분음 부호 일치
 
 [pdf.action-whole-words]
 original=Whole words
-translation=완전한 단어들
+translation=단어 단위로
 
 [pdf.action-show-thumbnails]
 original=Thumbnails
@@ -9864,7 +10504,7 @@ translation=페이지를 목차에 표시하기
 
 [pdf.action-toggle-sidebar]
 original=Toggle sidebar
-translation=사이드바 활성화/비활성화
+translation=사이드바 열기/닫기
 
 [pdf.action-previous-page]
 original=Previous page
@@ -9916,15 +10556,15 @@ translation=페이지 {{page}}를 가리키는 링크 복사
 
 [pdf.msg-max-search-results]
 original={{current}} of over {{limit}} matches
-translation={{limit}}개 이상의 결과 중 {{current}}개 표시
+translation={{limit}}개 이상의 결과 중 {{current}}번째
 
 [pdf.msg-search-count]
 original={{current}} of {{total}} match
-translation={{total}}개 중 {{current}}개 일치함
+translation={{total}}개 중 {{current}}번째 결과
 
 [pdf.msg-search-count_plural]
 original={{current}} of {{total}} matches
-translation={{total}}개 중 {{current}}개 일치함
+translation={{total}}개 중 {{current}}번째 결과
 
 [pdf.msg-password-protected]
 original=This PDF is password protected
@@ -9964,7 +10604,7 @@ translation=사이드바 옵션
 
 [pdf.tooltip-display-options]
 original=Display options
-translation=옵션 표시
+translation=표시 옵션
 
 [pdf.label-adapt-to-theme]
 original=Adapt to theme
@@ -10000,7 +10640,7 @@ translation=목록
 
 [properties.types.option-unknown]
 original=Unknown
-translation=알수없음
+translation=알 수 없음
 
 [properties.types.option-text]
 original=Text
@@ -10044,7 +10684,7 @@ translation=체크박스
 
 [properties.value-suggestion.key-link-note]
 original=Type [[
-translation=유형 [[
+translation=[[ 입력
 
 [properties.value-suggestion.instruction-link-note]
 original=to link note
@@ -10112,7 +10752,7 @@ translation=유형 불일치
 
 [properties.label-change-property-type]
 original=Display as {{type}}?
-translation={{type}} 로써 표시할까요?
+translation={{type}}(으)로 표시할까요?
 
 [properties.label-change-property-type-desc]
 original=Your {{oldType}} data is not compatible. It will be adapted to fit the new format.
@@ -10128,15 +10768,15 @@ translation=행
 
 [table.action-row-after]
 original=Add row below
-translation=뒤에 행 추가하기
+translation=아래에 행 추가하기
 
 [table.action-column-after]
 original=Add column to the right
-translation=뒤에 열 추가하기
+translation=오른쪽에 열 추가하기
 
 [table.action-row-before]
 original=Add row above
-translation=앞에 행 추가하기
+translation=위에 행 추가하기
 
 [table.action-row-up]
 original=Move row up
@@ -10148,7 +10788,7 @@ translation=행 아래로 이동하기
 
 [table.action-column-before]
 original=Add column to the left
-translation=앞에 열 추가하기
+translation=왼쪽에 열 추가하기
 
 [table.action-column-left]
 original=Move column left
@@ -10174,6 +10814,10 @@ translation=행 제거하기
 original=Delete column
 translation=열 제거하기
 
+[table.action-delete-table]
+original=Delete table
+translation=표 삭제
+
 [table.action-align-left]
 original=Align left
 translation=왼쪽 정렬
@@ -10185,6 +10829,10 @@ translation=중앙 정렬
 [table.action-align-right]
 original=Align right
 translation=오른쪽으로 정렬
+
+[table.action-align-default]
+original=Reset column alignment
+translation=열 정렬 초기화
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10858,17 @@ translation=표: {{command}}
 original=Callout type
 translation=콜아웃 유형
 
+[callout.type.note]
+original=Note
+translation=참고
+
+[callout.type.summary]
+original=Summary
+translation=요약
+
 [callout.type.info]
 original=Info
 translation=정보
-
-[callout.type.important]
-original=Important
-translation=중요
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10885,14 @@ translation=질문
 [callout.type.warning]
 original=Warning
 translation=경고
+
+[callout.type.failure]
+original=Failure
+translation=실패
+
+[callout.type.danger]
+original=Danger
+translation=위험
 
 [callout.type.quote]
 original=Quote
@@ -10391,7 +11051,7 @@ original=Copy
 translation=복사
 
 [main.button-open-link]
-original=Open Link
+original=Open link
 translation=링크 열기
 
 [main.button-open-file]
@@ -10399,7 +11059,7 @@ original=Open this file
 translation=이 파일 열기
 
 [main.button-run-file]
-original=Run File
+original=Run file
 translation=파일 실행
 
 [main.external-link-title]
@@ -10471,8 +11131,8 @@ original=Unable to find a vault for the URL {{url}}
 translation=URL {{url}}에 해당하는 보관함을 찾을 수 없습니다
 
 [main.vault-in-install-folder-message]
-original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates
-translation=Obsidian의 설치 폴더는 Obsidian 업데이트 시 삭제되므로 이 폴더에 보관함을 저장할 수 없습니다
+original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates.
+translation=Obsidian이 업데이트될 때 설치 폴더가 삭제되므로, 이 폴더에 보관함을 저장할 수 없습니다.
 
 [main.vault-in-install-folder-title]
 original=This vault is inside Obsidian's installation folder

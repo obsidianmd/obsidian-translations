@@ -30,6 +30,26 @@ translation=דוגמה: תיקייה/הערה
 original=No file selected
 translation=לא נבחר קובץ
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=לא נבחרה תיקייה
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=צור תיקייה ״{{path}}״
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=לא ניתן ליצור את התיקייה ״{{path}}״.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=שם התיקייה לא יכול להתחיל בנקודה.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=שם התיקייה לא יכול להכיל אף אחד מהתווים הבאים: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=שינוי אפשרות זו דורש הפעלה מחדש כדי להיכנס לתוקף.
@@ -107,7 +127,7 @@ original=Inline title
 translation=כותרת מוטבעת
 
 [setting.editor.option-show-inline-title-description]
-original=Display the filename as an editable title inline with the file contents.
+original=Display the file name as an editable title inline with the file contents.
 translation=מציג את שם הקובץ ככותרת ניתנת לעריכה, המשולבת בתוכן הקובץ.
 
 [setting.editor.option-readable-line-length]
@@ -195,12 +215,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=תצוגת ברירת המחדל שבה נפתחת כרטיסיית Markdown חדשה.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=תצוגת עריכה
+original=Edit
+translation=עריכה
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=תצוגת קריאה
+original=Read
+translation=קריאה
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=מצב מקור
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +233,6 @@ translation=התמקד תמיד בכרטיסיות חדשות
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=כאשר אתה פותח קישור בכרטיסייה חדשה, עבור אליה מיד.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=מצב עריכה ברירת מחדל
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=מצב העריכה שבו תיפתח כרטיסייה חדשה כברירת מחדל.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=מצב מקור
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=תצוגה מקדימה חיה
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -236,7 +244,7 @@ translation=הצג מספרי שורות בשוליים.
 
 [setting.editor.option-indentation-guide]
 original=Indentation guides
-translation=מדריכי הזחה
+translation=קווי עזר להזחה
 
 [setting.editor.option-indentation-guide-description]
 original=Show vertical relationship lines between list items.
@@ -271,7 +279,7 @@ original=Convert pasted HTML to Markdown
 translation=המר HTML מודבק ל־Markdown
 
 [setting.editor.option-auto-convert-html-description]
-original=Automatically convert HTML to Markdown when pasting and drag-and-drop from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
+original=Automatically convert HTML to Markdown when pasting or dragging from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
 translation=המר אוטומטית HTML ל־Markdown בעת הדבקה וגרירה מדפי אינטרנט. השתמש ב־Ctrl/Cmd+Shift+V כדי להדביק ללא המרה.
 
 [setting.editor.option-vim-key-bindings]
@@ -284,7 +292,7 @@ translation=השתמש בקיצורי המקשים של Vim בעת עריכה.
 
 [setting.editor.option-vim-key-bindings-mobile]
 original=On mobile devices, this setting is per-device and is not synchronized through the config file.
-translation=במכשירים ניידים, הגדרה זו היא לכל מכשיר ואינה מסונכרנת דרך קובץ התצורה.
+translation=במכשירים ניידים, הגדרה זו נפרדת לכל מכשיר ואינה מסונכרנת דרך קובץ התצורה.
 
 [setting.editor.option-reindex-vault]
 original=Rebuild vault cache
@@ -364,7 +372,7 @@ translation=העבר לאשפה של המערכת
 
 [setting.file.option-choice-vault-trash]
 original=Move to Obsidian trash (.trash folder)
-translation=העבר לאשפה של Obsidian
+translation=העבר לאשפה של Obsidian (תיקיית .trash)
 
 [setting.file.option-choice-permanent-delete]
 original=Permanently delete
@@ -440,7 +448,7 @@ translation=היכן ימוקמו הערות חדשות שנוצרו.
 
 [setting.file.option-choice-vault-root]
 original=Vault folder
-translation=שורש כספת
+translation=תיקיית הכספת
 
 [setting.file.option-choice-current-folder]
 original=Same folder as current file
@@ -458,9 +466,21 @@ translation=תיקייה ליצירת הערות חדשות
 original=Newly created notes will appear in this folder.
 translation=הערות חדשות שנוצרו יופיעו בתיקייה זו.
 
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=תבנית ברירת מחדל להערות חדשות
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=התבנית משמשת בכל פעם שיוצרים הערה ריקה, למשל דרך הפקודה ״הערה חדשה״, סייר הקבצים, קנבס או קישורים להערות שעדיין לא קיימות. להערות יומיות ולהערות ייחודיות יש תבניות משלהן.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=קובץ התבנית ״{{template}}״ לא נמצא.
+
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
-translation=השתמש ב[[וויקילינקים]]
+translation=השתמש ב־[[Wikilinks]]
 
 [setting.file.option-use-wiki-links-description]
 original=Auto-generate Wikilinks for [[links]] and ![[images]] instead of Markdown links and images. Disable this option to generate Markdown links instead.
@@ -471,8 +491,8 @@ original=Show all file types
 translation=הצג את כל סוגי הקבצים
 
 [setting.file.option-show-unsupported-files-description]
-original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File Explorer and Quick Switcher.
-translation=הצג קבצים עם כל סיומת גם אם Obsidian לא יכול לפתוח אותם באופן מקורי, כך שתוכל לקשר אליהם ולראות אותם בסייר הקבצים ובמחליף המהיר.
+original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in the file explorer and Quick switcher.
+translation=הצג קבצים עם כל סיומת גם אם Obsidian לא יכול לפתוח אותם באופן מקורי, כך שתוכל לקשר אליהם ולראות אותם בסייר הקבצים ובמעבר המהיר.
 
 [setting.file.option-links]
 original=Links
@@ -480,7 +500,7 @@ translation=קישורים
 
 [setting.file.option-link-autocompleted-format]
 original=New link format
-translation=פורמט קישור חדש
+translation=פורמט לקישורים חדשים
 
 [setting.file.option-link-autocompleted-format-description]
 original=What links to insert when auto-generating internal links.
@@ -488,7 +508,7 @@ translation=אילו קישורים יש להוסיף בעת יצירה אוטו
 
 [setting.file.option-choice-shortest-linktext]
 original=Shortest path when possible
-translation=הדרך הקצרה ביותר כשאפשר
+translation=הנתיב הקצר ביותר כשאפשר
 
 [setting.file.option-choice-relative-path]
 original=Path from current file
@@ -504,7 +524,7 @@ translation=מיקום ברירת המחדל לקבצים מצורפים חדש�
 
 [setting.file.option-new-attachment-location-description]
 original=Where newly added attachments are placed.
-translation=היכן ממוקמים קבצים מצורפים שנוספו לאחרונה.
+translation=היכן ימוקמו קבצים מצורפים חדשים שנוספו.
 
 [setting.file.option-new-attachment-location-default]
 original=Attachments
@@ -535,8 +555,8 @@ original=Excluded files
 translation=קבצים מוחרגים
 
 [setting.file.option-excluded-files-desc]
-original=Excluded files will be hidden in Search, Graph View, and Unlinked Mentions, less noticeable in Quick Switcher and link suggestions.
-translation=קבצים מוחרגים יוסתרו בחיפוש, בתצוגת הגרף ובאזכורים לא מקושרים, ויהיו פחות בולטים במחליף המהיר ובהצעות קישור.
+original=Excluded files will be hidden in Search, Graph view, and Unlinked mentions, and less noticeable in Quick switcher and link suggestions.
+translation=קבצים מוחרגים יוסתרו בחיפוש, בתצוגת הגרף ובאזכורים לא מקושרים, ויהיו פחות בולטים במעבר המהיר ובהצעות קישור.
 
 [setting.file.label-add-excluded-filter]
 original=Add exclusion...
@@ -548,7 +568,7 @@ translation=לא נוספו החרגות.
 
 [setting.file.label-excluded-files-count]
 original={{count}} rule
-translation=כלל {{count}}
+translation={{count}} כלל
 
 [setting.file.label-excluded-files-count_plural]
 original={{count}} rules
@@ -660,7 +680,7 @@ translation=הגדר גופן למקומות כמו בלוקי קוד ו־frontm
 
 [setting.appearance.label-font-count]
 original={{count}} font
-translation=גופן {{count}}
+translation={{count}} גופן
 
 [setting.appearance.label-font-count_plural]
 original={{count}} fonts
@@ -720,7 +740,7 @@ translation=התאמה מהירה של גודל הגופן
 
 [setting.appearance.option-font-size-action-description]
 original=Adjust the font size using Ctrl + Scroll, or using the trackpad pinch-zoom gesture.
-translation=התאם את גודל הגופן באמצעות Ctrl + Scroll, או באמצעות תנועת צביטה־זום של משטח העקיבה.
+translation=התאם את גודל הגופן באמצעות Ctrl + גלילה, או באמצעות תנועת צביטה־זום של משטח העקיבה.
 
 [setting.appearance.option-themes]
 original=Themes
@@ -748,7 +768,19 @@ translation=תפריטי מערכת
 
 [setting.appearance.option-native-menus-desc]
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
-translation=תפריטים בכל האפליקציה יתאימו למערכת ההפעלה. הם לא יושפעו מהנושא שלך.
+translation=תפריטים בכל האפליקציה יתאימו למערכת ההפעלה. הם לא יושפעו מערכת הנושא שלך.
+
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=ממשק המערכת
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=השתמש בכפתורים, בתפריטים ובשדות החיפוש של iOS. ערכת הנושא לא תשפיע עליהם.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=השתמש בסרגלים, בתפריטים ובתיבות הדו־שיח של Android בצבעי ערכת הנושא שלך.
 
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
@@ -764,7 +796,7 @@ translation=ניהול אוסף קובצי ה-CSS להתאמת מראה האפל
 
 [setting.appearance.label-no-css-snippets-found]
 original=No CSS snippets found.
-translation=לא נמצאו קטעי CSS בתיקיית הקטעים.
+translation=לא נמצאו קטעי CSS.
 
 [setting.appearance.label-enabled-snippets-count]
 original={{count}} enabled
@@ -848,23 +880,23 @@ translation=בחר סמל מותאם אישית
 
 [setting.appearance.option-configure-ribbon]
 original=Ribbon menu configuration
-translation=הגדרת תפריט הסרט
+translation=הגדרת תפריט רצועת הכלים
 
 [setting.appearance.option-configure-ribbon-desc]
 original=Configure what commands appear in the ribbon menu.
-translation=הגדר אילו פקודות יופיעו בתפריט הסרט.
+translation=הגדר אילו פקודות יופיעו בתפריט רצועת הכלים.
 
 [setting.appearance.option-mobile-quick-ribbon-item]
 original=Quick access ribbon item
-translation=פריט סרט לגישה מהירה
+translation=פריט ברצועת הכלים לגישה מהירה
 
 [setting.appearance.option-mobile-quick-ribbon-item-desc]
 original=Choose the behavior of tapping the ribbon button in the navigation menu. By default, this will open a menu showing all your ribbon items.
-translation=בחר את ההתנהגות בעת הקשה על כפתור הסרט בתפריט הניווט. כברירת מחדל, פעולה זו תפתח תפריט המציג את כל פריטי הסרט שלך.
+translation=בחר את ההתנהגות בעת הקשה על כפתור רצועת הכלים בתפריט הניווט. כברירת מחדל, פעולה זו תפתח תפריט המציג את כל הפריטים ברצועת הכלים שלך.
 
 [setting.appearance.option-mobile-quick-ribbon-default]
 original=Open ribbon menu
-translation=פתח את תפריט הסרט
+translation=פתח את תפריט רצועת הכלים
 
 [setting.appearance.button-configure]
 original=Configure
@@ -872,7 +904,7 @@ translation=הגדר
 
 [setting.appearance.option-show-ribbon]
 original=Show ribbon
-translation=הצג סרט
+translation=הצג את רצועת הכלים
 
 [setting.appearance.option-show-ribbon-desc]
 original=Display vertical toolbar on the side of the window.
@@ -880,15 +912,15 @@ translation=הצג סרגל כלים אנכי בצד החלון.
 
 [setting.appearance.label-additional-ribbon-items]
 original=Other ribbon items
-translation=פריטי סרט אחרים
+translation=פריטים אחרים ברצועת הכלים
 
 [setting.appearance.label-modal-configuration]
 original=Ribbon menu
-translation=תפריט הסרט
+translation=תפריט רצועת הכלים
 
 [setting.appearance.label-modal-configuration-desc]
 original=Choose what items you want to be active in the ribbon. Drag and drop to change the order.
-translation=בחר אילו פריטים יהיו פעילים בסרט. גרור ושחרר כדי לשנות את הסדר.
+translation=בחר אילו פריטים יהיו פעילים ברצועת הכלים. גרור ושחרר כדי לשנות את הסדר.
 
 [setting.appearance.option-show-view-header]
 original=Show tab title bar
@@ -958,9 +990,9 @@ translation=פתח את ההגדרות בחלון נפרד במקום בתוך �
 original=Interface
 translation=ממשק
 
-[setting.interface.option-mobile]
-original=Mobile
-translation=נייד
+[setting.interface.option-controls]
+original=Controls
+translation=פקדים
 
 [setting.interface.option-advanced]
 original=Advanced
@@ -976,11 +1008,11 @@ translation=חיפוש מקשי קיצור
 
 [setting.hotkeys.option-search-desc]
 original=Showing {{count}} hotkey. 
-translation=מציג {{count}} מקש קיצור.
+translation=מציג {{count}} מקש קיצור. 
 
 [setting.hotkeys.option-search-desc_plural]
 original=Showing {{count}} hotkeys. 
-translation=מציג {{count}} מקשי קיצור.
+translation=מציג {{count}} מקשי קיצור. 
 
 [setting.hotkeys.prompt-filter]
 original=Filter...
@@ -1000,7 +1032,7 @@ translation=הכל
 
 [setting.hotkeys.label-show-conflicts]
 original=Conflicts
-translation=התנגשויות ({{count}})
+translation=התנגשויות
 
 [setting.hotkeys.label-show-unassigned]
 original=Unassigned
@@ -1013,6 +1045,14 @@ translation=מוקצים
 [setting.hotkeys.label-show-user-assigned]
 original=Assigned by me
 translation=שהקציתי
+
+[setting.hotkeys.label-filter]
+original=Filter
+translation=סינון
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=סינון לפי מקש קיצור
 
 [setting.hotkeys.label-no-results-found]
 original=No results found.
@@ -1040,7 +1080,7 @@ translation=ריק
 
 [setting.keychain.name]
 original=Keychain
-translation=Keychain
+translation=צרור מפתחות
 
 [setting.keychain.secrets]
 original=Secrets
@@ -1084,7 +1124,7 @@ translation=הזן את הסוד שלך.
 
 [setting.keychain.msg-never-accessed]
 original=Never accessed
-translation=מעולם לא ניגשו
+translation=מעולם לא נעשתה גישה
 
 [setting.keychain.msg-error-update-secret]
 original=Failed to update secret.
@@ -1158,10 +1198,6 @@ translation=כללי
 original=Commercial license
 translation=רישיון מסחרי
 
-[setting.about.label-license-key]
-original=License key
-translation=מפתח רישיון
-
 [setting.about.license-key-placeholder]
 original=Your license key...
 translation=מפתח הרישיון שלך...
@@ -1192,11 +1228,11 @@ translation=קרא את יומן השינויים.
 
 [setting.about.label-manual-update-required]
 original=To support the latest features and to receive the latest security patches, Obsidian needs a major installer update. You need to manually download and reinstall Obsidian.
-translation=כדי לתמוך בתכונות החדשות ביותר ולקבל את עדכוני האבטחה האחרונים, Obsidian זקוק לעדכון מתקין משמעותי. עליך להוריד ולהתקין מחדש את Obsidian באופן ידני.
+translation=כדי לתמוך בתכונות החדשות ביותר ולקבל את עדכוני האבטחה האחרונים, Obsidian זקוק לעדכון משמעותי של תוכנית ההתקנה. עליך להוריד ולהתקין מחדש את Obsidian באופן ידני.
 
 [setting.about.label-new-version-ready]
 original=A new version is ready to be installed. 
-translation=גרסה חדשה מוכנה להתקנה.
+translation=גרסה חדשה מוכנה להתקנה. 
 
 [setting.about.label-disabled-updates]
 original=Updates are disabled.
@@ -1270,6 +1306,50 @@ translation=שפה
 original=Change the display language.
 translation=שנה את שפת התצוגה.
 
+[setting.about.option-date-format]
+original=Date format
+translation=פורמט תאריך
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=בחירת אופן הצגת התאריכים ברחבי האפליקציה.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=ברירת מחדל (לפי הגדרות השפה והאזור)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=היום הראשון בשבוע
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=בחירת היום שבו מתחיל השבוע בלוחות השנה.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=ברירת מחדל ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=תצוגת שעה בתבנית 24 שעות
+
+[setting.about.option-digits]
+original=Digits
+translation=ספרות
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=בחירת הספרות להצגת תאריכים בשמות של הערות יומיות, בתבניות ובמקומות אחרים.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=ברירת מחדל ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=פורמטים
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=קבל גרסאות גישה מוקדמת
@@ -1288,7 +1368,7 @@ translation=האצת חומרה
 
 [setting.about.option-hw-acceleration-description]
 original=Turns on Hardware Acceleration, which uses your GPU to make Obsidian smoother.
-translation=מפעיל את האצת חומרה, המשתמשת ב־GPU שלך כדי להפוך את Obsidian לחלק יותר.
+translation=מפעיל את האצת החומרה, המשתמשת ב־GPU שלך כדי להפוך את Obsidian לחלק יותר.
 
 [setting.about.option-hw-acceleration-warning]
 original=If you turn this off, app performance will be severely degraded.
@@ -1324,7 +1404,11 @@ translation=מאמת...
 
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
-translation=רישיון לא חוקי:
+translation=רישיון לא חוקי: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=לא ניתן לאמת את הרישיון: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1348,7 +1432,7 @@ translation=אפליקציה
 
 [setting.about.label-add-own-language]
 original=Learn how to add a new language to Obsidian.
-translation=ראה כיצד להוסיף את השפה שלך ל־Obsidian.
+translation=ראה כיצד להוסיף שפה חדשה ל־Obsidian.
 
 [setting.account.name]
 original=Account
@@ -1359,7 +1443,7 @@ original=Your account
 translation=החשבון שלך
 
 [setting.account.option-your-account-desc]
-original=You're currently signed in as {{name}} ({{email}}).
+original=You're currently logged in as {{name}} ({{email}}).
 translation=אתה מחובר כעת בתור {{name}} ({{email}}).
 
 [setting.account.option-your-account-desc-no-login]
@@ -1442,13 +1526,17 @@ translation=הסיסמה לא יכולה להיות ריקה.
 original=Login failed, please double check your email and password.
 translation=ההתחברות נכשלה, אנא בדוק שוב את האימייל והסיסמה שלך.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=מתבצעת התחברות...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=ההרשמה נכשלה
 
 [setting.account.label-no-account]
 original=Don't have an account? 
-translation=אין לך חשבון?
+translation=אין לך חשבון? 
 
 [setting.account.link-sign-up-now]
 original=Sign up now
@@ -1466,6 +1554,46 @@ translation=קוד המאמת 2FA חייב להיות בן 6 ספרות.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=קוד 2FA שגוי, אנא בדוק שוב את אפליקציית המאמת שלך.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=כבוי בהתאם למדיניות הארגון שלך.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=נדרש לפי מדיניות הארגון שלך.
+
+[setting.policy.label-required]
+original=Required
+translation=נדרש
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=חסום
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=התוסף ״{{name}}״ אינו מותר לפי מדיניות הארגון שלך.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=גרסה {{version}} של התוסף ״{{name}}״ דורשת גרסה חדשה יותר של Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=אינו מותר לפי מדיניות הארגון שלך.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=התוסף ״{{name}}״ מנוהל בהתאם למדיניות הארגון שלך.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=לא ניתן להפעיל את התוסף ״{{name}}״ עד שהעותק של הארגון שלך יהיה זמין. לפרטים, פתח את ״הצג מידע על ניפוי באגים״.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=יש בעיה בעותק של התוסף הזה שבידי הארגון שלך. לפרטים, ראה {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=רשימת תוספים
@@ -1481,14 +1609,6 @@ translation=סנן תוספים לפי שם או תיאור.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=חיפוש תוספים...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=מושבת לפי מדיניות הארגון שלך.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=נדרש לפי מדיניות הארגון שלך.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1607,7 +1727,7 @@ original=Enabled plugins
 translation=תוספים מופעלים
 
 [setting.third-party-plugin.desc-enabled-plugins-debug]
-original=These plugins will be enabled when leaving Restricted Mode.
+original=These plugins will be enabled when leaving Restricted mode.
 translation=תוספים אלה יופעלו בעת יציאה ממצב מוגבל.
 
 [setting.third-party-plugin.label-trust-author]
@@ -1623,7 +1743,7 @@ original=If you obtained this vault from someone else, please note that plugins 
 translation=אם השגת את הכספת הזו ממישהו אחר, שים לב שתוספים ממקור לא ידוע עלולים להוות סיכוני אבטחה.
 
 [setting.third-party-plugin.label-trust-author-description-3]
-original=If you do not fully trust the author of this vault, we recommend staying in Restricted Mode, so the plugins in this vault do not run.
+original=If you do not fully trust the author of this vault, we recommend staying in Restricted mode, so the plugins in this vault do not run.
 translation=אם אינך סומך באופן מלא על המחבר של הכספת הזו, אנו ממליצים להישאר במצב מוגבל, כדי שהתוספים בכספת זו לא יפעלו.
 
 [setting.third-party-plugin.button-enable-plugins]
@@ -1631,12 +1751,8 @@ original=Trust author and enable plugins
 translation=סמוך על המחבר והפעל תוספים
 
 [setting.third-party-plugin.button-dont-trust-author]
-original=Browse vault in Restricted Mode
+original=Browse vault in Restricted mode
 translation=עיין בכספת במצב מוגבל
-
-[setting.third-party-plugin.placeholder-community-plugins]
-original=Search community plugins...
-translation=חפש תוספי קהילה...
 
 [setting.third-party-plugin.msg-failed-load-plugins]
 original=Failed to load community plugins.
@@ -1696,19 +1812,19 @@ translation=גרסה: {{version}}
 
 [setting.third-party-plugin.label-currently-installed-version]
 original= (currently installed: {{version}})
-translation=(מותקן כעת: {{version}})
+translation= (מותקן כעת: {{version}})
 
 [setting.third-party-plugin.label-by-author]
 original=By 
-translation=על ידי
+translation=על ידי 
 
 [setting.third-party-plugin.label-repository]
 original=Repository: 
-translation=מאגר:
+translation=מאגר: 
 
 [setting.third-party-plugin.label-last-update]
 original=Last update: 
-translation=העדכון האחרון:
+translation=העדכון האחרון: 
 
 [setting.third-party-plugin.tooltip-view-last-update]
 original=View the latest update
@@ -1734,14 +1850,6 @@ translation=מתקין את התוסף "{{name}}"...
 original=Failed to install plugin “{{name}}”.
 translation=התקנת התוסף "{{name}}" נכשלה.
 
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=התוסף „{{name}}” אינו מורשה לפי מדיניות הארגון שלך.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=אינו מורשה לפי מדיניות הארגון שלך.
-
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
 translation=התוסף "{{name}}" הותקן בהצלחה.
@@ -1763,8 +1871,8 @@ original=Reload plugins
 translation=טען מחדש תוספים
 
 [setting.third-party-plugin.msg-reloaded-third-party-plugins]
-original=Reloaded third-party plugins.
-translation=תוספים של צד שלישי נטענו מחדש.
+original=Reloaded community plugins.
+translation=התוספים הקהילתיים נטענו מחדש.
 
 [setting.third-party-plugin.label-uninstall]
 original=Uninstall
@@ -1804,7 +1912,7 @@ translation=כרגע מותקן לך {{count}} תוסף.
 
 [setting.third-party-plugin.label-currently-installed_plural]
 original=You currently have {{count}} plugins installed.
-translation=כרגע מותקנים לך {{count}} פלאגינים.
+translation=כרגע מותקנים לך {{count}} תוספים.
 
 [setting.third-party-plugin.msg-no-updates-found]
 original=No plugin updates found.
@@ -1816,7 +1924,7 @@ translation=נמצא {{count}} תוסף לעדכון.
 
 [setting.third-party-plugin.msg-updates-found_plural]
 original=Found {{count}} plugins to update.
-translation=נמצאו {{count}} פלאגינים לעדכון.
+translation=נמצאו {{count}} תוספים לעדכון.
 
 [setting.third-party-plugin.msg-update-plugin]
 original=Update to version {{version}}
@@ -1837,6 +1945,10 @@ translation=חפש תוספים מותקנים...
 [setting.third-party-plugin.show-installed-only]
 original=Show installed only
 translation=הצג מותקן בלבד
+
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=סינון
 
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
@@ -1864,11 +1976,11 @@ translation=תמוך בתוסף זה:
 
 [setting.third-party-plugin.label-search-summary]
 original=Showing {{pluginCount}}
-translation=מציג {{pluginCount}}:
+translation=מציג {{pluginCount}}
 
 [setting.third-party-plugin.label-by-popularity]
 original=Most downloaded
-translation=הנפוצים ביותר
+translation=הכי הרבה הורדות
 
 [setting.third-party-plugin.label-by-released]
 original=Recently released
@@ -1886,10 +1998,6 @@ translation=אלפביתי
 original=Updated {{time}}
 translation=עודכן {{time}}
 
-[setting.mobile-toolbar.name]
-original=Toolbar
-translation=סרגל כלים
-
 [setting.mobile-toolbar.option-configure-quick-action]
 original=Configure mobile Quick Action
 translation=הגדר פעולה מהירה לנייד
@@ -1905,10 +2013,6 @@ translation=הפעולה לא הוגדרה
 [setting.mobile-toolbar.button-configure]
 original=Configure
 translation=הגדר
-
-[setting.mobile-toolbar.placeholder-select-quick-action]
-original=Select Quick Action...
-translation=בחר פעולה מהירה...
 
 [setting.mobile-toolbar.quick-action-disabled]
 original=None
@@ -1932,31 +2036,31 @@ translation=הוסף תגית
 
 [setting.mobile-toolbar.option-heading]
 original=Toggle heading
-translation=החלף כותרת
+translation=החל/בטל כותרת
 
 [setting.mobile-toolbar.option-strikethrough]
 original=Toggle strikethrough
-translation=החלף קו חוצה
+translation=החל/בטל קו חוצה
 
 [setting.mobile-toolbar.option-highlight]
 original=Toggle highlight
-translation=החלף סימון
+translation=החל/בטל סימון
 
 [setting.mobile-toolbar.option-code]
 original=Toggle code
-translation=החלף קוד
+translation=החל/בטל קוד
 
 [setting.mobile-toolbar.option-blockquote]
 original=Toggle blockquote
-translation=החלף ציטוט
+translation=החל/בטל ציטוט
 
 [setting.mobile-toolbar.option-inline-math]
 original=Toggle inline math
-translation=החלף מתמטיקה מוטבעת
+translation=החל/בטל מתמטיקה מוטבעת
 
 [setting.mobile-toolbar.option-math-block]
 original=Toggle math block
-translation=החלף בלוק מתמטי
+translation=החל/בטל בלוק מתמטי
 
 [setting.mobile-toolbar.option-markdown-link]
 original=Add Markdown link
@@ -1964,11 +2068,11 @@ translation=הוסף קישור Markdown
 
 [setting.mobile-toolbar.option-bullet-list]
 original=Toggle bullet list
-translation=החלף רשימת תבליטים
+translation=החל/בטל רשימת תבליטים
 
 [setting.mobile-toolbar.option-numbered-list]
 original=Toggle numbered list
-translation=החלף רשימה ממוספרת
+translation=החל/בטל רשימה ממוספרת
 
 [setting.mobile-toolbar.option-indent-list]
 original=Indent list item
@@ -2012,7 +2116,71 @@ translation=עבור לשורה האחרונה
 
 [setting.mobile-toolbar.option-toggle-keyboard]
 original=Toggle keyboard
-translation=החלף מקלדת
+translation=הצג/הסתר מקלדת
+
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=מקלדת עיצוב
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=מקלדת בלוקים
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=מקלדת המערכת
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=שורה חדשה
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=מחיקה לאחור
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=בחר
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=בחר בלוק
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=בטל את כל הבחירות
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=הועתק
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=צבע סימון
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=שפת בלוק הקוד
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=טקסט רגיל
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=שפות נוספות
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=הוסף {{count}} תמונה
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=הוסף {{count}} תמונות
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=כל התמונות
 
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
@@ -2020,11 +2188,39 @@ translation=הגדר את סרגל הכלים לנייד
 
 [setting.mobile-toolbar.option-added-options]
 original=Added options
-translation=נוספו אפשרויות
+translation=אפשרויות שנוספו
 
-[setting.mobile-toolbar.option-more-toolbar-options]
-original=More toolbar options
-translation=אפשרויות נוספות של סרגל כלים
+[setting.mobile-toolbar.label-more-commands]
+original=More commands
+translation=פקודות נוספות
+
+[setting.mobile-toolbar.option-configure-navbar-desc]
+original=Choose the buttons along the bottom of the screen.
+translation=בחר את הכפתורים שיופיעו בתחתית המסך.
+
+[setting.mobile-toolbar.label-defaults]
+original=Defaults
+translation=ברירות מחדל
+
+[setting.mobile-toolbar.option-editor-toolbar]
+original=Editor toolbar
+translation=סרגל הכלים של העורך
+
+[setting.mobile-toolbar.option-configure-toolbar-buttons-desc]
+original=Choose the buttons above the keyboard.
+translation=בחר את הכפתורים שיופיעו מעל המקלדת.
+
+[setting.mobile-toolbar.option-contextual-options]
+original=Contextual options
+translation=אפשרויות לפי הקשר
+
+[setting.mobile-toolbar.option-editor-commands]
+original=Editor commands
+translation=פקודות העורך
+
+[setting.mobile-toolbar.option-pull-down-command]
+original=Quick Action
+translation=פעולה מהירה
 
 [setting.mobile-toolbar.option-attach]
 original=Insert attachment
@@ -2034,9 +2230,145 @@ translation=הכנס קובץ מצורף
 original=Take photo
 translation=צלם תמונה
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=בחר קובץ
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=מצלמה
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=תמונות
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=קבצים
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=ציור
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=סריקה
+
+[setting.mobile-toolbar.option-attach-menu-audio]
+original=Audio
+translation=אודיו
+
+[setting.mobile-toolbar.action-cancel-dictation]
+original=Cancel dictation
+translation=בטל הכתבה
+
+[setting.mobile-toolbar.option-dictation-keep]
+original=Keep
+translation=שמור
+
+[setting.mobile-toolbar.option-dictation-keep-both]
+original=Audio and transcription
+translation=אודיו ותמלול
+
+[setting.mobile-toolbar.option-dictation-keep-text]
+original=Transcription only
+translation=תמלול בלבד
+
+[setting.mobile-toolbar.option-dictation-keep-audio]
+original=Audio only
+translation=אודיו בלבד
+
+[setting.mobile-toolbar.msg-dictation-quick-capture]
+original=Quick Capture is recording. Stop it to dictate.
+translation=לכידה מהירה מקליטה כעת. עצור אותה כדי להכתיב.
+
+[setting.mobile-toolbar.msg-dictation-permission]
+original=Obsidian needs microphone access to dictate.
+translation=ל־Obsidian דרושה גישה למיקרופון לצורך הכתבה.
+
+[setting.mobile-toolbar.msg-dictation-failed]
+original=Failed to start dictation.
+translation=הפעלת ההכתבה נכשלה.
+
+[setting.mobile-toolbar.msg-dictation-stopped]
+original=Dictation stopped.
+translation=ההכתבה נעצרה.
+
+[setting.mobile-toolbar.label-dictating]
+original=Dictating
+translation=מכתיב
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=עט
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=טוש
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=מחק
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=דק
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=בינוני
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=עבה
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=צבע
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=שחור
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=שמירה כ־PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=לא ניתן לשמור את הציור
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=לא ניתן לשמור את הסריקה
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=לא ניתן לפתוח את הסורק
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=לבטל את הציור בלי לשמור אותו?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=לא לשמור
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=שמירה כתמונה
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=שמירה כתמונות
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=החלפת מצלמה
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=אין מצלמה זמינה.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=כדי לצלם תמונה, יש לאפשר גישה למצלמה בהגדרות.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2070,6 +2402,14 @@ translation=החלף
 original=Replace all
 translation=החלף הכל
 
+[editor.search.label-find-mode]
+original=Find or replace
+translation=חיפוש או החלפה
+
+[editor.search.label-mode-replace]
+original=Find and replace
+translation=חיפוש והחלפה
+
 [editor.link-suggestion.label-link-heading]
 original=to link heading
 translation=כדי לקשר לכותרת
@@ -2101,6 +2441,10 @@ translation=גודל תמונה: רוחב {{size}}px
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=הערת שוליים חדשה...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=הערת שוליים
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2152,7 +2496,7 @@ translation=ייצוא ל־PDF
 
 [editor.print-modal.caption]
 original=Export “{{filename}}” to PDF with the settings below.
-translation=ייצא את "{{filename}}" ל־PDF עם ההגדרה למטה.
+translation=ייצא את "{{filename}}" ל־PDF עם ההגדרות למטה.
 
 [editor.print-modal.setting-page-size]
 original=Page size
@@ -2202,6 +2546,10 @@ translation=פתח קישור
 original=Search tag
 translation=חפש תגית
 
+[interface.find]
+original=Find
+translation=חיפוש
+
 [interface.embed-cannot-find]
 original=Cannot find:
 translation=לא נמצא:
@@ -2225,6 +2573,22 @@ translation=הרחב
 [interface.sidebar-collapse]
 original=Collapse
 translation=כווץ
+
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=הרחבת סרגל הצד השמאלי
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=צמצום סרגל הצד השמאלי
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=הרחבת סרגל הצד הימני
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=צמצום סרגל הצד הימני
 
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
@@ -2282,6 +2646,10 @@ translation=נהל כספות...
 original=Help
 translation=עזרה
 
+[interface.navigation]
+original=Navigation
+translation=ניווט
+
 [interface.settings]
 original=Settings
 translation=הגדרות
@@ -2291,15 +2659,19 @@ original=Drag to rearrange
 translation=גרור כדי לסדר מחדש
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=מצב תצוגת ברירת המחדל שונה לתצוגת קריאה.
+original=Switched default view for new tabs to Read.
+translation=תצוגת ברירת המחדל לכרטיסיות חדשות שונתה לקריאה.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=מצב תצוגת ברירת המחדל שונה לתצוגת עריכה.
+original=Switched default view for new tabs to Edit.
+translation=תצוגת ברירת המחדל לכרטיסיות חדשות שונתה לעריכה.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=תצוגת ברירת המחדל לכרטיסיות חדשות שונתה למצב מקור.
 
 [interface.msg-upgrade-installer]
-original=To use this feature, please re-install with latest installer available from our website.
+original=To use this feature, please reinstall using the latest installer available from our website.
 translation=כדי להשתמש בתכונה זו, אנא התקן מחדש עם תוכנית ההתקנה העדכנית ביותר שזמינה מהאתר שלנו.
 
 [interface.msg-slow-boot]
@@ -2338,6 +2710,10 @@ translation=לא ניתן להעתיק ללוח שלך
 original=Filter...
 translation=סינון...
 
+[interface.prompt-search]
+original=Search...
+translation=חיפוש...
+
 [interface.msg-codeblock-render-error]
 original=Encountered an error while rendering code block.
 translation=אירעה שגיאה בעת עיבוד בלוק קוד.
@@ -2364,7 +2740,7 @@ translation=מחק
 
 [interface.msg-indexing]
 original=Indexing vault...
-translation=Obsidian מוסיף את הכספת שלך לאינדקס...\nזה אמור לקרות רק פעם אחת.\nייתכן שחלק מהפונקציונליות לא תהיה זמינה עד להשלמת פעולה זו.
+translation=מוסיף את הכספת לאינדקס...
 
 [interface.msg-indexing-desc]
 original=Some functionality may not be available until this is complete.
@@ -2384,14 +2760,14 @@ translation=נדרש IndexedDB עבור תכונה זו, אך הוא מושבת 
 
 [interface.msg-indexed-db-i-o-s]
 original=If you are using iOS in Lockdown Mode, please exclude Obsidian from the "Configure Web Browsing" setting of Lockdown Mode.
-translation=אם אתם משתמשים ב־iOS במצב Lockdown, אנא החריגו את Obsidian מההגדרה "Configure Web Browsing" של מצב Lockdown.
+translation=אם אתה משתמש ב־iOS במצב Lockdown, אנא החרג את Obsidian מההגדרה "Configure Web Browsing" של מצב Lockdown.
 
 [interface.label-enter-to-create]
 original=Enter to create
 translation=הקש Enter כדי ליצור
 
 [interface.label-update-available]
-original=Update Available
+original=Update available
 translation=עדכון זמין
 
 [interface.label-debug-info]
@@ -2418,9 +2794,25 @@ translation=ניהול
 original=New tab
 translation=כרטיסייה חדשה
 
+[interface.label-menu]
+original=Menu
+translation=תפריט
+
+[interface.label-commands]
+original=Commands
+translation=פקודות
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=לא נמצאו פריטים בתפריט.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=חיפוש בתפריט...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
-translation=הסתר סרט
+translation=הסתר את רצועת הכלים
 
 [interface.msg-tab-busy]
 original=This tab is currently busy, please try again later
@@ -2508,7 +2900,7 @@ translation=קוד
 
 [interface.formatting.toggle-comments]
 original=Comment
-translation=הערה
+translation=הערה נסתרת
 
 [interface.formatting.toggle-highlight]
 original=Highlight
@@ -2554,6 +2946,34 @@ translation=נקה עיצוב
 original=Quote
 translation=ציטוט
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=בחירת תאריך
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=בחירת שעה
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=החודש הקודם
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=החודש הבא
+
+[interface.date-picker.button-today]
+original=Today
+translation=היום
+
+[interface.date-picker.button-now]
+original=Now
+translation=עכשיו
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=נקה
+
 [interface.empty-state.empty]
 original=Empty
 translation=ריק
@@ -2587,7 +3007,7 @@ original=The plugin that created this tab ({{type}}) has gone away.
 translation=התוסף שיצר את הכרטיסייה הזו ({{type}}) נעלם
 
 [interface.release-notes.tab-title]
-original=Release Notes {{version}}
+original=Release notes {{version}}
 translation=הערות גרסה {{version}}
 
 [interface.release-notes.msg-missing-release-notes]
@@ -2616,7 +3036,7 @@ translation=תצוגה נוכחית: קריאה
 
 [interface.menu.ribbon]
 original=Ribbon
-translation=סרט
+translation=רצועת כלים
 
 [interface.menu.left-sidebar]
 original=Left sidebar
@@ -2646,9 +3066,13 @@ translation=לחץ {{key}}+C כדי להעתיק את המקור
 original=Find...
 translation=חפש...
 
-[interface.menu.replace]
-original=Replace...
-translation=החלף...
+[interface.menu.find-in-note]
+original=Find in note
+translation=חיפוש בהערה
+
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=העתק כ־Markdown
 
 [interface.menu.edit]
 original=Edit
@@ -2715,16 +3139,24 @@ original=Link with tab...
 translation=קישור עם כרטיסייה...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=מצב מקור
+original=Source
+translation=מקור
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=תצוגת קריאה
+original=Read
+translation=קריאה
 
 [interface.menu.add-property]
 original=Add file property
 translation=הוסף מאפיין קובץ
+
+[interface.menu.add-property-short]
+original=Property
+translation=מאפיין
+
+[interface.menu.move]
+original=Move
+translation=העבר
 
 [interface.menu.delete]
 original=Delete
@@ -2733,6 +3165,14 @@ translation=מחק
 [interface.menu.delete-file]
 original=Delete file
 translation=מחק קובץ
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=צור עותק
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=שכפול
 
 [interface.menu.create-file]
 original=Create this file
@@ -2753,6 +3193,10 @@ translation=פתח ימינה
 [interface.menu.copy-url]
 original=Copy URL
 translation=העתק כתובת אתר
+
+[interface.menu.copy-link]
+original=Copy link
+translation=העתק קישור
 
 [interface.menu.copy]
 original=Copy
@@ -2875,7 +3319,7 @@ original=Open vault from Obsidian Sync
 translation=פתח כספת מ־Obsidian Sync
 
 [interface.start-screen.option-connect-obsidian-sync-description]
-original=Set up a synced vault with existing remote vault.
+original=Set up a synced vault with an existing remote vault.
 translation=הגדר כספת מסונכרנת עם כספת מרוחקת קיימת.
 
 [interface.start-screen.option-new-vault-name]
@@ -2890,13 +3334,25 @@ translation=בחר שם לכספת המדהימה שלך.
 original=Location
 translation=מיקום
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=בחר היכן למקם את הכספת החדשה שלך.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=הגדרות ברירת מחדל
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=הכספת החדשה שלך תוצב ב:
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=הגדרות מכספת קיימת
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=הכספת תיפתח עם הגדרות ברירת המחדל, ללא תוספים או ערכות נושא.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=הגדרות, תוספים, ערכות נושא, קטעי CSS ומקשי קיצור יועתקו. כרטיסיות פתוחות וסימניות לא יועתקו.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=לא ניתן היה להעתיק חלק מההגדרות מהכספת האחרת. הכספת הזו נפתחה עם ההגדרות שהועתקו בהצלחה.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2936,7 +3392,7 @@ translation=שם הכספת שונה בהצלחה.
 
 [interface.start-screen.option-move-vault]
 original=Move vault...
-translation=הזז את הכספת...
+translation=העבר את הכספת...
 
 [interface.start-screen.msg-move-select-dest]
 original=Select destination folder
@@ -2982,21 +3438,29 @@ translation=התחבר
 original=Create
 translation=צור
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=יצירת כספת
+
 [interface.start-screen.button-back]
 original=Back
 translation=חזור
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=שם הכספת לא יכול להיות ריק.
+original=Enter a name for the vault.
+translation=יש להזין שם לכספת.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=שם הכספת אינו יכול להסתיים בנקודה.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=תיקייה בשם הזה כבר קיימת במיקום הזה.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=אנא בחר תיקייה חוקית.
+original=Choose a folder for the vault.
+translation=יש לבחור תיקייה לכספת.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3015,7 +3479,7 @@ original=Can't remove a currently open vault.
 translation=לא ניתן להסיר כספת פתוחה כעת.
 
 [interface.start-screen.option-get-help]
-original=Get Help
+original=Get help
 translation=עזרה
 
 [interface.start-screen.option-user-email]
@@ -3035,12 +3499,12 @@ original=Your password...
 translation=הסיסמה שלך...
 
 [interface.start-screen.button-sign-in]
-original=Sign in
+original=Log in
 translation=התחבר
 
 [interface.start-screen.button-setup]
-original=Setup
-translation=הגדרה
+original=Set up
+translation=הגדר
 
 [interface.start-screen.option-connect-vault-desc]
 original=Create a synced vault on this device.
@@ -3136,14 +3600,14 @@ translation=מציע את האבטחה החזקה ביותר, אך מחייב א
 
 [interface.start-screen.mobile.option-encryption-managed]
 original=Standard encryption
-translation=הצפנה סטנדרטית
+translation=הצפנה רגילה
 
 [interface.start-screen.mobile.option-encryption-managed-desc]
 original=Uses a key managed by Obsidian to protect your data in transit and on our servers.
 translation=משתמש במפתח שמנוהל על־ידי Obsidian כדי להגן על הנתונים שלך בזמן העברה ועל השרתים שלנו.
 
 [interface.start-screen.mobile.label-sync-settings]
-original=Sync Settings
+original=Sync settings
 translation=הגדרות סנכרון
 
 [interface.start-screen.mobile.label-sync-settings-desc]
@@ -3155,7 +3619,7 @@ original=Start syncing
 translation=התחל סנכרון
 
 [interface.start-screen.mobile.label-sign-in-or-sign-up]
-original=Create an Obsidian account or sign in
+original=Create an Obsidian account or log in
 translation=צור חשבון Obsidian או התחבר
 
 [interface.start-screen.mobile.option-sign-up]
@@ -3163,24 +3627,24 @@ original=Sign up
 translation=הרשמה
 
 [interface.start-screen.mobile.option-sign-in]
-original=Sign in
+original=Log in
 translation=התחברות
 
 [interface.start-screen.mobile.button-resend-email]
-original=Re-send email
+original=Resend email
 translation=שלח מחדש אימייל
 
 [interface.start-screen.mobile.label-remote-vault-options]
-original=You have existing Sync vaults
-translation=יש לך כספות Sync קיימות
+original=You have existing remote vaults
+translation=יש לך כספות מרוחקות קיימות
 
 [interface.start-screen.mobile.label-remote-vault-options-desc]
-original=Do you want to create a new vault or connect to an existing synced vault?
-translation=האם ברצונך ליצור כספת חדשה או להתחבר לכספת מסונכרנת קיימת?
+original=Do you want to create a new vault or connect to an existing remote vault?
+translation=האם ברצונך ליצור כספת חדשה או להתחבר לכספת מרוחקת קיימת?
 
 [interface.start-screen.mobile.option-remote-create]
-original=Create new Sync vault
-translation=צור כספת Sync חדשה
+original=Create new remote vault
+translation=צור כספת מרוחקת חדשה
 
 [interface.start-screen.mobile.option-remote-choose]
 original=Choose an existing vault
@@ -3239,8 +3703,8 @@ original=Choose a server region near you to make syncing faster.
 translation=בחר אזור שרת קרוב אליך כדי להפוך את הסנכרון למהיר יותר.
 
 [interface.start-screen.mobile.label-encryption-key]
-original=Encryption key
-translation=מפתח הצפנה
+original=Encryption password
+translation=סיסמת הצפנה
 
 [interface.start-screen.mobile.label-encryption-key-help]
 original=This password cannot be changed later. If you forget your password, any remote data on Sync servers will be inaccessible forever.
@@ -3263,7 +3727,7 @@ original=Your account **{{email}}** has existing vaults you can connect to.
 translation=לחשבון שלך **{{email}}** יש כספות קיימות שאפשר להתחבר אליהן.
 
 [interface.start-screen.mobile.label-sign-in]
-original=Sign in to your Obsidian account
+original=Log in to your Obsidian account
 translation=התחבר לחשבון Obsidian שלך
 
 [interface.start-screen.mobile.label-forgot-password]
@@ -3371,7 +3835,7 @@ original=Other syncing methods
 translation=שיטות סנכרון אחרות
 
 [interface.start-screen.mobile.label-sync-other-desc]
-original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced set up.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
+original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced setup.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
 translation=Obsidian תומך רשמית בשתי שיטות סנכרון: **Obsidian Sync** ו־**iCloud**.\nעם זאת, מכיוון ש־Obsidian נותן לך שליטה על הנתונים שלך, יש אפשרויות סנכרון נוספות שבהן ניתן להשתמש.\nאפשרויות אלו כוללות תוספים של צד שלישי וכלים אחרים שעשויים לדרוש הגדרה מתקדמת יותר.\nכדי להשתמש בשיטת סנכרון חלופית, **צור כספת** ופעל לפי ההנחיות שמסופקות על ידי התוסף או ספק הסנכרון של צד שלישי.
 
 [interface.start-screen.mobile.label-email-entry]
@@ -3403,7 +3867,7 @@ original=Your vault is on a different iCloud account than the one you are curren
 translation=הכספת שלך נמצאת בחשבון iCloud אחר מזה שאליו אתה מחובר כעת במכשיר זה.
 
 [interface.start-screen.mobile.icloud-missing-reason2]
-original=Your vault is not stored on the top-level Obsidian folder of your iCloud Drive.
+original=Your vault is not stored in the top-level Obsidian folder of your iCloud Drive.
 translation=הכספת שלך אינה מאוחסנת בתיקיית Obsidian ברמה העליונה של iCloud Drive.
 
 [interface.start-screen.mobile.i-cloud-unsupported]
@@ -3479,7 +3943,7 @@ original=Disabled
 translation=מושבתים
 
 [interface.start-screen.mobile.label-slow-community-plugins]
-original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try restricted mode.
+original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try Restricted mode.
 translation=טעינת התוספים הקהילתיים ארכה {{seconds}} שניות בפעם האחרונה. אם פתיחת הכספת איטית, כדאי לנסות מצב מוגבל.
 
 [interface.start-screen.mobile.label-open-incomplete]
@@ -3487,7 +3951,7 @@ original=This vault didn't finish opening last time.
 translation=פתיחת כספת זו לא הושלמה בפעם האחרונה.
 
 [interface.start-screen.mobile.label-open-incomplete-try-restricted]
-original=This vault didn't finish opening last time. If it keeps happening, try restricted mode.
+original=This vault didn't finish opening last time. If it keeps happening, try Restricted mode.
 translation=פתיחת כספת זו לא הושלמה בפעם האחרונה. אם הדבר חוזר על עצמו, כדאי לנסות מצב מוגבל.
 
 [interface.start-screen.mobile.button-open-vault]
@@ -3495,8 +3959,24 @@ original=Open vault
 translation=פתח כספת
 
 [interface.start-screen.mobile.button-open-vault-restricted]
-original=Open vault in restricted mode
+original=Open vault in Restricted mode
 translation=פתח כספת במצב מוגבל
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=פעולה ממתינה
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=פעולה ממתינה עבור הכספת {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=ביטול הפעולה
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=הקישור הזה מפנה לכספת בשם „{{vault}}”, שאינה נמצאת במכשיר הזה.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -3590,14 +4070,6 @@ translation=הכנס קישורים כאן
 original=Move into “{{folder}}”
 translation=העבר אל "{{folder}}"
 
-[interface.drag-and-drop.star-this-file]
-original=Star this file
-translation=סמן בכוכב את הקובץ הזה
-
-[interface.drag-and-drop.star-these-files]
-original=Star these files
-translation=סמן בכוכב את הקבצים האלה
-
 [interface.drag-and-drop.open-in-this-tab]
 original=Open in this tab
 translation=פתח בכרטיסייה זו
@@ -3635,7 +4107,7 @@ original=Reload app
 translation=טען מחדש את האפליקציה
 
 [interface.start-up.button-reload-app-in-safe-mode]
-original=Reload app in Restricted Mode
+original=Reload app in Restricted mode
 translation=טען מחדש את האפליקציה במצב מוגבל
 
 [interface.start-up.button-open-another-vault]
@@ -3647,7 +4119,7 @@ original=Loading plugins...
 translation=טוען תוספים...
 
 [interface.start-up.msg-plugin-hang]
-original=Plugin “{{plugin}}” is taking long to load. 
+original=Plugin “{{plugin}}” is taking a long time to load. 
 translation=טעינת התוסף “{{plugin}}” אורכת זמן רב. 
 
 [interface.start-up.loading-vault]
@@ -3656,7 +4128,7 @@ translation=טוען כספת...
 
 [interface.start-up.msg-failed-to-load-vault]
 original=Failed to load vault: 
-translation=טעינת הכספת נכשלה:
+translation=טעינת הכספת נכשלה: 
 
 [interface.start-up.msg-unreadable-path]
 original=Unable to read “{{path}}”, so its files aren’t shown. Check its permissions, then restart Obsidian.
@@ -3669,6 +4141,26 @@ translation=טוען מטמון...
 [interface.start-up.loading-workspace]
 original=Loading workspace...
 translation=טוען סביבת עבודה...
+
+[interface.mobile.new-menu.title]
+original=New
+translation=חדש
+
+[interface.mobile.new-menu.note]
+original=Note
+translation=הערה
+
+[interface.mobile.new-menu.base]
+original=Base
+translation=בסיס
+
+[interface.mobile.new-menu.canvas]
+original=Canvas
+translation=קנבס
+
+[interface.mobile.new-menu.capture]
+original=Capture
+translation=לכידה
 
 [interface.mobile.action-import]
 original=Import into vault
@@ -3699,7 +4191,7 @@ original=Importing...
 translation=מייבא...
 
 [interface.mobile.msg-import-success]
-original=Import success
+original=Import successful
 translation=הצלחה בייבוא
 
 [interface.mobile.msg-failed-to-import-file]
@@ -3816,7 +4308,7 @@ translation=התמקד בקבוצת הכרטיסיות מימין
 
 [commands.toggle-pin]
 original=Toggle pin
-translation=החלף הצמדה
+translation=הצמד/בטל הצמדה
 
 [commands.split-right]
 original=Split right
@@ -3870,13 +4362,13 @@ translation=פתיחת קובץ מחוץ לכספת...
 original=Manage vaults
 translation=נהל כספות
 
-[commands.search-current-file]
-original=Search current file
-translation=חפש את הקובץ הנוכחי
+[commands.find-in-view]
+original=Find in view
+translation=חיפוש בתצוגה
 
 [commands.search-replace-current-file]
-original=Search & replace in current file
-translation=חפש והחלף בקובץ הנוכחי
+original=Find and replace in note
+translation=חפש והחלף בהערה
 
 [commands.add-property]
 original=Add file property
@@ -3911,8 +4403,8 @@ original=Toggle editing/reading view
 translation=החלף בין עריכה לקריאה
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=החלף מצב תצוגה מקדימה חיה/מקור
+original=Toggle source mode
+translation=הפעל/כבה מצב מקור
 
 [commands.delete-current-file]
 original=Delete current file
@@ -3952,19 +4444,19 @@ translation=סגור את קבוצת הכרטיסיות הזו
 
 [commands.toggle-left-sidebar]
 original=Toggle left sidebar
-translation=החלף את סרגל הצד השמאלי
+translation=הצג/הסתר את סרגל הצד השמאלי
 
 [commands.toggle-ribbon]
 original=Toggle ribbon
-translation=החלף סרט
+translation=הצג/הסתר את רצועת הכלים
 
 [commands.toggle-right-sidebar]
 original=Toggle right sidebar
-translation=החלף את סרגל הצד הימני
+translation=הצג/הסתר את סרגל הצד הימני
 
 [commands.toggle-default-new-tab-mode]
-original=Toggle default mode for new tabs
-translation=החלף מצב ברירת מחדל עבור כרטיסיות חדשות
+original=Toggle default view for new tabs
+translation=החלף תצוגת ברירת מחדל עבור כרטיסיות חדשות
 
 [commands.add-cursor-above]
 original=Add cursor above
@@ -3980,11 +4472,11 @@ translation=התמקד בהערה האחרונה
 
 [commands.toggle-fold-properties]
 original=Toggle fold properties in current file
-translation=החלף קיפול מאפיינים בקובץ הנוכחי
+translation=קפל/הרחב מאפיינים בקובץ הנוכחי
 
 [commands.toggle-fold]
 original=Toggle fold on the current line
-translation=החלף קיפול בשורה הנוכחית
+translation=קפל/הרחב את השורה הנוכחית
 
 [commands.fold-all]
 original=Fold all headings and lists
@@ -4020,23 +4512,23 @@ translation=הגדר ככותרת {{level}}
 
 [commands.toggle-bold]
 original=Toggle bold
-translation=החלף מודגש
+translation=החל/בטל טקסט מודגש
 
 [commands.toggle-italics]
 original=Toggle italic
-translation=החלף נטוי
+translation=החל/בטל טקסט נטוי
 
 [commands.toggle-highlight]
 original=Toggle highlight
-translation=החלף סימון
+translation=החל/בטל סימון
 
 [commands.toggle-highlight-color]
 original=Toggle {{color, lowercase}} highlight
-translation=הפעלת או השבתת הדגשה בצבע {{color, lowercase}}
+translation=החל/בטל סימון בצבע {{color, lowercase}}
 
 [commands.toggle-comments]
 original=Toggle comment
-translation=החלף הערה
+translation=החל/בטל הערה נסתרת
 
 [commands.clear-formatting]
 original=Clear formatting
@@ -4048,7 +4540,7 @@ translation=הוסף קישור Markdown
 
 [commands.toggle-spellcheck]
 original=Toggle spellcheck
-translation=החלף בדיקת איות
+translation=הפעל/כבה בדיקת איות
 
 [commands.delete-paragraph]
 original=Delete paragraph
@@ -4152,7 +4644,7 @@ translation=אפס זום
 
 [commands.toggle-preview]
 original=Toggle reading view
-translation=החלף תצוגת קריאה
+translation=הפעל/כבה תצוגת קריאה
 
 [commands.move-to-new-window]
 original=Move current tab to new window
@@ -4232,7 +4724,7 @@ translation=הקובץ יימחק לצמיתות.
 
 [dialogue.msg-failed-to-move-to-system-trash]
 original=Failed to move {{item}} to the system trash. To delete anyway, change the “Deleted files” setting.
-translation=העברת {{item}} לסל המחזור של המערכת נכשלה. כדי למחוק בכל זאת, יש לשנות את ההגדרה „קבצים שנמחקו”.
+translation=העברת {{item}} לאשפה של המערכת נכשלה. כדי למחוק בכל זאת, יש לשנות את ההגדרה „קבצים שנמחקו”.
 
 [dialogue.label-non-empty-folder]
 original=This folder is not empty.
@@ -4320,7 +4812,7 @@ translation=אישור
 
 [dialogue.button-cancel]
 original=Cancel
-translation=בטל
+translation=ביטול
 
 [dialogue.button-skip]
 original=Skip
@@ -4486,10 +4978,6 @@ translation=סגור כרטיסייה
 original=Close Window
 translation=סגור חלון
 
-[menu-items.find]
-original=Find
-translation=מצא
-
 [menu-items.replace]
 original=Replace
 translation=החלף
@@ -4542,13 +5030,13 @@ translation=טבלה
 original=Footnote
 translation=הערת שוליים
 
-[menu-items.inline-title]
-original=Inline title
-translation=כותרת מוטבעת
+[menu-items.properties]
+original=Properties
+translation=מאפיינים
 
-[menu-items.line-numbers]
-original=Line numbers
-translation=מספרי שורות
+[menu-items.backlinks]
+original=Backlinks
+translation=קישורים נכנסים
 
 [menu-items.toggle-bullet-list]
 original=Bullet List
@@ -4572,7 +5060,7 @@ translation=קוד
 
 [menu-items.toggle-comment]
 original=Comment
-translation=הערה
+translation=הערה נסתרת
 
 [menu-items.toggle-italics]
 original=Italics
@@ -4592,7 +5080,7 @@ translation=קו חוצה
 
 [menu-items.toggle-comments]
 original=Comment
-translation=הערה
+translation=הערה נסתרת
 
 [menu-items.folding-menu]
 original=Folding
@@ -4615,12 +5103,12 @@ original=Fold Less
 translation=קפל פחות
 
 [menu-items.source-mode]
-original=Source Mode
-translation=מצב מקור
+original=Source
+translation=מקור
 
 [menu-items.reading-view]
-original=Reading View
-translation=תצוגת קריאה
+original=Read
+translation=קריאה
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4652,7 +5140,7 @@ translation=סרגל צד ימני
 
 [menu-items.toggle-ribbon]
 original=Ribbon
-translation=סרט
+translation=רצועת כלים
 
 [menu-items.split-right]
 original=Split Right
@@ -4672,7 +5160,7 @@ translation=תוספים
 
 [plugins.file-explorer.name]
 original=Files
-translation=סייר קבצים
+translation=קבצים
 
 [plugins.file-explorer.desc]
 original=Browse the files and folders in your vault.
@@ -4723,16 +5211,16 @@ original=New folder
 translation=תיקייה חדשה
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=שנה סדר מיון
+original=Sort
+translation=מיון
 
 [plugins.file-explorer.action-reveal-file]
-original=Reveal file in navigation
+original=Reveal file in file explorer
 translation=הצג קובץ בסייר הקבצים
 
 [plugins.file-explorer.action-reveal-active-file]
-original=Reveal current file in navigation
-translation=הצג קובץ פעיל בסייר הקבצים
+original=Reveal current file in file explorer
+translation=הצג את הקובץ הנוכחי בסייר הקבצים
 
 [plugins.file-explorer.command-make-a-copy]
 original=Make a copy of the current file
@@ -4818,21 +5306,13 @@ translation=שנה שם
 original=Delete
 translation=מחק
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=צור עותק
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=שכפל
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
-translation=שם הקובץ אינו יכול להכיל אף אחד מהתווים הבאים:
+translation=שם הקובץ אינו יכול להכיל אף אחד מהתווים הבאים: 
 
 [plugins.file-explorer.msg-unsafe-characters]
 original=Links will not work with file names containing any of these characters: 
-translation=קישורים לא יעבדו עם שמות קבצים המכילים אף אחד מהתווים הבאים:
+translation=קישורים לא יעבדו עם שמות קבצים המכילים אחד מהתווים הבאים: 
 
 [plugins.file-explorer.msg-file-already-exists]
 original=There's already a file with the same name
@@ -4906,29 +5386,25 @@ translation={{count}} תוצאות
 original=Search settings
 translation=הגדרות חיפוש
 
-[plugins.search.prompt-start-search]
-original=Search...
-translation=חיפוש...
-
 [plugins.search.label-match-text]
 original=Matches text: 
-translation=מתאים לטקסט:
+translation=מתאים לטקסט: 
 
 [plugins.search.label-match-regex]
 original=Matches regex: 
-translation=תואם ביטוי רגולרי:
+translation=תואם ביטוי רגולרי: 
 
 [plugins.search.label-match-exact-text]
 original=Contains exact text: 
-translation=מכיל טקסט מדויק:
+translation=מכיל טקסט מדויק: 
 
 [plugins.search.label-match-greater-than]
 original=Greater than: 
-translation=גדול מ:
+translation=גדול מ: 
 
 [plugins.search.label-match-less-than]
 original=Less than: 
-translation=קטן מ:
+translation=קטן מ: 
 
 [plugins.search.label-match-true]
 original=Is true
@@ -4936,7 +5412,7 @@ translation=נכון
 
 [plugins.search.label-match-false]
 original=Is false
-translation=שקר
+translation=לא נכון
 
 [plugins.search.label-match-empty]
 original=Is empty
@@ -4948,15 +5424,15 @@ translation=מכיל מאפיין:
 
 [plugins.search.label-match-all]
 original=Match all of: 
-translation=התאם את כל:
+translation=התאם את כל: 
 
 [plugins.search.label-match-any]
 original=Match any of: 
-translation=התאם לאחד מ:
+translation=התאם לאחד מ: 
 
 [plugins.search.label-excluding]
 original=Excluding: 
-translation=למעט:
+translation=למעט: 
 
 [plugins.search.label-case-sensitive]
 original=Case sensitive
@@ -4968,43 +5444,43 @@ translation=לא רגיש לרישיות
 
 [plugins.search.label-match-file-path]
 original=Match file path: 
-translation=התאמת נתיב קובץ:
+translation=התאמת נתיב קובץ: 
 
 [plugins.search.label-match-file-name]
 original=Match file name: 
-translation=התאמת שם קובץ:
+translation=התאמת שם קובץ: 
 
 [plugins.search.label-match-content]
 original=Match file content: 
-translation=התאמת תוכן הקובץ:
+translation=התאמת תוכן הקובץ: 
 
 [plugins.search.label-match-task]
 original=Match task: 
-translation=התאמת משימה:
+translation=התאמת משימה: 
 
 [plugins.search.label-match-task-todo]
 original=Match task (todo): 
-translation=התאמת משימה (לביצוע):
+translation=התאמת משימה (לביצוע): 
 
 [plugins.search.label-match-task-done]
 original=Match task (done): 
-translation=התאמת משימה (בוצעה):
+translation=התאמת משימה (בוצעה): 
 
 [plugins.search.label-match-line]
 original=Match line: 
-translation=התאמת שורה:
+translation=התאמת שורה: 
 
 [plugins.search.label-match-block]
 original=Match block: 
-translation=התאמת בלוק:
+translation=התאמת בלוק: 
 
 [plugins.search.label-match-section]
 original=Match section: 
-translation=התאמת קטע:
+translation=התאמת קטע: 
 
 [plugins.search.label-match-tag]
 original=Match tag: 
-translation=התאמת תגית:
+translation=התאמת תגית: 
 
 [plugins.search.label-no-matches]
 original=No matches found.
@@ -5047,7 +5523,7 @@ original=Link style
 translation=סגנון קישור
 
 [plugins.search.option-link-style-description]
-original=Optionally turn each file result in to a link.
+original=Optionally turn each file result into a link.
 translation=אפשר להפוך כל תוצאת קובץ לקישור.
 
 [plugins.search.option-choice-link-style-none]
@@ -5148,7 +5624,7 @@ translation=חפש בתיקייה
 
 [plugins.quick-switcher.name]
 original=Quick switcher
-translation=מחליף מהיר
+translation=מעבר מהיר
 
 [plugins.quick-switcher.desc]
 original=Jump to other files with your keyboard.
@@ -5156,11 +5632,15 @@ translation=עבור לקבצים אחרים באמצעות המקלדת.
 
 [plugins.quick-switcher.short-name]
 original=Switcher
-translation=מחליף
+translation=מעבר
 
 [plugins.quick-switcher.action-open]
 original=Open quick switcher
-translation=פתח את המחליף המהיר
+translation=פתח את המעבר המהיר
+
+[plugins.quick-switcher.action-search-current-file-menu]
+original=Search current file menu
+translation=חיפוש בתפריט הקובץ הנוכחי
 
 [plugins.quick-switcher.instruction-open-in-new-tab]
 original=to open in new tab
@@ -5173,6 +5653,22 @@ translation=לפתיחה ימינה
 [plugins.quick-switcher.instruction-create]
 original=to create
 translation=ליצירה
+
+[plugins.quick-switcher.label-search-file-menu]
+original=Search file menu
+translation=חיפוש בתפריט הקובץ
+
+[plugins.quick-switcher.button-files]
+original=Files
+translation=קבצים
+
+[plugins.quick-switcher.instruction-search-menu]
+original=to search menu
+translation=לחיפוש בתפריט
+
+[plugins.quick-switcher.label-back-to-files]
+original=Back to file results from {{filename}}
+translation=חזרה מ־{{filename}} לתוצאות חיפוש הקבצים
 
 [plugins.quick-switcher.label-no-note-create-new]
 original=No notes found. Enter to create a new one.
@@ -5304,7 +5800,7 @@ translation=קבצים קיימים בלבד
 
 [plugins.graph-view.option-show-existing-files-only-description]
 original=When enabled, links to nonexistent files are not shown
-translation=כאשר מסומן, קישורים לקבצים שאינם קיימים אינם מוצגים
+translation=כאשר מופעל, קישורים לקבצים שאינם קיימים אינם מוצגים
 
 [plugins.graph-view.option-show-orphans]
 original=Orphans
@@ -5412,19 +5908,15 @@ translation=פתח קישורים נכנסים
 
 [plugins.backlinks.action-show]
 original=Show backlinks
-translation=הצג חלונית קישורים נכנסים
+translation=הצג קישורים נכנסים
 
 [plugins.backlinks.action-open-for-current]
 original=Open backlinks for the current note
-translation=פתח קישורים נכנסים עבור הקובץ הנוכחי
+translation=פתח קישורים נכנסים עבור ההערה הנוכחית
 
 [plugins.backlinks.action-toggle-backlinks-in-document]
 original=Toggle backlinks in document
-translation=החלף קישורים נכנסים במסמך
-
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=קישורים נכנסים במסמך
+translation=הצג/הסתר קישורים נכנסים במסמך
 
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
@@ -5462,9 +5954,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=הצג קישורים נכנסים בתחתית ההערות.
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=הצג קישורים נכנסים בכרטיסיות חדשות כברירת מחדל.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=שינוי ההגדרה הזו מציג או מסתיר קישורים נכנסים בכל הכרטיסיות הפתוחות של הערות וקובע את ברירת המחדל לכרטיסיות חדשות.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -5472,7 +5964,7 @@ translation=קישורים יוצאים
 
 [plugins.outgoing-links.desc]
 original=Show outgoing links and detect unlinked mentions of other notes in the current note.
-translation=הצג קישורים יוצאים וזיהוי אזכורים לא מקושרים של הערות אחרות בהערה הנוכחית.
+translation=הצג קישורים יוצאים וזהה אזכורים לא מקושרים של הערות אחרות בהערה הנוכחית.
 
 [plugins.outgoing-links.action-open]
 original=Open outgoing links
@@ -5480,7 +5972,7 @@ translation=פתח קישורים יוצאים
 
 [plugins.outgoing-links.action-show]
 original=Show outgoing links
-translation=הצג את חלונית הקישורים היוצאים
+translation=הצג קישורים יוצאים
 
 [plugins.outgoing-links.action-open-for-current]
 original=Open outgoing links for the current file
@@ -5512,7 +6004,7 @@ translation=עדיין לא נוצר
 
 [plugins.tag-pane.name]
 original=Tags view
-translation=חלונית תגיות
+translation=תצוגת תגיות
 
 [plugins.tag-pane.short-name]
 original=Tags
@@ -5524,7 +6016,7 @@ translation=מציג את כל התגיות שלך יחד עם מספר המופ
 
 [plugins.tag-pane.action-show]
 original=Show tags
-translation=הצג חלונית תגיות
+translation=הצג תגיות
 
 [plugins.tag-pane.label-no-tags]
 original=No tags found.
@@ -5532,11 +6024,11 @@ translation=לא נמצאו תגיות.
 
 [plugins.tag-pane.label-sort-by-name-a-to-z]
 original=Tag name (A to Z)
-translation=שם תג (א' עד ת')
+translation=שם תגית (א' עד ת')
 
 [plugins.tag-pane.label-sort-by-name-z-to-a]
 original=Tag name (Z to A)
-translation=שם תג (ת' עד א')
+translation=שם תגית (ת' עד א')
 
 [plugins.tag-pane.label-sort-by-frequency-high-to-low]
 original=Frequency (high to low)
@@ -5550,13 +6042,109 @@ translation=תדירות (נמוכה עד גבוהה)
 original=Show nested tags
 translation=הצג תגיות מקוננות
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=כווץ הכל
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=מיזוג תגיות
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=הרחב הכל
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation=התגית {{newTag}} כבר קיימת. התגית {{oldTag}} תמוזג לתוכה.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=גם תגיות המשנה הבאות ימוזגו:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=תגיות המשנה הבאות כבר קיימות וימוזגו:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=ועוד {{count}}
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation={{count}} הערה תשתנה.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation={{count}} הערות ישתנו.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=מיזוג
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=שינוי שמות תגיות… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=שם התגית שונה ב־{{count}} הערה
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=שם התגית שונה ב־{{count}} הערות
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=התגית מוזגה ב־{{count}} הערה
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=התגית מוזגה ב־{{count}} הערות
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} תגית מקוננת
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} תגיות מקוננות
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=לא ניתן לשנות את שם התגית: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=לא ניתן היה לשנות {{count}} הערה:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=לא ניתן היה לשנות {{count}} הערות:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=אי אפשר להעביר תגית לתוך עצמה.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=העבר אל…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=הקלד תגית שאליה תתבצע ההעברה
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=כדי להעביר לתוך תגית חדשה
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=הרמה העליונה
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=לא נמצאו תגיות תואמות.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=העבר לתוך {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=העבר לרמה העליונה
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,12 +6258,16 @@ translation=פתח את מאפייני הקובץ
 original=Open daily note
 translation=פתח הערה יומית
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=הצג ברשימת המאפיינים
+
 [plugins.page-preview.name]
 original=Page preview
 translation=תצוגה מקדימה של הדף
 
 [plugins.page-preview.desc]
-original=Hover an internal link to preview its content. In editor mode, press Ctrl/Cmd while hovering.
+original=Hover an internal link to preview its content. In editing view, press Ctrl/Cmd while hovering.
 translation=רחף מעל קישור פנימי כדי להציג תצוגה מקדימה של תוכנו. במצב עריכה, החזק Ctrl/Cmd בזמן הריחוף.
 
 [plugins.page-preview.label-empty-attachment]
@@ -5691,12 +6283,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=הערת שוליים {{id}} לא נמצאה. לחץ כדי ליצור.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=תצוגת עריכה
+original=Edit and Source
+translation=עריכה ומקור
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=תצוגת קריאה
+original=Read
+translation=קריאה
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6313,6 @@ translation=שמור קיצורי דרך לקבצים, חיפושים, כותר�
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=הצג סימניות
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=כווץ הכל
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -5756,7 +6344,7 @@ translation=הוסף לסימניות כותרת מתחת לסמן...
 
 [plugins.bookmarks.action-bookmark-search]
 original=Bookmark current search...
-translation=סמן את החיפוש הנוכחי...
+translation=סמן את החיפוש הנוכחי בסימניות...
 
 [plugins.bookmarks.action-remove-bookmark]
 original=Remove bookmark for the current file
@@ -5784,7 +6372,7 @@ translation=סימנייה
 
 [plugins.bookmarks.label-bookmarked]
 original=Bookmarked
-translation=סימנייה
+translation=נוסף לסימניות
 
 [plugins.bookmarks.label-bookmark-with-count]
 original={{count}} bookmark
@@ -5811,7 +6399,7 @@ original=Untitled group
 translation=קבוצה ללא שם
 
 [plugins.bookmarks.label-untitled-graph]
-original=Untitled Graph
+original=Untitled graph
 translation=גרף ללא כותרת
 
 [plugins.bookmarks.menu-opt-edit]
@@ -5836,7 +6424,7 @@ translation=הוסף כותרת זו לסימניות...
 
 [plugins.bookmarks.msg-no-search-query]
 original=No search query to bookmark.
-translation=אין שאילתת חיפוש לסימנייה.
+translation=אין שאילתת חיפוש להוספה לסימניות.
 
 [plugins.bookmarks.option-path]
 original=Path
@@ -5972,7 +6560,7 @@ translation=מתקין את ערכת הנושא "{{name}}"...
 
 [plugins.custom-css.label-search-summary]
 original=Showing {{themeCount}}
-translation=מציג {{themeCount}}:
+translation=מציג {{themeCount}}
 
 [plugins.custom-css.label-update-available]
 original=Update available
@@ -6006,6 +6594,22 @@ translation=בחירת פקודה...
 original=Pinned commands
 translation=פקודות מוצמדות
 
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=הצמד פקודה
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=בטל הצמדת פקודה
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=עבור למקשי הקיצור
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=חזרה מ־{{command}} לתוצאות חיפוש הפקודות
+
 [plugins.markdown-format-importer.name]
 original=Format converter
 translation=ממיר פורמטים
@@ -6016,7 +6620,7 @@ translation=העברת מטא־נתונים בתחילת הקובץ
 
 [plugins.markdown-format-importer.frontmatter-migration-description]
 original=Migrate frontmatter tags, aliases, and cssclasses to the strict format required by Obsidian v1.9+
-translation=העבר תגיות, כינויים ו־cssclasses של מטא־נתונים בתחילת הקובץ לתבנית הקפדנית הנדרשת על ידי Obsidian v1.9+
+translation=העבר תגיות, כינויים ו־cssclasses של מטא־נתונים בתחילת הקובץ לפורמט הקפדני הנדרש על ידי Obsidian v1.9+
 
 [plugins.markdown-format-importer.msg-all-files-warning]
 original=Warning: the converter will convert all the files in your vault, not just the current file.
@@ -6080,7 +6684,7 @@ translation=היום
 
 [plugins.daily-notes.action-open]
 original=Open today's daily note
-translation=פתח את ההערה של היום
+translation=פתח את ההערה היומית של היום
 
 [plugins.daily-notes.action-open-previous]
 original=Open previous daily note
@@ -6092,7 +6696,7 @@ translation=פתח את ההערה היומית הבאה
 
 [plugins.daily-notes.action-insert-text]
 original=Today's daily note
-translation=הכנס טקסט להערה היומית
+translation=ההערה היומית של היום
 
 [plugins.daily-notes.action-insert-link]
 original=Insert link into daily note
@@ -6112,23 +6716,23 @@ translation=יצירת הערה יומית נכשלה. קובץ התבנית "{{
 
 [plugins.daily-notes.msg-no-previous]
 original=There's no daily note before this one.
-translation=אין הערה יומית לפני זה.
+translation=אין הערה יומית לפני זו.
 
 [plugins.daily-notes.msg-no-next]
 original=There's no daily note after this one.
-translation=אין הערה יומית אחרי זה.
+translation=אין הערה יומית אחרי זו.
 
 [plugins.daily-notes.option-date-format]
 original=Date format
 translation=פורמט תאריך
 
 [plugins.daily-notes.option-date-format-desc]
-original=Choose how daily note are named in your vault.
+original=Choose how daily notes are named in your vault.
 translation=בחר כיצד ייקראו הערות יומיות בכספת שלך.
 
 [plugins.daily-notes.option-custom-date-format]
 original=Custom format
-translation=תבנית מותאמת אישית
+translation=פורמט מותאם אישית
 
 [plugins.daily-notes.option-custom]
 original=Custom
@@ -6136,7 +6740,7 @@ translation=מותאם אישית
 
 [plugins.daily-notes.msg-invalid-date-format]
 original=Invalid date format
-translation=תבנית תאריך לא תקינה
+translation=פורמט תאריך לא תקין
 
 [plugins.daily-notes.msg-missing-folder]
 original=Daily note folder not found.
@@ -6144,15 +6748,15 @@ translation=תיקיית ההערה היומית לא נמצאה.
 
 [plugins.daily-notes.label-refer-to-syntax]
 original=For more syntax, refer to 
-translation=לתחביר נוסף, עיין ב:
+translation=לתחביר נוסף, עיין ב: 
 
 [plugins.daily-notes.label-syntax-link]
 original=format reference
-translation=הפניה לפורמט
+translation=מדריך הפורמט
 
 [plugins.daily-notes.label-syntax-live-preview]
 original=Your current syntax looks like this: 
-translation=כך ייראה התחביר הנוכחי שלך:
+translation=כך ייראה התחביר הנוכחי שלך: 
 
 [plugins.daily-notes.option-new-file-location]
 original=New file location
@@ -6168,7 +6772,7 @@ translation=מיקום קובץ התבנית
 
 [plugins.daily-notes.option-template-description]
 original=Choose the file to use as a template.
-translation=נתיב הקובץ לשימוש כתבנית.
+translation=בחר את הקובץ לשימוש כתבנית.
 
 [plugins.unique-note-creator.name]
 original=Unique note creator
@@ -6260,11 +6864,11 @@ translation=פתח מתווה
 
 [plugins.outline.action-show]
 original=Show outline
-translation=הצג חלונית מתווה
+translation=הצג מתווה
 
 [plugins.outline.action-open-for-current]
 original=Open outline of the current file
-translation=פתח את קווי המתאר של הקובץ הנוכחי
+translation=פתח את המתווה של הקובץ הנוכחי
 
 [plugins.outline.tab-title]
 original=Outline of {{displayText}}
@@ -6455,24 +7059,24 @@ original=Show the editing mode toggle in the status bar.
 translation=הצג את מתג מצב העריכה בשורת המצב.
 
 [plugins.editor-status.read]
-original=Reading
+original=Read
 translation=קריאה
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=מצב מקור
+original=Source
+translation=מקור
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=תצוגה מקדימה חיה
+original=Edit
+translation=עריכה
 
 [plugins.publish.name]
 original=Publish
-translation=Publish
+translation=פרסום
 
 [plugins.publish.desc]
 original=Host your notes online as a website, wiki or documentation.
-translation=פרסם את ההערות שלך דרך Obsidian Publish.
+translation=ארח את ההערות שלך באינטרנט כאתר, כוויקי או כתיעוד.
 
 [plugins.publish.action-publish-changes]
 original=Publish changes...
@@ -6487,7 +7091,7 @@ original=You need access to the internet to publish changes.
 translation=אתה צריך גישה לאינטרנט כדי לפרסם שינויים.
 
 [plugins.publish.label-publish-service-description]
-original=Obsidian Publish is an add-on paid service that lets you publish your notes online directly from Obsidian.
+original=Obsidian Publish is a paid add-on service that lets you publish your notes online directly from Obsidian.
 translation=Obsidian Publish הוא שירות תוסף בתשלום המאפשר לך לפרסם את ההערות שלך באופן מקוון ישירות מ־Obsidian.
 
 [plugins.publish.label-please-login]
@@ -6539,7 +7143,7 @@ original=Site ID
 translation=מזהה אתר
 
 [plugins.publish.option-site-id-description]
-original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lower case letters, numbers, and dashes are allowed.
+original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lowercase letters, numbers, and dashes are allowed.
 translation=האתר שלך יהיה ב־https://publish.obsidian.md/{site id}. תוכל לשנות זאת מאוחר יותר. רק אותיות קטנות, מספרים ומקפים מותרים.
 
 [plugins.publish.option-site-id-placeholder]
@@ -6658,10 +7262,6 @@ translation=הצג מוסתרים
 original=Manage
 translation=ניהול
 
-[plugins.publish.label-navigation-modal-title]
-original=Navigation
-translation=ניווט
-
 [plugins.publish.label-navigation-modal-desc]
 original=Drag and drop to customize the order in which navigation items appear on your Publish site.
 translation=גרור ושחרר כדי להתאים אישית את הסדר שבו פריטי ניווט מופיעים באתר הפרסום שלך.
@@ -6700,7 +7300,7 @@ translation=הצג ניווט
 
 [plugins.publish.option-show-navigation-description]
 original=Display a list of all published pages on the left side of your published site.
-translation=הצג רשימה של כל הדפים שפורסמו בצד ימין של האתר שפורסם.
+translation=הצג רשימה של כל הדפים שפורסמו בצד שמאל של האתר שפורסם.
 
 [plugins.publish.option-show-search]
 original=Show search bar
@@ -6792,7 +7392,7 @@ translation=שמור את הגדרות האתר
 
 [plugins.publish.msg-updated-options]
 original=Updated options for your site.
-translation=אפשרויות מעודכנות עבור האתר שלך.
+translation=האפשרויות עבור האתר שלך עודכנו.
 
 [plugins.publish.button-go-back]
 original=Back
@@ -6840,7 +7440,7 @@ translation=ללא שינוי (בחר כדי לבטל פרסום)
 
 [plugins.publish.label-file-selected]
 original= selected
-translation=נבחר
+translation= נבחרו
 
 [plugins.publish.button-select-all-files]
 original=Select all
@@ -6920,7 +7520,7 @@ translation=לוקח עד כמה דקות עד שהשינויים יופיעו �
 
 [plugins.publish.label-visit-site]
 original=You can visit your site here: 
-translation=אתה יכול לבקר באתר שלך כאן:
+translation=אתה יכול לבקר באתר שלך כאן: 
 
 [plugins.publish.msg-something-went-wrong]
 original=Something went wrong.
@@ -7123,24 +7723,24 @@ original=Use live version
 translation=השתמש בגרסה חיה
 
 [plugins.publish.label-confirm-override]
-original=Confirm overriding local version
-translation=אשר את עקיפת הגרסה המקומית
+original=Confirm overwriting local version
+translation=אשר את דריסת הגרסה המקומית
 
 [plugins.publish.label-confirm-override-1]
-original=Are you sure you want to override the local version?
-translation=האם אתה בטוח שברצונך לעקוף את הגרסה המקומית?
+original=Are you sure you want to overwrite the local version?
+translation=האם אתה בטוח שברצונך לדרוס את הגרסה המקומית?
 
 [plugins.publish.label-confirm-override-2]
 original=The live version will be used and your local version will be discarded. Please make backups if necessary.
-translation=הגרסה החיה תשמש והגרסה המקומית שלך תימחק. נא לבצע גיבויים במידת הצורך.
+translation=ייעשה שימוש בגרסה החיה והגרסה המקומית שלך תימחק. נא לבצע גיבויים במידת הצורך.
 
 [plugins.publish.button-proceed]
 original=Proceed
 translation=המשך
 
 [plugins.publish.message-successfully-used-live-version]
-original=Successfully used live version to override your local version.
-translation=השתמשת בהצלחה בגרסה החיה כדי לעקוף את הגרסה המקומית שלך.
+original=Successfully overwrote your local version with the live version.
+translation=הגרסה המקומית שלך נדרסה בהצלחה על ידי הגרסה החיה.
 
 [plugins.publish.label-open-in-live-site]
 original=Open in live site
@@ -7164,7 +7764,7 @@ translation=קבצים תחת תיקיות אלה ייבחרו אוטומטית 
 
 [plugins.publish.option-currently-included-folders]
 original= These folders are currently included:
-translation=התיקיות האלה כלולות כרגע:
+translation= התיקיות האלה כלולות כרגע:
 
 [plugins.publish.option-excluded-folders]
 original=Excluded folders
@@ -7176,11 +7776,11 @@ translation=קבצים מתחת לתיקיות אלה לא יופיעו כאשר
 
 [plugins.publish.label-number-of-folders-included]
 original=Obsidian Publish is currently including {{folders}}.
-translation=Obsidian Publish כולל כעת את {{folders}}.
+translation=Obsidian Publish כולל כעת {{folders}}.
 
 [plugins.publish.label-number-of-folders-excluded]
 original=Obsidian Publish is currently excluding {{folders}}.
-translation=Obsidian Publish אינו כולל כרגע את {{folders}}.
+translation=Obsidian Publish אינו כולל כרגע {{folders}}.
 
 [plugins.publish.label-manage-included-folders]
 original=Manage included folders
@@ -7212,7 +7812,7 @@ translation=סביבות עבודה
 
 [plugins.workspaces.desc]
 original=Save and load workspace layouts.
-translation=שמור וטען את פריסת סביבת העבודה.
+translation=שמור וטען פריסות של סביבות עבודה.
 
 [plugins.workspaces.action-load-layout]
 original=Load workspace layout
@@ -7368,7 +7968,7 @@ translation=לא ניתן לאחזר היסטוריית גרסאות
 
 [plugins.sync.label-setting-files]
 original=Setting files
-translation=הגדרת קבצים
+translation=קובצי הגדרות
 
 [plugins.sync.label-deleted-files]
 original=Deleted files
@@ -7456,7 +8056,7 @@ translation=לא ניתן לשנות סיסמה זו מאוחר יותר.
 
 [plugins.sync.option-encryption-password-desc-warning]
 original=If you forget this password, any remote data will remain unusable forever.
-translation=אם תשכח את הסיסמה הזו, כל מידע מרחוק יישאר בלתי שמיש לנצח.
+translation=אם תשכח את הסיסמה הזו, כל הנתונים המרוחקים יישארו בלתי שמישים לנצח.
 
 [plugins.sync.option-encryption-password-desc-2]
 original=This does not affect your local data.
@@ -7484,7 +8084,7 @@ translation=הכספות המרוחקות שלך
 
 [plugins.sync.label-vault-created-time]
 original=Created {{time}}
-translation=נוצר {{time}}
+translation=נוצרה {{time}}
 
 [plugins.sync.tooltip-delete-remote-vault]
 original=Delete
@@ -7500,7 +8100,7 @@ translation=שנה את שם הכספת המרוחקת "{{name}}"
 
 [plugins.sync.label-rename-remote-vault-desc]
 original=Enter a new name for this remote vault.
-translation=הזן שם חדש לכספת מרחוק זו.
+translation=הזן שם חדש לכספת מרוחקת זו.
 
 [plugins.sync.tooltip-manage-sharing]
 original=Manage sharing
@@ -7524,7 +8124,7 @@ translation=פעולה זו היא קבועה ובלתי הפיכה.
 
 [plugins.sync.msg-remote-vault-deleted]
 original={{name}} has been deleted.
-translation={{name}} נמחק.
+translation={{name}} נמחקה.
 
 [plugins.sync.msg-disconnect-from-deleted-vault]
 original=Obsidian Sync: The connected remote vault no longer exists.
@@ -7566,6 +8166,10 @@ translation=צור כספת חדשה
 original=Sync log
 translation=יומן סנכרון
 
+[plugins.sync.label-filter]
+original=Filter
+translation=מסנן
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=הכל
@@ -7603,12 +8207,12 @@ original=Conflicting file sync service detected
 translation=זוהה שירות סנכרון קבצים מתנגש
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=אזהרה: נראה שהכספת שלך משתמשת ב־{{service}} כשירות סנכרון של צד שלישי. אם תשתמש ב־Obsidian Sync עם כספת זו, אתה עלול להיתקל בהתנגשויות, בפגיעה בקבצים או באובדן נתונים.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=נראה שהתיקייה הזו מסונכרנת באמצעות {{service}}. שימוש גם ב־Obsidian Sync לסנכרון התיקייה עלול לגרום להתנגשויות או לאובדן נתונים.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=אם אתה משתמש ב־iCloud Drive, ייתכן שתיקיות המסמכים ושולחן העבודה שלך מסונכרנות על ידי iCloud. הדבר עלול לגרום להתנגשויות עם Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=ייתכן ש־iCloud Drive מסנכרן את תיקיות המסמכים ושולחן העבודה שלך. הדבר עלול לגרום להתנגשויות עם Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -7636,7 +8240,7 @@ translation=מצב סנכרון
 
 [plugins.sync.option-sync-status-desc-paused]
 original=Obsidian Sync is currently paused.
-translation=סנכרון Obsidian מושהה כעת.
+translation=Obsidian Sync מושהה כעת.
 
 [plugins.sync.option-sync-status-desc-running]
 original=Obsidian Sync is currently running.
@@ -7676,7 +8280,7 @@ translation=הצג פעילויות סנכרון אחרונות לצורך ני�
 
 [plugins.sync.button-view]
 original=View
-translation=תצוגה
+translation=הצג
 
 [plugins.sync.button-bulk-restore]
 original=Bulk restore
@@ -7732,7 +8336,7 @@ translation=הצג את הקבצים הגדולים ביותר
 
 [plugins.sync.msg-largest-files-desc]
 original=These are the remote files that are taking the most space. After deleting attachments, use the purge button to free up remote vault space.
-translation=אלו הם הקבצים המרוחקים שגוזלים הכי הרבה מקום. לאחר מחיקת קבצים מצורפים, השתמש בלחצן הטיהור כדי לפנות מקום בכספת מרחוק.
+translation=אלו הם הקבצים המרוחקים שגוזלים הכי הרבה מקום. לאחר מחיקת קבצים מצורפים, השתמש בלחצן הניקוי כדי לפנות מקום בכספת המרוחקת.
 
 [plugins.sync.button-upgrade-storage]
 original=Upgrade storage
@@ -7740,7 +8344,7 @@ translation=שדרג את האחסון
 
 [plugins.sync.button-purge-remote]
 original=Purge
-translation=טהר
+translation=נקה
 
 [plugins.sync.button-hide-my-changes]
 original=Hide my changes
@@ -7752,7 +8356,7 @@ translation=נקה לצמיתות קבצים מצורפים שנמחקו מהכ�
 
 [plugins.sync.msg-purge-complete]
 original=Purge complete.
-translation=הטיהור הושלם.
+translation=הניקוי הושלם.
 
 [plugins.sync.option-prevent-sleep]
 original=Prevent device sleep
@@ -7776,7 +8380,7 @@ translation=מנע סנכרון של תיקיות מסוימות.
 
 [plugins.sync.option-currently-excluded-folders]
 original= These folders are currently excluded:
-translation=התיקיות הבאות מוחרגות כעת:
+translation= התיקיות הבאות מוחרגות כעת:
 
 [plugins.sync.button-manage-excluded-folders]
 original=Manage
@@ -7848,7 +8452,7 @@ translation=הגדרות מראה
 
 [plugins.sync.option-sync-appearance-desc]
 original=Sync appearance settings like dark mode, active theme, and enabled snippets.
-translation=סנכרן הגדרות מראה כמו מצב כהה, ערכת נושא פעילה וקטעי טקסט מופעלים.
+translation=סנכרן הגדרות מראה כמו מצב כהה, ערכת נושא פעילה וקטעי CSS מופעלים.
 
 [plugins.sync.option-sync-appearance-data]
 original=Themes and snippets
@@ -7856,7 +8460,7 @@ translation=ערכות נושא וקטעים
 
 [plugins.sync.option-sync-appearance-data-desc]
 original=Sync downloaded themes and snippets. Whether they are enabled depends on the previous setting.
-translation=סנכרון ערכות נושא וקטעים שהורדו. אם הם מופעלים תלוי בהגדרה הקודמת.
+translation=סנכרון ערכות נושא וקטעים שהורדו. הפעלתם תלויה בהגדרה הקודמת.
 
 [plugins.sync.option-sync-hotkey]
 original=Hotkeys
@@ -7972,7 +8576,7 @@ translation=נהל תיקיות מוחרגות
 
 [plugins.sync.label-number-of-folders-excluded]
 original=Obsidian Sync is currently excluding {{folders}}.
-translation=Obsidian Sync אינו כולל כעת את {{folders}}.
+translation=Obsidian Sync אינו כולל כעת {{folders}}.
 
 [plugins.sync.label-add-excluded-folder]
 original=Exclude a folder
@@ -7987,7 +8591,7 @@ original=Remove from excluded list
 translation=הסר מרשימת החרגות
 
 [plugins.sync.label-setup-connection]
-original=Setup connection
+original=Set up connection
 translation=הגדר חיבור
 
 [plugins.sync.label-connecting-to-vault]
@@ -8011,7 +8615,7 @@ original=Start syncing
 translation=התחל לסנכרן
 
 [plugins.sync.label-confirm-merge-vault]
-original=Confirm Merge Vault
+original=Confirm merge vault
 translation=אשר את מיזוג הכספת
 
 [plugins.sync.msg-vault-has-notes]
@@ -8036,7 +8640,7 @@ translation=כספת מרוחקת זו אינה משותפת כעת עם אף א
 
 [plugins.sync.label-vaults-shared-with-you]
 original=Vaults shared with you
-translation=כספות שותפו איתך
+translation=כספות ששותפו איתך
 
 [plugins.sync.tooltip-leave-vault-sharing]
 original=Stop collaborating on this vault
@@ -8183,7 +8787,7 @@ original=Snapshot interval
 translation=מרווח צילומי מצב
 
 [plugins.file-recovery.option-interval-description]
-original=Minimal interval in minutes between two snapshots.
+original=Minimum interval in minutes between two snapshots.
 translation=מרווח מינימלי בדקות בין שני צילומי מצב.
 
 [plugins.file-recovery.option-keep]
@@ -8223,11 +8827,11 @@ original=Are you sure you want to delete all snapshots? Files inside your vault 
 translation=האם אתה בטוח שברצונך למחוק את כל צילומי המצב? הקבצים שבכספת שלך לא יושפעו.
 
 [plugins.file-recovery.msg-clear-complete]
-original=Local history cleared.
-translation=ההיסטוריה המקומית נוקתה.
+original=Snapshots cleared.
+translation=צילומי המצב נוקו.
 
 [plugins.file-recovery.label-no-history-found]
-original=Snapshots found.
+original=No snapshots found.
 translation=לא נמצאו צילומי מצב.
 
 [plugins.file-recovery.placeholder-choose-file]
@@ -8245,14 +8849,6 @@ translation=מחבר הערות
 [plugins.note-composer.desc]
 original=Merge two notes or split one into two.
 translation=מזג שתי הערות או פצל אחת לשתיים.
-
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=אשר את מיזוג הקבצים
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=הצג אישור לפני מיזוג שני קבצים.
 
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
@@ -8287,8 +8883,8 @@ original=Merge current file with another file...
 translation=מיזוג קובץ נוכחי עם קובץ אחר...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=מיזוג הקובץ כולו עם...
+original=Merge file with...
+translation=מיזוג הקובץ עם...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8902,65 @@ translation=למיזוג למעלה
 original=Select file to merge into...
 translation=בחר קובץ למיזוג לתוך...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=מיזוג קובץ
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=מזג {{count}} הערות
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=האם אתה בטוח שברצונך למזג את "{{file}}" לתוך "{{destination}}"? "{{file}}" יימחק.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=מיזוג הערות
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=הפעולה תדלג על פריט נוסף ({{count}}).
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=הפעולה תדלג על {{count}} פריטים נוספים.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=המיזוג נעצר בקובץ ״{{file}}״. מוזגו {{count}} מתוך {{total}} הערות לתוך ״{{destination}}״.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=להוסיף את התוכן של ״{{source}}״ ל־״{{destination}}״?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=להוסיף את התוכן של {{count}} הערות ל־״{{destination}}״?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=בחירה באפשרות ״מזג״ תעביר את הערת המקור לאשפה של המערכת.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=בחירה באפשרות ״מזג״ תעביר את הערות המקור לאשפה של המערכת.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=בחירה באפשרות ״מזג״ תעביר את הערת המקור לתיקייה ״.trash״ בכספת שלך.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=בחירה באפשרות ״מזג״ תעביר את הערות המקור לתיקייה ״.trash״ בכספת שלך.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=בחירה באפשרות ״מזג״ תמחק לצמיתות את הערת המקור.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=בחירה באפשרות ״מזג״ תמחק לצמיתות את הערות המקור.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=מזג
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=לתוך הערה חדשה
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -8360,7 +9004,7 @@ translation=הצג היסטוריה
 
 [plugins.web-viewer.action-toggle-reader-mode]
 original=Toggle reader mode
-translation=החלף מצב קריאה
+translation=הפעל/כבה מצב קריאה
 
 [plugins.web-viewer.action-copy-u-r-l]
 original=Copy URL
@@ -8551,7 +9195,7 @@ original=Saved page folder
 translation=תיקיית דפים שמורים
 
 [plugins.web-viewer.option-saved-markdown-desc]
-original=Websites saved as markdown will be placed here.
+original=Websites saved as Markdown will be placed here.
 translation=אתרים שנשמרו כ־Markdown יישמרו כאן.
 
 [plugins.web-viewer.option-search-engine]
@@ -8712,11 +9356,11 @@ translation=פזר מרווחים אנכיים
 
 [plugins.canvas.action-justify-horizontally]
 original=Justify horizontally
-translation=יישר אופקית
+translation=יישר לשני הצדדים (אופקית)
 
 [plugins.canvas.action-justify-vertically]
 original=Justify vertically
-translation=יישר אנכית
+translation=יישר לשני הצדדים (אנכית)
 
 [plugins.canvas.action-arrange-horizontally]
 original=Arrange in a row
@@ -8776,7 +9420,7 @@ translation=פיזור
 
 [plugins.canvas.label-justify]
 original=Justify
-translation=יישור
+translation=יישור לשני הצדדים
 
 [plugins.canvas.label-arrange]
 original=Arrange
@@ -8816,7 +9460,7 @@ translation=מיקום ברירת המחדל לקובצי קנבס חדשים
 
 [plugins.canvas.option-new-canvas-location-description]
 original=Where newly created canvas files are placed.
-translation=היכן ממוקמים קבצי קנבס שנוצרו לאחרונה.
+translation=היכן ימוקמו קובצי קנבס חדשים.
 
 [plugins.canvas.option-new-canvas-folder-path]
 original=Folder to create new canvas files in
@@ -8824,7 +9468,7 @@ translation=תיקייה ליצירת קבצי קנבס חדשים
 
 [plugins.canvas.option-new-canvas-folder-path-description]
 original=Newly created canvas files will appear under this folder.
-translation=קובצי קנבס שנוצרו לאחרונה יופיעו בתיקייה זו.
+translation=קובצי קנבס חדשים יופיעו בתיקייה זו.
 
 [plugins.canvas.option-node-label]
 original=Show card names
@@ -8884,7 +9528,7 @@ translation=אזור תצוגה
 
 [plugins.canvas.option-export-png-frame-desc]
 original=Choose to render the entire canvas or just the current visible viewport.
-translation=בחר לעבד את כל הקנבס או רק את יציאת התצוגה הגלויה הנוכחית.
+translation=בחר לעבד את כל הקנבס או רק את אזור התצוגה הגלוי הנוכחי.
 
 [plugins.canvas.option-export-png-frame-full]
 original=Full canvas
@@ -8910,10 +9554,6 @@ translation=חזרה
 original=New canvas
 translation=קנבס חדש
 
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=שכפל
-
 [plugins.canvas.action-remove]
 original=Remove
 translation=הסר
@@ -8928,7 +9568,7 @@ translation=צמצם לבלוק...
 
 [plugins.canvas.action-narrow-bases-view]
 original=Pin view...
-translation=נעץ תצוגה...
+translation=הצמד תצוגה...
 
 [plugins.canvas.action-swap-file]
 original=Swap file...
@@ -9104,23 +9744,23 @@ translation=לא ניתן לייצא קנבס ריק
 
 [plugins.canvas.msg-updating-links]
 original=Canvas detected file renames affecting {{count}} canvas file, updating...
-translation=Canvas זיהה שינויי שם המשפיעים על {{count}} קובץ Canvas, מעדכן...
+translation=קנבס זיהה שינויי שם המשפיעים על {{count}} קובץ קנבס, מעדכן...
 
 [plugins.canvas.msg-updating-links_plural]
 original=Canvas detected file renames affecting {{count}} canvas files, updating...
-translation=Canvas זיהה שינויי שם המשפיעים על {{count}} קובצי Canvas, מעדכן...
+translation=קנבס זיהה שינויי שם המשפיעים על {{count}} קובצי קנבס, מעדכן...
 
 [plugins.canvas.msg-updated-links]
 original=Canvas updated {{count}} embed card
-translation=Canvas עדכן {{count}} כרטיס הטמעה
+translation=קנבס עדכן {{count}} כרטיס הטמעה
 
 [plugins.canvas.msg-updated-links_plural]
 original=Canvas updated {{count}} embed cards
-translation=Canvas עדכן {{count}} כרטיסי הטמעה
+translation=קנבס עדכן {{count}} כרטיסי הטמעה
 
 [plugins.bases.name]
 original=Bases
-translation=Bases
+translation=בסיסים
 
 [plugins.bases.desc]
 original=Create custom views that let you edit, sort, and filter files using their properties.
@@ -9296,7 +9936,7 @@ translation=תצוגה
 
 [plugins.bases.label-display-name]
 original=Display name
-translation=שם תצוגה
+translation=שם מוצג
 
 [plugins.bases.label-summary-name]
 original=Summary name
@@ -9384,7 +10024,7 @@ translation=שם הקובץ
 
 [plugins.bases.label-file-prop-base-name]
 original=file base name
-translation=שם בסיס הקובץ
+translation=שם הקובץ ללא סיומת
 
 [plugins.bases.label-file-prop-full-name]
 original=file full name
@@ -9416,7 +10056,7 @@ translation=גודל קובץ
 
 [plugins.bases.label-file-prop-backlinks]
 original=file backlinks
-translation=קישורים חוזרים לקובץ
+translation=קישורים נכנסים לקובץ
 
 [plugins.bases.label-file-prop-links]
 original=file links
@@ -9520,7 +10160,7 @@ translation=תצורת מאפיין לא תקינה עבור "{{ name }}".
 
 [plugins.bases.msg-error-register-view]
 original=Unable to add new Bases view "{{ viewId }}". A view with this ID already exists.
-translation=לא ניתן להוסיף תצוגת Bases חדשה "{{ viewId }}". כבר קיימת תצוגה עם מזהה זה.
+translation=לא ניתן להוסיף תצוגת בסיסים חדשה "{{ viewId }}". כבר קיימת תצוגה עם מזהה זה.
 
 [plugins.bases.msg-error-unable-to-parse]
 original=Unable to parse your base file:
@@ -9559,7 +10199,7 @@ original="{{ conjunction }}" filter must be an array
 translation=המסנן "{{ conjunction }}" חייב להיות מערך
 
 [plugins.bases.msg-error-filter-allowed-keys]
-original="filters" may only have one of an "and", "or", or "not" keys.
+original="filters" may only have one of the keys "and", "or", or "not".
 translation="filters" יכול להכיל רק אחד מהמפתחות "and", "or" או "not".
 
 [plugins.bases.msg-error-filter-failed-to-evaluate]
@@ -9575,7 +10215,7 @@ original=Failed to compute value of property "{{ key }}": {{ message }}
 translation=חישוב ערך המאפיין "{{ key }}" נכשל: {{ message }}
 
 [plugins.bases.msg-error-invalid-query-format]
-original=Query is an invalid format. It should be a YAML object.
+original=Query has an invalid format. It should be a YAML object.
 translation=השאילתה בפורמט לא תקין. היא צריכה להיות אובייקט YAML.
 
 [plugins.bases.msg-error-view-invalid-format]
@@ -9864,7 +10504,7 @@ translation=חשוף עמוד בתוכן העניינים
 
 [pdf.action-toggle-sidebar]
 original=Toggle sidebar
-translation=החלף את סרגל הצד
+translation=הצג/הסתר את סרגל הצד
 
 [pdf.action-previous-page]
 original=Previous page
@@ -10080,7 +10720,7 @@ translation=קריאת המאפיינים נכשלה.
 
 [properties.label-no-value]
 original=Empty
-translation=אין ערך
+translation=ריק
 
 [properties.label-heading]
 original=Properties
@@ -10128,15 +10768,15 @@ translation=שורה
 
 [table.action-row-after]
 original=Add row below
-translation=הוסף שורה אחרי
+translation=הוסף שורה מתחת
 
 [table.action-column-after]
 original=Add column to the right
-translation=הוסף עמודה אחרי
+translation=הוסף עמודה מימין
 
 [table.action-row-before]
 original=Add row above
-translation=הוסף שורה לפני
+translation=הוסף שורה מעל
 
 [table.action-row-up]
 original=Move row up
@@ -10148,7 +10788,7 @@ translation=הזז שורה למטה
 
 [table.action-column-before]
 original=Add column to the left
-translation=הוסף עמודה לפני
+translation=הוסף עמודה משמאל
 
 [table.action-column-left]
 original=Move column left
@@ -10174,6 +10814,10 @@ translation=מחק שורה
 original=Delete column
 translation=מחק עמודה
 
+[table.action-delete-table]
+original=Delete table
+translation=מחק טבלה
+
 [table.action-align-left]
 original=Align left
 translation=יישר לשמאל
@@ -10185,6 +10829,10 @@ translation=יישר למרכז
 [table.action-align-right]
 original=Align right
 translation=יישר לימין
+
+[table.action-align-default]
+original=Reset column alignment
+translation=אפס את יישור העמודה
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10858,17 @@ translation=טבלה: {{command}}
 original=Callout type
 translation=סוג Callout
 
+[callout.type.note]
+original=Note
+translation=הערה
+
+[callout.type.summary]
+original=Summary
+translation=סיכום
+
 [callout.type.info]
 original=Info
 translation=מידע
-
-[callout.type.important]
-original=Important
-translation=חשוב
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10885,14 @@ translation=שאלה
 [callout.type.warning]
 original=Warning
 translation=אזהרה
+
+[callout.type.failure]
+original=Failure
+translation=כשל
+
+[callout.type.danger]
+original=Danger
+translation=סכנה
 
 [callout.type.quote]
 original=Quote
@@ -10312,7 +10972,7 @@ translation={{count}} תיקיות
 
 [nouns.item-with-count]
 original={{count}} item
-translation=פריט {{count}}
+translation={{count}} פריט
 
 [nouns.item-with-count_plural]
 original={{count}} items
@@ -10360,7 +11020,7 @@ translation={{count}} תוספים
 
 [nouns.plugin-active-with-count]
 original={{count}} active
-translation={{count}} פעיל
+translation={{count}} פעילים
 
 [nouns.snippet-active-with-count]
 original={{count}} snippet
@@ -10391,7 +11051,7 @@ original=Copy
 translation=העתק
 
 [main.button-open-link]
-original=Open Link
+original=Open link
 translation=פתח קישור
 
 [main.button-open-file]
@@ -10399,7 +11059,7 @@ original=Open this file
 translation=פתח קובץ זה
 
 [main.button-run-file]
-original=Run File
+original=Run file
 translation=הרץ קובץ
 
 [main.external-link-title]
@@ -10471,7 +11131,7 @@ original=Unable to find a vault for the URL {{url}}
 translation=לא ניתן למצוא כספת עבור כתובת ה־URL {{url}}
 
 [main.vault-in-install-folder-message]
-original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates
+original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates.
 translation=לא ניתן לאחסן כספות בתיקיית ההתקנה של Obsidian, משום שהיא נמחקת בעת עדכון Obsidian
 
 [main.vault-in-install-folder-title]
@@ -10480,7 +11140,7 @@ translation=כספת זו נמצאת בתוך תיקיית ההתקנה של Obs
 
 [main.vault-in-install-folder-detail]
 original=The installer erases this folder when Obsidian updates, and this vault with it. Choose "Manage vaults" to close the vault, then use "Move vault..." on it to move it somewhere else.\n\n{{path}}
-translation=תוכנית ההתקנה מוחקת תיקייה זו בעת עדכון Obsidian, ואיתה גם את הכספת הזו. יש לבחור באפשרות "ניהול כספות" כדי לסגור את הכספת, ואז להשתמש באפשרות "העבר כספת..." שלה כדי להעביר אותה למיקום אחר.\n\n{{path}}
+translation=תוכנית ההתקנה מוחקת תיקייה זו בעת עדכון Obsidian, ואיתה גם את הכספת הזו. יש לבחור באפשרות "ניהול כספות" כדי לסגור את הכספת, ואז להשתמש באפשרות "העבר את הכספת..." שלה כדי להעביר אותה למיקום אחר.\n\n{{path}}
 
 [main.button-manage-vaults]
 original=Manage vaults

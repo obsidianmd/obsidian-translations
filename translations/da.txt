@@ -30,6 +30,26 @@ translation=Eksempel: mappe/note
 original=No file selected
 translation=Ingen fil valgt
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Ingen mappe valgt
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Opret mappen “{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Kunne ikke oprette mappen “{{path}}”.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Mappenavnet må ikke begynde med et punktum.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Mappenavnet må ikke indeholde nogen af disse tegn: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Ændring af denne indstilling kræver en genstart for at træde i kraft.
@@ -107,7 +127,7 @@ original=Inline title
 translation=Titel i indholdet
 
 [setting.editor.option-show-inline-title-description]
-original=Display the filename as an editable title inline with the file contents.
+original=Display the file name as an editable title inline with the file contents.
 translation=Vis filnavnet som en redigerbar titel sammen med filens indhold.
 
 [setting.editor.option-readable-line-length]
@@ -195,12 +215,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=Den visning, som nye Markdown-faner åbnes i som standard.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Redigering
+original=Edit
+translation=Rediger
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Læsning
+original=Read
+translation=Læsevisning
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Kildetilstand
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +233,6 @@ translation=Fokusér altid på nye faner
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Når du åbner et link i en ny fane, skift straks til den.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Standardtilstand for redigering
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=Den redigeringstilstand, som nye faner starter med som standard.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Kildetilstand
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Live forhåndsvisning
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -271,7 +279,7 @@ original=Convert pasted HTML to Markdown
 translation=Konverter indsat HTML til Markdown
 
 [setting.editor.option-auto-convert-html-description]
-original=Automatically convert HTML to Markdown when pasting and drag-and-drop from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
+original=Automatically convert HTML to Markdown when pasting or dragging from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
 translation=Konverter automatisk HTML til Markdown ved indsætning eller træk-og-slip fra websider. Brug Ctrl/Cmd+Shift+V for at indsætte HTML uden at konvertere det.
 
 [setting.editor.option-vim-key-bindings]
@@ -458,6 +466,18 @@ translation=Mappe til nye noter
 original=Newly created notes will appear in this folder.
 translation=Nyoprettede noter vises i denne mappe.
 
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Standardskabelon til nye noter
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Bruges, når du opretter en tom note, f.eks. med kommandoen Ny note, i stifinderen, på et lærred eller via et link til en note, der endnu ikke findes. Daglige noter og unikke noter bruger deres egne skabeloner.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Skabelonfilen »{{template}}« blev ikke fundet.
+
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
 translation=Brug [[Wikilinks]]
@@ -471,8 +491,8 @@ original=Show all file types
 translation=Vis alle filtyper
 
 [setting.file.option-show-unsupported-files-description]
-original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File Explorer and Quick Switcher.
-translation=Vis alle filtyper, selvom Obsidian ikke kan åbne dem direkte, så du kan linke til dem og se dem i Stifinder og Hurtigskifter.
+original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in the file explorer and Quick switcher.
+translation=Vis alle filtyper, selvom Obsidian ikke kan åbne dem direkte, så du kan linke til dem og se dem i filstifinder og Hurtigskifter.
 
 [setting.file.option-links]
 original=Links
@@ -535,7 +555,7 @@ original=Excluded files
 translation=Ekskluderede filer
 
 [setting.file.option-excluded-files-desc]
-original=Excluded files will be hidden in Search, Graph View, and Unlinked Mentions, less noticeable in Quick Switcher and link suggestions.
+original=Excluded files will be hidden in Search, Graph view, and Unlinked mentions, and less noticeable in Quick switcher and link suggestions.
 translation=Ekskluderede filer skjules i Søgning, Grafvisning og Ikke-linkede omtaler og bliver mindre synlige i Hurtigskifter og linkforslag.
 
 [setting.file.label-add-excluded-filter]
@@ -750,6 +770,18 @@ translation=Systemets menuer
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Menuer i hele appen vil matche operativsystemets menuer. De påvirkes ikke af dit tema.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Systemets brugerflade
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Brug knapper, menuer og søgefelter fra iOS. De påvirkes ikke af dit tema.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Brug Androids bjælker, menuer og dialogbokse med farverne fra dit tema.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Åbn temamappen
@@ -760,7 +792,7 @@ translation=CSS-kodestykker
 
 [setting.appearance.option-css-snippets-description]
 original=Manage your collection of CSS files for tweaking the app's appearance.
-translation=Administrer din samling af CSS-filer til at justere applikationens udseende.
+translation=Administrer din samling af CSS-filer til at justere appens udseende.
 
 [setting.appearance.label-no-css-snippets-found]
 original=No CSS snippets found.
@@ -856,7 +888,7 @@ translation=Konfigurer, hvilke kommandoer der vises i båndmenuen.
 
 [setting.appearance.option-mobile-quick-ribbon-item]
 original=Quick access ribbon item
-translation=Hurtig adgang til båndelement
+translation=Båndelement til hurtig adgang
 
 [setting.appearance.option-mobile-quick-ribbon-item-desc]
 original=Choose the behavior of tapping the ribbon button in the navigation menu. By default, this will open a menu showing all your ribbon items.
@@ -958,9 +990,9 @@ translation=Åbn indstillinger i et separat vindue i stedet for indlejret i appe
 original=Interface
 translation=Brugerflade
 
-[setting.interface.option-mobile]
-original=Mobile
-translation=Mobil
+[setting.interface.option-controls]
+original=Controls
+translation=Betjening
 
 [setting.interface.option-advanced]
 original=Advanced
@@ -1000,7 +1032,7 @@ translation=Alle
 
 [setting.hotkeys.label-show-conflicts]
 original=Conflicts
-translation=Konflikter ({{count}})
+translation=Konflikter
 
 [setting.hotkeys.label-show-unassigned]
 original=Unassigned
@@ -1013,6 +1045,14 @@ translation=Tildelt
 [setting.hotkeys.label-show-user-assigned]
 original=Assigned by me
 translation=Tildelt af mig
+
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Filter
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Filtrér efter genvejstast
 
 [setting.hotkeys.label-no-results-found]
 original=No results found.
@@ -1158,10 +1198,6 @@ translation=Generelt
 original=Commercial license
 translation=Kommerciel licens
 
-[setting.about.label-license-key]
-original=License key
-translation=Licensnøgle
-
 [setting.about.license-key-placeholder]
 original=Your license key...
 translation=Din licensnøgle...
@@ -1270,6 +1306,50 @@ translation=Sprog
 original=Change the display language.
 translation=Skift visningssprog.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Datoformat
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Vælg, hvordan datoer vises i hele appen.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Standard (baseret på sprog og region)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Første ugedag
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Vælg, hvilken dag ugen starter på i kalendere.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Standard ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24-timers tidsformat
+
+[setting.about.option-digits]
+original=Digits
+translation=Cifre
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Vælg, hvilke cifre der bruges i navne på daglige noter, i skabeloner og i andre formaterede datoer.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Standard ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Formater
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Modtag tidlig adgang-versioner
@@ -1326,6 +1406,10 @@ translation=Validerer...
 original=License invalid: 
 translation=Licensen er ugyldig: 
 
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Licensen kunne ikke bekræftes: 
+
 [setting.about.button-remove-commercial-license]
 original=Remove
 translation=Fjern
@@ -1359,7 +1443,7 @@ original=Your account
 translation=Din konto
 
 [setting.account.option-your-account-desc]
-original=You're currently signed in as {{name}} ({{email}}).
+original=You're currently logged in as {{name}} ({{email}}).
 translation=Du er logget ind som {{name}} ({{email}}).
 
 [setting.account.option-your-account-desc-no-login]
@@ -1442,6 +1526,10 @@ translation=Adgangskode må ikke være tom.
 original=Login failed, please double check your email and password.
 translation=Login mislykkedes. Dobbelttjek venligst din e-mail og adgangskode.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Logger ind...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Kunne ikke oprette konto
@@ -1466,6 +1554,46 @@ translation=2FA-godkendelseskoden skal være 6 cifre.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=2FA-koden er forkert. Dobbelttjek venligst din godkendelsesapp.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Deaktiveret af din organisations politik.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Påkrævet i henhold til din organisations politik.
+
+[setting.policy.label-required]
+original=Required
+translation=Påkrævet
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Blokeret
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Pluginet “{{name}}” er ikke tilladt i henhold til din organisations politik.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Pluginet “{{name}}” v{{version}} kræver en nyere version af Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Ikke tilladt i henhold til din organisations politik.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Pluginet “{{name}}” styres af din organisations politik.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Pluginet “{{name}}” kan ikke aktiveres, før din organisations kopi er tilgængelig. Se “Vis fejlfindingsinfo” for at få flere oplysninger.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Der er et problem med din organisations kopi af dette plugin. Se {{debugInfo}} for at få flere oplysninger.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Pluginliste
@@ -1481,14 +1609,6 @@ translation=Filtrér plugins efter navn eller beskrivelse.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Søg i plugins...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Deaktiveret af din organisations politik.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Påkrævet af din organisations politik.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1607,7 +1727,7 @@ original=Enabled plugins
 translation=Aktiverede plugins
 
 [setting.third-party-plugin.desc-enabled-plugins-debug]
-original=These plugins will be enabled when leaving Restricted Mode.
+original=These plugins will be enabled when leaving Restricted mode.
 translation=Disse plugins slås til, når du forlader begrænset tilstand.
 
 [setting.third-party-plugin.label-trust-author]
@@ -1623,7 +1743,7 @@ original=If you obtained this vault from someone else, please note that plugins 
 translation=Hvis du har fået boksen fra en anden, så bemærk, at plugins af ukendt oprindelse kan udgøre en sikkerhedsrisiko.
 
 [setting.third-party-plugin.label-trust-author-description-3]
-original=If you do not fully trust the author of this vault, we recommend staying in Restricted Mode, so the plugins in this vault do not run.
+original=If you do not fully trust the author of this vault, we recommend staying in Restricted mode, so the plugins in this vault do not run.
 translation=Hvis du ikke har fuld tillid til skaberen af denne boks, anbefaler vi at blive i begrænset tilstand, så plugins i boksen ikke kan køre.
 
 [setting.third-party-plugin.button-enable-plugins]
@@ -1631,12 +1751,8 @@ original=Trust author and enable plugins
 translation=Stol på skaberen, og aktivér plugins
 
 [setting.third-party-plugin.button-dont-trust-author]
-original=Browse vault in Restricted Mode
+original=Browse vault in Restricted mode
 translation=Gennemse boks i begrænset tilstand
-
-[setting.third-party-plugin.placeholder-community-plugins]
-original=Search community plugins...
-translation=Søg i fællesskabsplugins...
 
 [setting.third-party-plugin.msg-failed-load-plugins]
 original=Failed to load community plugins.
@@ -1734,14 +1850,6 @@ translation=Installerer plugin “{{name}}”...
 original=Failed to install plugin “{{name}}”.
 translation=Kunne ikke installere plugin “{{name}}”.
 
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Pluginet “{{name}}” er ikke tilladt ifølge din organisations politik.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Ikke tilladt ifølge din organisations politik.
-
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
 translation=Plugin “{{name}}” blev installeret.
@@ -1763,8 +1871,8 @@ original=Reload plugins
 translation=Genindlæs plugins
 
 [setting.third-party-plugin.msg-reloaded-third-party-plugins]
-original=Reloaded third-party plugins.
-translation=Tredjepartsplugins blev genindlæst.
+original=Reloaded community plugins.
+translation=Fællesskabsplugins blev genindlæst.
 
 [setting.third-party-plugin.label-uninstall]
 original=Uninstall
@@ -1838,6 +1946,10 @@ translation=Søg i installerede plugins...
 original=Show installed only
 translation=Vis kun installerede
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Filter
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Ingen plugins installeret.
@@ -1886,10 +1998,6 @@ translation=Alfabetisk
 original=Updated {{time}}
 translation=Opdateret {{time}}
 
-[setting.mobile-toolbar.name]
-original=Toolbar
-translation=Værktøjslinje
-
 [setting.mobile-toolbar.option-configure-quick-action]
 original=Configure mobile Quick Action
 translation=Konfigurer hurtighandling på mobil
@@ -1905,10 +2013,6 @@ translation=Ingen handling konfigureret
 [setting.mobile-toolbar.button-configure]
 original=Configure
 translation=Konfigurer
-
-[setting.mobile-toolbar.placeholder-select-quick-action]
-original=Select Quick Action...
-translation=Vælg hurtighandling...
 
 [setting.mobile-toolbar.quick-action-disabled]
 original=None
@@ -1956,7 +2060,7 @@ translation=Matematik i linje til/fra
 
 [setting.mobile-toolbar.option-math-block]
 original=Toggle math block
-translation=Matematikblok til/fra
+translation=Matematisk blok til/fra
 
 [setting.mobile-toolbar.option-markdown-link]
 original=Add Markdown link
@@ -1984,7 +2088,7 @@ translation=Fortryd
 
 [setting.mobile-toolbar.option-redo]
 original=Redo
-translation=Gendan
+translation=Annuller fortryd
 
 [setting.mobile-toolbar.option-move-caret-up]
 original=Move caret up
@@ -2014,6 +2118,70 @@ translation=Gå til sidste linje
 original=Toggle keyboard
 translation=Tastatur til/fra
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Formateringstastatur
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Bloktastatur
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Systemtastatur
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Retur
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Tilbagetast
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Markér
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Markér blok
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Fjern al markering
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Kopieret
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Fremhævningsfarve
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Sprog for kodeblok
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Almindelig tekst
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Flere sprog
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Tilføj {{count}} foto
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Tilføj {{count}} fotos
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Alle fotos
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Tilpas mobilværktøjslinjen
@@ -2022,9 +2190,37 @@ translation=Tilpas mobilværktøjslinjen
 original=Added options
 translation=Tilføjede elementer
 
-[setting.mobile-toolbar.option-more-toolbar-options]
-original=More toolbar options
-translation=Flere værktøjslinjeelementer
+[setting.mobile-toolbar.label-more-commands]
+original=More commands
+translation=Flere kommandoer
+
+[setting.mobile-toolbar.option-configure-navbar-desc]
+original=Choose the buttons along the bottom of the screen.
+translation=Vælg knapperne nederst på skærmen.
+
+[setting.mobile-toolbar.label-defaults]
+original=Defaults
+translation=Standarder
+
+[setting.mobile-toolbar.option-editor-toolbar]
+original=Editor toolbar
+translation=Editorens værktøjslinje
+
+[setting.mobile-toolbar.option-configure-toolbar-buttons-desc]
+original=Choose the buttons above the keyboard.
+translation=Vælg knapperne over tastaturet.
+
+[setting.mobile-toolbar.option-contextual-options]
+original=Contextual options
+translation=Kontekstafhængige valgmuligheder
+
+[setting.mobile-toolbar.option-editor-commands]
+original=Editor commands
+translation=Editorkommandoer
+
+[setting.mobile-toolbar.option-pull-down-command]
+original=Quick Action
+translation=Hurtighandling
 
 [setting.mobile-toolbar.option-attach]
 original=Insert attachment
@@ -2034,9 +2230,145 @@ translation=Indsæt vedhæftning
 original=Take photo
 translation=Tag billede
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Vælg fil
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Kamera
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Fotos
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Filer
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Tegning
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Scan
+
+[setting.mobile-toolbar.option-attach-menu-audio]
+original=Audio
+translation=Lyd
+
+[setting.mobile-toolbar.action-cancel-dictation]
+original=Cancel dictation
+translation=Annuller diktering
+
+[setting.mobile-toolbar.option-dictation-keep]
+original=Keep
+translation=Behold
+
+[setting.mobile-toolbar.option-dictation-keep-both]
+original=Audio and transcription
+translation=Lyd og transskription
+
+[setting.mobile-toolbar.option-dictation-keep-text]
+original=Transcription only
+translation=Kun transskription
+
+[setting.mobile-toolbar.option-dictation-keep-audio]
+original=Audio only
+translation=Kun lyd
+
+[setting.mobile-toolbar.msg-dictation-quick-capture]
+original=Quick Capture is recording. Stop it to dictate.
+translation=Hurtig optagelse optager. Stop den for at diktere.
+
+[setting.mobile-toolbar.msg-dictation-permission]
+original=Obsidian needs microphone access to dictate.
+translation=Obsidian skal have adgang til mikrofonen for at diktere.
+
+[setting.mobile-toolbar.msg-dictation-failed]
+original=Failed to start dictation.
+translation=Dikteringen kunne ikke startes.
+
+[setting.mobile-toolbar.msg-dictation-stopped]
+original=Dictation stopped.
+translation=Dikteringen er stoppet.
+
+[setting.mobile-toolbar.label-dictating]
+original=Dictating
+translation=Dikterer
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Pen
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Tusch
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Viskelæder
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Tynd
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Mellem
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Tyk
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Farve
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Sort
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Gem som PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Kunne ikke gemme tegningen
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Kunne ikke gemme scanningen
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Kunne ikke åbne scanneren
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Vil du kassere tegningen?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Kassér
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Gem som billede
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Gem som billeder
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Skift kamera
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Intet kamera er tilgængeligt.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Giv adgang til kameraet i Indstillinger for at tage et billede.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2070,6 +2402,14 @@ translation=Erstat
 original=Replace all
 translation=Erstat alt
 
+[editor.search.label-find-mode]
+original=Find or replace
+translation=Find eller erstat
+
+[editor.search.label-mode-replace]
+original=Find and replace
+translation=Find og erstat
+
 [editor.link-suggestion.label-link-heading]
 original=to link heading
 translation=for at linke til en overskrift
@@ -2101,6 +2441,10 @@ translation=Billedbredde: {{size}}px
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Ny fodnote...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Fodnote
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2164,7 +2508,7 @@ translation=Inkluder filnavn som titel
 
 [editor.print-modal.setting-landscape]
 original=Landscape
-translation=Landskab
+translation=Liggende
 
 [editor.print-modal.setting-margin]
 original=Margin
@@ -2202,6 +2546,10 @@ translation=Åbn link
 original=Search tag
 translation=Søg efter tag
 
+[interface.find]
+original=Find
+translation=Find
+
 [interface.embed-cannot-find]
 original=Cannot find:
 translation=Kan ikke finde:
@@ -2225,6 +2573,22 @@ translation=Udvid
 [interface.sidebar-collapse]
 original=Collapse
 translation=Skjul
+
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Vis venstre sidepanel
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Skjul venstre sidepanel
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Vis højre sidepanel
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Skjul højre sidepanel
 
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
@@ -2282,6 +2646,10 @@ translation=Administrer bokse...
 original=Help
 translation=Hjælp
 
+[interface.navigation]
+original=Navigation
+translation=Navigation
+
 [interface.settings]
 original=Settings
 translation=Indstillinger
@@ -2291,15 +2659,19 @@ original=Drag to rearrange
 translation=Træk for at omarrangere
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Standardvisningen blev skiftet til læsevisning.
+original=Switched default view for new tabs to Read.
+translation=Standardvisningen for nye faner blev skiftet til Læsevisning.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Standardvisningen blev skiftet til redigeringsvisning.
+original=Switched default view for new tabs to Edit.
+translation=Standardvisningen for nye faner blev skiftet til Rediger.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Kildetilstand er nu standardvisningen for nye faner.
 
 [interface.msg-upgrade-installer]
-original=To use this feature, please re-install with latest installer available from our website.
+original=To use this feature, please reinstall using the latest installer available from our website.
 translation=For at bruge denne funktion skal du geninstallere appen med det nyeste installationsprogram fra vores websted.
 
 [interface.msg-slow-boot]
@@ -2337,6 +2709,10 @@ translation=Kunne ikke kopiere til udklipsholderen
 [interface.prompt-filter]
 original=Filter...
 translation=Filtrér...
+
+[interface.prompt-search]
+original=Search...
+translation=Søg...
 
 [interface.msg-codeblock-render-error]
 original=Encountered an error while rendering code block.
@@ -2391,7 +2767,7 @@ original=Enter to create
 translation=Enter for at oprette
 
 [interface.label-update-available]
-original=Update Available
+original=Update available
 translation=Opdatering tilgængelig
 
 [interface.label-debug-info]
@@ -2417,6 +2793,22 @@ translation=Administrer
 [interface.label-new-tab]
 original=New tab
 translation=Ny fane
+
+[interface.label-menu]
+original=Menu
+translation=Menu
+
+[interface.label-commands]
+original=Commands
+translation=Kommandoer
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Ingen menupunkter fundet.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Søg i menuen...
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2554,6 +2946,34 @@ translation=Ryd formatering
 original=Quote
 translation=Citat
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Vælg dato
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Vælg tidspunkt
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Forrige måned
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Næste måned
+
+[interface.date-picker.button-today]
+original=Today
+translation=I dag
+
+[interface.date-picker.button-now]
+original=Now
+translation=Nu
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Ryd
+
 [interface.empty-state.empty]
 original=Empty
 translation=Tom
@@ -2587,7 +3007,7 @@ original=The plugin that created this tab ({{type}}) has gone away.
 translation=Det plugin, der oprettede denne fane ({{type}}), er ikke længere tilgængeligt.
 
 [interface.release-notes.tab-title]
-original=Release Notes {{version}}
+original=Release notes {{version}}
 translation=Udgivelsesnoter {{version}}
 
 [interface.release-notes.msg-missing-release-notes]
@@ -2646,9 +3066,13 @@ translation=Tryk på {{key}}+C for at kopiere kilde
 original=Find...
 translation=Find...
 
-[interface.menu.replace]
-original=Replace...
-translation=Erstat...
+[interface.menu.find-in-note]
+original=Find in note
+translation=Find i note
+
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Kopiér som Markdown
 
 [interface.menu.edit]
 original=Edit
@@ -2715,16 +3139,24 @@ original=Link with tab...
 translation=Link med fane...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Kildetilstand
+original=Source
+translation=Kilde
 
 [interface.menu.toggle-reading-view]
-original=Reading view
+original=Read
 translation=Læsevisning
 
 [interface.menu.add-property]
 original=Add file property
 translation=Tilføj filegenskab
+
+[interface.menu.add-property-short]
+original=Property
+translation=Egenskab
+
+[interface.menu.move]
+original=Move
+translation=Flyt
 
 [interface.menu.delete]
 original=Delete
@@ -2733,6 +3165,14 @@ translation=Slet
 [interface.menu.delete-file]
 original=Delete file
 translation=Slet fil
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Lav en kopi
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Duplikér
 
 [interface.menu.create-file]
 original=Create this file
@@ -2753,6 +3193,10 @@ translation=Åbn til højre
 [interface.menu.copy-url]
 original=Copy URL
 translation=Kopiér URL
+
+[interface.menu.copy-link]
+original=Copy link
+translation=Kopiér link
 
 [interface.menu.copy]
 original=Copy
@@ -2820,11 +3264,11 @@ translation=Åbn eksternt link
 
 [interface.menu.stack-tabs]
 original=Stack tabs
-translation=Gruppér faner
+translation=Stabl faner
 
 [interface.menu.unstack-tabs]
 original=Unstack tabs
-translation=Ophæv gruppering af faner
+translation=Ophæv stabling af faner
 
 [interface.menu.open-linked-view]
 original=Open linked view
@@ -2875,7 +3319,7 @@ original=Open vault from Obsidian Sync
 translation=Åbn boks fra Obsidian Sync
 
 [interface.start-screen.option-connect-obsidian-sync-description]
-original=Set up a synced vault with existing remote vault.
+original=Set up a synced vault with an existing remote vault.
 translation=Opsæt en synkroniseret boks med en eksisterende ekstern boks.
 
 [interface.start-screen.option-new-vault-name]
@@ -2890,13 +3334,25 @@ translation=Vælg et navn til din fede boks.
 original=Location
 translation=Placering
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Vælg et sted til din nye boks.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Standardindstillinger
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Din nye boks placeres i: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Indstillinger fra en boks
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Starter med standardindstillingerne uden plugins eller temaer.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Kopierer indstillinger, plugins, temaer, kodestykker og genvejstaster. Åbne faner og bogmærker kopieres ikke.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Nogle indstillinger kunne ikke kopieres fra den anden boks. Denne boks blev åbnet med de indstillinger, der kunne kopieres.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2944,7 +3400,7 @@ translation=Vælg destinationsmappe
 
 [interface.start-screen.msg-error-move-exists]
 original=There is already a vault at the destination.
-translation=Der er allerede en boks med dette navn i mappen.
+translation=Der er allerede en boks på destinationen.
 
 [interface.start-screen.msg-error-move-open]
 original=Can't move a currently open vault.
@@ -2982,21 +3438,29 @@ translation=Forbind
 original=Create
 translation=Opret
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Opret boks
+
 [interface.start-screen.button-back]
 original=Back
 translation=Tilbage
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Boksnavnet må ikke være tomt.
+original=Enter a name for the vault.
+translation=Indtast et navn til boksen.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Boksnavnet må ikke slutte med et punktum.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=Der findes allerede en mappe med dette navn på denne placering.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Vælg venligst en gyldig mappe.
+original=Choose a folder for the vault.
+translation=Vælg en mappe til boksen.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3015,7 +3479,7 @@ original=Can't remove a currently open vault.
 translation=Kan ikke fjerne en åben boks.
 
 [interface.start-screen.option-get-help]
-original=Get Help
+original=Get help
 translation=Få hjælp
 
 [interface.start-screen.option-user-email]
@@ -3035,11 +3499,11 @@ original=Your password...
 translation=Din adgangskode...
 
 [interface.start-screen.button-sign-in]
-original=Sign in
+original=Log in
 translation=Log ind
 
 [interface.start-screen.button-setup]
-original=Setup
+original=Set up
 translation=Konfigurer
 
 [interface.start-screen.option-connect-vault-desc]
@@ -3096,11 +3560,11 @@ translation=Fordi Obsidian gemmer dine noter på dine enheder, skal du konfigure
 
 [interface.start-screen.mobile.option-setup-sync]
 original=Set up sync
-translation=Opsæt Sync
+translation=Opsæt synkronisering
 
 [interface.start-screen.mobile.option-skip]
 original=Continue without sync
-translation=Fortsæt uden Sync
+translation=Fortsæt uden synkronisering
 
 [interface.start-screen.mobile.option-skip-short]
 original=Skip
@@ -3143,7 +3607,7 @@ original=Uses a key managed by Obsidian to protect your data in transit and on o
 translation=Bruger en nøgle administreret af Obsidian til at beskytte dine data under overførsel og på vores servere.
 
 [interface.start-screen.mobile.label-sync-settings]
-original=Sync Settings
+original=Sync settings
 translation=Sync-indstillinger
 
 [interface.start-screen.mobile.label-sync-settings-desc]
@@ -3155,7 +3619,7 @@ original=Start syncing
 translation=Start synkronisering
 
 [interface.start-screen.mobile.label-sign-in-or-sign-up]
-original=Create an Obsidian account or sign in
+original=Create an Obsidian account or log in
 translation=Opret en Obsidian-konto eller log ind
 
 [interface.start-screen.mobile.option-sign-up]
@@ -3163,24 +3627,24 @@ original=Sign up
 translation=Tilmeld dig
 
 [interface.start-screen.mobile.option-sign-in]
-original=Sign in
+original=Log in
 translation=Log ind
 
 [interface.start-screen.mobile.button-resend-email]
-original=Re-send email
+original=Resend email
 translation=Send e-mail igen
 
 [interface.start-screen.mobile.label-remote-vault-options]
-original=You have existing Sync vaults
-translation=Du har eksisterende Sync-bokse
+original=You have existing remote vaults
+translation=Du har eksisterende eksterne bokse
 
 [interface.start-screen.mobile.label-remote-vault-options-desc]
-original=Do you want to create a new vault or connect to an existing synced vault?
-translation=Vil du oprette en ny boks eller forbinde til en eksisterende synkroniseret boks?
+original=Do you want to create a new vault or connect to an existing remote vault?
+translation=Vil du oprette en ny boks eller forbinde til en eksisterende ekstern boks?
 
 [interface.start-screen.mobile.option-remote-create]
-original=Create new Sync vault
-translation=Opret ny Sync-boks
+original=Create new remote vault
+translation=Opret ny ekstern boks
 
 [interface.start-screen.mobile.option-remote-choose]
 original=Choose an existing vault
@@ -3239,8 +3703,8 @@ original=Choose a server region near you to make syncing faster.
 translation=Vælg en serverregion tæt på dig for at synkronisere hurtigere.
 
 [interface.start-screen.mobile.label-encryption-key]
-original=Encryption key
-translation=Krypteringsnøgle
+original=Encryption password
+translation=Krypteringsadgangskode
 
 [interface.start-screen.mobile.label-encryption-key-help]
 original=This password cannot be changed later. If you forget your password, any remote data on Sync servers will be inaccessible forever.
@@ -3263,7 +3727,7 @@ original=Your account **{{email}}** has existing vaults you can connect to.
 translation=Din konto **{{email}}** har allerede bokse, du kan oprette forbindelse til.
 
 [interface.start-screen.mobile.label-sign-in]
-original=Sign in to your Obsidian account
+original=Log in to your Obsidian account
 translation=Log ind på din Obsidian-konto
 
 [interface.start-screen.mobile.label-forgot-password]
@@ -3371,7 +3835,7 @@ original=Other syncing methods
 translation=Andre synkroniseringsmetoder
 
 [interface.start-screen.mobile.label-sync-other-desc]
-original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced set up.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
+original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced setup.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
 translation=Obsidian understøtter officielt to synkroniseringsmetoder: **Obsidian Sync** og **iCloud**.\nMen fordi Obsidian giver dig kontrol over dine data, kan du også bruge andre synkroniseringsmuligheder.\nDisse muligheder omfatter tredjepartsplugins og andre værktøjer, som kan kræve mere avanceret opsætning.\nHvis du vil bruge en alternativ synkroniseringsmetode, skal du **oprette en boks** og følge instruktionerne fra det valgte plugin eller tredjepartsudbyderen.
 
 [interface.start-screen.mobile.label-email-entry]
@@ -3403,7 +3867,7 @@ original=Your vault is on a different iCloud account than the one you are curren
 translation=Din boks ligger på en anden iCloud-konto end den, der er logget ind på denne enhed.
 
 [interface.start-screen.mobile.icloud-missing-reason2]
-original=Your vault is not stored on the top-level Obsidian folder of your iCloud Drive.
+original=Your vault is not stored in the top-level Obsidian folder of your iCloud Drive.
 translation=Din boks er ikke placeret direkte under Obsidian-mappen på dit iCloud-drev.
 
 [interface.start-screen.mobile.i-cloud-unsupported]
@@ -3448,7 +3912,7 @@ translation=Konfigurer Obsidian Sync
 
 [interface.start-screen.mobile.label-vault-in-app-folder]
 original=This vault is located in the Obsidian app folder.
-translation=Denne boks ligger i Obsidian-applikationens mappe.
+translation=Denne boks ligger i Obsidian-appens mappe.
 
 [interface.start-screen.mobile.label-vault-located-at]
 original=This vault is located at {{path}}
@@ -3479,7 +3943,7 @@ original=Disabled
 translation=Deaktiveret
 
 [interface.start-screen.mobile.label-slow-community-plugins]
-original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try restricted mode.
+original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try Restricted mode.
 translation=Det tog {{seconds}} sekunder at indlæse fællesskabsplugins sidst. Hvis denne boks er langsom at åbne, kan du prøve begrænset tilstand.
 
 [interface.start-screen.mobile.label-open-incomplete]
@@ -3487,7 +3951,7 @@ original=This vault didn't finish opening last time.
 translation=Denne boks blev ikke åbnet helt sidst.
 
 [interface.start-screen.mobile.label-open-incomplete-try-restricted]
-original=This vault didn't finish opening last time. If it keeps happening, try restricted mode.
+original=This vault didn't finish opening last time. If it keeps happening, try Restricted mode.
 translation=Denne boks blev ikke åbnet helt sidst. Hvis det bliver ved med at ske, kan du prøve begrænset tilstand.
 
 [interface.start-screen.mobile.button-open-vault]
@@ -3495,8 +3959,24 @@ original=Open vault
 translation=Åbn boks
 
 [interface.start-screen.mobile.button-open-vault-restricted]
-original=Open vault in restricted mode
+original=Open vault in Restricted mode
 translation=Åbn boks i begrænset tilstand
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Afventende handling
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Afventende handling for {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Kassér handling
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Dette link peger på boksen »{{vault}}«, som ikke findes på denne enhed.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -3548,7 +4028,7 @@ translation=Opdater Android WebView
 
 [interface.start-screen.mobile.label-outdated-web-view-desc]
 original=Your Android device is not up to date, and must be updated for Obsidian to work. Please find a way to upgrade the app "Android WebView".
-translation=Din Android-enhed er ikke opdateret og skal opdateres, for at Obsidian kan fungere. Find en måde at opgradere applikationen "Android WebView" på.
+translation=Din Android-enhed er ikke opdateret og skal opdateres, for at Obsidian kan fungere. Find en måde at opgradere appen "Android WebView" på.
 
 [interface.start-screen.mobile.msg-invalid-vault-name-characters]
 original=Vault name cannot contain any of these characters: 
@@ -3568,7 +4048,7 @@ translation=Flytter fra {{from}} til {{to}}
 
 [interface.start-screen.mobile.msg-move-old-copy-not-deleted]
 original=The vault was moved, but the old copy in the Obsidian app folder could not be deleted.
-translation=Boksen blev flyttet, men den gamle kopi i Obsidian-applikationens mappe kunne ikke slettes.
+translation=Boksen blev flyttet, men den gamle kopi i Obsidian-appens mappe kunne ikke slettes.
 
 [interface.starter-content.welcome-filename]
 original=Welcome
@@ -3589,14 +4069,6 @@ translation=Indsæt links her
 [interface.drag-and-drop.move-into-folder]
 original=Move into “{{folder}}”
 translation=Flyt til “{{folder}}”
-
-[interface.drag-and-drop.star-this-file]
-original=Star this file
-translation=Stjernemarkér denne fil
-
-[interface.drag-and-drop.star-these-files]
-original=Star these files
-translation=Stjernemarkér disse filer
 
 [interface.drag-and-drop.open-in-this-tab]
 original=Open in this tab
@@ -3635,7 +4107,7 @@ original=Reload app
 translation=Genindlæs appen
 
 [interface.start-up.button-reload-app-in-safe-mode]
-original=Reload app in Restricted Mode
+original=Reload app in Restricted mode
 translation=Genindlæs appen i begrænset tilstand
 
 [interface.start-up.button-open-another-vault]
@@ -3647,7 +4119,7 @@ original=Loading plugins...
 translation=Indlæser plugins...
 
 [interface.start-up.msg-plugin-hang]
-original=Plugin “{{plugin}}” is taking long to load. 
+original=Plugin “{{plugin}}” is taking a long time to load. 
 translation=Plugin “{{plugin}}” er længe om at indlæse. 
 
 [interface.start-up.loading-vault]
@@ -3669,6 +4141,26 @@ translation=Indlæser cache...
 [interface.start-up.loading-workspace]
 original=Loading workspace...
 translation=Indlæser arbejdsområde...
+
+[interface.mobile.new-menu.title]
+original=New
+translation=Opret
+
+[interface.mobile.new-menu.note]
+original=Note
+translation=Note
+
+[interface.mobile.new-menu.base]
+original=Base
+translation=Base
+
+[interface.mobile.new-menu.canvas]
+original=Canvas
+translation=Lærred
+
+[interface.mobile.new-menu.capture]
+original=Capture
+translation=Indfang
 
 [interface.mobile.action-import]
 original=Import into vault
@@ -3699,7 +4191,7 @@ original=Importing...
 translation=Importerer...
 
 [interface.mobile.msg-import-success]
-original=Import success
+original=Import successful
 translation=Import fuldført
 
 [interface.mobile.msg-failed-to-import-file]
@@ -3870,13 +4362,13 @@ translation=Åbn fil uden for boksen...
 original=Manage vaults
 translation=Administrer bokse
 
-[commands.search-current-file]
-original=Search current file
-translation=Søg i nuværende fil
+[commands.find-in-view]
+original=Find in view
+translation=Find i visningen
 
 [commands.search-replace-current-file]
-original=Search & replace in current file
-translation=Søg og erstat i nuværende fil
+original=Find and replace in note
+translation=Find og erstat i note
 
 [commands.add-property]
 original=Add file property
@@ -3911,8 +4403,8 @@ original=Toggle editing/reading view
 translation=Skift mellem redigerings- og læsevisning
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Skift mellem live forhåndsvisning og kildetilstand
+original=Toggle source mode
+translation=Slå kildetilstand til eller fra
 
 [commands.delete-current-file]
 original=Delete current file
@@ -3963,8 +4455,8 @@ original=Toggle right sidebar
 translation=Vis/skjul højre sidepanel
 
 [commands.toggle-default-new-tab-mode]
-original=Toggle default mode for new tabs
-translation=Skift standardtilstand for nye faner
+original=Toggle default view for new tabs
+translation=Skift standardvisning for nye faner
 
 [commands.add-cursor-above]
 original=Add cursor above
@@ -4416,7 +4908,7 @@ translation=Overskriften “{{heading}}” blev ikke fundet i filen.
 
 [dialogue.msg-block-id-empty]
 original=Block ID cannot be empty
-translation=Blok-ID kan ikke være tom
+translation=Blok-ID kan ikke være tomt
 
 [dialogue.msg-block-id-invalid]
 original=Block ID can only contain alphanumeric characters or dash
@@ -4452,7 +4944,7 @@ translation=Galleri
 
 [menu-items.new-file]
 original=New Note
-translation=Opret note
+translation=Ny note
 
 [menu-items.new-file-to-the-right]
 original=New Note to the Right
@@ -4485,10 +4977,6 @@ translation=Luk fane
 [menu-items.close-window]
 original=Close Window
 translation=Luk vindue
-
-[menu-items.find]
-original=Find
-translation=Find
 
 [menu-items.replace]
 original=Replace
@@ -4542,13 +5030,13 @@ translation=Tabel
 original=Footnote
 translation=Fodnote
 
-[menu-items.inline-title]
-original=Inline title
-translation=Titel i indholdet
+[menu-items.properties]
+original=Properties
+translation=Egenskaber
 
-[menu-items.line-numbers]
-original=Line numbers
-translation=Linjenumre
+[menu-items.backlinks]
+original=Backlinks
+translation=Tilbagelinks
 
 [menu-items.toggle-bullet-list]
 original=Bullet List
@@ -4615,11 +5103,11 @@ original=Fold Less
 translation=Udfold mere
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Kildetilstand
+original=Source
+translation=Kilde
 
 [menu-items.reading-view]
-original=Reading View
+original=Read
 translation=Læsevisning
 
 [menu-items.show-debug-info]
@@ -4723,16 +5211,16 @@ original=New folder
 translation=Ny mappe
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Skift sorteringsrækkefølge
+original=Sort
+translation=Sortér
 
 [plugins.file-explorer.action-reveal-file]
-original=Reveal file in navigation
-translation=Vis fil i navigationen
+original=Reveal file in file explorer
+translation=Vis fil i filstifinder
 
 [plugins.file-explorer.action-reveal-active-file]
-original=Reveal current file in navigation
-translation=Vis nuværende fil i navigationen
+original=Reveal current file in file explorer
+translation=Vis nuværende fil i filstifinder
 
 [plugins.file-explorer.command-make-a-copy]
 original=Make a copy of the current file
@@ -4818,14 +5306,6 @@ translation=Omdøb...
 original=Delete
 translation=Slet
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Opret en kopi
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Dupliker
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=Filnavn må ikke indeholde nogen af følgende tegn: 
@@ -4905,10 +5385,6 @@ translation={{count}} resultater
 [plugins.search.label-toggle-search-settings]
 original=Search settings
 translation=Søgeindstillinger
-
-[plugins.search.prompt-start-search]
-original=Search...
-translation=Søg...
 
 [plugins.search.label-match-text]
 original=Matches text: 
@@ -5047,7 +5523,7 @@ original=Link style
 translation=Linkstil
 
 [plugins.search.option-link-style-description]
-original=Optionally turn each file result in to a link.
+original=Optionally turn each file result into a link.
 translation=Gør eventuelt hvert filresultat til et link.
 
 [plugins.search.option-choice-link-style-none]
@@ -5162,6 +5638,10 @@ translation=Skifter
 original=Open quick switcher
 translation=Åbn Hurtigskifter
 
+[plugins.quick-switcher.action-search-current-file-menu]
+original=Search current file menu
+translation=Søg i den aktuelle fils menu
+
 [plugins.quick-switcher.instruction-open-in-new-tab]
 original=to open in new tab
 translation=for at åbne i ny fane
@@ -5173,6 +5653,22 @@ translation=for at åbne til højre
 [plugins.quick-switcher.instruction-create]
 original=to create
 translation=for at oprette
+
+[plugins.quick-switcher.label-search-file-menu]
+original=Search file menu
+translation=Søg i filmenuen
+
+[plugins.quick-switcher.button-files]
+original=Files
+translation=Filer
+
+[plugins.quick-switcher.instruction-search-menu]
+original=to search menu
+translation=for at søge i menuen
+
+[plugins.quick-switcher.label-back-to-files]
+original=Back to file results from {{filename}}
+translation=Tilbage fra {{filename}} til filsøgningens resultater
 
 [plugins.quick-switcher.label-no-note-create-new]
 original=No notes found. Enter to create a new one.
@@ -5422,10 +5918,6 @@ translation=Åbn tilbagelinks for nuværende note
 original=Toggle backlinks in document
 translation=Vis/skjul tilbagelinks i dokument
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Tilbagelinks i dokument
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Linkede omtaler
@@ -5462,9 +5954,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Vis tilbagelinks nederst i noter
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Vis tilbagelinks i nye faner som standard.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Når du ændrer denne indstilling, vises eller skjules tilbagelinks i alle åbne notefaner, og ændringen bliver standard for nye faner.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -5550,13 +6042,109 @@ translation=Hyppighed (færrest først)
 original=Show nested tags
 translation=Vis indlejrede tags
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Skjul alle
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Flet tags
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Udvid alle
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} findes allerede. {{oldTag}} flettes ind i det.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Disse underordnede tags flettes også:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Disse underordnede tags findes allerede og flettes:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=og {{count}} mere
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation={{count}} note ændres.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation={{count}} noter ændres.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Flet
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Omdøber tags... {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Omdøbt i {{count}} note
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Omdøbt i {{count}} noter
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Flettet i {{count}} note
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Flettet i {{count}} noter
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} underordnet tag
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} underordnede tags
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Kunne ikke omdøbe tagget: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Kunne ikke ændre {{count}} note:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Kunne ikke ændre {{count}} noter:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Et tag kan ikke flyttes ind under sig selv.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Flyt til...
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Indtast det tag, du vil flytte ind under
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=for at flytte ind under et nyt tag
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Øverste niveau
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Ingen matchende tags.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Flyt ind under {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Flyt til øverste niveau
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,12 +6258,16 @@ translation=Åbn filegenskaber
 original=Open daily note
 translation=Åbn daglig note
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Vis på egenskabslisten
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Sideforhåndsvisning
 
 [plugins.page-preview.desc]
-original=Hover an internal link to preview its content. In editor mode, press Ctrl/Cmd while hovering.
+original=Hover an internal link to preview its content. In editing view, press Ctrl/Cmd while hovering.
 translation=Hold markøren over et internt link for at forhåndsvise indholdet. I redigeringstilstand skal du holde Ctrl/Cmd nede.
 
 [plugins.page-preview.label-empty-attachment]
@@ -5691,16 +6283,16 @@ original=Footnote {{id}} not found. Click to create.
 translation=Fodnoten {{id}} blev ikke fundet. Klik for at oprette den.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Redigeringsvisning
+original=Edit and Source
+translation=Rediger og Kilde
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
+original=Read
 translation=Læsevisning
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
-translation=Søg, Tilbagelinks og Udgående Links
+translation=Søg, Tilbagelinks og Udgående links
 
 [plugins.page-preview.label-source-tab-header]
 original=Tab header
@@ -5721,10 +6313,6 @@ translation=Gem bogmærker til filer, søgninger, overskrifter og grafer.
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Vis bogmærker
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Skjul alle
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -5811,7 +6399,7 @@ original=Untitled group
 translation=Unavngiven gruppe
 
 [plugins.bookmarks.label-untitled-graph]
-original=Untitled Graph
+original=Untitled graph
 translation=Unavngiven graf
 
 [plugins.bookmarks.menu-opt-edit]
@@ -6006,6 +6594,22 @@ translation=Vælg en kommando...
 original=Pinned commands
 translation=Fastgjorte kommandoer
 
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Fastgør kommando
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Frigør kommando
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Gå til genvejstaster
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Tilbage til kommandoresultaterne fra {{command}}
+
 [plugins.markdown-format-importer.name]
 original=Format converter
 translation=Formatkonvertering
@@ -6116,14 +6720,14 @@ translation=Ingen daglig note før denne.
 
 [plugins.daily-notes.msg-no-next]
 original=There's no daily note after this one.
-translation=Ingen daglige note efter denne.
+translation=Ingen daglig note efter denne.
 
 [plugins.daily-notes.option-date-format]
 original=Date format
 translation=Datoformat
 
 [plugins.daily-notes.option-date-format-desc]
-original=Choose how daily note are named in your vault.
+original=Choose how daily notes are named in your vault.
 translation=Vælg, hvordan daglige noter navngives i din boks.
 
 [plugins.daily-notes.option-custom-date-format]
@@ -6156,7 +6760,7 @@ translation=Din nuværende syntaks ser sådan ud:
 
 [plugins.daily-notes.option-new-file-location]
 original=New file location
-translation=Ny filplacering
+translation=Placering af nye filer
 
 [plugins.daily-notes.option-new-file-location-description]
 original=New daily notes will be placed here.
@@ -6196,7 +6800,7 @@ translation=Tilføj unikt internt link
 
 [plugins.unique-note-creator.option-new-file-location]
 original=New file location
-translation=Ny filplacering
+translation=Placering af nye filer
 
 [plugins.unique-note-creator.option-new-file-location-description]
 original=The folder path to create the new unique note in.
@@ -6455,16 +7059,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Vis knappen til skift af redigeringstilstand i statuslinjen.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Læsning
+original=Read
+translation=Læsevisning
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Kildetilstand
+original=Source
+translation=Kilde
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Live forhåndsvisning
+original=Edit
+translation=Rediger
 
 [plugins.publish.name]
 original=Publish
@@ -6487,7 +7091,7 @@ original=You need access to the internet to publish changes.
 translation=Du skal have adgang til internettet for at udgive ændringer.
 
 [plugins.publish.label-publish-service-description]
-original=Obsidian Publish is an add-on paid service that lets you publish your notes online directly from Obsidian.
+original=Obsidian Publish is a paid add-on service that lets you publish your notes online directly from Obsidian.
 translation=Obsidian Publish er en betalt tillægstjeneste, der lader dig udgive dine noter online direkte fra Obsidian.
 
 [plugins.publish.label-please-login]
@@ -6504,11 +7108,11 @@ translation=Køb
 
 [plugins.publish.label-manage-sites]
 original=Manage sites
-translation=Administrer sider
+translation=Administrer websteder
 
 [plugins.publish.label-no-sites]
 original=You don't have any sites.
-translation=Du har ingen sider.
+translation=Du har ingen websteder.
 
 [plugins.publish.button-choose]
 original=Choose
@@ -6516,35 +7120,35 @@ translation=Vælg
 
 [plugins.publish.tooltip-edit-site-id]
 original=Edit site ID
-translation=Rediger side-ID
+translation=Rediger websteds-ID
 
 [plugins.publish.tooltip-delete-site]
 original=Delete site
-translation=Slet side
+translation=Slet websted
 
 [plugins.publish.label-delete-site-confirmation]
 original=Are you sure you want to delete this site?
-translation=Er du sikker på, at du vil slette denne side?
+translation=Er du sikker på, at du vil slette dette websted?
 
 [plugins.publish.label-delete-site-details]
 original=This will immediately and permanently delete your site.
-translation=Dette sletter straks og permanent din side.
+translation=Dette sletter straks og permanent dit websted.
 
 [plugins.publish.label-confirm-delete-site]
 original=Confirm delete site “{{site}}”
-translation=Bekræft sletning af side “{{site}}”
+translation=Bekræft sletning af webstedet “{{site}}”
 
 [plugins.publish.option-site-id]
 original=Site ID
-translation=Side-ID
+translation=Websteds-ID
 
 [plugins.publish.option-site-id-description]
-original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lower case letters, numbers, and dashes are allowed.
+original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lowercase letters, numbers, and dashes are allowed.
 translation=Dit websted vil være på https://publish.obsidian.md/{site id}. Du kan ændre dette senere. Kun små bogstaver, tal og bindestreger er tilladt.
 
 [plugins.publish.option-site-id-placeholder]
 original=Pick a site ID
-translation=Vælg et side-ID
+translation=Vælg et websteds-ID
 
 [plugins.publish.button-create]
 original=Create
@@ -6552,19 +7156,19 @@ translation=Opret
 
 [plugins.publish.msg-invalid-site-id]
 original=Site ID can only contain lowercase letters, numbers, and dashes.
-translation=Side-ID kan kun indeholde små bogstaver, tal og bindestreger.
+translation=Websteds-ID kan kun indeholde små bogstaver, tal og bindestreger.
 
 [plugins.publish.msg-site-id-in-use]
 original=This site ID is in use, please try another one.
-translation=Dette side-ID er allerede i brug. Prøv venligst et andet.
+translation=Dette websteds-ID er allerede i brug. Prøv venligst et andet.
 
 [plugins.publish.msg-create-site-issue]
 original=There was an issue when creating your site.
-translation=Der opstod et problem ved oprettelsen af din side.
+translation=Der opstod et problem ved oprettelsen af dit websted.
 
 [plugins.publish.label-site-options]
 original=Site options
-translation=Sideindstillinger
+translation=Webstedsindstillinger
 
 [plugins.publish.option-site-general]
 original=General
@@ -6584,19 +7188,19 @@ translation=Læseoplevelse
 
 [plugins.publish.option-site-misc]
 original=Other site settings
-translation=Andre sideindstillinger
+translation=Andre webstedsindstillinger
 
 [plugins.publish.option-site-name]
 original=Site name
-translation=Sidenavn
+translation=Webstedsnavn
 
 [plugins.publish.option-site-name-description]
 original=Name of your published site. It will show up in the page title of your site.
-translation=Navnet på din udgivne side. Det vises i sidetitlen på din side.
+translation=Navnet på dit udgivne websted. Det vises i sidetitlen på dit websted.
 
 [plugins.publish.option-site-name-placeholder]
 original=Name of your site
-translation=Navnet på din side
+translation=Navnet på dit websted
 
 [plugins.publish.option-home-page-file]
 original=Homepage file
@@ -6604,7 +7208,7 @@ translation=Startsidefil
 
 [plugins.publish.option-home-page-file-description]
 original=The first page the user sees when landing on your published site
-translation=Den første side, brugeren ser, når de lander på din udgivne side.
+translation=Den første side, brugeren ser, når de lander på dit udgivne websted.
 
 [plugins.publish.option-home-page-file-placeholder]
 original=Pick a published file
@@ -6616,7 +7220,7 @@ translation=Logo
 
 [plugins.publish.option-logo-description]
 original=Pick an image file as your site logo.
-translation=Vælg en billedfil som dit side-logo.
+translation=Vælg en billedfil som dit webstedslogo.
 
 [plugins.publish.option-logo-placeholder]
 original=Any uploaded image in your vault...
@@ -6624,11 +7228,11 @@ translation=Ethvert uploadet billede i din boks...
 
 [plugins.publish.option-site-collaboration]
 original=Site collaboration
-translation=Side-samarbejde
+translation=Webstedssamarbejde
 
 [plugins.publish.option-site-collaboration-desc]
 original=Manage collaborators for this site.
-translation=Administrer samarbejdspartnere for denne side.
+translation=Administrer samarbejdspartnere for dette websted.
 
 [plugins.publish.option-customize-navigation]
 original=Customize navigation
@@ -6648,7 +7252,7 @@ translation=Skjul sider eller mapper fra navigation
 
 [plugins.publish.option-hide-items-in-navigation-desc]
 original=Right click and select “Hide” to prevent specific pages from appearing in the site navigation. The pages will still be accessible via links or accessing the URL directly.
-translation=Højreklik, og vælg “Skjul” for at skjule bestemte sider fra sidens navigation. Siderne vil stadig være tilgængelige via links eller direkte adgang til URL'en.
+translation=Højreklik, og vælg “Skjul” for at skjule bestemte sider fra webstedets navigation. Siderne vil stadig være tilgængelige via links eller direkte adgang til URL'en.
 
 [plugins.publish.option-show-hidden-items]
 original=Show hidden
@@ -6658,13 +7262,9 @@ translation=Vis skjulte
 original=Manage
 translation=Administrer
 
-[plugins.publish.label-navigation-modal-title]
-original=Navigation
-translation=Navigation
-
 [plugins.publish.label-navigation-modal-desc]
 original=Drag and drop to customize the order in which navigation items appear on your Publish site.
-translation=Træk og slip for at tilpasse rækkefølgen af navigationspunkter på din Publish-side.
+translation=Træk og slip for at tilpasse rækkefølgen af navigationspunkter på dit Publish-websted.
 
 [plugins.publish.option-hide-in-navigation]
 original=Hide in navigation
@@ -6680,7 +7280,7 @@ translation=Tema
 
 [plugins.publish.option-theme-description]
 original=Choose default color scheme for your site.
-translation=Vælg standardfarveskema for din side.
+translation=Vælg standardfarveskema for dit websted.
 
 [plugins.publish.option-theme-system]
 original=Adapt to system
@@ -6700,7 +7300,7 @@ translation=Vis navigation
 
 [plugins.publish.option-show-navigation-description]
 original=Display a list of all published pages on the left side of your published site.
-translation=Vis en liste over alle udgivne sider i venstre side af din udgivne side.
+translation=Vis en liste over alle udgivne sider i venstre side af dit udgivne websted.
 
 [plugins.publish.option-show-search]
 original=Show search bar
@@ -6708,7 +7308,7 @@ translation=Vis søgefelt
 
 [plugins.publish.option-show-search-description]
 original=Display a search bar that lets the visitors search pages, aliases, and headings on your site.
-translation=Vis et søgefelt, der lader besøgende søge efter sider, aliasser og overskrifter på din side.
+translation=Vis et søgefelt, der lader besøgende søge efter sider, aliasser og overskrifter på dit websted.
 
 [plugins.publish.option-show-graph]
 original=Show graph view
@@ -6772,7 +7372,7 @@ translation=Adgangskoder
 
 [plugins.publish.option-site-password-description]
 original=Restrict access to your site with passwords.
-translation=Begræns adgang til din side med adgangskoder.
+translation=Begræns adgang til dit websted med adgangskoder.
 
 [plugins.publish.option-google-analytics]
 original=Google Analytics tracking code
@@ -6780,7 +7380,7 @@ translation=Google Analytics-sporingskode
 
 [plugins.publish.option-google-analytics-description]
 original=Configure Google Analytics for your site. Only available for visitors from your custom domain URL. Please check with your local laws and regulations first.
-translation=Konfigurer Google Analytics for din side. Kun tilgængelig for besøgende fra din brugerdefinerede domæne-URL. Kontrollér venligst dine lokale love og regler først.
+translation=Konfigurer Google Analytics for dit websted. Kun tilgængelig for besøgende fra din brugerdefinerede domæne-URL. Kontrollér venligst dine lokale love og regler først.
 
 [plugins.publish.button-manage-passwords]
 original=Manage
@@ -6788,11 +7388,11 @@ translation=Administrer
 
 [plugins.publish.button-save-site-settings]
 original=Save site settings
-translation=Gem sideindstillinger
+translation=Gem webstedsindstillinger
 
 [plugins.publish.msg-updated-options]
 original=Updated options for your site.
-translation=Opdaterede indstillinger for din side.
+translation=Opdaterede indstillinger for dit websted.
 
 [plugins.publish.button-go-back]
 original=Back
@@ -6804,7 +7404,7 @@ translation=Udgiver til
 
 [plugins.publish.tooltip-switch-site]
 original=Switch site
-translation=Skift side
+translation=Skift websted
 
 [plugins.publish.button-add-linked]
 original=Add linked
@@ -6824,7 +7424,7 @@ translation={{count}} linkede filer er blevet tilføjet.
 
 [plugins.publish.tooltip-open-site-options]
 original=Change site options
-translation=Ændr sideindstillinger
+translation=Ændr webstedsindstillinger
 
 [plugins.publish.label-no-changes-detected]
 original=No changes were detected.
@@ -6836,7 +7436,7 @@ translation=Ændret
 
 [plugins.publish.label-unchanged-files-already-published]
 original=Unchanged (select to unpublish)
-translation=Uændret (vælg for at slette)
+translation=Uændret (vælg for at ophæve udgivelsen)
 
 [plugins.publish.label-file-selected]
 original= selected
@@ -6864,7 +7464,7 @@ translation=Udgiv
 
 [plugins.publish.msg-no-permission-to-publish-to-site]
 original=You do not have permissions to publish to the current site.
-translation=Du har ikke tilladelse til at udgive til den nuværende side.
+translation=Du har ikke tilladelse til at udgive til det nuværende websted.
 
 [plugins.publish.msg-select-at-least-one-file]
 original=Please select at least one file.
@@ -6916,11 +7516,11 @@ translation=Skift
 
 [plugins.publish.label-clear-cache]
 original=It takes up to a few minutes for the changes to show up on your site. If you do not see your latest changes, try clearing the cache in your browser.
-translation=Det kan tage op til et par minutter, før ændringerne vises på din side. Hvis du ikke ser dine seneste ændringer, så prøv at rydde cachen i din browser.
+translation=Det kan tage op til et par minutter, før ændringerne vises på dit websted. Hvis du ikke ser dine seneste ændringer, så prøv at rydde cachen i din browser.
 
 [plugins.publish.label-visit-site]
 original=You can visit your site here: 
-translation=Du kan besøge din side her: 
+translation=Du kan besøge dit websted her: 
 
 [plugins.publish.msg-something-went-wrong]
 original=Something went wrong.
@@ -6944,11 +7544,11 @@ translation=Ny adgangskode
 
 [plugins.publish.label-no-password]
 original=Your site currently does not have any passwords. Anyone can visit it.
-translation=Din side har i øjeblikket ingen adgangskoder. Alle kan besøge den.
+translation=Dit websted har i øjeblikket ingen adgangskoder. Alle kan besøge det.
 
 [plugins.publish.label-have-password]
 original=Your site is password protected. If you have multiple passwords, visitors can access your site by entering any of them.
-translation=Din side er adgangskodebeskyttet. Hvis du har flere adgangskoder, kan besøgende få adgang til din side ved at indtaste en af dem.
+translation=Dit websted er adgangskodebeskyttet. Hvis du har flere adgangskoder, kan besøgende få adgang til dit websted ved at indtaste en af dem.
 
 [plugins.publish.option-password-name]
 original=Password
@@ -6996,11 +7596,11 @@ translation=Brug dit eget domæne i stedet for URL'en https://publish.obsidian.m
 
 [plugins.publish.option-noindex]
 original=Disallow search engine indexing
-translation=Bloker indeksering af søgemaskiner
+translation=Bloker søgemaskineindeksering
 
 [plugins.publish.option-noindex-desc]
 original=Prevent search engines from indexing your site.
-translation=Forhindr søgemaskiner i at indeksere din side.
+translation=Forhindr søgemaskiner i at indeksere dit websted.
 
 [plugins.publish.button-configure]
 original=Configure
@@ -7016,7 +7616,7 @@ translation=Brugerdefineret URL
 
 [plugins.publish.option-custom-url-desc]
 original=Enter the URL of your custom site, do not include “www.”
-translation=Indtast URL'en af din brugerdefineret side. Inkluder ikke “www”.
+translation=Indtast URL'en til dit brugerdefinerede websted. Inkluder ikke “www”.
 
 [plugins.publish.option-custom-url-redirect]
 original=Redirect to your custom domain
@@ -7040,19 +7640,19 @@ translation=vejledning til brugerdefineret domæne
 
 [plugins.publish.label-site-usage]
 original=You're using {{site}} out of your {{limit}}.
-translation=Du bruger {{site}} ud af din {{limit}}.
+translation=Du bruger {{site}} ud af {{limit}}.
 
 [plugins.publish.button-add-more-sites]
 original=Add more sites
-translation=Tilføj flere sider
+translation=Tilføj flere websteder
 
 [plugins.publish.label-no-sites-bought]
 original=You haven't bought any sites.
-translation=Du har ikke købt nogen sider.
+translation=Du har ikke købt nogen websteder.
 
 [plugins.publish.button-get-site]
 original=Get a site
-translation=Få en side
+translation=Få et websted
 
 [plugins.publish.label-manage-sharing]
 original=Manage sharing for “{{name}}”
@@ -7060,11 +7660,11 @@ translation=Administrer deling for “{{name}}”
 
 [plugins.publish.label-sharing-with-users]
 original=This site is currently shared with the following people:
-translation=Denne side deles i øjeblikket med følgende personer:
+translation=Dette websted deles i øjeblikket med følgende personer:
 
 [plugins.publish.label-not-sharing]
 original=This site is not currently shared with anyone.
-translation=Denne side deles i øjeblikket ikke med nogen.
+translation=Dette websted deles i øjeblikket ikke med nogen.
 
 [plugins.publish.label-invite-pending]
 original=Pending
@@ -7088,27 +7688,27 @@ translation=Indtast venligst en gyldig e-mail for at invitere nogen.
 
 [plugins.publish.label-your-sites]
 original=Your sites
-translation=Dine sider
+translation=Dine websteder
 
 [plugins.publish.label-sites-shared-with-you]
 original=Sites shared with you
-translation=Sider delt med dig
+translation=Websteder delt med dig
 
 [plugins.publish.tooltip-leave-site-sharing]
 original=Stop collaborating on this site
-translation=Stop samarbejde på denne side
+translation=Stop samarbejde om dette websted
 
 [plugins.publish.label-leave-site-confirmation]
 original=Confirm stop site collaboration
-translation=Bekræft stop af side-samarbejde
+translation=Bekræft stop af webstedssamarbejde
 
 [plugins.publish.label-leave-site-confirmation-details]
 original=This will remove this site from the list of sites shared with you. This action cannot be reverted.
-translation=Dette fjerner denne side fra listen over sider, der er delt med dig. Denne handling kan ikke fortrydes.
+translation=Dette fjerner dette websted fra listen over websteder, der er delt med dig. Denne handling kan ikke fortrydes.
 
 [plugins.publish.label-leave-site-confirmation-details-2]
 original=Please contact the owner of the site if you wish to collaborate on this site again.
-translation=Kontakt ejeren af siden, hvis du ønsker at samarbejde om denne side igen.
+translation=Kontakt ejeren af webstedet, hvis du ønsker at samarbejde om dette websted igen.
 
 [plugins.publish.button-leave]
 original=Leave
@@ -7123,11 +7723,11 @@ original=Use live version
 translation=Brug live-version
 
 [plugins.publish.label-confirm-override]
-original=Confirm overriding local version
+original=Confirm overwriting local version
 translation=Bekræft overskrivning af lokal version
 
 [plugins.publish.label-confirm-override-1]
-original=Are you sure you want to override the local version?
+original=Are you sure you want to overwrite the local version?
 translation=Er du sikker på, at du vil overskrive den lokale version?
 
 [plugins.publish.label-confirm-override-2]
@@ -7139,12 +7739,12 @@ original=Proceed
 translation=Fortsæt
 
 [plugins.publish.message-successfully-used-live-version]
-original=Successfully used live version to override your local version.
+original=Successfully overwrote your local version with the live version.
 translation=Din lokale version blev overskrevet med live-versionen.
 
 [plugins.publish.label-open-in-live-site]
 original=Open in live site
-translation=Åbn på live-siden
+translation=Åbn på live-webstedet
 
 [plugins.publish.label-open-file]
 original=Open file
@@ -7360,7 +7960,7 @@ translation=Ingen synkroniseringshistorik for denne fil.
 
 [plugins.sync.label-empty-file]
 original=Empty content
-translation=Tom
+translation=Tomt indhold
 
 [plugins.sync.label-unable-to-retrieve]
 original=Unable to retrieve version history
@@ -7566,6 +8166,10 @@ translation=Opret ny boks
 original=Sync log
 translation=Synkroniseringslog
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Filter
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Alle
@@ -7603,12 +8207,12 @@ original=Conflicting file sync service detected
 translation=Konfliktende filsynkroniseringstjeneste registreret
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Advarsel: Din boks ser ud til at bruge {{service}} som en tredjepartssynkroniseringstjeneste. Hvis du bruger Obsidian Sync med denne boks, kan der opstå konflikter, filbeskadigelse eller datatab.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Denne mappe ser ud til at blive synkroniseret via {{service}}. Hvis du også bruger Obsidian Sync med denne mappe, kan der opstå konflikter eller datatab.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Hvis du bruger iCloud Drive, synkroniseres mapperne Dokumenter og Skrivebord muligvis via iCloud. Det kan skabe konflikter med Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive synkroniserer muligvis mapperne Dokumenter og Skrivebord, hvilket kan skabe konflikter med Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -7832,7 +8436,7 @@ translation=Indstillingernes versionshistorik
 
 [plugins.sync.option-view-config-files-desc]
 original=View and restore version history of setting files.
-translation=Vis og gendan versionhistorik for indstillingsfiler.
+translation=Vis og gendan versionshistorik for indstillingsfiler.
 
 [plugins.sync.option-sync-app]
 original=Main settings
@@ -7987,7 +8591,7 @@ original=Remove from excluded list
 translation=Fjern fra ekskludering
 
 [plugins.sync.label-setup-connection]
-original=Setup connection
+original=Set up connection
 translation=Opsæt forbindelse
 
 [plugins.sync.label-connecting-to-vault]
@@ -8011,7 +8615,7 @@ original=Start syncing
 translation=Start synkronisering
 
 [plugins.sync.label-confirm-merge-vault]
-original=Confirm Merge Vault
+original=Confirm merge vault
 translation=Bekræft fletning af boks
 
 [plugins.sync.msg-vault-has-notes]
@@ -8080,7 +8684,7 @@ translation=Kopiér fejlfindingsinfo
 
 [plugins.sync.button-email-support]
 original=Email support
-translation=E-mail-support
+translation=Send e-mail til support
 
 [plugins.sync.label-sync-disconnected]
 original=Sync is not connected to a remote vault.
@@ -8088,7 +8692,7 @@ translation=Sync er ikke forbundet til en ekstern boks.
 
 [plugins.sync.msg-remote-vault-limit-hit]
 original=You have created the maximum number of remote vaults. In order to create a new remote vault, please upgrade your account or remove an existing one.
-translation=Du har oprettet det maksimale antal fjernbokse. Opgrader din konto, eller fjern en eksisterende fjernboks for at oprette en ny.
+translation=Du har oprettet det maksimale antal eksterne bokse. Opgrader din konto, eller fjern en eksisterende ekstern boks for at oprette en ny.
 
 [plugins.sync.label-upgrade-vault]
 original=Upgrade vault
@@ -8183,7 +8787,7 @@ original=Snapshot interval
 translation=Snapshot-interval
 
 [plugins.file-recovery.option-interval-description]
-original=Minimal interval in minutes between two snapshots.
+original=Minimum interval in minutes between two snapshots.
 translation=Minimumsinterval i minutter mellem to snapshots.
 
 [plugins.file-recovery.option-keep]
@@ -8223,12 +8827,12 @@ original=Are you sure you want to delete all snapshots? Files inside your vault 
 translation=Er du sikker på, at du vil slette alle snapshots? Ingen filer i din boks påvirkes.
 
 [plugins.file-recovery.msg-clear-complete]
-original=Local history cleared.
-translation=Lokal historik blev slettet.
+original=Snapshots cleared.
+translation=Snapshots blev slettet.
 
 [plugins.file-recovery.label-no-history-found]
-original=Snapshots found.
-translation=Snapshots fundet.
+original=No snapshots found.
+translation=Ingen snapshots fundet.
 
 [plugins.file-recovery.placeholder-choose-file]
 original=Choose a file...
@@ -8240,19 +8844,11 @@ translation=Vælg venligst en fil til venstre for at se snapshots.
 
 [plugins.note-composer.name]
 original=Note composer
-translation=Notekomponist
+translation=Flet og opdel noter
 
 [plugins.note-composer.desc]
 original=Merge two notes or split one into two.
 translation=Flet to noter eller del én note i to.
-
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Bekræft filfletning
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Spørg, før to filer flettes.
 
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
@@ -8287,8 +8883,8 @@ original=Merge current file with another file...
 translation=Flet nuværende fil med en anden fil...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Flet hele filen med...
+original=Merge file with...
+translation=Flet filen med...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8902,65 @@ translation=for at flette til toppen
 original=Select file to merge into...
 translation=Vælg fil at flette ind i...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Flet fil
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Flet {{count}} noter
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Er du sikker på, at du vil flette “{{file}}” ind i “{{destination}}”? “{{file}}” slettes.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Flet noter
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation={{count}} andet element springes over.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation={{count}} andre elementer springes over.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Fletningen stoppede ved »{{file}}«. {{count}} af {{total}} noter blev flettet ind i »{{destination}}«.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Vil du føje indholdet af »{{source}}« til »{{destination}}«?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Vil du føje indholdet af {{count}} noter til »{{destination}}«?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Hvis du vælger Flet, flyttes kildenoten til systemets papirkurv.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Hvis du vælger Flet, flyttes kildenoterne til systemets papirkurv.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Hvis du vælger Flet, flyttes kildenoten til mappen ».trash« i din boks.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Hvis du vælger Flet, flyttes kildenoterne til mappen ».trash« i din boks.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Hvis du vælger Flet, slettes kildenoten permanent.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Hvis du vælger Flet, slettes kildenoterne permanent.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Flet
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=Til en ny note
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -8360,7 +9004,7 @@ translation=Vis historik
 
 [plugins.web-viewer.action-toggle-reader-mode]
 original=Toggle reader mode
-translation=Læsningstilstand til/fra
+translation=Læsetilstand til/fra
 
 [plugins.web-viewer.action-copy-u-r-l]
 original=Copy URL
@@ -8540,7 +9184,7 @@ translation=Åbn links i Obsidian frem for systemets standard.
 
 [plugins.web-viewer.option-homepage]
 original=Homepage
-translation=Hjemmeside
+translation=Startside
 
 [plugins.web-viewer.option-homepage-desc]
 original=What page to view when a web viewer is opened
@@ -8551,7 +9195,7 @@ original=Saved page folder
 translation=Mappe til gemte sider
 
 [plugins.web-viewer.option-saved-markdown-desc]
-original=Websites saved as markdown will be placed here.
+original=Websites saved as Markdown will be placed here.
 translation=Websteder gemt som Markdown placeres her.
 
 [plugins.web-viewer.option-search-engine]
@@ -8712,11 +9356,11 @@ translation=Fordel lodret afstand
 
 [plugins.canvas.action-justify-horizontally]
 original=Justify horizontally
-translation=Lige margener vandret
+translation=Stræk vandret
 
 [plugins.canvas.action-justify-vertically]
 original=Justify vertically
-translation=Lige margener lodret
+translation=Stræk lodret
 
 [plugins.canvas.action-arrange-horizontally]
 original=Arrange in a row
@@ -8776,7 +9420,7 @@ translation=Fordel
 
 [plugins.canvas.label-justify]
 original=Justify
-translation=Lige margener
+translation=Stræk
 
 [plugins.canvas.label-arrange]
 original=Arrange
@@ -8909,10 +9553,6 @@ translation=Gentag
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Nyt lærred
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Dupliker
 
 [plugins.canvas.action-remove]
 original=Remove
@@ -9520,7 +10160,7 @@ translation=Ugyldig egenskabskonfiguration for “{{ name }}”.
 
 [plugins.bases.msg-error-register-view]
 original=Unable to add new Bases view "{{ viewId }}". A view with this ID already exists.
-translation=Kunne ikke tilføje den nye Bases-visning “{{ viewId }}”. Der findes allerede en visning med dette ID.
+translation=Kunne ikke tilføje den nye basevisning “{{ viewId }}”. Der findes allerede en visning med dette ID.
 
 [plugins.bases.msg-error-unable-to-parse]
 original=Unable to parse your base file:
@@ -9559,7 +10199,7 @@ original="{{ conjunction }}" filter must be an array
 translation=“{{ conjunction }}”-filter skal være et array
 
 [plugins.bases.msg-error-filter-allowed-keys]
-original="filters" may only have one of an "and", "or", or "not" keys.
+original="filters" may only have one of the keys "and", "or", or "not".
 translation=“filters” må kun indeholde én af nøglerne “and”, “or” eller “not”.
 
 [plugins.bases.msg-error-filter-failed-to-evaluate]
@@ -9575,7 +10215,7 @@ original=Failed to compute value of property "{{ key }}": {{ message }}
 translation=Kunne ikke beregne værdien af egenskaben “{{ key }}”: {{ message }}
 
 [plugins.bases.msg-error-invalid-query-format]
-original=Query is an invalid format. It should be a YAML object.
+original=Query has an invalid format. It should be a YAML object.
 translation=Forespørgslen har et ugyldigt format. Den skal være et YAML-objekt.
 
 [plugins.bases.msg-error-view-invalid-format]
@@ -9668,7 +10308,7 @@ translation=Ingen
 
 [plugins.bases.cards.name]
 original=Cards
-translation=Kort
+translation=Galleri
 
 [plugins.bases.cards.label-card-size]
 original=Card size
@@ -9912,19 +10552,19 @@ translation=Kopiér link til “{{title}}”
 
 [pdf.action-copy-page-link]
 original=Copy link to page {{page}}
-translation=Kopiér link til {{page}}
+translation=Kopiér link til side {{page}}
 
 [pdf.msg-max-search-results]
 original={{current}} of over {{limit}} matches
-translation={{current}} af over {{limit}} matcher
+translation={{current}} af over {{limit}} matches
 
 [pdf.msg-search-count]
 original={{current}} of {{total}} match
-translation={{current}} af {{total}} matcher
+translation={{current}} af {{total}} match
 
 [pdf.msg-search-count_plural]
 original={{current}} of {{total}} matches
-translation={{current}} af {{total}} matcher
+translation={{current}} af {{total}} matches
 
 [pdf.msg-password-protected]
 original=This PDF is password protected
@@ -10048,7 +10688,7 @@ translation=Indtast [[
 
 [properties.value-suggestion.instruction-link-note]
 original=to link note
-translation=for at linke note
+translation=for at linke til en note
 
 [properties.option-property-type]
 original=Property type
@@ -10174,6 +10814,10 @@ translation=Slet række
 original=Delete column
 translation=Slet kolonne
 
+[table.action-delete-table]
+original=Delete table
+translation=Slet tabel
+
 [table.action-align-left]
 original=Align left
 translation=Venstrejuster
@@ -10185,6 +10829,10 @@ translation=Centrer
 [table.action-align-right]
 original=Align right
 translation=Højrejuster
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Nulstil kolonnejustering
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10858,17 @@ translation=Tabel: {{command}}
 original=Callout type
 translation=Callout-type
 
+[callout.type.note]
+original=Note
+translation=Note
+
+[callout.type.summary]
+original=Summary
+translation=Resumé
+
 [callout.type.info]
 original=Info
 translation=Info
-
-[callout.type.important]
-original=Important
-translation=Vigtigt
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10885,14 @@ translation=Spørgsmål
 [callout.type.warning]
 original=Warning
 translation=Advarsel
+
+[callout.type.failure]
+original=Failure
+translation=Fejl
+
+[callout.type.danger]
+original=Danger
+translation=Fare
 
 [callout.type.quote]
 original=Quote
@@ -10344,11 +11004,11 @@ translation={{count}} egenskaber
 
 [nouns.site-with-count]
 original={{count}} site
-translation={{count}} side
+translation={{count}} websted
 
 [nouns.site-with-count_plural]
 original={{count}} sites
-translation={{count}} sider
+translation={{count}} websteder
 
 [nouns.plugin-with-count]
 original={{count}} plugin
@@ -10391,7 +11051,7 @@ original=Copy
 translation=Kopiér
 
 [main.button-open-link]
-original=Open Link
+original=Open link
 translation=Åbn link
 
 [main.button-open-file]
@@ -10399,7 +11059,7 @@ original=Open this file
 translation=Åbn denne fil
 
 [main.button-run-file]
-original=Run File
+original=Run file
 translation=Kør fil
 
 [main.external-link-title]
@@ -10456,7 +11116,7 @@ translation=Fil: {{path}}
 
 [main.unknown-file-title]
 original=Open file in another app?
-translation=Åbn filen i en anden applikation?
+translation=Åbn filen i en anden app?
 
 [main.unknown-file-message]
 original=This file will open outside of Obsidian. Some file types can run code on your computer. Only proceed if you trust the source of this file.
@@ -10471,7 +11131,7 @@ original=Unable to find a vault for the URL {{url}}
 translation=Kan ikke finde en boks for URL'en {{url}}
 
 [main.vault-in-install-folder-message]
-original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates
+original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates.
 translation=Bokse kan ikke gemmes i Obsidians installationsmappe, fordi den slettes, når Obsidian opdateres
 
 [main.vault-in-install-folder-title]

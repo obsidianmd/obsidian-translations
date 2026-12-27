@@ -30,6 +30,26 @@ translation=例: フォルダ/ノート
 original=No file selected
 translation=ファイルが選択されていません
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=フォルダが選択されていません
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=フォルダ「{{path}}」を作成
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=フォルダ「{{path}}」を作成できませんでした。
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=フォルダ名の先頭にドットは使えません。
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=フォルダ名には次の文字を使用できません: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=このオプションを変更した後、変更した設定を適用するには再起動する必要があります。
@@ -100,14 +120,14 @@ translation=スペルチェック辞書
 
 [setting.editor.spellcheck-dict-empty]
 original=The spellcheck dictionary is empty.
-translation=スペルチェック辞書が指定されていません。
+translation=スペルチェック辞書は空です。
 
 [setting.editor.option-show-inline-title]
 original=Inline title
 translation=インラインタイトル
 
 [setting.editor.option-show-inline-title-description]
-original=Display the filename as an editable title inline with the file contents.
+original=Display the file name as an editable title inline with the file contents.
 translation=ファイル名をファイル内容と共に編集可能なインラインのタイトルとして表示します。
 
 [setting.editor.option-readable-line-length]
@@ -124,7 +144,7 @@ translation=厳密な改行
 
 [setting.editor.option-strict-line-break-description]
 original=Markdown specs ignore single line breaks in reading view. Turn this off to make single line breaks visible.
-translation=プレビューモードでは、マークダウンの仕様に従って単一の改行を無視します。プレビューモードで改行させる場合には無効にしてください。
+translation=リーディングビューでは、Markdownの仕様に従って単一の改行を無視します。単一の改行を表示する場合には無効にしてください。
 
 [setting.editor.option-properties-in-document]
 original=Properties in document
@@ -132,7 +152,7 @@ translation=ドキュメント内プロパティ
 
 [setting.editor.option-properties-in-document-description]
 original=Choose how properties are displayed at the top of notes. Select “source” to show properties as raw YAML.
-translation=エディタ内でのプロパティの表示方法を選択してください。プロパティをYAMLとして表示する場合には「ソース」を選択してください。
+translation=ノートの先頭でのプロパティの表示方法を選択してください。プロパティを生のYAMLとして表示する場合には「ソース」を選択してください。
 
 [setting.editor.option-properties-hidden]
 original=Hidden
@@ -156,35 +176,35 @@ translation=括弧や引用符を自動的にペアにします。
 
 [setting.editor.option-auto-pair-markdown]
 original=Auto-pair Markdown syntax
-translation=マークダウン記法を自動的にペアリング
+translation=Markdown記法を自動的にペアリング
 
 [setting.editor.option-auto-pair-markdown-description]
 original=Pair symbols automatically for bold, italic, code, and more.
-translation=太字やイタリック体の記号を自動でペアにします。
+translation=太字、イタリック、コードなどの記号を自動でペアにします。
 
 [setting.editor.option-smart-indent-lists]
 original=Smart lists
-translation=スマートインデント
+translation=スマートリスト
 
 [setting.editor.option-smart-indent-lists-description]
 original=Automatically set indentation and place list items correctly.
-translation=インデントやリスト記号を自動的に処理します。
+translation=インデントを自動的に設定し、リスト項目を正しく配置します。
 
 [setting.editor.option-fold-heading]
 original=Fold heading
-translation=見出しのフォールド
+translation=見出しの折りたたみ
 
 [setting.editor.option-fold-heading-description]
 original=Lets you fold all content under a heading.
-translation=見出しの下の全テキストをフォールドします。
+translation=見出しの下のすべてのコンテンツを折りたためるようにします。
 
 [setting.editor.option-fold-indent]
 original=Fold indent
-translation=インデントのフォールド
+translation=インデントの折りたたみ
 
 [setting.editor.option-fold-indent-description]
 original=Lets you fold part of an indentation, such as lists.
-translation=リストのような同レベルのインデントの一部をフォールドできるようにします。
+translation=リストのような同レベルのインデントの一部を折りたためるようにします。
 
 [setting.editor.option-default-new-tab-view]
 original=Default view for new tabs
@@ -192,15 +212,19 @@ translation=新規タブのデフォルトビュー
 
 [setting.editor.option-default-new-tab-view-description]
 original=The default view that a new Markdown tab gets opened in.
-translation=新規マークダウンタブを開いた際のデフォルトビューを選択してください。
+translation=新規Markdownタブを開いた際のデフォルトビューを選択してください。
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=編集ビュー
+original=Edit
+translation=編集
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=リーディングビュー
+original=Read
+translation=閲覧
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=ソースモード
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +233,6 @@ translation=常に新しいタブにフォーカス
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=新規タブでリンクを開く際には、直ちにそのノートにフォーカスします。
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=デフォルト編集モード
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=新規ペインが開始するデフォルトの編集モードを選択してください。
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=ソースモード
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=ライブプレビュー
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -244,15 +252,15 @@ translation=リスト間の関係性を視覚的ガイドとして表現する�
 
 [setting.editor.option-use-tabs]
 original=Indent using tabs
-translation=タブの使用
+translation=タブを使ってインデント
 
 [setting.editor.option-use-tabs-description]
 original=Use tabs to indent by pressing the “Tab” key. Turn this off to indent using 4 spaces.
-translation="Tab" キーを押した際に、タブを使ってインデントできるようにします。スペースを使うにはこの設定を無効にしてください。
+translation="Tab" キーを押した際に、タブを使ってインデントします。スペース4つでインデントするにはこの設定を無効にしてください。
 
 [setting.editor.option-tab-size]
 original=Indent visual width
-translation=タブの間隔
+translation=インデントの表示幅
 
 [setting.editor.option-tab-size-description]
 original=Number of spaces a tab character will render as.
@@ -264,15 +272,15 @@ translation=右横書き表示 (RTL)
 
 [setting.editor.option-rtl-description]
 original=Sets the default text direction of notes to right-to-left.
-translation=テキストを右横書きに表示するように設定します。
+translation=ノートのデフォルトのテキスト方向を右横書きに設定します。
 
 [setting.editor.option-auto-convert-html]
 original=Convert pasted HTML to Markdown
-translation=HTMLの自動変換
+translation=ペーストしたHTMLをMarkdownに変換
 
 [setting.editor.option-auto-convert-html-description]
-original=Automatically convert HTML to Markdown when pasting and drag-and-drop from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
-translation=ウェブページからのペーストとドラッグ&ドロップの際にHTMLをマークダウンへと自動的に変換します。変換せずにペーストするにはCtrl/Cmd+Shift+Vを使用してください。
+original=Automatically convert HTML to Markdown when pasting or dragging from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
+translation=ウェブページからのペーストとドラッグ&ドロップの際にHTMLをMarkdownへと自動的に変換します。変換せずにペーストするにはCtrl/Cmd+Shift+Vを使用してください。
 
 [setting.editor.option-vim-key-bindings]
 original=Vim key bindings
@@ -280,7 +288,7 @@ translation=Vimのキー設定
 
 [setting.editor.option-vim-key-bindings-description]
 original=Use Vim key bindings when editing.
-translation=ソースエディタでVimのキーバインディングを使用できるようにします。
+translation=編集時にVimのキーバインディングを使用します。
 
 [setting.editor.option-vim-key-bindings-mobile]
 original=On mobile devices, this setting is per-device and is not synchronized through the config file.
@@ -424,11 +432,11 @@ translation=デフォルトで開く特定のファイルを選択してくだ�
 
 [setting.file.option-always-update-links]
 original=Automatically update internal links
-translation=内部リンクを毎回更新する
+translation=内部リンクを自動的に更新する
 
 [setting.file.option-always-update-links-description]
 original=Turn off to be prompted to update links after renaming a file.
-translation=ファイルやプロンプトの名前を変更する際に、自動的にリンクを更新するかどうかを決めます。
+translation=無効にすると、ファイル名を変更した後にリンクを更新するかどうかの確認が表示されます。
 
 [setting.file.option-new-note-location]
 original=Default location for new notes
@@ -436,7 +444,7 @@ translation=新規ノートの作成場所
 
 [setting.file.option-new-note-location-description]
 original=Where newly created notes are placed.
-translation=新規作成したノートをどこに置くかを決めます。プラグインの設定によって上書きされます。
+translation=新規作成したノートをどこに置くかを決めます。
 
 [setting.file.option-choice-vault-root]
 original=Vault folder
@@ -456,7 +464,19 @@ translation=新規ノートを作成するフォルダ
 
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
-translation=新規作成したノートはこのフォルダに置かれます。プラグインの設定によって上書きされます。
+translation=新規作成したノートはこのフォルダに置かれます。
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=新規ノートのデフォルトテンプレート
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=「新規ノート」コマンド、ファイルエクスプローラ、キャンバス、まだ存在しないノートへのリンクなどから空のノートを作成する際に使用されます。デイリーノートとユニークノートには、それぞれ専用のテンプレートが使われます。
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=テンプレートファイル「{{template}}」が見つかりません。
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -464,14 +484,14 @@ translation=[[ウィキリンク]]を使用
 
 [setting.file.option-use-wiki-links-description]
 original=Auto-generate Wikilinks for [[links]] and ![[images]] instead of Markdown links and images. Disable this option to generate Markdown links instead.
-translation=マークダウン形式のリンクやイメージではなく、[[リンク]]および![[イメージ]]形式のウィキリンクを自動生成します。このオプションを無効にすると、マークダウン形式のリンクを生成します。
+translation=Markdown形式のリンクや画像ではなく、[[リンク]]および![[画像]]形式のウィキリンクを自動生成します。このオプションを無効にすると、Markdown形式のリンクを生成します。
 
 [setting.file.option-show-unsupported-files]
 original=Show all file types
-translation=すべてのファイル拡張子を認識
+translation=すべてのファイル形式を表示
 
 [setting.file.option-show-unsupported-files-description]
-original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File Explorer and Quick Switcher.
+original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in the file explorer and Quick switcher.
 translation=拡張子に関わらずすべてのファイルを表示します。Obsidianが開けない拡張子のファイルがファイルエクスプローラやクイックスイッチャーで表示され、リンクの作成も可能になります。
 
 [setting.file.option-links]
@@ -492,11 +512,11 @@ translation=可能であれば最短経路
 
 [setting.file.option-choice-relative-path]
 original=Path from current file
-translation=ファイルに対する相対パス
+translation=現在のファイルからのパス
 
 [setting.file.option-choice-absolute-path]
 original=Path from vault folder
-translation=保管庫内での絶対パス
+translation=保管庫フォルダからのパス
 
 [setting.file.option-new-attachment-location]
 original=Default location for new attachments
@@ -504,7 +524,7 @@ translation=新規添付ファイルの作成場所
 
 [setting.file.option-new-attachment-location-description]
 original=Where newly added attachments are placed.
-translation=新規作成した添付ファイルはこのフォルダに置かれます。
+translation=新しく追加した添付ファイルをどこに置くかを決めます。
 
 [setting.file.option-new-attachment-location-default]
 original=Attachments
@@ -535,8 +555,8 @@ original=Excluded files
 translation=除外ファイル
 
 [setting.file.option-excluded-files-desc]
-original=Excluded files will be hidden in Search, Graph View, and Unlinked Mentions, less noticeable in Quick Switcher and link suggestions.
-translation=除外ファイルに設定したファイルはクイックスイッチャーやリンクサジェスト、グラフビューなどの様々な場所において非表示になるか、候補に挙がりづらくなります。
+original=Excluded files will be hidden in Search, Graph view, and Unlinked mentions, and less noticeable in Quick switcher and link suggestions.
+translation=除外ファイルは検索、グラフビュー、リンクされていないメンションで非表示になり、クイックスイッチャーやリンクサジェストでは目立たなくなります。
 
 [setting.file.label-add-excluded-filter]
 original=Add exclusion...
@@ -580,7 +600,7 @@ translation=外観
 
 [setting.appearance.option-base-theme]
 original=Base color scheme
-translation=ベーステーマ
+translation=ベースカラースキーム
 
 [setting.appearance.option-base-theme-description]
 original=Choose Obsidian's default color scheme.
@@ -692,7 +712,7 @@ translation=フォント名
 
 [setting.appearance.option-community-themes]
 original=Community themes
-translation=コミュニティテーマを開く
+translation=コミュニティテーマ
 
 [setting.appearance.option-community-themes-description]
 original=Preview and use amazing themes created by the community.
@@ -708,7 +728,7 @@ translation=フォントサイズ
 
 [setting.appearance.option-font-size-description]
 original=Font size in pixels that affects editing and reading views.
-translation=フォントサイズはピクセル単位であり、エディタとプレビューの表示に影響を与えます。
+translation=編集ビューとリーディングビューに適用されるフォントサイズ（ピクセル単位）です。
 
 [setting.appearance.alias-font-size]
 original=text size zoom
@@ -720,7 +740,7 @@ translation=フォントサイズのクイック調整
 
 [setting.appearance.option-font-size-action-description]
 original=Adjust the font size using Ctrl + Scroll, or using the trackpad pinch-zoom gesture.
-translation=Ctrl+Scroll、もしくはトラックパッド上でピンチ＆ズームのジェスチャによってフォントサイズを調整できます。
+translation=Ctrl+スクロール、もしくはトラックパッド上でピンチ＆ズームのジェスチャによってフォントサイズを調整できます。
 
 [setting.appearance.option-themes]
 original=Themes
@@ -728,7 +748,7 @@ translation=テーマ
 
 [setting.appearance.option-manage-themes-description]
 original=Manage installed themes and browse community themes.
-translation=コミュニティテーマを閲覧とインストールされたテーマの管理を行います。
+translation=インストールされたテーマの管理と、コミュニティテーマの閲覧を行います。
 
 [setting.appearance.alias-themes]
 original=community browse install download
@@ -750,6 +770,18 @@ translation=ネイティブメニュー
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=アプリ全体で使用されるメニューはOSのスタイルに合致します。この設定はテーマによる影響を受けません。
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=ネイティブインターフェース
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=iOS標準のボタン、メニュー、検索欄を使用します。これらにはテーマが適用されません。
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Android標準のバー、メニュー、ダイアログを、テーマの配色で表示します。
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=テーマフォルダを開く
@@ -764,7 +796,7 @@ translation=アプリの外観を調整するためのCSSファイルのコレ�
 
 [setting.appearance.label-no-css-snippets-found]
 original=No CSS snippets found.
-translation=スニペットフォルダにCSSスニペットが見つかりません。
+translation=CSSスニペットが見つかりません。
 
 [setting.appearance.label-enabled-snippets-count]
 original={{count}} enabled
@@ -832,7 +864,7 @@ translation=Obsidianフレーム
 
 [setting.appearance.option-frame-native]
 original=Native frame
-translation=ネイテイブフレーム
+translation=ネイティブフレーム
 
 [setting.appearance.option-custom-icon]
 original=Custom app icon
@@ -848,11 +880,11 @@ translation=カスタムアイコンを選択
 
 [setting.appearance.option-configure-ribbon]
 original=Ribbon menu configuration
-translation=リボンメニュー
+translation=リボンメニューの設定
 
 [setting.appearance.option-configure-ribbon-desc]
 original=Configure what commands appear in the ribbon menu.
-translation=ナビゲーションバーのリボンメニューに表示するコマンドを設定します。
+translation=リボンメニューに表示するコマンドを設定します。
 
 [setting.appearance.option-mobile-quick-ribbon-item]
 original=Quick access ribbon item
@@ -860,7 +892,7 @@ translation=リボンアイテムへのクイックアクセス
 
 [setting.appearance.option-mobile-quick-ribbon-item-desc]
 original=Choose the behavior of tapping the ribbon button in the navigation menu. By default, this will open a menu showing all your ribbon items.
-translation=ナビゲーションメニューのリボンアイテムをタップすることでそのアイテムをアクティブにします。タップしてからホールドしてもメニューが表示されます。
+translation=ナビゲーションメニューのリボンボタンをタップしたときの動作を選択してください。デフォルトでは、すべてのリボンアイテムを表示するメニューが開きます。
 
 [setting.appearance.option-mobile-quick-ribbon-default]
 original=Open ribbon menu
@@ -884,7 +916,7 @@ translation=他のリボンアイテム
 
 [setting.appearance.label-modal-configuration]
 original=Ribbon menu
-translation=リボンの設定
+translation=リボンメニュー
 
 [setting.appearance.label-modal-configuration-desc]
 original=Choose what items you want to be active in the ribbon. Drag and drop to change the order.
@@ -958,9 +990,9 @@ translation=設定をアプリに埋め込まず、独立したウィンドウ�
 original=Interface
 translation=インターフェース
 
-[setting.interface.option-mobile]
-original=Mobile
-translation=モバイル
+[setting.interface.option-controls]
+original=Controls
+translation=操作
 
 [setting.interface.option-advanced]
 original=Advanced
@@ -1000,7 +1032,7 @@ translation=すべて
 
 [setting.hotkeys.label-show-conflicts]
 original=Conflicts
-translation=競合 ({{count}})
+translation=競合
 
 [setting.hotkeys.label-show-unassigned]
 original=Unassigned
@@ -1013,6 +1045,14 @@ translation=割り当て済み
 [setting.hotkeys.label-show-user-assigned]
 original=Assigned by me
 translation=ユーザーによる割り当て
+
+[setting.hotkeys.label-filter]
+original=Filter
+translation=フィルター
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=ホットキーで絞り込む
 
 [setting.hotkeys.label-no-results-found]
 original=No results found.
@@ -1152,15 +1192,11 @@ translation=Linux でサポートされているシークレットストアに�
 
 [setting.about.name]
 original=General
-translation=Obsidianについて
+translation=一般
 
 [setting.about.label-commercial-license]
 original=Commercial license
 translation=商用ライセンス
-
-[setting.about.label-license-key]
-original=License key
-translation=ライセンスキー
 
 [setting.about.license-key-placeholder]
 original=Your license key...
@@ -1252,11 +1288,11 @@ translation=登録
 
 [setting.about.option-get-help]
 original=Help
-translation=ヘルプを取得
+translation=ヘルプ
 
 [setting.about.option-get-help-description]
 original=Learn how to use Obsidian and get help from the community.
-translation=Obsidianを使うためのヘルプを取得します。
+translation=Obsidianの使い方を学んだり、コミュニティからヘルプを得たりできます。
 
 [setting.about.button-open]
 original=Open
@@ -1270,13 +1306,57 @@ translation=言語
 original=Change the display language.
 translation=表示言語を変更する。
 
+[setting.about.option-date-format]
+original=Date format
+translation=日付形式
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=アプリ全体での日付の表示形式を選択します。
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=デフォルト（ロケールに準拠）
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=週の始まり
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=カレンダーで週の始まりとする曜日を選択します。
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=デフォルト（{{day}}）
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24時間表示
+
+[setting.about.option-digits]
+original=Digits
+translation=数字
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=デイリーノート名、テンプレート、その他の日付表記に使用する数字の種類を選択します。
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=デフォルト（{{digits}}）
+
+[setting.about.option-formats]
+original=Formats
+translation=表示形式
+
 [setting.about.option-insider-build]
 original=Receive early access versions
-translation=インサイダービルドを取得
+translation=早期アクセス版を取得
 
 [setting.about.option-insider-build-description]
 original=Auto-update to the latest early access version. These versions include new features but may be less stable.
-translation=新機能を試すにはインサイダービルドへの自動更新を有効にしてください。ビルドは最先端のものであり、不安定である可能性があります。
+translation=最新の早期アクセス版に自動更新します。早期アクセス版には新機能が含まれますが、安定性が低い場合があります。
 
 [setting.about.option-advanced]
 original=Advanced
@@ -1296,7 +1376,7 @@ translation=このオプションを無効化するとアプリパフォーマ�
 
 [setting.about.option-config-location]
 original=Override config folder
-translation=設定フォルダの優先を切り替える
+translation=設定フォルダを変更する
 
 [setting.about.option-config-location-description]
 original=Use a different config folder than the default one. Must start with a dot.
@@ -1326,21 +1406,25 @@ translation=検証しています…
 original=License invalid: 
 translation=このライセンスは無効です: 
 
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=ライセンスを確認できませんでした: 
+
 [setting.about.button-remove-commercial-license]
 original=Remove
 translation=削除
 
 [setting.about.option-catalyst]
 original=Catalyst license
-translation=カタリストライセンス
+translation=Catalystライセンス
 
 [setting.about.option-catalyst-desc]
 original=You currently have the {{tier}} Catalyst license. Thanks for your support!
-translation=現在、{{tier}} カタリストライセンスを使用しています。Obsidianへのサポートありがとうございます！
+translation=現在、{{tier}} Catalystライセンスを使用しています。Obsidianへのサポートありがとうございます！
 
 [setting.about.option-catalyst-desc-no-license]
 original=You don't have a Catalyst license. Catalyst is a one-time donation that helps Obsidian remain 100% user-supported and gives you early access to new features.
-translation=現在、カタリストライセンスを所持していません。カタリストライセンスはObsidianの開発をサポートする買い切り版のワンタイムドネーションです。
+translation=現在、Catalystライセンスを所持していません。Catalystは一度限りの寄付です。Obsidianが100%ユーザー支援であり続けるための助けとなり、新機能への早期アクセスも得られます。
 
 [setting.about.label-app]
 original=App
@@ -1359,12 +1443,12 @@ original=Your account
 translation=あなたのアカウント
 
 [setting.account.option-your-account-desc]
-original=You're currently signed in as {{name}} ({{email}}).
-translation=現在、次のアカウントでサインインしています: {{name}} ({{email}})。
+original=You're currently logged in as {{name}} ({{email}}).
+translation=現在、次のアカウントでログインしています: {{name}} ({{email}})。
 
 [setting.account.option-your-account-desc-no-login]
 original=You're not logged in right now. An account is only needed for Obsidian Sync, Obsidian Publish, and early access versions.
-translation=あなたは現在ログインしていません。アカウントはObsidian Sync、Obsidian Publish、およびカタリストインサイダービルドにのみ必要となります。
+translation=あなたは現在ログインしていません。アカウントはObsidian Sync、Obsidian Publish、および早期アクセス版にのみ必要となります。
 
 [setting.account.button-upgrade-catalyst]
 original=Upgrade
@@ -1442,6 +1526,10 @@ translation=パスワード欄に入力が必要です。
 original=Login failed, please double check your email and password.
 translation=ログインに失敗しました、メールアドレスとパスワードを確認してください。
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=ログイン中…
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=サインアップに失敗しました。
@@ -1466,6 +1554,46 @@ translation=二要素認証コードは6桁の数字である必要がありま�
 original=2FA code is incorrect, please double check your authenticator app.
 translation=二要素認証コードが正しくありません。認証アプリをダブルチェックしてください。
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=組織のポリシーにより無効になっています。
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=組織のポリシーにより必須になっています。
+
+[setting.policy.label-required]
+original=Required
+translation=必須
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=ブロック済み
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=プラグイン「{{name}}」は組織のポリシーにより許可されていません。
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=プラグイン「{{name}}」v{{version}}を使用するには、より新しいバージョンのObsidianが必要です。
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=組織のポリシーにより許可されていません。
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=プラグイン「{{name}}」は組織のポリシーによって管理されています。
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=組織が提供するプラグイン「{{name}}」が利用可能になるまで、有効にできません。詳細は「デバッグ情報を表示」で確認してください。
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=組織が提供するこのプラグインに問題があります。詳細は{{debugInfo}}で確認してください。
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=プラグインリスト
@@ -1482,14 +1610,6 @@ translation=プラグイン名または説明文でプラグインを検索し�
 original=Search plugins...
 translation=プラグインを検索…
 
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=組織のポリシーにより無効になっています。
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=組織のポリシーにより必須になっています。
-
 [setting.third-party-plugin.name]
 original=Community plugins
 translation=コミュニティプラグイン
@@ -1504,7 +1624,7 @@ translation=コミュニティプラグインなしでアプリを使用する�
 
 [setting.third-party-plugin.button-turn-on]
 original=Turn on and reload
-translation=有効化
+translation=有効化してリロード
 
 [setting.third-party-plugin.option-automatic-update-check]
 original=Automatically check for plugin updates
@@ -1556,7 +1676,7 @@ translation=オープンソース
 
 [setting.third-party-plugin.label-open-source-desc]
 original=Most plugins are open source on GitHub, so you can inspect the code yourself.
-translation=大半のプラグインはGithub上でオープンソースとして公開されており、コードについてユーザー自身で検証することができます。
+translation=大半のプラグインはGitHub上でオープンソースとして公開されており、コードについてユーザー自身で検証することができます。
 
 [setting.third-party-plugin.label-peer-audit]
 original=Peer audit
@@ -1607,7 +1727,7 @@ original=Enabled plugins
 translation=有効なプラグイン
 
 [setting.third-party-plugin.desc-enabled-plugins-debug]
-original=These plugins will be enabled when leaving Restricted Mode.
+original=These plugins will be enabled when leaving Restricted mode.
 translation=これらのプラグインは、制限モードを終了すると有効になります。
 
 [setting.third-party-plugin.label-trust-author]
@@ -1623,7 +1743,7 @@ original=If you obtained this vault from someone else, please note that plugins 
 translation=この保管庫が他人から入手されたものである場合には、開発元の不明なプラグインがセキュリティ上のリスクを引き起こす可能性があることに注意してください。
 
 [setting.third-party-plugin.label-trust-author-description-3]
-original=If you do not fully trust the author of this vault, we recommend staying in Restricted Mode, so the plugins in this vault do not run.
+original=If you do not fully trust the author of this vault, we recommend staying in Restricted mode, so the plugins in this vault do not run.
 translation=この保管庫の作成者を完全には信頼しない場合、制限モードの状態を維持し、この保管庫でプラグインが実行されないようにすることを推奨します。
 
 [setting.third-party-plugin.button-enable-plugins]
@@ -1631,12 +1751,8 @@ original=Trust author and enable plugins
 translation=作成者を信頼しプラグインを有効化
 
 [setting.third-party-plugin.button-dont-trust-author]
-original=Browse vault in Restricted Mode
+original=Browse vault in Restricted mode
 translation=保管庫を制限モードで閲覧
-
-[setting.third-party-plugin.placeholder-community-plugins]
-original=Search community plugins...
-translation=プラグインを検索…
 
 [setting.third-party-plugin.msg-failed-load-plugins]
 original=Failed to load community plugins.
@@ -1734,14 +1850,6 @@ translation=プラグイン "{{name}}" をインストールしています…
 original=Failed to install plugin “{{name}}”.
 translation=プラグイン "{{name}}" のインストールに失敗しました。
 
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=プラグイン「{{name}}」は組織のポリシーで許可されていません。
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=組織のポリシーで許可されていません。
-
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
 translation=プラグイン "{{name}}" を正常にインストールしました。
@@ -1763,8 +1871,8 @@ original=Reload plugins
 translation=プラグインの再読み込み
 
 [setting.third-party-plugin.msg-reloaded-third-party-plugins]
-original=Reloaded third-party plugins.
-translation=サードパーティプラグインが再読み込みされました。
+original=Reloaded community plugins.
+translation=コミュニティプラグインが再読み込みされました。
 
 [setting.third-party-plugin.label-uninstall]
 original=Uninstall
@@ -1838,6 +1946,10 @@ translation=プラグインを検索…
 original=Show installed only
 translation=インストール済みのみを表示
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=フィルター
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=インストール済みのプラグインはありません。
@@ -1864,7 +1976,7 @@ translation=このプラグインを支援:
 
 [setting.third-party-plugin.label-search-summary]
 original=Showing {{pluginCount}}
-translation={{pluginCount}} を表示中:
+translation={{pluginCount}} を表示中
 
 [setting.third-party-plugin.label-by-popularity]
 original=Most downloaded
@@ -1886,10 +1998,6 @@ translation=アルファベット順
 original=Updated {{time}}
 translation={{time}} に更新
 
-[setting.mobile-toolbar.name]
-original=Toolbar
-translation=モバイルツールバー
-
 [setting.mobile-toolbar.option-configure-quick-action]
 original=Configure mobile Quick Action
 translation=モバイルクイックアクションの設定
@@ -1900,15 +2008,11 @@ translation=画面上からプルダウンしたときに起動するコマン�
 
 [setting.mobile-toolbar.msg-missing-quick-action]
 original=Action not configured
-translation=クイックアクションが見つかりません。
+translation=アクションが設定されていません
 
 [setting.mobile-toolbar.button-configure]
 original=Configure
 translation=設定
-
-[setting.mobile-toolbar.placeholder-select-quick-action]
-original=Select Quick Action...
-translation=クイックアクションを選択…
 
 [setting.mobile-toolbar.quick-action-disabled]
 original=None
@@ -1948,27 +2052,27 @@ translation=コードを追加/解除
 
 [setting.mobile-toolbar.option-blockquote]
 original=Toggle blockquote
-translation=ブロッククォートを追加/解除
+translation=引用を追加/解除
 
 [setting.mobile-toolbar.option-inline-math]
 original=Toggle inline math
-translation=インライン数学を追加/解除
+translation=インライン数式を追加/解除
 
 [setting.mobile-toolbar.option-math-block]
 original=Toggle math block
-translation=数学ブロックを追加/解除
+translation=数式ブロックを追加/解除
 
 [setting.mobile-toolbar.option-markdown-link]
 original=Add Markdown link
-translation=マークダウンリンクを追加
+translation=Markdownリンクを追加
 
 [setting.mobile-toolbar.option-bullet-list]
 original=Toggle bullet list
-translation=バレットリスト（箇条書き）を追加/解除
+translation=箇条書きを追加/解除
 
 [setting.mobile-toolbar.option-numbered-list]
 original=Toggle numbered list
-translation=順序付きリストを追加/解除
+translation=番号付きリストを追加/解除
 
 [setting.mobile-toolbar.option-indent-list]
 original=Indent list item
@@ -1976,15 +2080,15 @@ translation=インデント
 
 [setting.mobile-toolbar.option-unindent-list]
 original=Unindent list item
-translation=アンインデント
+translation=インデントを減らす
 
 [setting.mobile-toolbar.option-undo]
 original=Undo
-translation=取り消し
+translation=元に戻す
 
 [setting.mobile-toolbar.option-redo]
 original=Redo
-translation=再実行
+translation=やり直す
 
 [setting.mobile-toolbar.option-move-caret-up]
 original=Move caret up
@@ -2014,17 +2118,109 @@ translation=最終行に移動
 original=Toggle keyboard
 translation=キーボードを切り替え
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=書式設定キーボード
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=ブロックキーボード
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=システムキーボード
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=改行
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=バックスペース
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=選択
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=ブロックを選択
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=すべての選択を解除
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=コピーしました
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=ハイライト色
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=コードブロックの言語
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=プレーンテキスト
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=その他の言語
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=写真を{{count}}枚追加
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=写真を{{count}}枚追加
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=すべての写真
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=モバイルツールバーの設定を開く
 
 [setting.mobile-toolbar.option-added-options]
 original=Added options
-translation=追加のオプション
+translation=追加済みのオプション
 
-[setting.mobile-toolbar.option-more-toolbar-options]
-original=More toolbar options
-translation=他のツールバーオプション
+[setting.mobile-toolbar.label-more-commands]
+original=More commands
+translation=その他のコマンド
+
+[setting.mobile-toolbar.option-configure-navbar-desc]
+original=Choose the buttons along the bottom of the screen.
+translation=画面下部に表示するボタンを選択します。
+
+[setting.mobile-toolbar.label-defaults]
+original=Defaults
+translation=デフォルト
+
+[setting.mobile-toolbar.option-editor-toolbar]
+original=Editor toolbar
+translation=エディタのツールバー
+
+[setting.mobile-toolbar.option-configure-toolbar-buttons-desc]
+original=Choose the buttons above the keyboard.
+translation=キーボードの上に表示するボタンを選択します。
+
+[setting.mobile-toolbar.option-contextual-options]
+original=Contextual options
+translation=コンテキストに応じたオプション
+
+[setting.mobile-toolbar.option-editor-commands]
+original=Editor commands
+translation=エディタのコマンド
+
+[setting.mobile-toolbar.option-pull-down-command]
+original=Quick Action
+translation=クイックアクション
 
 [setting.mobile-toolbar.option-attach]
 original=Insert attachment
@@ -2034,9 +2230,145 @@ translation=添付ファイルを追加
 original=Take photo
 translation=写真を撮る
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=ファイルを選択
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=カメラ
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=写真
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=ファイル
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=描画
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=スキャン
+
+[setting.mobile-toolbar.option-attach-menu-audio]
+original=Audio
+translation=音声
+
+[setting.mobile-toolbar.action-cancel-dictation]
+original=Cancel dictation
+translation=音声入力をキャンセル
+
+[setting.mobile-toolbar.option-dictation-keep]
+original=Keep
+translation=残す内容
+
+[setting.mobile-toolbar.option-dictation-keep-both]
+original=Audio and transcription
+translation=音声と文字起こし
+
+[setting.mobile-toolbar.option-dictation-keep-text]
+original=Transcription only
+translation=文字起こしのみ
+
+[setting.mobile-toolbar.option-dictation-keep-audio]
+original=Audio only
+translation=音声のみ
+
+[setting.mobile-toolbar.msg-dictation-quick-capture]
+original=Quick Capture is recording. Stop it to dictate.
+translation=クイックキャプチャが録音中です。音声入力をするには停止してください。
+
+[setting.mobile-toolbar.msg-dictation-permission]
+original=Obsidian needs microphone access to dictate.
+translation=音声入力をするには、Obsidian にマイクの使用を許可してください。
+
+[setting.mobile-toolbar.msg-dictation-failed]
+original=Failed to start dictation.
+translation=音声入力を開始できませんでした。
+
+[setting.mobile-toolbar.msg-dictation-stopped]
+original=Dictation stopped.
+translation=音声入力が停止しました。
+
+[setting.mobile-toolbar.label-dictating]
+original=Dictating
+translation=音声入力中
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=ペン
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=マーカー
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=消しゴム
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=細い
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=中くらい
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=太い
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=色
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=黒
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=PDFとして保存
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=描画を保存できませんでした
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=スキャン結果を保存できませんでした
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=スキャナーを開けませんでした
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=この描画を破棄しますか？
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=破棄
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=画像として保存
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=画像として保存
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=カメラを切り替え
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=利用できるカメラがありません。
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=写真を撮るには、設定でカメラへのアクセスを許可してください。
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2070,6 +2402,14 @@ translation=置換
 original=Replace all
 translation=すべて置換
 
+[editor.search.label-find-mode]
+original=Find or replace
+translation=検索または置換
+
+[editor.search.label-mode-replace]
+original=Find and replace
+translation=検索と置換
+
 [editor.link-suggestion.label-link-heading]
 original=to link heading
 translation=見出しにリンクできます
@@ -2102,6 +2442,10 @@ translation=画像サイズ: 幅 {{size}}px
 original=New footnote...
 translation=新しい脚注…
 
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=脚注
+
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
 translation=サジェスチョンがありません…
@@ -2132,7 +2476,7 @@ translation=サイズをリセット
 
 [editor.menu.remove-image]
 original=Remove image
-translation=画像を削除
+translation=画像を取り除く
 
 [editor.menu.delete-image]
 original=Delete image
@@ -2140,7 +2484,7 @@ translation=画像を削除
 
 [editor.heading-suggestion.label-no-heading]
 original=No heading
-translation=見出しが見つかりません
+translation=見出しなし
 
 [editor.heading-suggestion.label-heading-level]
 original=Heading {{level}}
@@ -2202,6 +2546,10 @@ translation=リンクを開く
 original=Search tag
 translation=タグを検索
 
+[interface.find]
+original=Find
+translation=検索
+
 [interface.embed-cannot-find]
 original=Cannot find:
 translation=見つかりませんでした:
@@ -2212,11 +2560,11 @@ translation={{file}} 内に「{{subpath}}」が見つかりません
 
 [interface.embed-open-in-default-app-tooltip]
 original=Open in default app
-translation=規定のアプリケーションで開く
+translation=既定のアプリケーションで開く
 
 [interface.empty-sidebar]
 original=The sidebar is empty, try dragging a tab here.
-translation=サイドバーが空です。ペインをこちらに移動してください。
+translation=サイドバーが空です。タブをここにドラッグしてください。
 
 [interface.sidebar-expand]
 original=Expand
@@ -2226,9 +2574,25 @@ translation=展開
 original=Collapse
 translation=折りたたむ
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=左サイドバーを展開
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=左サイドバーを折りたたむ
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=右サイドバーを展開
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=右サイドバーを折りたたむ
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
-translation=ファイル "{{filepath}}" の保存に失敗しました。{{message}}。
+translation=ファイル "{{filepath}}" の保存に失敗しました。{{message}}。データの損失を防ぐため、今すぐこのファイルの内容をバックアップしてください。
 
 [interface.msg-failed-to-load-plugin]
 original=Failed to load plugin “{{plugin}}”
@@ -2272,7 +2636,7 @@ translation=ファイルがありません
 
 [interface.msg-file-changed]
 original=“{{file}}” has been modified externally, merging changes automatically.
-translation="{{file}}" が外部で修正されています。自動的に変更をマージします。
+translation="{{file}}" が外部で修正されています。自動的に変更を統合します。
 
 [interface.manage-vaults]
 original=Manage vaults...
@@ -2281,6 +2645,10 @@ translation=保管庫を管理…
 [interface.help]
 original=Help
 translation=ヘルプ
+
+[interface.navigation]
+original=Navigation
+translation=ナビゲーション
 
 [interface.settings]
 original=Settings
@@ -2291,16 +2659,20 @@ original=Drag to rearrange
 translation=ドラッグして順番を変更
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=デフォルトビューモードをリーディングビューに切り替えました。
+original=Switched default view for new tabs to Read.
+translation=新しいタブのデフォルトのビューを「閲覧」に切り替えました。
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=デフォルトの閲覧モードをエディタに変更しました。
+original=Switched default view for new tabs to Edit.
+translation=新しいタブのデフォルトのビューを「編集」に切り替えました。
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=新しいタブのデフォルト表示をソースモードに切り替えました。
 
 [interface.msg-upgrade-installer]
-original=To use this feature, please re-install with latest installer available from our website.
-translation=この機能を使用するには、Obsidianのウェブサイトから入手できる最新のインストーラを使用して再インストールしてください。
+original=To use this feature, please reinstall using the latest installer available from our website.
+translation=この機能を使用するには、Obsidianのウェブサイトから入手できる最新のインストーラーを使用して再インストールしてください。
 
 [interface.msg-slow-boot]
 original=Slow startup time detected.
@@ -2338,6 +2710,10 @@ translation=クリップボードにコピーできません
 original=Filter...
 translation=フィルター…
 
+[interface.prompt-search]
+original=Search...
+translation=検索…
+
 [interface.msg-codeblock-render-error]
 original=Encountered an error while rendering code block.
 translation=コードブロックのレンダリング中にエラーが発生しました。
@@ -2364,7 +2740,7 @@ translation=削除
 
 [interface.msg-indexing]
 original=Indexing vault...
-translation=Obsidianが保管庫のインデックスを作成しています…\nこれは一度だけ実行されます。\nいくつかの機能はこれが完了するまで利用できない可能性があります。
+translation=保管庫のインデックスを作成しています…
 
 [interface.msg-indexing-desc]
 original=Some functionality may not be available until this is complete.
@@ -2391,7 +2767,7 @@ original=Enter to create
 translation=Enterキーで作成
 
 [interface.label-update-available]
-original=Update Available
+original=Update available
 translation=アップデートが利用可能
 
 [interface.label-debug-info]
@@ -2418,6 +2794,22 @@ translation=管理
 original=New tab
 translation=新規タブ
 
+[interface.label-menu]
+original=Menu
+translation=メニュー
+
+[interface.label-commands]
+original=Commands
+translation=コマンド
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=メニュー項目が見つかりませんでした。
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=メニューを検索…
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
 translation=リボンメニューを非表示
@@ -2432,7 +2824,7 @@ translation=フォーマット
 
 [interface.formatting.label-paragraph]
 original=Paragraph
-translation=パラグラフ
+translation=段落
 
 [interface.formatting.label-insert]
 original=Insert
@@ -2488,11 +2880,11 @@ translation=コードブロック
 
 [interface.formatting.insert-math-block]
 original=Math block
-translation=数学ブロック
+translation=数式ブロック
 
 [interface.formatting.insert-table]
 original=Table
-translation=テーブル
+translation=表
 
 [interface.formatting.insert-footnote]
 original=Footnote
@@ -2500,7 +2892,7 @@ translation=脚注
 
 [interface.formatting.toggle-bold]
 original=Bold
-translation=ボールド
+translation=太字
 
 [interface.formatting.toggle-code]
 original=Code
@@ -2524,11 +2916,11 @@ translation=取り消し線
 
 [interface.formatting.toggle-math]
 original=Math
-translation=数学
+translation=数式
 
 [interface.formatting.toggle-bullet-list]
 original=Bullet list
-translation=バレットリスト（箇条書き）
+translation=箇条書き
 
 [interface.formatting.toggle-checklist]
 original=Task list
@@ -2536,7 +2928,7 @@ translation=タスクリスト
 
 [interface.formatting.toggle-numbered-list]
 original=Numbered list
-translation=順序付きリスト
+translation=番号付きリスト
 
 [interface.formatting.set-heading]
 original=Heading {{level}}
@@ -2544,7 +2936,7 @@ translation=見出し {{level}}
 
 [interface.formatting.no-heading]
 original=Body
-translation=見出し解除
+translation=本文
 
 [interface.formatting.clear]
 original=Clear formatting
@@ -2553,6 +2945,34 @@ translation=フォーマットをクリア
 [interface.formatting.toggle-quote]
 original=Quote
 translation=引用
+
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=日付を選択
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=時刻を選択
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=前の月
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=次の月
+
+[interface.date-picker.button-today]
+original=Today
+translation=今日
+
+[interface.date-picker.button-now]
+original=Now
+translation=現在時刻
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=クリア
 
 [interface.empty-state.empty]
 original=Empty
@@ -2584,10 +3004,10 @@ translation=アクティブでなくなったプラグイン
 
 [interface.empty-state.unknown-pane-desc]
 original=The plugin that created this tab ({{type}}) has gone away.
-translation=このペイン ({{type}}) を作成したプラグインはなくなりました
+translation=このタブ ({{type}}) を作成したプラグインはなくなりました
 
 [interface.release-notes.tab-title]
-original=Release Notes {{version}}
+original=Release notes {{version}}
 translation=リリースノート {{version}}
 
 [interface.release-notes.msg-missing-release-notes]
@@ -2608,7 +3028,7 @@ translation={{version}} の新機能
 
 [interface.menu.edit-view]
 original=Current view: editing
-translation=編集(Ctrl/Cmd+クリックで新規ペインで編集)
+translation=現在のビュー: 編集
 
 [interface.menu.read-view]
 original=Current view: reading
@@ -2636,7 +3056,7 @@ translation=クリックして閲覧
 
 [interface.menu.mod-click-open-new-tab]
 original={{key}}+Click to open to the right
-translation={{key}}+クリックで新規タブに開く
+translation={{key}}+クリックで右側に開く
 
 [interface.menu.msg-markdown-copy-instructions]
 original=Press {{key}}+C to copy source
@@ -2646,9 +3066,13 @@ translation={{key}}+C を押してソースをコピー
 original=Find...
 translation=検索…
 
-[interface.menu.replace]
-original=Replace...
-translation=置換…
+[interface.menu.find-in-note]
+original=Find in note
+translation=ノート内を検索
+
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Markdownとしてコピー
 
 [interface.menu.edit]
 original=Edit
@@ -2664,7 +3088,7 @@ translation=リストから削除
 
 [interface.menu.rename]
 original=Rename
-translation=リネーム
+translation=名前を変更
 
 [interface.menu.preview]
 original=Preview
@@ -2696,15 +3120,15 @@ translation=他を閉じる
 
 [interface.menu.close-after]
 original=Close tabs after
-translation=このタブ以降を閉じる
+translation=これより後のタブを閉じる
 
 [interface.menu.pin]
 original=Pin
-translation=ピン
+translation=ピン留め
 
 [interface.menu.unpin]
 original=Unpin
-translation=ピンの解除
+translation=ピン留めを解除
 
 [interface.menu.unlink-tab]
 original=Unlink tab
@@ -2715,16 +3139,24 @@ original=Link with tab...
 translation=タブをリンク…
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=ソースモード
+original=Source
+translation=ソース
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=リーディングビュー
+original=Read
+translation=閲覧
 
 [interface.menu.add-property]
 original=Add file property
 translation=ファイルプロパティを追加
+
+[interface.menu.add-property-short]
+original=Property
+translation=プロパティ
+
+[interface.menu.move]
+original=Move
+translation=移動
 
 [interface.menu.delete]
 original=Delete
@@ -2733,6 +3165,14 @@ translation=削除
 [interface.menu.delete-file]
 original=Delete file
 translation=ファイルを削除
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=コピーを作成
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=複製を作成
 
 [interface.menu.create-file]
 original=Create this file
@@ -2753,6 +3193,10 @@ translation=右側に開く
 [interface.menu.copy-url]
 original=Copy URL
 translation=URLをコピー
+
+[interface.menu.copy-link]
+original=Copy link
+translation=リンクをコピー
 
 [interface.menu.copy]
 original=Copy
@@ -2800,11 +3244,11 @@ translation=すべてを選択
 
 [interface.menu.rename-heading]
 original=Rename this heading...
-translation=この見出しをリネーム…
+translation=この見出しの名前を変更…
 
 [interface.menu.rename-blockid]
 original=Rename this block ID...
-translation=このブロックIDをリネーム…
+translation=このブロックIDを変更…
 
 [interface.menu.open-in-new-window]
 original=Open in new window
@@ -2816,7 +3260,7 @@ translation=新規ウィンドウに移動
 
 [interface.menu.open-in-browser]
 original=Open external link
-translation=ブラウザで開く
+translation=外部リンクを開く
 
 [interface.menu.stack-tabs]
 original=Stack tabs
@@ -2860,7 +3304,7 @@ translation=保管庫としてフォルダを開く
 
 [interface.start-screen.option-open-folder-as-vault-description]
 original=Choose an existing folder of Markdown files.
-translation=マークダウンファイルのフォルダを選択します。
+translation=既存のMarkdownファイルのフォルダを選択します。
 
 [interface.start-screen.option-create-vault]
 original=Create new vault
@@ -2868,14 +3312,14 @@ translation=保管庫を新規作成する
 
 [interface.start-screen.option-create-vault-description]
 original=Create a new Obsidian vault under a folder.
-translation=Obisidianの保管庫をフォルダに新規作成します。
+translation=Obsidianの保管庫をフォルダに新規作成します。
 
 [interface.start-screen.option-connect-obsidian-sync]
 original=Open vault from Obsidian Sync
 translation=Obsidian Syncから保管庫を開く
 
 [interface.start-screen.option-connect-obsidian-sync-description]
-original=Set up a synced vault with existing remote vault.
+original=Set up a synced vault with an existing remote vault.
 translation=リモート保管庫への同期設定を行います。
 
 [interface.start-screen.option-new-vault-name]
@@ -2888,15 +3332,27 @@ translation=保管庫に名前を付けてください。
 
 [interface.start-screen.option-new-vault-location]
 original=Location
-translation=ロケーション
+translation=場所
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=新規保管庫の作成場所を指定してください。
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=デフォルト設定
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=新規保管庫は以下の場所に配置されます: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=別の保管庫の設定
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=プラグインやテーマを追加せず、デフォルト設定で開始します。
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=設定、プラグイン、テーマ、スニペット、ホットキーをコピーします。開いているタブとブックマークはコピーされません。
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=別の保管庫から一部の設定をコピーできませんでした。この保管庫はコピーできた設定で開かれました。
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2972,7 +3428,7 @@ translation=開く
 
 [interface.start-screen.button-browse]
 original=Browse
-translation=閲覧
+translation=参照
 
 [interface.start-screen.button-connect]
 original=Connect
@@ -2982,21 +3438,29 @@ translation=接続
 original=Create
 translation=作成
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=保管庫を作成
+
 [interface.start-screen.button-back]
 original=Back
 translation=前に戻る
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=保管庫に名前をつけてください。
+original=Enter a name for the vault.
+translation=保管庫の名前を入力してください。
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=保管庫名はドットで終えることはできません。
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=この場所には同じ名前のフォルダが既に存在します。
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=フォルダを指定してください。
+original=Choose a folder for the vault.
+translation=保管庫のフォルダを指定してください。
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3015,7 +3479,7 @@ original=Can't remove a currently open vault.
 translation=現在開いている保管庫は削除できません。
 
 [interface.start-screen.option-get-help]
-original=Get Help
+original=Get help
 translation=ヘルプを得る
 
 [interface.start-screen.option-user-email]
@@ -3035,11 +3499,11 @@ original=Your password...
 translation=パスワードを入力…
 
 [interface.start-screen.button-sign-in]
-original=Sign in
-translation=サインイン
+original=Log in
+translation=ログイン
 
 [interface.start-screen.button-setup]
-original=Setup
+original=Set up
 translation=設定
 
 [interface.start-screen.option-connect-vault-desc]
@@ -3143,7 +3607,7 @@ original=Uses a key managed by Obsidian to protect your data in transit and on o
 translation=Obsidian が管理するキーを使用して、転送中および当社サーバー上のデータを保護します。
 
 [interface.start-screen.mobile.label-sync-settings]
-original=Sync Settings
+original=Sync settings
 translation=Sync 設定
 
 [interface.start-screen.mobile.label-sync-settings-desc]
@@ -3155,32 +3619,32 @@ original=Start syncing
 translation=同期を開始
 
 [interface.start-screen.mobile.label-sign-in-or-sign-up]
-original=Create an Obsidian account or sign in
+original=Create an Obsidian account or log in
 translation=Obsidian アカウントを作成するかログイン
 
 [interface.start-screen.mobile.option-sign-up]
 original=Sign up
-translation=新規登録
+translation=サインアップ
 
 [interface.start-screen.mobile.option-sign-in]
-original=Sign in
+original=Log in
 translation=ログイン
 
 [interface.start-screen.mobile.button-resend-email]
-original=Re-send email
+original=Resend email
 translation=メールを再送信
 
 [interface.start-screen.mobile.label-remote-vault-options]
-original=You have existing Sync vaults
-translation=既存の Sync 保管庫があります
+original=You have existing remote vaults
+translation=既存のリモート保管庫があります
 
 [interface.start-screen.mobile.label-remote-vault-options-desc]
-original=Do you want to create a new vault or connect to an existing synced vault?
-translation=新しい保管庫を作成しますか、それとも既存の同期済み保管庫に接続しますか？
+original=Do you want to create a new vault or connect to an existing remote vault?
+translation=新しい保管庫を作成しますか、それとも既存のリモート保管庫に接続しますか？
 
 [interface.start-screen.mobile.option-remote-create]
-original=Create new Sync vault
-translation=新しい Sync 保管庫を作成
+original=Create new remote vault
+translation=新しいリモート保管庫を作成
 
 [interface.start-screen.mobile.option-remote-choose]
 original=Choose an existing vault
@@ -3188,7 +3652,7 @@ translation=既存の保管庫を選択
 
 [interface.start-screen.mobile.button-logout]
 original=Log out
-translation=Log Out
+translation=ログアウト
 
 [interface.start-screen.mobile.button-forgot-password]
 original=Forgot password
@@ -3239,8 +3703,8 @@ original=Choose a server region near you to make syncing faster.
 translation=近くのサーバーリージョンを選ぶと同期が速くなります。
 
 [interface.start-screen.mobile.label-encryption-key]
-original=Encryption key
-translation=暗号化キー
+original=Encryption password
+translation=暗号化のパスワード
 
 [interface.start-screen.mobile.label-encryption-key-help]
 original=This password cannot be changed later. If you forget your password, any remote data on Sync servers will be inaccessible forever.
@@ -3263,7 +3727,7 @@ original=Your account **{{email}}** has existing vaults you can connect to.
 translation=あなたのアカウント **{{email}}** には、接続できる既存の保管庫があります。
 
 [interface.start-screen.mobile.label-sign-in]
-original=Sign in to your Obsidian account
+original=Log in to your Obsidian account
 translation=Obsidian アカウントにログイン
 
 [interface.start-screen.mobile.label-forgot-password]
@@ -3371,16 +3835,16 @@ original=Other syncing methods
 translation=その他の同期方法
 
 [interface.start-screen.mobile.label-sync-other-desc]
-original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced set up.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
+original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced setup.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
 translation=Obsidianが公式にサポートしている同期方法は **Obsidian Sync** と **iCloud** の2つです。\nただし、Obsidianはデータを自分で管理できるため、他の同期オプションも利用できます。\nこれらのオプションには、サードパーティのプラグインや他のツールが含まれ、より高度な設定が必要になる場合があります。\n代替の同期方法を使用するには、**保管庫を作成**し、プラグインまたはサードパーティの同期プロバイダーが提供する手順に従ってください。
 
 [interface.start-screen.mobile.label-email-entry]
 original=Enter your email
-translation=メールを入力
+translation=メールアドレスを入力
 
 [interface.start-screen.mobile.label-email-entry-desc]
 original=Your email is required to create an Obsidian account.
-translation=Obsidianアカウントを作成するにはメールが必要です。
+translation=Obsidianアカウントを作成するにはメールアドレスが必要です。
 
 [interface.start-screen.mobile.label-signup]
 original=Enter your name and password
@@ -3403,7 +3867,7 @@ original=Your vault is on a different iCloud account than the one you are curren
 translation=保管庫が、このデバイスで現在サインインしているものとは別のiCloudアカウント上にあります。
 
 [interface.start-screen.mobile.icloud-missing-reason2]
-original=Your vault is not stored on the top-level Obsidian folder of your iCloud Drive.
+original=Your vault is not stored in the top-level Obsidian folder of your iCloud Drive.
 translation=保管庫がiCloud Drive内の最上位のObsidianフォルダに保存されていません。
 
 [interface.start-screen.mobile.i-cloud-unsupported]
@@ -3479,7 +3943,7 @@ original=Disabled
 translation=無効
 
 [interface.start-screen.mobile.label-slow-community-plugins]
-original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try restricted mode.
+original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try Restricted mode.
 translation=前回、コミュニティプラグインの読み込みに{{seconds}}秒かかりました。この保管庫を開くのに時間がかかる場合は、制限モードをお試しください。
 
 [interface.start-screen.mobile.label-open-incomplete]
@@ -3487,7 +3951,7 @@ original=This vault didn't finish opening last time.
 translation=前回、この保管庫を開く処理が完了しませんでした。
 
 [interface.start-screen.mobile.label-open-incomplete-try-restricted]
-original=This vault didn't finish opening last time. If it keeps happening, try restricted mode.
+original=This vault didn't finish opening last time. If it keeps happening, try Restricted mode.
 translation=前回、この保管庫を開く処理が完了しませんでした。繰り返し発生する場合は、制限モードをお試しください。
 
 [interface.start-screen.mobile.button-open-vault]
@@ -3495,12 +3959,28 @@ original=Open vault
 translation=保管庫を開く
 
 [interface.start-screen.mobile.button-open-vault-restricted]
-original=Open vault in restricted mode
+original=Open vault in Restricted mode
 translation=制限モードで保管庫を開く
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=保留中の操作
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=「{{vault}}」の保留中の操作
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=操作を破棄
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=このリンクが指す保管庫「{{vault}}」は、このデバイスにありません。
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
-translation=保管庫をリネーム...
+translation=保管庫の名前を変更...
 
 [interface.start-screen.mobile.menu-opt-forget-vault]
 original=Forget vault...
@@ -3516,7 +3996,7 @@ translation=保管庫を削除...
 
 [interface.start-screen.mobile.label-rename-vault]
 original=Rename vault “{{name}}”
-translation=保管庫「{{name}}」をリネーム
+translation=保管庫「{{name}}」の名前を変更
 
 [interface.start-screen.mobile.label-delete-vault]
 original=Delete vault “{{name}}”
@@ -3590,14 +4070,6 @@ translation=ここにリンクを挿入する
 original=Move into “{{folder}}”
 translation="{{folder}}" に移動させる
 
-[interface.drag-and-drop.star-this-file]
-original=Star this file
-translation=このファイルにスターを付ける
-
-[interface.drag-and-drop.star-these-files]
-original=Star these files
-translation=これらのファイルにスターを付ける
-
 [interface.drag-and-drop.open-in-this-tab]
 original=Open in this tab
 translation=このタブで開く
@@ -3635,8 +4107,8 @@ original=Reload app
 translation=アプリをリロード
 
 [interface.start-up.button-reload-app-in-safe-mode]
-original=Reload app in Restricted Mode
-translation=セーフモードでアプリをリロード
+original=Reload app in Restricted mode
+translation=制限モードでアプリをリロード
 
 [interface.start-up.button-open-another-vault]
 original=Open another vault
@@ -3647,7 +4119,7 @@ original=Loading plugins...
 translation=プラグインをロードしています…
 
 [interface.start-up.msg-plugin-hang]
-original=Plugin “{{plugin}}” is taking long to load. 
+original=Plugin “{{plugin}}” is taking a long time to load. 
 translation=プラグイン「{{plugin}}」の読み込みに時間がかかっています。
 
 [interface.start-up.loading-vault]
@@ -3670,6 +4142,26 @@ translation=キャッシュをロードしています…
 original=Loading workspace...
 translation=ワークスペースをロードしています…
 
+[interface.mobile.new-menu.title]
+original=New
+translation=新規作成
+
+[interface.mobile.new-menu.note]
+original=Note
+translation=ノート
+
+[interface.mobile.new-menu.base]
+original=Base
+translation=ベース
+
+[interface.mobile.new-menu.canvas]
+original=Canvas
+translation=キャンバス
+
+[interface.mobile.new-menu.capture]
+original=Capture
+translation=キャプチャ
+
 [interface.mobile.action-import]
 original=Import into vault
 translation=保管庫へインポート
@@ -3680,11 +4172,11 @@ translation=ファイルにテキストを追加:
 
 [interface.mobile.action-choose-file-to-insert]
 original=Choose a file...
-translation=挿入するファイルを選択
+translation=ファイルを選択…
 
 [interface.mobile.action-insert-text-into-file]
 original={{filename}}
-translation={{filename}} にテキストを挿入
+translation={{filename}}
 
 [interface.mobile.action-insert-link-into-file]
 original=Insert link into “{{filename}}”
@@ -3699,7 +4191,7 @@ original=Importing...
 translation=インポートしています…
 
 [interface.mobile.msg-import-success]
-original=Import success
+original=Import successful
 translation=インポートが成功しました。
 
 [interface.mobile.msg-failed-to-import-file]
@@ -3816,7 +4308,7 @@ translation=右のタブグループにフォーカス
 
 [commands.toggle-pin]
 original=Toggle pin
-translation=ピンを追加/解除
+translation=ピン留め/解除
 
 [commands.split-right]
 original=Split right
@@ -3828,7 +4320,7 @@ translation=下に分割
 
 [commands.toggle-stacked-tabs]
 original=Toggle stacked tabs
-translation=スタックタブを追加/解除
+translation=タブのスタックを切り替え
 
 [commands.toggle-readable-line-length]
 original=Toggle readable line length
@@ -3870,13 +4362,13 @@ translation=保管庫外のファイルを開く...
 original=Manage vaults
 translation=保管庫を管理
 
-[commands.search-current-file]
-original=Search current file
-translation=現在のファイルを検索
+[commands.find-in-view]
+original=Find in view
+translation=ビュー内を検索
 
 [commands.search-replace-current-file]
-original=Search & replace in current file
-translation=現在のファイルを検索し置換
+original=Find and replace in note
+translation=ノート内を検索し置換
 
 [commands.add-property]
 original=Add file property
@@ -3908,11 +4400,11 @@ translation=ヘルプを開く
 
 [commands.toggle-edit]
 original=Toggle editing/reading view
-translation=編集ビュー/リーディングビューを切り替える
+translation=編集ビュー/リーディングビューを切り替え
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=ライブプレビュー/ソースモードを切り替え
+original=Toggle source mode
+translation=ソースモードを切り替え
 
 [commands.delete-current-file]
 original=Delete current file
@@ -3940,7 +4432,7 @@ translation=現在のタブを閉じる
 
 [commands.close-others-in-tab-group]
 original=Close others in tab group
-translation=タブグループ内の他のノートを閉じる
+translation=タブグループ内の他のタブを閉じる
 
 [commands.close-other-tabs]
 original=Close all other tabs
@@ -3963,8 +4455,8 @@ original=Toggle right sidebar
 translation=右のサイドバーを開閉
 
 [commands.toggle-default-new-tab-mode]
-original=Toggle default mode for new tabs
-translation=新規タブのデフォルトモードを切り替え
+original=Toggle default view for new tabs
+translation=新規タブのデフォルトビューを切り替え
 
 [commands.add-cursor-above]
 original=Add cursor above
@@ -3976,7 +4468,7 @@ translation=下にカーソルを追加
 
 [commands.focus-editor]
 original=Focus on last note
-translation=エディタにフォーカス
+translation=最後のノートにフォーカス
 
 [commands.toggle-fold-properties]
 original=Toggle fold properties in current file
@@ -3984,31 +4476,31 @@ translation=現在のファイル内のプロパティの開閉を切り替え
 
 [commands.toggle-fold]
 original=Toggle fold on the current line
-translation=現在の行のフォールドを開閉
+translation=現在の行の折りたたみを切り替え
 
 [commands.fold-all]
 original=Fold all headings and lists
-translation=すべての見出しとリストをフォールド
+translation=すべての見出しとリストを折りたたむ
 
 [commands.unfold-all]
 original=Unfold all headings and lists
-translation=すべての見出しとリストのフォールドを解除
+translation=すべての見出しとリストを展開
 
 [commands.fold-more]
 original=Fold more
-translation=更にフォールド
+translation=更に折りたたむ
 
 [commands.fold-less]
 original=Fold less
-translation=フォールドを減らす
+translation=折りたたみを減らす
 
 [commands.swap-line-up]
 original=Move line up
-translation=上の行と入れ替える
+translation=行を上に移動
 
 [commands.swap-line-down]
 original=Move line down
-translation=下の行と入れ替え
+translation=行を下に移動
 
 [commands.remove-heading]
 original=Remove heading
@@ -4032,7 +4524,7 @@ translation=ハイライトを追加/解除
 
 [commands.toggle-highlight-color]
 original=Toggle {{color, lowercase}} highlight
-translation={{color, lowercase}}のハイライトを切り替える
+translation={{color, lowercase}}のハイライトを切り替え
 
 [commands.toggle-comments]
 original=Toggle comment
@@ -4044,23 +4536,23 @@ translation=書式をクリア
 
 [commands.insert-link]
 original=Insert Markdown link
-translation=リンクを挿入
+translation=Markdownリンクを挿入
 
 [commands.toggle-spellcheck]
 original=Toggle spellcheck
-translation=スペルチェックを追加/解除
+translation=スペルチェックを切り替え
 
 [commands.delete-paragraph]
 original=Delete paragraph
-translation=パラグラフを削除
+translation=段落を削除
 
 [commands.toggle-checklist]
 original=Toggle checkbox status
-translation=チェックボックスを追加/解除
+translation=チェックボックスの状態を切り替え
 
 [commands.cycle-list-checklist]
 original=Cycle bullet/checkbox
-translation=バレット（箇条書き）/チェックボックスを順に切り替え
+translation=箇条書き/チェックボックスを順に切り替え
 
 [commands.insert-callout]
 original=Insert callout
@@ -4072,7 +4564,7 @@ translation=コードブロックを挿入
 
 [commands.insert-math-block]
 original=Insert math block
-translation=数学ブロックを挿入
+translation=数式ブロックを挿入
 
 [commands.insert-horizontal-rule]
 original=Insert horizontal rule
@@ -4080,7 +4572,7 @@ translation=水平線を挿入
 
 [commands.insert-table]
 original=Insert table
-translation=テーブルを挿入
+translation=表を挿入
 
 [commands.insert-footnote]
 original=Insert footnote
@@ -4088,11 +4580,11 @@ translation=脚注を挿入
 
 [commands.edit-file-title]
 original=Rename file
-translation=ファイルタイトルの編集
+translation=ファイルの名前を変更
 
 [commands.copy-path]
 original=Copy current file path from vault folder
-translation=ファイルパスをコピー
+translation=保管庫フォルダからの現在のファイルパスをコピー
 
 [commands.copy-full-path]
 original=Copy current file path from system root
@@ -4100,7 +4592,7 @@ translation=システムルートからの現在のファイルパスをコピ�
 
 [commands.copy-url]
 original=Copy Obsidian URL for current file
-translation=Obsidian URIをコピー
+translation=現在のファイルのObsidian URLをコピー
 
 [commands.export-pdf]
 original=Export to PDF...
@@ -4152,19 +4644,19 @@ translation=ズームをリセット
 
 [commands.toggle-preview]
 original=Toggle reading view
-translation=編集モードとプレビューモードを切り替え
+translation=リーディングビューを切り替え
 
 [commands.move-to-new-window]
 original=Move current tab to new window
-translation=現在のペインを新規ウィンドウに移動
+translation=現在のタブを新規ウィンドウに移動
 
 [commands.open-in-new-window]
 original=Open current tab in new window
-translation=現在のペインを新規ウィンドウで開く
+translation=現在のタブを新規ウィンドウで開く
 
 [commands.rename-current-file]
 original=Rename current file
-translation=現在のファイルをリネーム
+translation=現在のファイルの名前を変更
 
 [commands.go-to-prev-tab]
 original=Go to previous tab
@@ -4372,7 +4864,7 @@ translation=PDFを準備…
 
 [dialogue.label-rename-file]
 original=Note title
-translation=ファイル名を変更
+translation=ノートのタイトル
 
 [dialogue.label-rename-file-generic]
 original=File name
@@ -4424,11 +4916,11 @@ translation=ブロック ID には英数字またはダッシュのみ使用で�
 
 [dialogue.label-rename-heading]
 original=Rename heading
-translation=見出しのリネーム
+translation=見出しの名前を変更
 
 [dialogue.label-rename-blockid]
 original=Rename block ID
-translation=ブロックIDをリネーム
+translation=ブロックIDを変更
 
 [dialogue.orphan-attachments-title]
 original=Delete file attachments?
@@ -4452,7 +4944,7 @@ translation=ギャラリー
 
 [menu-items.new-file]
 original=New Note
-translation=ノートを作成
+translation=新規ノート
 
 [menu-items.new-file-to-the-right]
 original=New Note to the Right
@@ -4486,10 +4978,6 @@ translation=タブを閉じる
 original=Close Window
 translation=ウィンドウを閉じる
 
-[menu-items.find]
-original=Find
-translation=検索
-
 [menu-items.replace]
 original=Replace
 translation=置換
@@ -4500,7 +4988,7 @@ translation=コールアウト
 
 [menu-items.insert-markdown-link]
 original=Markdown Link
-translation=マークダウンリンク
+translation=Markdownリンク
 
 [menu-items.insert-wikilink]
 original=Link
@@ -4512,7 +5000,7 @@ translation=見出し {{level}}
 
 [menu-items.no-heading]
 original=Body
-translation=見出し解除
+translation=本文
 
 [menu-items.insert-quote]
 original=Quote
@@ -4532,31 +5020,31 @@ translation=コードブロック
 
 [menu-items.insert-math-block]
 original=Math Block
-translation=数学ブロック
+translation=数式ブロック
 
 [menu-items.insert-table]
 original=Table
-translation=テーブル
+translation=表
 
 [menu-items.insert-footnote]
 original=Footnote
 translation=脚注
 
-[menu-items.inline-title]
-original=Inline title
-translation=インラインタイトル
+[menu-items.properties]
+original=Properties
+translation=プロパティ
 
-[menu-items.line-numbers]
-original=Line numbers
-translation=行番号
+[menu-items.backlinks]
+original=Backlinks
+translation=バックリンク
 
 [menu-items.toggle-bullet-list]
 original=Bullet List
-translation=バレットリスト（箇条書き）
+translation=箇条書き
 
 [menu-items.toggle-numbered-list]
 original=Numbered List
-translation=順序付きリスト
+translation=番号付きリスト
 
 [menu-items.toggle-checklist]
 original=Task List
@@ -4564,7 +5052,7 @@ translation=タスクリスト
 
 [menu-items.toggle-bold]
 original=Bold
-translation=ボールド
+translation=太字
 
 [menu-items.toggle-code]
 original=Code
@@ -4580,7 +5068,7 @@ translation=イタリック
 
 [menu-items.toggle-inline-math]
 original=Math
-translation=数学
+translation=数式
 
 [menu-items.toggle-highlight]
 original=Highlight
@@ -4596,31 +5084,31 @@ translation=コメント
 
 [menu-items.folding-menu]
 original=Folding
-translation=メニューのフォールド
+translation=折りたたみ
 
 [menu-items.fold-all]
 original=Fold All
-translation=すべてフォールド
+translation=すべて折りたたむ
 
 [menu-items.unfold-all]
 original=Unfold All
-translation=すべてのフォールドを解除
+translation=すべて展開
 
 [menu-items.fold-more]
 original=Fold More
-translation=更にフォールド
+translation=更に折りたたむ
 
 [menu-items.fold-less]
 original=Fold Less
-translation=フォールドを減らす
+translation=折りたたみを減らす
 
 [menu-items.source-mode]
-original=Source Mode
-translation=ソースモード
+original=Source
+translation=ソース
 
 [menu-items.reading-view]
-original=Reading View
-translation=リーディングビュー
+original=Read
+translation=閲覧
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4644,11 +5132,11 @@ translation=進む
 
 [menu-items.toggle-left-sidebar]
 original=Left Sidebar
-translation=左サイドバーに切り替える
+translation=左サイドバー
 
 [menu-items.toggle-right-sidebar]
 original=Right Sidebar
-translation=右サイドバーに切り替える
+translation=右サイドバー
 
 [menu-items.toggle-ribbon]
 original=Ribbon
@@ -4672,11 +5160,11 @@ translation=プラグイン
 
 [plugins.file-explorer.name]
 original=Files
-translation=ファイルエクスプローラ
+translation=ファイル
 
 [plugins.file-explorer.desc]
 original=Browse the files and folders in your vault.
-translation=保管庫内のすべてのファイルを閲覧できます。
+translation=保管庫内のファイルとフォルダを閲覧できます。
 
 [plugins.file-explorer.action-open]
 original=Open file explorer
@@ -4723,16 +5211,16 @@ original=New folder
 translation=新規フォルダ
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=ソート順の変更
+original=Sort
+translation=並べ替え
 
 [plugins.file-explorer.action-reveal-file]
-original=Reveal file in navigation
+original=Reveal file in file explorer
 translation=ファイルエクスプローラでファイルを表示
 
 [plugins.file-explorer.action-reveal-active-file]
-original=Reveal current file in navigation
-translation=ファイルエクスプローラでアクティブなファイルを表示
+original=Reveal current file in file explorer
+translation=ファイルエクスプローラで現在のファイルを表示
 
 [plugins.file-explorer.command-make-a-copy]
 original=Make a copy of the current file
@@ -4744,7 +5232,7 @@ translation=現在のファイルの複製を作成
 
 [plugins.file-explorer.command-move-file]
 original=Move current file to another folder
-translation=ファイルを別のフォルダに移動
+translation=現在のファイルを別のフォルダに移動
 
 [plugins.file-explorer.action-new-folder-with-count]
 original=New folder with selection ({{count}} item)
@@ -4772,7 +5260,7 @@ translation=フォルダを入力…
 
 [plugins.file-explorer.label-no-folders]
 original=No existing folders found.
-translation=フォルダが見つかりません。
+translation=既存のフォルダが見つかりません。
 
 [plugins.file-explorer.instruction-create]
 original=to create
@@ -4817,14 +5305,6 @@ translation=名前を変更…
 [plugins.file-explorer.menu-opt-delete]
 original=Delete
 translation=削除
-
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=コピーを作成
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=複製を作成
 
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
@@ -4888,7 +5368,7 @@ translation=大文字/小文字を区別
 
 [plugins.search.label-explain-search-term]
 original=Explain search terms
-translation=検索ワードを表示
+translation=検索ワードの説明を表示
 
 [plugins.search.label-more-context]
 original=Show more context
@@ -4905,10 +5385,6 @@ translation={{count}} 件
 [plugins.search.label-toggle-search-settings]
 original=Search settings
 translation=検索設定
-
-[plugins.search.prompt-start-search]
-original=Search...
-translation=入力して検索を開始…
 
 [plugins.search.label-match-text]
 original=Matches text: 
@@ -5047,7 +5523,7 @@ original=Link style
 translation=リンクのスタイル
 
 [plugins.search.option-link-style-description]
-original=Optionally turn each file result in to a link.
+original=Optionally turn each file result into a link.
 translation=結果をリンクに変更することもできます。
 
 [plugins.search.option-choice-link-style-none]
@@ -5060,7 +5536,7 @@ translation=ウィキリンク
 
 [plugins.search.option-choice-link-style-markdown-link]
 original=Markdown link
-translation=マークダウンリンク
+translation=Markdownリンク
 
 [plugins.search.option-list-prefix]
 original=List prefix
@@ -5152,7 +5628,7 @@ translation=クイックスイッチャー
 
 [plugins.quick-switcher.desc]
 original=Jump to other files with your keyboard.
-translation=キーボードから指を離すことなくファイルに移動できます。Ctrl/Cmd+Oで開始します。
+translation=キーボードから指を離すことなく他のファイルに移動できます。
 
 [plugins.quick-switcher.short-name]
 original=Switcher
@@ -5161,6 +5637,10 @@ translation=スイッチャー
 [plugins.quick-switcher.action-open]
 original=Open quick switcher
 translation=クイックスイッチャーを開く
+
+[plugins.quick-switcher.action-search-current-file-menu]
+original=Search current file menu
+translation=現在のファイルのメニューを検索
 
 [plugins.quick-switcher.instruction-open-in-new-tab]
 original=to open in new tab
@@ -5174,13 +5654,29 @@ translation=右側に開く
 original=to create
 translation=作成
 
+[plugins.quick-switcher.label-search-file-menu]
+original=Search file menu
+translation=ファイルメニューを検索
+
+[plugins.quick-switcher.button-files]
+original=Files
+translation=ファイル
+
+[plugins.quick-switcher.instruction-search-menu]
+original=to search menu
+translation=でメニューを検索
+
+[plugins.quick-switcher.label-back-to-files]
+original=Back to file results from {{filename}}
+translation={{filename}}のメニューからファイルの検索結果に戻る
+
 [plugins.quick-switcher.label-no-note-create-new]
 original=No notes found. Enter to create a new one.
 translation=ノートが見つかりません。Enterキーで新規ノートを作成します。
 
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
-translation=移動/作成したいファイル名を入力…
+translation=ノートを検索または作成…
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5196,7 +5692,7 @@ translation=存在するファイルだけ表示
 
 [plugins.quick-switcher.option-show-existing-only-description]
 original=Only show results from existing files. Links to files that are not yet created will be hidden.
-translation=作成されていないファイルを表示するかどうかを決めます。
+translation=存在するファイルの結果のみを表示します。未作成のファイルへのリンクは非表示になります。
 
 [plugins.quick-switcher.option-show-attachments]
 original=Show attachments
@@ -5244,7 +5740,7 @@ translation={{displayText}} のグラフ
 
 [plugins.graph-view.label-filters]
 original=Filters
-translation=フィルタ
+translation=フィルター
 
 [plugins.graph-view.prompt-filter-nodes]
 original=Search files...
@@ -5260,11 +5756,11 @@ translation=ノードを表示するためにリンクをたどる回数
 
 [plugins.graph-view.option-neighbor-links]
 original=Neighbor links
-translation=ネイバーリンク
+translation=隣接リンク
 
 [plugins.graph-view.option-neighbor-links-description]
 original=Show links between neighbors
-translation=ネイバー間のリンクを表示
+translation=隣接ノード間のリンクを表示
 
 [plugins.graph-view.option-forelinks]
 original=Outgoing links
@@ -5292,11 +5788,11 @@ translation=タグが含まれるファイルにリンクされます
 
 [plugins.graph-view.option-show-attachments]
 original=Attachments
-translation=添付書類
+translation=添付ファイル
 
 [plugins.graph-view.option-show-attachments-description]
 original=Show attachments
-translation=ファイルに含まれる添付書類を表示
+translation=添付ファイルを表示
 
 [plugins.graph-view.option-show-existing-files-only]
 original=Existing files only
@@ -5304,11 +5800,11 @@ translation=存在するファイルのみ表示
 
 [plugins.graph-view.option-show-existing-files-only-description]
 original=When enabled, links to nonexistent files are not shown
-translation=チェックすると、存在しないファイルへのリンクは表示しません
+translation=有効にすると、存在しないファイルへのリンクは表示しません
 
 [plugins.graph-view.option-show-orphans]
 original=Orphans
-translation=オーファン
+translation=孤立ファイル
 
 [plugins.graph-view.option-show-orphans-description]
 original=Show files that are not linked to any other file
@@ -5404,7 +5900,7 @@ translation=バックリンク
 
 [plugins.backlinks.desc]
 original=Show links from other files to the current file. Backlinks can be shown in a separate view or at the bottom of the note.
-translation=バックリンク(他のノートからのリンク)を表示し、他のノートから現在のノートへのリンクされていないメンションを検知します。また、ステータスバーにバックリンクの数を表示します。
+translation=他のファイルから現在のファイルへのリンクを表示します。バックリンクは別のビューまたはノートの下部に表示できます。
 
 [plugins.backlinks.action-open]
 original=Open backlinks
@@ -5412,19 +5908,15 @@ translation=バックリンクを開く
 
 [plugins.backlinks.action-show]
 original=Show backlinks
-translation=バックリンクペインを表示
+translation=バックリンクを表示
 
 [plugins.backlinks.action-open-for-current]
 original=Open backlinks for the current note
-translation=現在のファイルのバックリンクを開く
+translation=現在のノートのバックリンクを開く
 
 [plugins.backlinks.action-toggle-backlinks-in-document]
 original=Toggle backlinks in document
 translation=ドキュメント内バックリンクを切り替え
-
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=ドキュメント内バックリンクを表示
 
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
@@ -5460,11 +5952,11 @@ translation=…
 
 [plugins.backlinks.option-backlink-in-document]
 original=Show backlinks at the bottom of notes
-translation=ドキュメント内バックリンク
+translation=ノートの下部にバックリンクを表示
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=新規ペインを開いた際にデフォルトでドキュメント内にバックリンクを表示します。
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=この設定を変更すると、開いているすべてのノートタブでバックリンクの表示・非表示が切り替わり、新しいタブのデフォルトにもなります。
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -5480,7 +5972,7 @@ translation=アウトゴーイングリンクを開く
 
 [plugins.outgoing-links.action-show]
 original=Show outgoing links
-translation=アウトゴーイングリンクのペインを開く
+translation=アウトゴーイングリンクを表示
 
 [plugins.outgoing-links.action-open-for-current]
 original=Open outgoing links for the current file
@@ -5512,7 +6004,7 @@ translation=まだ作成されていません
 
 [plugins.tag-pane.name]
 original=Tags view
-translation=タグペイン
+translation=タグビュー
 
 [plugins.tag-pane.short-name]
 original=Tags
@@ -5524,7 +6016,7 @@ translation=すべてのタグと、その使用頻度を表示します。
 
 [plugins.tag-pane.action-show]
 original=Show tags
-translation=タグペインを表示
+translation=タグを表示
 
 [plugins.tag-pane.label-no-tags]
 original=No tags found.
@@ -5550,13 +6042,109 @@ translation=頻度 (少ない順)
 original=Show nested tags
 translation=ネストされたタグを表示
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=すべて折りたたむ
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=タグを統合
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=すべて展開
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} は既に存在します。{{oldTag}} は {{newTag}} に統合されます。
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=以下の入れ子のタグも統合されます：
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=以下の入れ子のタグは既に存在するため、統合されます：
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=ほか{{count}}件
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation={{count}}件のノートが変更されます。
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation={{count}}件のノートが変更されます。
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=統合
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=タグの名前を変更中... {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation={{count}}件のノートでタグの名前を変更しました
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation={{count}}件のノートでタグの名前を変更しました
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation={{count}}件のノートでタグを統合しました
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation={{count}}件のノートでタグを統合しました
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation=入れ子のタグ {{count}}件
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation=入れ子のタグ {{count}}件
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=タグの名前を変更できませんでした：{{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation={{count}}件のノートを変更できませんでした：
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation={{count}}件のノートを変更できませんでした：
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=タグを自分自身の配下に移動することはできません。
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=移動先を選択...
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=移動先のタグを入力
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=で新しいタグの配下に移動
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=最上位
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=一致するタグがありません。
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation={{tag}}の配下に移動
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=最上位に移動
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5584,7 +6172,7 @@ translation=プロパティビュー
 
 [plugins.properties.desc]
 original=Show the metadata for your files in the sidebar.
-translation=ファイルのメタデータを表示します。
+translation=ファイルのメタデータをサイドバーに表示します。
 
 [plugins.properties.name-global]
 original=All properties
@@ -5670,13 +6258,17 @@ translation=ファイルプロパティを開く
 original=Open daily note
 translation=デイリーノートを開く
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=プロパティ一覧で表示
+
 [plugins.page-preview.name]
 original=Page preview
 translation=ページプレビュー
 
 [plugins.page-preview.desc]
-original=Hover an internal link to preview its content. In editor mode, press Ctrl/Cmd while hovering.
-translation=マウスホバーでノートのプレビューを表示します。編集モードではCtrl/Cmdを押してください。
+original=Hover an internal link to preview its content. In editing view, press Ctrl/Cmd while hovering.
+translation=内部リンクにホバーするとその内容のプレビューを表示します。編集モードではCtrl/Cmdを押しながらホバーしてください。
 
 [plugins.page-preview.label-empty-attachment]
 original=“{{linktext}}” could not be found.
@@ -5691,12 +6283,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=脚注 {{id}} が見つかりません。クリックして作成します。
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=エディタ
+original=Edit and Source
+translation=編集とソース
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=プレビュー
+original=Read
+translation=閲覧
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5716,15 +6308,11 @@ translation=ブックマーク
 
 [plugins.bookmarks.desc]
 original=Save shortcuts to files, searches, headings, and graphs.
-translation=頻繁に使用、検索されるファイルをブックマークします。
+translation=ファイル、検索、見出し、グラフへのショートカットを保存します。
 
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=ブックマークを表示
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=すべて折りたたむ
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -5732,7 +6320,7 @@ translation=アクティブタブをブックマーク…
 
 [plugins.bookmarks.action-new-group]
 original=New group
-translation=新規ブックマークグループ
+translation=新規グループ
 
 [plugins.bookmarks.action-bookmark]
 original=Bookmark...
@@ -5811,7 +6399,7 @@ original=Untitled group
 translation=無題のグループ
 
 [plugins.bookmarks.label-untitled-graph]
-original=Untitled Graph
+original=Untitled graph
 translation=無題のグラフ
 
 [plugins.bookmarks.menu-opt-edit]
@@ -5824,7 +6412,7 @@ translation=削除
 
 [plugins.bookmarks.menu-opt-rename]
 original=Rename
-translation=リネーム
+translation=名前を変更
 
 [plugins.bookmarks.menu-opt-bookmark-block]
 original=Bookmark this block...
@@ -5836,7 +6424,7 @@ translation=この見出しをブックマーク…
 
 [plugins.bookmarks.msg-no-search-query]
 original=No search query to bookmark.
-translation=ブックマークへの検索クエリがありません。
+translation=ブックマークする検索クエリがありません。
 
 [plugins.bookmarks.option-path]
 original=Path
@@ -5876,7 +6464,7 @@ translation=コミュニティテーマのデータを取得しています…
 
 [plugins.custom-css.prompt-filter]
 original=Filter...
-translation=フィルタ…
+translation=フィルター…
 
 [plugins.custom-css.label-dark-theme-only]
 original=Dark themes only
@@ -5888,7 +6476,7 @@ translation=ライトテーマのみ
 
 [plugins.custom-css.label-use]
 original=Use this theme
-translation=使用
+translation=このテーマを使用
 
 [plugins.custom-css.label-stop-use]
 original=Stop using this theme
@@ -5972,7 +6560,7 @@ translation="{{name}}" テーマをインストール中…
 
 [plugins.custom-css.label-search-summary]
 original=Showing {{themeCount}}
-translation={{themeCount}} テーマを表示中:
+translation={{themeCount}} テーマを表示中
 
 [plugins.custom-css.label-update-available]
 original=Update available
@@ -6006,9 +6594,25 @@ translation=コマンドを選択...
 original=Pinned commands
 translation=ピン留めされたコマンド
 
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=コマンドをピン留め
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=コマンドのピン留めを解除
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=ホットキーの設定を開く
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=「{{command}}」からコマンドの検索結果に戻る
+
 [plugins.markdown-format-importer.name]
 original=Format converter
-translation=Markdownフォーマットインポーター
+translation=フォーマットコンバーター
 
 [plugins.markdown-format-importer.frontmatter-migration]
 original=Frontmatter migration
@@ -6020,7 +6624,7 @@ translation=フロントマターのタグ、エイリアス、cssclasses を、
 
 [plugins.markdown-format-importer.msg-all-files-warning]
 original=Warning: the converter will convert all the files in your vault, not just the current file.
-translation=警告: インポーターは現在のファイルだけでなく、保管庫内のすべてのファイルを変換します。
+translation=警告: コンバーターは現在のファイルだけでなく、保管庫内のすべてのファイルを変換します。
 
 [plugins.markdown-format-importer.msg-override-files-warning]
 original=Your files will be overwritten. Back up all your files before attempting conversion.
@@ -6072,7 +6676,7 @@ translation=デイリーノート
 
 [plugins.daily-notes.desc]
 original=Create or open today's daily note.
-translation=デイリーノートを開きます。ファイルが存在しない場合には作成します。
+translation=今日のデイリーノートを開きます。ファイルが存在しない場合には作成します。
 
 [plugins.daily-notes.short-name]
 original=Today
@@ -6092,7 +6696,7 @@ translation=翌日のデイリーノートを開く
 
 [plugins.daily-notes.action-insert-text]
 original=Today's daily note
-translation=デイリーノートにテキストを挿入
+translation=今日のデイリーノート
 
 [plugins.daily-notes.action-insert-link]
 original=Insert link into daily note
@@ -6123,7 +6727,7 @@ original=Date format
 translation=日付の書式
 
 [plugins.daily-notes.option-date-format-desc]
-original=Choose how daily note are named in your vault.
+original=Choose how daily notes are named in your vault.
 translation=保管庫内でデイリーノートに付ける名前の形式を選択します。
 
 [plugins.daily-notes.option-custom-date-format]
@@ -6152,7 +6756,7 @@ translation=フォーマットリファレンス
 
 [plugins.daily-notes.label-syntax-live-preview]
 original=Your current syntax looks like this: 
-translation=このように表示されます: 
+translation=現在の構文では次のように表示されます: 
 
 [plugins.daily-notes.option-new-file-location]
 original=New file location
@@ -6160,7 +6764,7 @@ translation=新規ファイルの場所
 
 [plugins.daily-notes.option-new-file-location-description]
 original=New daily notes will be placed here.
-translation=新規デイリーノートを作成するフォルダのパス。
+translation=新規デイリーノートはここに置かれます。
 
 [plugins.daily-notes.option-template]
 original=Template file location
@@ -6168,7 +6772,7 @@ translation=テンプレートファイルの場所
 
 [plugins.daily-notes.option-template-description]
 original=Choose the file to use as a template.
-translation=テンプレートとして使用するファイルのパス。
+translation=テンプレートとして使用するファイルを選択してください。
 
 [plugins.unique-note-creator.name]
 original=Unique note creator
@@ -6188,7 +6792,7 @@ translation=新規ユニークノートの作成
 
 [plugins.unique-note-creator.label-quick-action]
 original=New unique note
-translation=新規の一意なノート
+translation=新規ユニークノート
 
 [plugins.unique-note-creator.action-add-link]
 original=Add unique internal link
@@ -6252,7 +6856,7 @@ translation=アウトライン
 
 [plugins.outline.desc]
 original=Show the table of contents for the current note.
-translation=現在のファイルやリンクされたペインのアウトラインを表示します。
+translation=現在のノートの目次を表示します。
 
 [plugins.outline.action-open]
 original=Open outline
@@ -6260,7 +6864,7 @@ translation=アウトラインを開く
 
 [plugins.outline.action-show]
 original=Show outline
-translation=アウトラインペインを表示
+translation=アウトラインを表示
 
 [plugins.outline.action-open-for-current]
 original=Open outline of the current file
@@ -6292,7 +6896,7 @@ translation=スライド
 
 [plugins.slides.desc]
 original=Create a presentation by using “---” to separate slides.
-translation=マークダウンからスライドを作成します。"---" で区切った部分がスライドとして分割されます。
+translation="---" でスライドを区切ってプレゼンテーションを作成します。
 
 [plugins.slides.action-start]
 original=Start presentation
@@ -6324,7 +6928,7 @@ translation=マイクアクセスが拒否されました。環境設定パネ�
 
 [plugins.audio-recorder.msg-pending-grant]
 original=Please grant microphone permission to start recording.
-translation=マイクに録音を開始する許可を与えてください。
+translation=録音を開始するには、マイクの使用を許可してください。
 
 [plugins.audio-recorder.msg-no-microphone]
 original=No microphone is connected.
@@ -6348,7 +6952,7 @@ translation=共有
 
 [plugins.open-with-default-app.action-show-in-folder]
 original=Show in system explorer
-translation=フォルダで表示
+translation=システムのエクスプローラで表示
 
 [plugins.open-with-default-app.action-show-in-folder-mac]
 original=Reveal in Finder
@@ -6448,35 +7052,35 @@ translation=編集中にスラッシュを入力することで、エディタ�
 
 [plugins.editor-status.name]
 original=Show editing mode in status bar
-translation=エディタステータス
+translation=ステータスバーに編集モードを表示
 
 [plugins.editor-status.desc]
 original=Show the editing mode toggle in the status bar.
-translation=ステータスバーに現在のエディタモードを表示します。クリックしてモードの変更が可能です。
+translation=ステータスバーに編集モードの切り替えを表示します。
 
 [plugins.editor-status.read]
-original=Reading
-translation=リーディング
+original=Read
+translation=閲覧
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=ソースモード
+original=Source
+translation=ソース
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=ライブプレビュー
+original=Edit
+translation=編集
 
 [plugins.publish.name]
 original=Publish
-translation=パブリッシュ
+translation=公開
 
 [plugins.publish.desc]
 original=Host your notes online as a website, wiki or documentation.
-translation=Obsidian Publishを用いてインターネット上にノートを公開します。
+translation=ノートをウェブサイト、Wiki、ドキュメントとしてオンラインで公開します。
 
 [plugins.publish.action-publish-changes]
 original=Publish changes...
-translation=パブリッシュによる変更の公開…
+translation=変更を公開…
 
 [plugins.publish.action-publish-file]
 original=Publish current file
@@ -6487,7 +7091,7 @@ original=You need access to the internet to publish changes.
 translation=変更を公開するにはインターネットにアクセスする必要があります。
 
 [plugins.publish.label-publish-service-description]
-original=Obsidian Publish is an add-on paid service that lets you publish your notes online directly from Obsidian.
+original=Obsidian Publish is a paid add-on service that lets you publish your notes online directly from Obsidian.
 translation=Obsidian Publishは、Obsidianから直接オンラインでノートを公開できるアドオン有料サービスです。
 
 [plugins.publish.label-please-login]
@@ -6496,7 +7100,7 @@ translation=公開を開始するには、ログインするか、Obsidianアカ
 
 [plugins.publish.label-no-publish-subscription]
 original=You do not have an Obsidian Publish subscription yet.
-translation=Obsidian Publishのサブスクリプションをまだお持ちでありません。
+translation=Obsidian Publishのサブスクリプションをまだお持ちではありません。
 
 [plugins.publish.button-purchase]
 original=Purchase
@@ -6539,7 +7143,7 @@ original=Site ID
 translation=サイトID
 
 [plugins.publish.option-site-id-description]
-original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lower case letters, numbers, and dashes are allowed.
+original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lowercase letters, numbers, and dashes are allowed.
 translation=あなたのサイトは https://publish.obsidian.md/{site id} です。これは後で変更できます。小文字、数字、ダッシュのみが使用できます。
 
 [plugins.publish.option-site-id-placeholder]
@@ -6658,13 +7262,9 @@ translation=非表示アイテムを表示
 original=Manage
 translation=管理
 
-[plugins.publish.label-navigation-modal-title]
-original=Navigation
-translation=ナビゲーション
-
 [plugins.publish.label-navigation-modal-desc]
 original=Drag and drop to customize the order in which navigation items appear on your Publish site.
-translation=パブリッシュサイト内で表示されるナビゲーションアイテムの順番をドラッグ＆ドロップでカスタマイズできます。
+translation=Publishサイト内で表示されるナビゲーションアイテムの順番をドラッグ＆ドロップでカスタマイズできます。
 
 [plugins.publish.option-hide-in-navigation]
 original=Hide in navigation
@@ -6708,7 +7308,7 @@ translation=検索バーを表示
 
 [plugins.publish.option-show-search-description]
 original=Display a search bar that lets the visitors search pages, aliases, and headings on your site.
-translation=訪問者がサイト上のページと見出しを検索できるようにナビゲーションのトップに検索バーを表示します。
+translation=訪問者がサイト上のページ、エイリアス、見出しを検索できる検索バーを表示します。
 
 [plugins.publish.option-show-graph]
 original=Show graph view
@@ -6736,11 +7336,11 @@ translation=各ページの最後にバックリンクセクションを表示�
 
 [plugins.publish.option-sliding-window-mode]
 original=Stack pages
-translation=スライディングウィンドウを使用
+translation=ページをスタック
 
 [plugins.publish.option-sliding-window-mode-description]
 original=Links will open next to the current page in the same window. Scroll horizontally to see stacked pages.
-translation=右側の新規ペインでページを開きます。ペインを水平方向にスクロールできます。
+translation=リンクは同じウィンドウ内で現在のページの隣に開きます。水平方向にスクロールすると、スタックされたページを閲覧できます。
 
 [plugins.publish.option-hover-preview-file]
 original=Show hover preview
@@ -6772,7 +7372,7 @@ translation=パスワード
 
 [plugins.publish.option-site-password-description]
 original=Restrict access to your site with passwords.
-translation=パスワードと共にサイトへのアクセスを制限します。
+translation=パスワードでサイトへのアクセスを制限します。
 
 [plugins.publish.option-google-analytics]
 original=Google Analytics tracking code
@@ -6800,7 +7400,7 @@ translation=戻る
 
 [plugins.publish.label-publishing-to]
 original=Publishing to
-translation=パブリッシュ: 
+translation=公開先: 
 
 [plugins.publish.tooltip-switch-site]
 original=Switch site
@@ -6816,11 +7416,11 @@ translation=現在選択されているアイテムがリンクしているす�
 
 [plugins.publish.msg-added-linked-files]
 original={{count}} linked file has been added.
-translation={{count}} のリンクされているファイルが追加されました。
+translation=リンクされているファイルが {{count}} 件追加されました。
 
 [plugins.publish.msg-added-linked-files_plural]
 original={{count}} linked files have been added.
-translation={{count}} のリンクされているファイルが追加されました。
+translation=リンクされているファイルが {{count}} 件追加されました。
 
 [plugins.publish.tooltip-open-site-options]
 original=Change site options
@@ -6836,7 +7436,7 @@ translation=変更あり
 
 [plugins.publish.label-unchanged-files-already-published]
 original=Unchanged (select to unpublish)
-translation=変更なし(選択して削除)
+translation=変更なし(選択して非公開にする)
 
 [plugins.publish.label-file-selected]
 original= selected
@@ -6860,7 +7460,7 @@ translation=新規
 
 [plugins.publish.button-publish]
 original=Publish
-translation=パブリッシュ
+translation=公開
 
 [plugins.publish.msg-no-permission-to-publish-to-site]
 original=You do not have permissions to publish to the current site.
@@ -6924,7 +7524,7 @@ translation=こちらからあなたのサイトに訪問できます:
 
 [plugins.publish.msg-something-went-wrong]
 original=Something went wrong.
-translation=エラーが発生しました。詳細は開発者コンソールを確認してください。
+translation=エラーが発生しました。
 
 [plugins.publish.msg-network-error]
 original=A network error occurred.
@@ -7016,7 +7616,7 @@ translation=カスタムURL
 
 [plugins.publish.option-custom-url-desc]
 original=Enter the URL of your custom site, do not include “www.”
-translation=サイトが位置しているURL
+translation=カスタムサイトのURLを入力してください。“www.” は含めないでください。
 
 [plugins.publish.option-custom-url-redirect]
 original=Redirect to your custom domain
@@ -7040,11 +7640,11 @@ translation=カスタムドメインの設定ガイド
 
 [plugins.publish.label-site-usage]
 original=You're using {{site}} out of your {{limit}}.
-translation=現在、{{limit}} 中の {{site}} 個を利用しています。
+translation=現在、{{limit}} のうち {{site}} を利用しています。
 
 [plugins.publish.button-add-more-sites]
 original=Add more sites
-translation=更にサイトを購入する
+translation=サイトを追加
 
 [plugins.publish.label-no-sites-bought]
 original=You haven't bought any sites.
@@ -7123,11 +7723,11 @@ original=Use live version
 translation=ライブバージョンを使用
 
 [plugins.publish.label-confirm-override]
-original=Confirm overriding local version
+original=Confirm overwriting local version
 translation=ローカルバージョンへの上書きを確認
 
 [plugins.publish.label-confirm-override-1]
-original=Are you sure you want to override the local version?
+original=Are you sure you want to overwrite the local version?
 translation=ローカルバージョンへの上書きを許可しますか？
 
 [plugins.publish.label-confirm-override-2]
@@ -7139,8 +7739,8 @@ original=Proceed
 translation=実行
 
 [plugins.publish.message-successfully-used-live-version]
-original=Successfully used live version to override your local version.
-translation=ローカルバージョンが正常に上書きされました。ライブバージョンを使用することができます。
+original=Successfully overwrote your local version with the live version.
+translation=ライブバージョンでローカルバージョンを正常に上書きしました。
 
 [plugins.publish.label-open-in-live-site]
 original=Open in live site
@@ -7200,7 +7800,7 @@ translation=既存のフォルダと未作成のフォルダの両方を含め�
 
 [plugins.publish.tooltip-contact-support]
 original=Contact support
-translation=サポートにコンタクトを取る
+translation=サポートに問い合わせる
 
 [plugins.publish.label-navigation-preview]
 original=Navigation preview
@@ -7276,7 +7876,7 @@ translation=Obsidian Syncを介してファイルを同期します。
 
 [plugins.sync.action-view-version-history]
 original=Open version history for the current file
-translation=バージョン履歴を閲覧
+translation=現在のファイルのバージョン履歴を開く
 
 [plugins.sync.action-setup-sync]
 original=Set up Sync
@@ -7300,7 +7900,7 @@ translation=更にロード
 
 [plugins.sync.label-show-diff]
 original=Show changes
-translation=差分の表示
+translation=変更を表示
 
 [plugins.sync.label-copy-to-clipboard]
 original=Copy to clipboard
@@ -7308,7 +7908,7 @@ translation=クリップボードにコピー
 
 [plugins.sync.label-restore-this-version]
 original=Restore
-translation=このバージョンを復元
+translation=復元
 
 [plugins.sync.msg-already-latest-version]
 original=This version is already the latest version.
@@ -7328,11 +7928,11 @@ translation={{ device }} 経由で削除
 
 [plugins.sync.label-file-renamed-from]
 original=Renamed from “{{from}}”
-translation=このファイルは "{{filepath}}" からリネームされました
+translation=“{{from}}” から名前を変更
 
 [plugins.sync.label-file-renamed-from-to]
 original=Renamed from “{{from}}” to “{{to}}”
-translation=“{{from}}” から “{{to}}” にリネーム
+translation=“{{from}}” から “{{to}}” に名前を変更
 
 [plugins.sync.label-file-moved-from]
 original=Moved from “{{from}}”
@@ -7360,7 +7960,7 @@ translation=このファイルの同期履歴はありません。
 
 [plugins.sync.label-empty-file]
 original=Empty content
-translation=ファイルがありません
+translation=空のコンテンツ
 
 [plugins.sync.label-unable-to-retrieve]
 original=Unable to retrieve version history
@@ -7380,7 +7980,7 @@ translation=バージョン履歴
 
 [plugins.sync.label-click-to-see-history]
 original=Click on a file to see its history.
-translation=削除されたファイルのバージョン履歴を閲覧するにはファイルをクリックしてください。
+translation=ファイルをクリックすると履歴が表示されます。
 
 [plugins.sync.label-create-remote-vault]
 original=Create remote vault
@@ -7492,11 +8092,11 @@ translation=削除
 
 [plugins.sync.tooltip-rename-remote-vault]
 original=Rename
-translation=リネーム
+translation=名前を変更
 
 [plugins.sync.label-rename-remote-vault]
 original=Rename remote vault “{{name}}”
-translation=リモート保管庫 "{{name}}" をリネーム
+translation=リモート保管庫 "{{name}}" の名前を変更
 
 [plugins.sync.label-rename-remote-vault-desc]
 original=Enter a new name for this remote vault.
@@ -7508,7 +8108,7 @@ translation=共有を管理
 
 [plugins.sync.label-confirm-delete-remote-vault]
 original=Confirm delete vault
-translation=削除された保管庫の確認
+translation=保管庫の削除の確認
 
 [plugins.sync.label-confirm-delete-remote-vault-question]
 original=Are you sure you want to delete the remote vault "{{name}}"?
@@ -7524,7 +8124,7 @@ translation=この実行は永続的であり、元に戻すことはできま�
 
 [plugins.sync.msg-remote-vault-deleted]
 original={{name}} has been deleted.
-translation={{name}} は削除されています。
+translation={{name}} は削除されました。
 
 [plugins.sync.msg-disconnect-from-deleted-vault]
 original=Obsidian Sync: The connected remote vault no longer exists.
@@ -7566,6 +8166,10 @@ translation=保管庫を新規作成
 original=Sync log
 translation=同期ログ
 
+[plugins.sync.label-filter]
+original=Filter
+translation=フィルター
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=すべて
@@ -7600,15 +8204,15 @@ translation=購入
 
 [plugins.sync.label-third-party-sync-warning]
 original=Conflicting file sync service detected
-translation=ファイル共有サービスでの競合が検知されました
+translation=競合するファイル同期サービスが検知されました
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=警告: この保管庫は {{service}} をサードパーティの共有サービスとして利用しているようです。この保管庫に対してObsidian Syncを利用すると、競合やファイル破損、データ損失の発生する可能性があります。
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=このフォルダは {{service}} で同期されているようです。Obsidian Syncも使用すると、競合やデータ損失が発生する可能性があります。
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=iCloud Driveを使用している場合には、iCloudによってDocumentsとDesktopのフォルダが共有されている可能性があります。この設定はObsidian Syncとの競合を引き起こすことがあります。
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Driveは「書類」と「デスクトップ」フォルダを同期する場合があり、Obsidian Syncと競合する可能性があります。
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -7636,7 +8240,7 @@ translation=同期ステータス
 
 [plugins.sync.option-sync-status-desc-paused]
 original=Obsidian Sync is currently paused.
-translation=現在、Obsidian Syncは停止しています。
+translation=現在、Obsidian Syncは一時停止しています。
 
 [plugins.sync.option-sync-status-desc-running]
 original=Obsidian Sync is currently running.
@@ -7648,7 +8252,7 @@ translation=デバイス名
 
 [plugins.sync.option-device-name-desc]
 original=This name will be displayed in the activity log. Leave empty to use the default name.
-translation=この名前は同期ログに表示されます。デフォルトの名前を使用する場合には空白のままにしてください。
+translation=この名前はアクティビティログに表示されます。デフォルトの名前を使用する場合には空白のままにしてください。
 
 [plugins.sync.button-resume]
 original=Resume
@@ -7656,7 +8260,7 @@ translation=再開
 
 [plugins.sync.button-pause]
 original=Pause
-translation=停止
+translation=一時停止
 
 [plugins.sync.option-view-deleted-files]
 original=Deleted files
@@ -7668,7 +8272,7 @@ translation=削除されたファイルの閲覧と復元を行います。
 
 [plugins.sync.option-sync-log]
 original=Activity log
-translation=同期アクティビティ
+translation=アクティビティログ
 
 [plugins.sync.option-sync-log-desc]
 original=View recent sync activities for debugging.
@@ -7700,11 +8304,11 @@ translation=復元しています…
 
 [plugins.sync.msg-restoring-complete]
 original=Restore complete: {{succeeded}} succeeded and {{failed}} failed.
-translation=`復元が完了しました: {{succeeded}} が成功し、 {{failed}} が失敗しました。`
+translation=復元が完了しました: {{succeeded}} が成功し、 {{failed}} が失敗しました。
 
 [plugins.sync.option-vault-size]
 original=Storage usage
-translation=保管庫のサイズ
+translation=ストレージ使用量
 
 [plugins.sync.option-vault-size-desc]
 original=You are using {{size}} out of {{limit}}
@@ -7720,7 +8324,7 @@ translation=保管庫のサイズを取得しています…
 
 [plugins.sync.option-over-size]
 original=Vault size over limit
-translation=保管庫の許容サイズ
+translation=保管庫サイズが上限を超えています
 
 [plugins.sync.option-almost-over-size]
 original=Vault size approaching limit
@@ -7728,7 +8332,7 @@ translation=保管庫サイズが上限に近づいています
 
 [plugins.sync.msg-largest-files]
 original=View largest files
-translation=最大サイズのファイルを確認してください。
+translation=サイズの大きいファイルを表示
 
 [plugins.sync.msg-largest-files-desc]
 original=These are the remote files that are taking the most space. After deleting attachments, use the purge button to free up remote vault space.
@@ -7840,7 +8444,7 @@ translation=メイン設定
 
 [plugins.sync.option-sync-app-desc]
 original=Enable to sync editor settings, files & links settings, etc.
-translation=エディタ設定、ファイルとリンクの設定、カスタムホットキー等の同期を有効化します。
+translation=エディタ設定、ファイルとリンクの設定等の同期を有効化します。
 
 [plugins.sync.option-sync-appearance]
 original=Appearance settings
@@ -7920,7 +8524,7 @@ translation=Sync はまだ読み込み中です。後でこのページを更新
 
 [plugins.sync.label-sync-introduction]
 original=Obsidian Sync is Obsidian's add-on sync service with end-to-end encryption and version history.
-translation=Obsidian Syncはエンドツーエンド暗号化とバージョン履歴のためのアドオン同期サービスです。
+translation=Obsidian Syncはエンドツーエンド暗号化とバージョン履歴を備えた、Obsidianのアドオン同期サービスです。
 
 [plugins.sync.label-account-required]
 original=To start syncing, please log in or create a new Obsidian account.
@@ -7952,7 +8556,7 @@ translation=過去
 
 [plugins.sync.label-last-sync]
 original=Last sync
-translation=最終 Sync
+translation=最終同期
 
 [plugins.sync.label-more]
 original={{count}} more
@@ -7987,7 +8591,7 @@ original=Remove from excluded list
 translation=除外リストから削除
 
 [plugins.sync.label-setup-connection]
-original=Setup connection
+original=Set up connection
 translation=接続の設定
 
 [plugins.sync.label-connecting-to-vault]
@@ -8011,7 +8615,7 @@ original=Start syncing
 translation=同期を開始
 
 [plugins.sync.label-confirm-merge-vault]
-original=Confirm Merge Vault
+original=Confirm merge vault
 translation=保管庫の統合を確認
 
 [plugins.sync.msg-vault-has-notes]
@@ -8020,7 +8624,7 @@ translation=ローカル保管庫にはすでにいくつかのノートが存�
 
 [plugins.sync.msg-vault-merge-warning]
 original=If you connect to the remote vault “{{name}}”, notes in your local vault will be merged with notes from your remote vault. In case of conflicts, the most recent version of the note will be preserved.
-translation=リモート保管庫 "{{name}}" に接続している場合には、ローカル保管庫内のノートはリモート保管庫からのノートと統合されます。競合が起きた場合には、最新バージョンのノートが維持されます。
+translation=リモート保管庫 "{{name}}" に接続すると、ローカル保管庫内のノートはリモート保管庫からのノートと統合されます。競合が起きた場合には、最新バージョンのノートが維持されます。
 
 [plugins.sync.tooltip-update-setting-on-all-devices]
 original=Please update this option and restart app on all the devices where you want it to take effect.
@@ -8068,11 +8672,11 @@ translation=この保管庫に接続するにはObsidian Syncのサブスクリ�
 
 [plugins.sync.option-contact-support]
 original=Contact support
-translation=サポートにコンタクトを取る
+translation=サポートに問い合わせる
 
 [plugins.sync.option-contact-support-desc]
 original=If you run into any issues with Obsidian Sync, please contact us so we can help you out! You can reach us at support@obsidian.md.
-translation=Obsidian Syncで何からの問題が発生した場合には、ご連絡をいただければサポートすることができます。その場合には support@obsidian.md 宛にメールを送信してください。
+translation=Obsidian Syncで何らかの問題が発生した場合には、ご連絡をいただければサポートすることができます。その場合には support@obsidian.md 宛にメールを送信してください。
 
 [plugins.sync.button-copy-debug]
 original=Copy debug info
@@ -8172,18 +8776,18 @@ translation=ファイルリカバリー
 
 [plugins.file-recovery.desc]
 original=Restore recent snapshots to recover from accidental data loss. Snapshots are only saved for Markdown files.
-translation=予期しないデータ損失から復旧するために最近のスナップショットを復元可能にします。スナップショットはマークダウンファイルでのみ保存されます。
+translation=予期しないデータ損失から復旧するために最近のスナップショットを復元します。スナップショットはMarkdownファイルでのみ保存されます。
 
 [plugins.file-recovery.action-open]
 original=Open local history
-translation=保存されたスナップショットを開く
+translation=ローカル履歴を開く
 
 [plugins.file-recovery.option-interval]
 original=Snapshot interval
 translation=スナップショットの間隔
 
 [plugins.file-recovery.option-interval-description]
-original=Minimal interval in minutes between two snapshots.
+original=Minimum interval in minutes between two snapshots.
 translation=2つのスナップショット間における分単位の最小間隔。
 
 [plugins.file-recovery.option-keep]
@@ -8220,14 +8824,14 @@ translation=クリア
 
 [plugins.file-recovery.label-clear-warning]
 original=Are you sure you want to delete all snapshots? Files inside your vault will not be affected.
-translation=すべてのスナップショットを削除しますか？スナップショットのみが削除されることに注意してください。保管庫内のファイルに影響はありません。
+translation=すべてのスナップショットを削除しますか？保管庫内のファイルに影響はありません。
 
 [plugins.file-recovery.msg-clear-complete]
-original=Local history cleared.
+original=Snapshots cleared.
 translation=スナップショットがクリアされました。
 
 [plugins.file-recovery.label-no-history-found]
-original=Snapshots found.
+original=No snapshots found.
 translation=スナップショットが見つかりません。
 
 [plugins.file-recovery.placeholder-choose-file]
@@ -8244,15 +8848,7 @@ translation=ノートコンポーザー
 
 [plugins.note-composer.desc]
 original=Merge two notes or split one into two.
-translation=ノートの統合と分割、リファクタリングを行います。
-
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=ファイルの統合を確認
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=2つのファイルを統合する前に確認のプロンプトを表示します。
+translation=2つのノートを統合、または1つのノートを2つに分割します。
 
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
@@ -8287,8 +8883,8 @@ original=Merge current file with another file...
 translation=現在のファイルを別のファイルに統合…
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=ファイル全体を別ファイルに統合…
+original=Merge file with...
+translation=ファイルを別ファイルに統合…
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8902,65 @@ translation=ノート上部に統合
 original=Select file to merge into...
 translation=統合先のファイルを選択…
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=ファイルを統合
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation={{count}}件のノートを統合
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation="{{file}}" を "{{destination}}" に統合しますか？ "{{file}}" は削除されます。
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=ノートを統合
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=ほかの{{count}}件の項目はスキップされます。
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=ほかの{{count}}件の項目はスキップされます。
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=「{{file}}」で統合を中止しました。{{total}}件中{{count}}件のノートを「{{destination}}」に統合しました。
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=「{{source}}」の内容を「{{destination}}」に追加しますか？
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation={{count}}件のノートの内容を「{{destination}}」に追加しますか？
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=「統合」を選択すると、統合元のノートはシステムのゴミ箱に移動します。
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=「統合」を選択すると、統合元のノートはシステムのゴミ箱に移動します。
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=「統合」を選択すると、統合元のノートは保管庫内の「.trash」フォルダに移動します。
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=「統合」を選択すると、統合元のノートは保管庫内の「.trash」フォルダに移動します。
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=「統合」を選択すると、統合元のノートは完全に削除されます。
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=「統合」を選択すると、統合元のノートは完全に削除されます。
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=統合
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=新規ノートに統合
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -8348,7 +8992,7 @@ translation=Web 履歴
 
 [plugins.web-viewer.desc]
 original=Open external links to web pages inside Obsidian.
-translation=外部リンクをObsidian内のWebページとして開きます。
+translation=Webページへの外部リンクをObsidian内で開きます。
 
 [plugins.web-viewer.action-open]
 original=Open web viewer
@@ -8420,11 +9064,11 @@ translation=コピー
 
 [plugins.web-viewer.action-cut]
 original=Cut
-translation=切り取り
+translation=カット
 
 [plugins.web-viewer.action-paste]
 original=Paste
-translation=貼り付け
+translation=ペースト
 
 [plugins.web-viewer.action-delete]
 original=Delete
@@ -8508,11 +9152,11 @@ translation=新しいWebビューア
 
 [plugins.web-viewer.label-fail-to-load]
 original=Unable to load site.
-translation=Unable to load that site.
+translation=サイトを読み込めません。
 
 [plugins.web-viewer.label-fail-to-load-desc]
 original=Make sure you have the correct address.
-translation=Please make sure you have the correct address.
+translation=アドレスが正しいか確認してください。
 
 [plugins.web-viewer.action-reader-view]
 original=Reader view
@@ -8551,7 +9195,7 @@ original=Saved page folder
 translation=保存したページのフォルダ
 
 [plugins.web-viewer.option-saved-markdown-desc]
-original=Websites saved as markdown will be placed here.
+original=Websites saved as Markdown will be placed here.
 translation=Markdownとして保存したWebサイトはここに配置されます。
 
 [plugins.web-viewer.option-search-engine]
@@ -8644,7 +9288,7 @@ translation=特定サイズでカードを作成
 
 [plugins.canvas.action-convert-to-file]
 original=Convert to file...
-translation=ファイルを変換…
+translation=ファイルに変換…
 
 [plugins.canvas.action-drag-to-add-note]
 original=Drag to add note from vault
@@ -8712,11 +9356,11 @@ translation=垂直方向等間隔に分布
 
 [plugins.canvas.action-justify-horizontally]
 original=Justify horizontally
-translation=水平方向に揃える
+translation=水平方向に両端揃え
 
 [plugins.canvas.action-justify-vertically]
 original=Justify vertically
-translation=垂直方向に揃える
+translation=垂直方向に両端揃え
 
 [plugins.canvas.action-arrange-horizontally]
 original=Arrange in a row
@@ -8776,7 +9420,7 @@ translation=分布
 
 [plugins.canvas.label-justify]
 original=Justify
-translation=位置揃え
+translation=両端揃え
 
 [plugins.canvas.label-arrange]
 original=Arrange
@@ -8812,7 +9456,7 @@ translation=メニューを表示
 
 [plugins.canvas.option-new-canvas-location]
 original=Default location for new canvas files
-translation=新規キャンバスファイルのデフォルトロケーション
+translation=新規キャンバスファイルのデフォルトの場所
 
 [plugins.canvas.option-new-canvas-location-description]
 original=Where newly created canvas files are placed.
@@ -8828,7 +9472,7 @@ translation=このフォルダ内にキャンバスファイルが新規作成�
 
 [plugins.canvas.option-node-label]
 original=Show card names
-translation=カードラベルの表示
+translation=カード名を表示
 
 [plugins.canvas.option-snap-to-grid]
 original=Snap to grid
@@ -8910,10 +9554,6 @@ translation=リピート
 original=New canvas
 translation=新規キャンバス
 
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=複製を作成
-
 [plugins.canvas.action-remove]
 original=Remove
 translation=削除
@@ -8928,7 +9568,7 @@ translation=ブロックに絞り込み…
 
 [plugins.canvas.action-narrow-bases-view]
 original=Pin view...
-translation=ビューをピン…
+translation=ビューをピン留め…
 
 [plugins.canvas.action-swap-file]
 original=Swap file...
@@ -8964,7 +9604,7 @@ translation=ファイルに変換…
 
 [plugins.canvas.prompt-to-narrow]
 original=Type to find file, heading, or block
-translation=見出し名を入力
+translation=入力してファイル、見出し、ブロックを検索
 
 [plugins.canvas.label-enter-url]
 original=Enter URL
@@ -9088,7 +9728,7 @@ translation=双方向
 
 [plugins.canvas.label-image]
 original=Image
-translation=イメージ
+translation=画像
 
 [plugins.canvas.label-style]
 original=Style
@@ -9104,19 +9744,19 @@ translation=空のキャンバスはエクスポートできません
 
 [plugins.canvas.msg-updating-links]
 original=Canvas detected file renames affecting {{count}} canvas file, updating...
-translation=Canvas が {{count}} 件のCanvasファイルに影響するファイルのリネームを検出しました。更新しています…
+translation=キャンバスが {{count}} 件のキャンバスファイルに影響するファイル名の変更を検出しました。更新しています…
 
 [plugins.canvas.msg-updating-links_plural]
 original=Canvas detected file renames affecting {{count}} canvas files, updating...
-translation=Canvas が {{count}} 件のCanvasファイルに影響するファイルのリネームを検出しました。更新しています…
+translation=キャンバスが {{count}} 件のキャンバスファイルに影響するファイル名の変更を検出しました。更新しています…
 
 [plugins.canvas.msg-updated-links]
 original=Canvas updated {{count}} embed card
-translation=Canvas は {{count}} 枚の埋め込みカードを更新しました
+translation=キャンバスは {{count}} 枚の埋め込みカードを更新しました
 
 [plugins.canvas.msg-updated-links_plural]
 original=Canvas updated {{count}} embed cards
-translation=Canvas は {{count}} 枚の埋め込みカードを更新しました
+translation=キャンバスは {{count}} 枚の埋め込みカードを更新しました
 
 [plugins.bases.name]
 original=Bases
@@ -9124,7 +9764,7 @@ translation=ベース
 
 [plugins.bases.desc]
 original=Create custom views that let you edit, sort, and filter files using their properties.
-translation=ノートのプロパティを照会してベースを作成します。
+translation=プロパティを使ってファイルを編集、並べ替え、フィルターできるカスタムビューを作成します。
 
 [plugins.bases.action-new-base]
 original=New base
@@ -9300,7 +9940,7 @@ translation=表示名
 
 [plugins.bases.label-summary-name]
 original=Summary name
-translation=要約名
+translation=サマリー名
 
 [plugins.bases.label-formula]
 original=Formula
@@ -9380,7 +10020,7 @@ translation=ファイル
 
 [plugins.bases.label-file-prop-name]
 original=file name
-translation=name
+translation=ファイル名
 
 [plugins.bases.label-file-prop-base-name]
 original=file base name
@@ -9392,7 +10032,7 @@ translation=ファイルのフルネーム
 
 [plugins.bases.label-file-prop-path]
 original=file path
-translation=path
+translation=ファイルパス
 
 [plugins.bases.label-file-prop-folder]
 original=folder
@@ -9400,7 +10040,7 @@ translation=フォルダ
 
 [plugins.bases.label-file-prop-ext]
 original=file extension
-translation=extension
+translation=ファイル拡張子
 
 [plugins.bases.label-file-prop-ctime]
 original=created time
@@ -9532,7 +10172,7 @@ translation=ビュー "{{ view }}" が見つかりません
 
 [plugins.bases.msg-error-unknown-view-type]
 original=Unknown view type: {{ viewtype }}
-translation=Base configured with an unknown view type: {{ viewtype }}
+translation=不明なビュータイプ: {{ viewtype }}
 
 [plugins.bases.msg-error-unknown-property-type]
 original=Unknown property type: {{ type }}
@@ -9559,7 +10199,7 @@ original="{{ conjunction }}" filter must be an array
 translation="{{ conjunction }}" フィルターは配列である必要があります
 
 [plugins.bases.msg-error-filter-allowed-keys]
-original="filters" may only have one of an "and", "or", or "not" keys.
+original="filters" may only have one of the keys "and", "or", or "not".
 translation="filters" に指定できるキーは "and"、"or"、"not" のいずれか1つのみです。
 
 [plugins.bases.msg-error-filter-failed-to-evaluate]
@@ -9575,7 +10215,7 @@ original=Failed to compute value of property "{{ key }}": {{ message }}
 translation=プロパティ "{{ key }}" の値の計算に失敗しました: {{ message }}
 
 [plugins.bases.msg-error-invalid-query-format]
-original=Query is an invalid format. It should be a YAML object.
+original=Query has an invalid format. It should be a YAML object.
 translation=クエリの形式が無効です。YAMLオブジェクトである必要があります。
 
 [plugins.bases.msg-error-view-invalid-format]
@@ -9780,7 +10420,7 @@ translation=特に高
 
 [plugins.bases.table.action-select-summary]
 original=Summarize...
-translation=要約…
+translation=サマリーを選択…
 
 [plugins.bases.table.action-group-by]
 original=Group by this property
@@ -9804,7 +10444,7 @@ translation=値をクリア
 
 [plugins.bases.table.label-summary]
 original=Summary
-translation=要約
+translation=サマリー
 
 [formulas.msg-error-parse-formula]
 original=Failed to parse formula "{{ formula }}"
@@ -9916,7 +10556,7 @@ translation={{page}} ページへのリンクをコピー
 
 [pdf.msg-max-search-results]
 original={{current}} of over {{limit}} matches
-translation={{total}} 件中 {{current}} 件目に一致
+translation={{limit}} 件を超える一致のうち {{current}} 件目
 
 [pdf.msg-search-count]
 original={{current}} of {{total}} match
@@ -10080,7 +10720,7 @@ translation=プロパティの読み取りに失敗しました。
 
 [properties.label-no-value]
 original=Empty
-translation=値がありません
+translation=空
 
 [properties.label-heading]
 original=Properties
@@ -10116,7 +10756,7 @@ translation={{type}} として表示しますか？
 
 [properties.label-change-property-type-desc]
 original=Your {{oldType}} data is not compatible. It will be adapted to fit the new format.
-translation={{oldType}} のデータは互換性がありません。新しい形式に合わせて適用されます。
+translation={{oldType}} のデータは互換性がありません。新しい形式に合わせて調整されます。
 
 [table.label-column]
 original=Column
@@ -10174,6 +10814,10 @@ translation=行を削除
 original=Delete column
 translation=列を削除
 
+[table.action-delete-table]
+original=Delete table
+translation=表を削除
+
 [table.action-align-left]
 original=Align left
 translation=左揃え
@@ -10185,6 +10829,10 @@ translation=中央揃え
 [table.action-align-right]
 original=Align right
 translation=右揃え
+
+[table.action-align-default]
+original=Reset column alignment
+translation=列の配置をリセット
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10858,17 @@ translation=表: {{command}}
 original=Callout type
 translation=コールアウトの種類
 
+[callout.type.note]
+original=Note
+translation=ノート
+
+[callout.type.summary]
+original=Summary
+translation=要約
+
 [callout.type.info]
 original=Info
 translation=情報
-
-[callout.type.important]
-original=Important
-translation=重要
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10885,14 @@ translation=質問
 [callout.type.warning]
 original=Warning
 translation=警告
+
+[callout.type.failure]
+original=Failure
+translation=失敗
+
+[callout.type.danger]
+original=Danger
+translation=危険
 
 [callout.type.quote]
 original=Quote
@@ -10391,7 +11051,7 @@ original=Copy
 translation=コピー
 
 [main.button-open-link]
-original=Open Link
+original=Open link
 translation=リンクを開く
 
 [main.button-open-file]
@@ -10399,7 +11059,7 @@ original=Open this file
 translation=このファイルを開く
 
 [main.button-run-file]
-original=Run File
+original=Run file
 translation=ファイルを実行
 
 [main.external-link-title]
@@ -10471,7 +11131,7 @@ original=Unable to find a vault for the URL {{url}}
 translation=URL {{url}} に対応する保管庫が見つかりません
 
 [main.vault-in-install-folder-message]
-original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates
+original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates.
 translation=Obsidianのインストールフォルダはアップデート時に消去されるため、保管庫を保存できません
 
 [main.vault-in-install-folder-title]

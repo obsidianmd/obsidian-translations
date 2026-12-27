@@ -12,7 +12,7 @@ translation=Базавыя плагіны
 
 [setting.action-reveal-plugin-in-list]
 original=Reveal in plugin list
-translation=Паказаць у спісе ўбудоў
+translation=Паказаць у спісе плагінаў
 
 [setting.plugin-options]
 original=Plugin options
@@ -29,6 +29,26 @@ translation=Прыклад: папка/нататка
 [setting.no-file-placeholder]
 original=No file selected
 translation=Файл не выбраны
+
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Папка не выбрана
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Стварыць папку «{{path}}»
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Не ўдалося стварыць папку «{{path}}».
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Назва папкі не можа пачынацца з кропкі.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Назва папкі не можа змяшчаць ніводнага з гэтых сімвалаў: 
 
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
@@ -80,7 +100,7 @@ translation=Правяраць правапіс
 
 [setting.editor.option-spellcheck-description]
 original=Turn on the spellchecker.
-translation=Уключае праверку правапісу. Зараз працуе толькі з англійскай (ЗША).
+translation=Уключае праверку правапісу.
 
 [setting.editor.spellcheck-languages]
 original=Spellcheck languages
@@ -107,7 +127,7 @@ original=Inline title
 translation=Убудаваная назва
 
 [setting.editor.option-show-inline-title-description]
-original=Display the filename as an editable title inline with the file contents.
+original=Display the file name as an editable title inline with the file contents.
 translation=Адлюстроўвае імя файла ў выглядзе загалоўка, які можна рэдагаваць, у адным радку са змесцівам файла.
 
 [setting.editor.option-readable-line-length]
@@ -120,11 +140,11 @@ translation=Павялічвае зручнасць чытання доўгіх 
 
 [setting.editor.option-strict-line-break]
 original=Strict line breaks
-translation=Падвойны раздзяляльнік радкоў
+translation=Строгія разрывы радкоў
 
 [setting.editor.option-strict-line-break-description]
 original=Markdown specs ignore single line breaks in reading view. Turn this off to make single line breaks visible.
-translation=Ігнараваць адзіночныя раздзяляльнікі радкоў у рэжыме прагляду ў адпаведнасці са стандартам Markdown. Адключыце, каб адзіночныя раздзяляльнікі адлюстроўваліся ў рэжыме прагляду.
+translation=Паводле спецыфікацыі Markdown адзіночныя разрывы радкоў у рэжыме чытання ігнаруюцца. Адключыце, каб адзіночныя разрывы радкоў адлюстроўваліся.
 
 [setting.editor.option-properties-in-document]
 original=Properties in document
@@ -132,7 +152,7 @@ translation=Уласцівасці ў дакуменце
 
 [setting.editor.option-properties-in-document-description]
 original=Choose how properties are displayed at the top of notes. Select “source” to show properties as raw YAML.
-translation=Абярыце спосаб адлюстравання ўласцівасцяў у рэдактары. Каб уласцівасці адлюстроўваліся ў фармаце YAML, абярыце "Зыходны код".
+translation=Абярыце спосаб адлюстравання ўласцівасцяў у верхняй частцы нататак. Каб уласцівасці адлюстроўваліся ў фармаце YAML, абярыце "Зыходны код".
 
 [setting.editor.option-properties-hidden]
 original=Hidden
@@ -164,11 +184,11 @@ translation=Аўтаматычна зачыняе тэгі для тоўстаг
 
 [setting.editor.option-smart-indent-lists]
 original=Smart lists
-translation=Водступ для спісаў
+translation=Разумныя спісы
 
 [setting.editor.option-smart-indent-lists-description]
 original=Automatically set indentation and place list items correctly.
-translation=Аўтаматычна дадае водступы і тэгі для спісаў.
+translation=Аўтаматычна задае водступы і правільна размяшчае элементы спісаў.
 
 [setting.editor.option-fold-heading]
 original=Fold heading
@@ -188,19 +208,23 @@ translation=Згортвае тэкст з аднолькавымі водсту
 
 [setting.editor.option-default-new-tab-view]
 original=Default view for new tabs
-translation=Прадвызначаны выгляд для новых укладак
+translation=Прадвызначаны рэжым для новых укладак
 
 [setting.editor.option-default-new-tab-view-description]
 original=The default view that a new Markdown tab gets opened in.
-translation=Прадвызначаны выгляд для новай укладкі Markdown.
+translation=Прадвызначаны рэжым, у якім адкрываецца новая ўкладка Markdown.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Рэжым рэдагавання
+original=Edit
+translation=Рэдагаванне
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Рэжым прагляду
+original=Read
+translation=Чытанне
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Рэжым зыходнага кода
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -208,23 +232,7 @@ translation=Заўсёды факусіравацца на новай уклад
 
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
-translation=Пры адкрыцці спасылкі ў новай ўкладцы, аўтаматычна пераключацца на яе.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Прадвызначаны рэжым рэдактара
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=Прадвызначаны рэжым рэдактара, у якім адкрыецца новая ўкладка.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Зыходны код
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Дынамічны прагляд
+translation=Пры адкрыцці спасылкі ў новай укладцы аўтаматычна пераключацца на яе.
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -248,7 +256,7 @@ translation=Выкарыстоўваць табуляцыю
 
 [setting.editor.option-use-tabs-description]
 original=Use tabs to indent by pressing the “Tab” key. Turn this off to indent using 4 spaces.
-translation=Выкарыстоўваць табуляцыю для водступаў пры націску клавішы "Tab". Адключыце, каб замест табуляцыі выкарыстоўваліся сімвалы прабелу.
+translation=Выкарыстоўваць табуляцыю для водступаў пры націску клавішы "Tab". Адключыце, каб замест табуляцыі выкарыстоўваліся 4 прабелы.
 
 [setting.editor.option-tab-size]
 original=Indent visual width
@@ -260,7 +268,7 @@ translation=Колькасць прабелаў, якому адпавядае �
 
 [setting.editor.option-rtl]
 original=Right-to-left (RTL)
-translation=Напрамак напісання (RTL)
+translation=Напісанне справа налева (RTL)
 
 [setting.editor.option-rtl-description]
 original=Sets the default text direction of notes to right-to-left.
@@ -268,11 +276,11 @@ translation=Устанаўлівае кірунак напісання ната�
 
 [setting.editor.option-auto-convert-html]
 original=Convert pasted HTML to Markdown
-translation=Канвертаваць HTML
+translation=Пераўтвараць устаўлены HTML у Markdown
 
 [setting.editor.option-auto-convert-html-description]
-original=Automatically convert HTML to Markdown when pasting and drag-and-drop from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
-translation=Аўтаматычна пераўтвараць HTML у Markdown пры ўстаўцы і перацягванні вэб-спасылак. Выкарыстоўвайце з Ctrl/Cmd+Shift+V для ўстаўкі без пераўтварэння.
+original=Automatically convert HTML to Markdown when pasting or dragging from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
+translation=Аўтаматычна пераўтвараць HTML у Markdown пры ўстаўцы і перацягванні з вэб-старонак. Выкарыстоўвайце Ctrl/Cmd+Shift+V, каб уставіць HTML без пераўтварэння.
 
 [setting.editor.option-vim-key-bindings]
 original=Vim key bindings
@@ -292,7 +300,7 @@ translation=Аднавіць кэш сховішча
 
 [setting.editor.option-reindex-vault-description]
 original=Rebuilding the cache could take a few seconds to a few minutes depending on the size of your vault.
-translation=Аднаўленне кэшу можа працягвацца ад некалькіх секунд да некалькіх хвілін.
+translation=Аднаўленне кэшу можа працягвацца ад некалькіх секунд да некалькіх хвілін у залежнасці ад памеру сховішча.
 
 [setting.editor.label-reindex]
 original=Rebuild
@@ -372,11 +380,11 @@ translation=Выдаліць беззваротна
 
 [setting.file.option-delete-unlinked-attachments]
 original=Delete attachments when deleting files
-translation=Выдаляць укладанні пры выдаленні файлаў
+translation=Выдаляць далучэнні пры выдаленні файлаў
 
 [setting.file.option-delete-unlinked-attachments-description]
 original=Automatically remove attachments linked to the deleted file if they're not used elsewhere.
-translation=Аўтаматычна выдаляць укладанні, звязаныя з выдаленым файлам, калі яны больш нідзе не выкарыстоўваюцца.
+translation=Аўтаматычна выдаляць далучэнні, звязаныя з выдаленым файлам, калі яны больш нідзе не выкарыстоўваюцца.
 
 [setting.file.option-choice-always]
 original=Always
@@ -428,7 +436,7 @@ translation=Заўжды абнаўляць унутраныя спасылкі
 
 [setting.file.option-always-update-links-description]
 original=Turn off to be prompted to update links after renaming a file.
-translation=Абнаўляе спасылкі аўтаматычна пасля перайменавання файла.
+translation=Адключыце, каб пасля перайменавання файла праграма пыталася, ці абнаўляць спасылкі.
 
 [setting.file.option-new-note-location]
 original=Default location for new notes
@@ -436,11 +444,11 @@ translation=Прадвызначанае месца для новых натат
 
 [setting.file.option-new-note-location-description]
 original=Where newly created notes are placed.
-translation=Дзе ствараць новую нататку. Налады плагінаў могуць перавызначыць гэта значэнне.
+translation=Дзе размяшчаюцца новыя нататкі.
 
 [setting.file.option-choice-vault-root]
 original=Vault folder
-translation=У корні сховішча
+translation=У корані сховішча
 
 [setting.file.option-choice-current-folder]
 original=Same folder as current file
@@ -456,7 +464,19 @@ translation=Папка, у якой ствараць новыя нататкі
 
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
-translation=Новыя нататкі будуць стварацца ў гэтай папцы. Налады плагінаў могуць перавызначыць гэта значэнне.
+translation=Новыя нататкі будуць стварацца ў гэтай папцы.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Шаблон па змаўчанні для новых нататак
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Выкарыстоўваецца пры стварэнні пустой нататкі, напрыклад праз каманду «Новая нататка», у правадніку, на палатне або пры пераходзе па спасылцы на нататку, якой яшчэ няма. Для штодзённых і ўнікальных нататак выкарыстоўваюцца асобныя шаблоны.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Файл шаблона «{{template}}» не знойдзены.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -464,15 +484,15 @@ translation=Выкарыстоўваць [[Wiki-спасылкі]]
 
 [setting.file.option-use-wiki-links-description]
 original=Auto-generate Wikilinks for [[links]] and ![[images]] instead of Markdown links and images. Disable this option to generate Markdown links instead.
-translation=Аўтаматычна ствараць Wiki-спасылкі для [[спасылак]] і ![[відарысаў]] замест Markdown-спасылак.
+translation=Аўтаматычна ствараць Wiki-спасылкі для [[спасылак]] і ![[відарысаў]] замест Markdown-спасылак і відарысаў. Адключыце, каб ствараліся Markdown-спасылкі.
 
 [setting.file.option-show-unsupported-files]
 original=Show all file types
-translation=Выяўляць файлы ўсіх пашырэнняў
+translation=Паказваць усе тыпы файлаў
 
 [setting.file.option-show-unsupported-files-description]
-original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File Explorer and Quick Switcher.
-translation=Паказваць файлы з любым пашырэннем, нават калі Obsidian не можа адкрыць іх самастойна. Вы зможаце іх бачыць і спасылацца на іх у Файлавым менеджары і Хуткім пераходзе.
+original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in the file explorer and Quick switcher.
+translation=Паказваць файлы з любым пашырэннем, нават калі Obsidian не можа адкрыць іх самастойна. Вы зможаце іх бачыць і спасылацца на іх у правадніку і Хуткім пераходзе.
 
 [setting.file.option-links]
 original=Links
@@ -535,8 +555,8 @@ original=Excluded files
 translation=Выключаныя файлы
 
 [setting.file.option-excluded-files-desc]
-original=Excluded files will be hidden in Search, Graph View, and Unlinked Mentions, less noticeable in Quick Switcher and link suggestions.
-translation=Выключаныя файлы будуць схаваны ў Пошуку, Графе і Незвязаных згадках, або менш бачныя ў Хуткім пераходзе і прапанаваных спасылках.
+original=Excluded files will be hidden in Search, Graph view, and Unlinked mentions, and less noticeable in Quick switcher and link suggestions.
+translation=Выключаныя файлы будуць схаваны ў Пошуку, Графе і Згадках без сувязі, а таксама менш прыкметныя ў Хуткім пераходзе і прапановах спасылак.
 
 [setting.file.label-add-excluded-filter]
 original=Add exclusion...
@@ -580,7 +600,7 @@ translation=Выгляд
 
 [setting.appearance.option-base-theme]
 original=Base color scheme
-translation=Асноўная тэма
+translation=Асноўная каляровая схема
 
 [setting.appearance.option-base-theme-description]
 original=Choose Obsidian's default color scheme.
@@ -648,7 +668,7 @@ translation=Шрыфт тэксту
 
 [setting.appearance.option-text-font-description]
 original=Set font for editing and reading views.
-translation=Выбар шрыфта для абласцей рэдагавання і прагляду.
+translation=Выбар шрыфта для рэжымаў рэдагавання і чытання.
 
 [setting.appearance.option-monospace-font]
 original=Monospace font
@@ -708,7 +728,7 @@ translation=Памер шрыфту
 
 [setting.appearance.option-font-size-description]
 original=Font size in pixels that affects editing and reading views.
-translation=Памер шрыфту ў пікселях у рэдактары і рэжыме прагляду.
+translation=Памер шрыфту ў пікселях у рэжымах рэдагавання і чытання.
 
 [setting.appearance.alias-font-size]
 original=text size zoom
@@ -744,11 +764,23 @@ translation=Няма
 
 [setting.appearance.option-native-menus]
 original=Native menus
-translation=Роднае меню
+translation=Сістэмныя меню
 
 [setting.appearance.option-native-menus-desc]
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Меню ўсёй праграмы будуць адпавядаць аперацыйнай сістэме. Ваша тэма не закране іх.
+
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Сістэмны інтэрфейс
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Выкарыстоўваць кнопкі, меню і палі пошуку iOS. Абраная тэма не ўплывае на іх выгляд.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Выкарыстоўваць панэлі, меню і дыялогавыя вокны Android у колерах абранай тэмы.
 
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
@@ -772,7 +804,7 @@ translation={{count}} уключана
 
 [setting.appearance.no-snippet-description]
 original=CSS snippets let you customize the appearance of Obsidian. Place CSS files in “{{path}}” for them to appear here.
-translation=CSS-фрагменты дазваляюць наладжваць знешні выгляд Obsidian. Змясціце CSS-файлы ў «{{path}}», каб яны з’явіліся тут.
+translation=CSS-сніпеты дазваляюць наладжваць знешні выгляд Obsidian. Змясціце CSS-файлы ў «{{path}}», каб яны з’явіліся тут.
 
 [setting.appearance.button-reload-snippets]
 original=Reload snippets
@@ -788,7 +820,7 @@ translation=CSS сніпеты абноўленыя.
 
 [setting.appearance.placeholder-search-snippet]
 original=Search snippets...
-translation=Пошук фрагментаў...
+translation=Пошук сніпетаў...
 
 [setting.appearance.label-installed-themes]
 original=Installed themes
@@ -832,7 +864,7 @@ translation=Obsidian
 
 [setting.appearance.option-frame-native]
 original=Native frame
-translation=Убудаваная
+translation=Сістэмная
 
 [setting.appearance.option-custom-icon]
 original=Custom app icon
@@ -848,11 +880,11 @@ translation=Абярыце ўласны значок
 
 [setting.appearance.option-configure-ribbon]
 original=Ribbon menu configuration
-translation=Стужкавае меню
+translation=Канфігурацыя меню стужкі
 
 [setting.appearance.option-configure-ribbon-desc]
 original=Configure what commands appear in the ribbon menu.
-translation=Наладзьце якія каманды будуць адлюстроўвацца ў стужкавым меню.
+translation=Наладзьце, якія каманды будуць адлюстроўвацца ў меню стужкі.
 
 [setting.appearance.option-mobile-quick-ribbon-item]
 original=Quick access ribbon item
@@ -864,7 +896,7 @@ translation=Выберыце паводзіны пры націсканні кн
 
 [setting.appearance.option-mobile-quick-ribbon-default]
 original=Open ribbon menu
-translation=Адкрыйце стужку меню
+translation=Адкрыць меню стужкі
 
 [setting.appearance.button-configure]
 original=Configure
@@ -884,7 +916,7 @@ translation=Іншыя элементы стужкі
 
 [setting.appearance.label-modal-configuration]
 original=Ribbon menu
-translation=Канфігурацыя стужкі
+translation=Меню стужкі
 
 [setting.appearance.label-modal-configuration-desc]
 original=Choose what items you want to be active in the ribbon. Drag and drop to change the order.
@@ -900,7 +932,7 @@ translation=Паказваць загаловак у верхняй частцы
 
 [setting.appearance.option-floating-navigation]
 original=Floating navigation
-translation=Плаўная навігацыя
+translation=Плаваючая навігацыя
 
 [setting.appearance.option-floating-navigation-desc]
 original=Navigation buttons float over the content instead of being anchored.
@@ -958,9 +990,9 @@ translation=Адкрываць налады ў асобным акне, а не 
 original=Interface
 translation=Інтэрфейс
 
-[setting.interface.option-mobile]
-original=Mobile
-translation=Мабільны
+[setting.interface.option-controls]
+original=Controls
+translation=Элементы кіравання
 
 [setting.interface.option-advanced]
 original=Advanced
@@ -1004,7 +1036,7 @@ translation=Канфлікты
 
 [setting.hotkeys.label-show-unassigned]
 original=Unassigned
-translation=Непрызначаны
+translation=Непрызначаныя
 
 [setting.hotkeys.label-show-assigned]
 original=Assigned
@@ -1013,6 +1045,14 @@ translation=Прызначаныя
 [setting.hotkeys.label-show-user-assigned]
 original=Assigned by me
 translation=Прызначаныя мной
+
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Фільтр
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Фільтр па спалучэнні клавіш
 
 [setting.hotkeys.label-no-results-found]
 original=No results found.
@@ -1084,7 +1124,7 @@ translation=Увядзіце ваш сакрэт.
 
 [setting.keychain.msg-never-accessed]
 original=Never accessed
-translation=Ніколі не выкарыстоўвалася
+translation=Ніколі не выкарыстоўваўся
 
 [setting.keychain.msg-error-update-secret]
 original=Failed to update secret.
@@ -1158,10 +1198,6 @@ translation=Асноўныя
 original=Commercial license
 translation=Камерцыйная ліцэнзія
 
-[setting.about.label-license-key]
-original=License key
-translation=Ліцэнзійны ключ
-
 [setting.about.license-key-placeholder]
 original=Your license key...
 translation=Ваш ліцэнзійны ключ...
@@ -1192,7 +1228,7 @@ translation=Спіс змен.
 
 [setting.about.label-manual-update-required]
 original=To support the latest features and to receive the latest security patches, Obsidian needs a major installer update. You need to manually download and reinstall Obsidian.
-translation=Obsidian патрабуе сур'ёзнага абнаўлення інсталятара каб падтрымліваць найноўшыя функцыі і атрымліваць апошнія патчы бяспекі. Вам трэба ўручную загрузіць і пераўсталяваць Obsidian.
+translation=Obsidian патрабуе сур'ёзнага абнаўлення ўсталёўшчыка, каб падтрымліваць найноўшыя функцыі і атрымліваць апошнія патчы бяспекі. Вам трэба ўручную загрузіць і пераўсталяваць Obsidian.
 
 [setting.about.label-new-version-ready]
 original=A new version is ready to be installed. 
@@ -1252,11 +1288,11 @@ translation=Зарэгістраваць
 
 [setting.about.option-get-help]
 original=Help
-translation=Атрымаць даведку
+translation=Дапамога
 
 [setting.about.option-get-help-description]
 original=Learn how to use Obsidian and get help from the community.
-translation=Атрымайце дапамогу па выкарыстанні Obsidian.
+translation=Даведайцеся, як карыстацца Obsidian, і атрымайце дапамогу ад супольнасці.
 
 [setting.about.button-open]
 original=Open
@@ -1269,6 +1305,50 @@ translation=Мова
 [setting.about.option-language-description]
 original=Change the display language.
 translation=Змяняе мову інтэрфейсу.
+
+[setting.about.option-date-format]
+original=Date format
+translation=Фармат даты
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Выберыце, як будуць адлюстроўвацца даты ва ўсёй праграме.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Па змаўчанні (паводле рэгіянальных налад)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Першы дзень тыдня
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Выберыце, з якога дня пачынаецца тыдзень у календарах.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Па змаўчанні ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24-гадзінны фармат часу
+
+[setting.about.option-digits]
+original=Digits
+translation=Лічбы
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Выберыце, якія лічбы будуць выкарыстоўвацца ў назвах штодзённых нататак, у шаблонах і пры іншым фарматаванні дат.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Па змаўчанні ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Фарматы
 
 [setting.about.option-insider-build]
 original=Receive early access versions
@@ -1326,6 +1406,10 @@ translation=Праверка...
 original=License invalid: 
 translation=Ліцэнзія несапраўдная: 
 
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Не ўдалося праверыць ліцэнзію: 
+
 [setting.about.button-remove-commercial-license]
 original=Remove
 translation=Выдаліць
@@ -1340,7 +1424,7 @@ translation=Зараз вы валодаеце {{tier}} ліцэнзіяй Catal
 
 [setting.about.option-catalyst-desc-no-license]
 original=You don't have a Catalyst license. Catalyst is a one-time donation that helps Obsidian remain 100% user-supported and gives you early access to new features.
-translation=Зараз у вас няма ліцэнзіі Catalyst. Ліцэнзія Catalyst - гэта аднаразовае ахвяраванне ў падтрымку распрацоўкі Obsidian.
+translation=Зараз у вас няма ліцэнзіі Catalyst. Ліцэнзія Catalyst - гэта аднаразовае ахвяраванне, якое дапамагае Obsidian заставацца на 100% падтрымцы карыстальнікаў і дае вам ранні доступ да новых функцый.
 
 [setting.about.label-app]
 original=App
@@ -1359,7 +1443,7 @@ original=Your account
 translation=Ваш уліковы запіс
 
 [setting.account.option-your-account-desc]
-original=You're currently signed in as {{name}} ({{email}}).
+original=You're currently logged in as {{name}} ({{email}}).
 translation=Вы ўвайшлі як {{name}} ({{email}}).
 
 [setting.account.option-your-account-desc-no-login]
@@ -1376,7 +1460,7 @@ translation=Камерцыйная ліцэнзія
 
 [setting.account.option-commercial-license-desc]
 original=Help keep Obsidian 100% user-supported.
-translation=Дапамажыце Obsidian пазастацца на 100% падтрымцы карыстальнікаў.
+translation=Дапамажыце Obsidian заставацца на 100% падтрымцы карыстальнікаў.
 
 [setting.account.button-purchase]
 original=Purchase
@@ -1442,6 +1526,10 @@ translation=Пароль не можа быць пусты.
 original=Login failed, please double check your email and password.
 translation=Няправільны адрас email ці пароль.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Уваход ва ўліковы запіс...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Не ўдалося зарэгістравацца
@@ -1466,6 +1554,46 @@ translation=Код аўтэнтыфікацыі павінен складацц�
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Код двухфактарнай аўтэнтыфікацыі няправільны, калі ласка, пераправерце праграму аўтэнтыфікацыі яшчэ раз.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Выключана згодна з палітыкай вашай арганізацыі.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Абавязкова згодна з палітыкай вашай арганізацыі.
+
+[setting.policy.label-required]
+original=Required
+translation=Абавязкова
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Заблакіравана
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Палітыка вашай арганізацыі не дазваляе выкарыстоўваць плагін «{{name}}».
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Для плагіна «{{name}}» версіі {{version}} патрэбна навейшая версія Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Не дазволена палітыкай вашай арганізацыі.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Кіраванне плагінам «{{name}}» вызначаецца палітыкай вашай арганізацыі.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Плагін «{{name}}» нельга ўключыць, пакуль копія вашай арганізацыі недаступная. Падрабязнасці глядзіце ў раздзеле «Паказаць інфармацыю аб адладцы».
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Узнікла праблема з копіяй гэтага плагіна, якую прадаставіла ваша арганізацыя. Падрабязнасці: {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Спіс плагінаў
@@ -1482,14 +1610,6 @@ translation=Пошук плагінаў па назве і апісанні.
 original=Search plugins...
 translation=Пошук плагінаў...
 
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Выключана палітыкай вашай арганізацыі.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Патрабуецца палітыкай вашай арганізацыі.
-
 [setting.third-party-plugin.name]
 original=Community plugins
 translation=Плагіны супольнасці
@@ -1504,7 +1624,7 @@ translation=Уключыце абмежаваны рэжым, каб карыс�
 
 [setting.third-party-plugin.button-turn-on]
 original=Turn on and reload
-translation=Уключыць
+translation=Уключыць і перазагрузіць
 
 [setting.third-party-plugin.option-automatic-update-check]
 original=Automatically check for plugin updates
@@ -1568,7 +1688,7 @@ translation=У нас вялікая супольнасць распрацоўш
 
 [setting.third-party-plugin.label-report-mechanism]
 original=Report mechanism
-translation=Механізм справаздачы
+translation=Механізм скаргаў
 
 [setting.third-party-plugin.label-report-mechanism-desc]
 original=We follow up and remove faulty plugins upon user report.
@@ -1607,7 +1727,7 @@ original=Enabled plugins
 translation=Уключаныя плагіны
 
 [setting.third-party-plugin.desc-enabled-plugins-debug]
-original=These plugins will be enabled when leaving Restricted Mode.
+original=These plugins will be enabled when leaving Restricted mode.
 translation=Гэтыя плагіны будуць уключаны пасля выхаду з абмежаванага рэжыму.
 
 [setting.third-party-plugin.label-trust-author]
@@ -1623,20 +1743,16 @@ original=If you obtained this vault from someone else, please note that plugins 
 translation=Калі вы атрымалі гэта сховішча ад кагосьці невядомага, звярніце ўвагу, што плагіны з невядомых крыніц могуць быць небяспечнымі.
 
 [setting.third-party-plugin.label-trust-author-description-3]
-original=If you do not fully trust the author of this vault, we recommend staying in Restricted Mode, so the plugins in this vault do not run.
-translation=Калі вы не давяраеце аўтару гэтага сховішча, мы рэкамендуем вам заставацца ў Абмежаваным рэжыме, каб плагіны не працавалі.
+original=If you do not fully trust the author of this vault, we recommend staying in Restricted mode, so the plugins in this vault do not run.
+translation=Калі вы не давяраеце аўтару гэтага сховішча, мы рэкамендуем вам заставацца ў абмежаваным рэжыме, каб плагіны не працавалі.
 
 [setting.third-party-plugin.button-enable-plugins]
 original=Trust author and enable plugins
 translation=Даверыцца аўтару і ўключыць плагіны
 
 [setting.third-party-plugin.button-dont-trust-author]
-original=Browse vault in Restricted Mode
-translation=Прагляд сховішча ў Бяспечным рэжыме
-
-[setting.third-party-plugin.placeholder-community-plugins]
-original=Search community plugins...
-translation=Шукаць плагіны супольнасці...
+original=Browse vault in Restricted mode
+translation=Прагляд сховішча ў абмежаваным рэжыме
 
 [setting.third-party-plugin.msg-failed-load-plugins]
 original=Failed to load community plugins.
@@ -1728,19 +1844,11 @@ translation=Гэты плагін не змяшчае файл README.
 
 [setting.third-party-plugin.msg-installing-plugin]
 original=Installing plugin “{{name}}”...
-translation=Усталяванне плагіну "{{name}}"...
+translation=Усталяванне плагіна "{{name}}"...
 
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Не атрымалася ўсталяваць плагін "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Убудова «{{name}}» не дазволена палітыкай вашай арганізацыі.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Не дазволена палітыкай вашай арганізацыі.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -1763,8 +1871,8 @@ original=Reload plugins
 translation=Перазагрузіць плагіны
 
 [setting.third-party-plugin.msg-reloaded-third-party-plugins]
-original=Reloaded third-party plugins.
-translation=Староннія плагіны перагружаны.
+original=Reloaded community plugins.
+translation=Плагіны супольнасці перагружаны.
 
 [setting.third-party-plugin.label-uninstall]
 original=Uninstall
@@ -1838,6 +1946,10 @@ translation=Пошук усталяваных плагінаў...
 original=Show installed only
 translation=Паказаць толькі ўсталяваныя
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Фільтр
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Плагіны не ўсталяваны.
@@ -1864,7 +1976,7 @@ translation=Падтрымаць плагін:
 
 [setting.third-party-plugin.label-search-summary]
 original=Showing {{pluginCount}}
-translation=Паказаны {{pluginCount}}:
+translation=Паказаны {{pluginCount}}
 
 [setting.third-party-plugin.label-by-popularity]
 original=Most downloaded
@@ -1884,11 +1996,7 @@ translation=Па алфавіце
 
 [setting.third-party-plugin.label-last-updated]
 original=Updated {{time}}
-translation=Абноўлена ў {{time}}
-
-[setting.mobile-toolbar.name]
-original=Toolbar
-translation=Мабільная панэль інструментаў
+translation=Абноўлена {{time}}
 
 [setting.mobile-toolbar.option-configure-quick-action]
 original=Configure mobile Quick Action
@@ -1896,7 +2004,7 @@ translation=Наладзіць хуткае дзеянне
 
 [setting.mobile-toolbar.option-configure-quick-action-description]
 original=Configure which command to trigger when pulling down from the top. The current command is set to “{{command}}”.
-translation=Вызначыце якую каманду выклікаць, пацягнуўшы экран зверху ўніз. Бягучы выбар: "{{command}}".
+translation=Вызначце, якую каманду выклікаць, пацягнуўшы экран зверху ўніз. Бягучы выбар: "{{command}}".
 
 [setting.mobile-toolbar.msg-missing-quick-action]
 original=Action not configured
@@ -1906,13 +2014,9 @@ translation=Дзеянне не наладжана
 original=Configure
 translation=Наладзіць
 
-[setting.mobile-toolbar.placeholder-select-quick-action]
-original=Select Quick Action...
-translation=Абярыце хуткае дзеянне...
-
 [setting.mobile-toolbar.quick-action-disabled]
 original=None
-translation=Нiчога
+translation=Нічога
 
 [setting.mobile-toolbar.manage-toolbar-options]
 original=Manage toolbar options
@@ -1924,7 +2028,7 @@ translation=Дадаць унутраную спасылку
 
 [setting.mobile-toolbar.option-internal-embed]
 original=Add embed
-translation=Дадаць устаўку
+translation=Дадаць убудаванне
 
 [setting.mobile-toolbar.option-tag]
 original=Add tag
@@ -1936,7 +2040,7 @@ translation=Загаловак
 
 [setting.mobile-toolbar.option-strikethrough]
 original=Toggle strikethrough
-translation=Перакрэсліванне
+translation=Закрэсліванне
 
 [setting.mobile-toolbar.option-highlight]
 original=Toggle highlight
@@ -1952,11 +2056,11 @@ translation=Цытата
 
 [setting.mobile-toolbar.option-inline-math]
 original=Toggle inline math
-translation=Паказаць/схаваць матэматычныя выразы
+translation=Матэматычны выраз у радку
 
 [setting.mobile-toolbar.option-math-block]
 original=Toggle math block
-translation=Паказаць/схаваць матэматычны блок
+translation=Матэматычны блок
 
 [setting.mobile-toolbar.option-markdown-link]
 original=Add Markdown link
@@ -1980,7 +2084,7 @@ translation=Прыбраць водступ
 
 [setting.mobile-toolbar.option-undo]
 original=Undo
-translation=Скасаваць
+translation=Адмяніць
 
 [setting.mobile-toolbar.option-redo]
 original=Redo
@@ -2014,6 +2118,70 @@ translation=Перайсці да апошняга радка
 original=Toggle keyboard
 translation=Пераключыць клавіятуру
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Клавіятура фарматавання
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Клавіятура для блокаў
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Сістэмная клавіятура
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Увод
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Backspace
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Вылучыць
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Вылучыць блок
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Зняць усё вылучэнне
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Скапіравана
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Колер вылучэння
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Мова блока кода
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Звычайны тэкст
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Іншыя мовы
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Дадаць {{count}} фота
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Дадаць {{count}} фота
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Усе фота
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Наладзіць мабільную панэль інструментаў
@@ -2022,9 +2190,37 @@ translation=Наладзіць мабільную панэль інструме�
 original=Added options
 translation=Дададзеныя налады
 
-[setting.mobile-toolbar.option-more-toolbar-options]
-original=More toolbar options
-translation=Іншыя налады
+[setting.mobile-toolbar.label-more-commands]
+original=More commands
+translation=Іншыя каманды
+
+[setting.mobile-toolbar.option-configure-navbar-desc]
+original=Choose the buttons along the bottom of the screen.
+translation=Выберыце кнопкі ўнізе экрана.
+
+[setting.mobile-toolbar.label-defaults]
+original=Defaults
+translation=Па змаўчанні
+
+[setting.mobile-toolbar.option-editor-toolbar]
+original=Editor toolbar
+translation=Панэль інструментаў рэдактара
+
+[setting.mobile-toolbar.option-configure-toolbar-buttons-desc]
+original=Choose the buttons above the keyboard.
+translation=Выберыце кнопкі над клавіятурай.
+
+[setting.mobile-toolbar.option-contextual-options]
+original=Contextual options
+translation=Кантэкстныя параметры
+
+[setting.mobile-toolbar.option-editor-commands]
+original=Editor commands
+translation=Каманды рэдактара
+
+[setting.mobile-toolbar.option-pull-down-command]
+original=Quick Action
+translation=Хуткае дзеянне
 
 [setting.mobile-toolbar.option-attach]
 original=Insert attachment
@@ -2034,9 +2230,145 @@ translation=Уставіць далучэнне
 original=Take photo
 translation=Зрабіць фота
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Выбраць файл
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Камера
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Фота
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Файлы
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Малюнак
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Сканаваць
+
+[setting.mobile-toolbar.option-attach-menu-audio]
+original=Audio
+translation=Аўдыё
+
+[setting.mobile-toolbar.action-cancel-dictation]
+original=Cancel dictation
+translation=Скасаваць дыктоўку
+
+[setting.mobile-toolbar.option-dictation-keep]
+original=Keep
+translation=Захаваць
+
+[setting.mobile-toolbar.option-dictation-keep-both]
+original=Audio and transcription
+translation=Аўдыё і тэкст
+
+[setting.mobile-toolbar.option-dictation-keep-text]
+original=Transcription only
+translation=Толькі тэкст
+
+[setting.mobile-toolbar.option-dictation-keep-audio]
+original=Audio only
+translation=Толькі аўдыё
+
+[setting.mobile-toolbar.msg-dictation-quick-capture]
+original=Quick Capture is recording. Stop it to dictate.
+translation=Ідзе запіс хуткага захопу. Спыніце яго, каб дыктаваць.
+
+[setting.mobile-toolbar.msg-dictation-permission]
+original=Obsidian needs microphone access to dictate.
+translation=Для дыктоўкі Obsidian патрэбны доступ да мікрафона.
+
+[setting.mobile-toolbar.msg-dictation-failed]
+original=Failed to start dictation.
+translation=Не ўдалося пачаць дыктоўку.
+
+[setting.mobile-toolbar.msg-dictation-stopped]
+original=Dictation stopped.
+translation=Дыктоўка спынена.
+
+[setting.mobile-toolbar.label-dictating]
+original=Dictating
+translation=Ідзе дыктоўка
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Ручка
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Маркер
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Гумка
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Тонкая
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Сярэдняя
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Тоўстая
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Колер
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Чорны
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Захаваць як PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Не ўдалося захаваць малюнак
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Не ўдалося захаваць скан
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Не ўдалося адкрыць сканер
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Адкінуць гэты малюнак?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Адкінуць
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Захаваць як выяву
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Захаваць як выявы
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Пераключыць камеру
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Няма даступнай камеры.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Каб зрабіць фота, дазвольце доступ да камеры ў наладах.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2070,6 +2402,14 @@ translation=Замяніць
 original=Replace all
 translation=Замяніць усе
 
+[editor.search.label-find-mode]
+original=Find or replace
+translation=Знайсці або замяніць
+
+[editor.search.label-mode-replace]
+original=Find and replace
+translation=Знайсці і замяніць
+
 [editor.link-suggestion.label-link-heading]
 original=to link heading
 translation=каб спасылацца на загаловак
@@ -2084,7 +2424,7 @@ translation=каб змяніць тэкст, што паказваецца
 
 [editor.link-suggestion.label-no-alias]
 original=Display text
-translation=Адлюстраванне тэксту
+translation=Тэкст для адлюстравання
 
 [editor.link-suggestion.label-no-heading]
 original=Heading
@@ -2101,6 +2441,10 @@ translation=Памер відарыса: шырыня {{size}}px
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Новая зноска...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Зноска
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2180,7 +2524,7 @@ translation=Мінімальны
 
 [editor.print-modal.setting-margin-none]
 original=None
-translation=Нiчога
+translation=Нічога
 
 [editor.print-modal.setting-downscale-percent]
 original=Downscale percent
@@ -2201,6 +2545,10 @@ translation=Адкрыць спасылку
 [editor.link-popover.tooltip-search-tag]
 original=Search tag
 translation=Шукаць тэг
+
+[interface.find]
+original=Find
+translation=Знайсці
 
 [interface.embed-cannot-find]
 original=Cannot find:
@@ -2226,9 +2574,25 @@ translation=Разгарнуць
 original=Collapse
 translation=Згарнуць
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Разгарнуць левую бакавую панэль
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Згарнуць левую бакавую панэль
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Разгарнуць правую бакавую панэль
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Згарнуць правую бакавую панэль
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
-translation=Не атрымалася захаваць файл "{{filepath}}". {{message}}. Захавайце змесціва гэтага файла каб не згубіць яго
+translation=Не атрымалася захаваць файл "{{filepath}}". {{message}}. Зараз жа зрабіце рэзервовую копію змесціва гэтага файла, каб не страціць даныя.
 
 [interface.msg-failed-to-load-plugin]
 original=Failed to load plugin “{{plugin}}”
@@ -2240,15 +2604,15 @@ translation=Плагін “{{plugin}}” загружаны з памылкай
 
 [interface.msg-plugin-incompatible]
 original={{plugin}} was not loaded. This plugin is not compatible with Obsidian v{{version}}.
-translation={{plugin}} не была загружана. Гэта ўбудова несумяшчальная з Obsidian v{{version}}.
+translation=Плагін {{plugin}} не быў загружаны. Ён несумяшчальны з Obsidian v{{version}}.
 
 [interface.msg-plugin-nonfunctional]
 original={{plugin}} is no longer functional. We recommend uninstalling it.
-translation={{plugin}} больш не працуе. Рэкамендуем выдаліць яе.
+translation=Плагін {{plugin}} больш не працуе. Рэкамендуем выдаліць яго.
 
 [interface.msg-plugin-version-issues]
 original=Unable to load plugin {{plugin}} v{{version}}. This version has been reported to cause issues. Please check for a newer version of the plugin.
-translation=Не ўдалося загрузіць убудову {{plugin}} v{{version}}. Паведамлялася, што гэта версія выклікае праблемы. Праверце, ці ёсць навейшая версія ўбудовы.
+translation=Не ўдалося загрузіць плагін {{plugin}} v{{version}}. Паведамлялася, што гэта версія выклікае праблемы. Праверце, ці ёсць навейшая версія плагіна.
 
 [interface.msg-failed-to-load-file]
 original=Failed to open “{{filepath}}”
@@ -2260,7 +2624,7 @@ translation=Не ўдалося экспартаваць «{{filename}}»
 
 [interface.msg-failed-to-close-view]
 original=The “{{name}}” view encountered an error while closing
-translation=Падчас закрыцця прадстаўлення «{{name}}» адбылася памылка
+translation=Падчас закрыцця прагляду «{{name}}» адбылася памылка
 
 [interface.msg-failed-to-open-href]
 original=Cannot open location “{{href}}”
@@ -2282,24 +2646,32 @@ translation=Кіраваць сховішчамі...
 original=Help
 translation=Дапамога
 
+[interface.navigation]
+original=Navigation
+translation=Навігацыя
+
 [interface.settings]
 original=Settings
 translation=Налады
 
 [interface.drag-to-rearrange]
 original=Drag to rearrange
-translation=Перацягнуць
+translation=Перацягніце, каб змяніць парадак
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Рэжым чытання ўсталяваны прадвызначаным.
+original=Switched default view for new tabs to Read.
+translation=Для новых укладак па змаўчанні ўсталяваны рэжым «Чытанне».
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Рэжым рэдагавання ўсталяваны прадвызначаным.
+original=Switched default view for new tabs to Edit.
+translation=Для новых укладак па змаўчанні ўсталяваны рэжым «Рэдагаванне».
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Новыя ўкладкі цяпер па змаўчанні адкрываюцца ў рэжыме зыходнага кода.
 
 [interface.msg-upgrade-installer]
-original=To use this feature, please re-install with latest installer available from our website.
+original=To use this feature, please reinstall using the latest installer available from our website.
 translation=Загрузіце актуальную версію з сайта і пераўсталюеце Obsidian, каб уключыць гэтую функцыю.
 
 [interface.msg-slow-boot]
@@ -2324,7 +2696,7 @@ translation=Скапіраваць
 
 [interface.copied_generic]
 original=Copied to your clipboard
-translation=Скапіраваць у ваш буфер абмену
+translation=Скапіравана ў ваш буфер абмену
 
 [interface.copied]
 original={{item}} copied to your clipboard
@@ -2337,6 +2709,10 @@ translation=Немагчыма скапіраваць у ваш буфер аб�
 [interface.prompt-filter]
 original=Filter...
 translation=Фільтр...
+
+[interface.prompt-search]
+original=Search...
+translation=Пошук...
 
 [interface.msg-codeblock-render-error]
 original=Encountered an error while rendering code block.
@@ -2391,7 +2767,7 @@ original=Enter to create
 translation=Націсніце Enter для стварэння
 
 [interface.label-update-available]
-original=Update Available
+original=Update available
 translation=Даступна абнаўленне
 
 [interface.label-debug-info]
@@ -2417,6 +2793,22 @@ translation=Кіраваць
 [interface.label-new-tab]
 original=New tab
 translation=Новая ўкладка
+
+[interface.label-menu]
+original=Menu
+translation=Меню
+
+[interface.label-commands]
+original=Commands
+translation=Каманды
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Пункты меню не знойдзены.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Пошук у меню...
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2480,7 +2872,7 @@ translation=Вынаска
 
 [interface.formatting.insert-horizontal-rule]
 original=Horizontal rule
-translation=Гарызантальная лінейка
+translation=Гарызантальная лінія
 
 [interface.formatting.insert-code-block]
 original=Code block
@@ -2544,7 +2936,7 @@ translation=Загаловак {{level}}
 
 [interface.formatting.no-heading]
 original=Body
-translation=Асноўны тэкст
+translation=Тэкст
 
 [interface.formatting.clear]
 original=Clear formatting
@@ -2553,6 +2945,34 @@ translation=Ачысціць фармат
 [interface.formatting.toggle-quote]
 original=Quote
 translation=Цытата
+
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Выбраць дату
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Выбраць час
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Папярэдні месяц
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Наступны месяц
+
+[interface.date-picker.button-today]
+original=Today
+translation=Сёння
+
+[interface.date-picker.button-now]
+original=Now
+translation=Зараз
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Ачысціць
 
 [interface.empty-state.empty]
 original=Empty
@@ -2584,10 +3004,10 @@ translation=Плагін болей не актыўны
 
 [interface.empty-state.unknown-pane-desc]
 original=The plugin that created this tab ({{type}}) has gone away.
-translation=Плагін, які стварыў гэтую панэль ({{type}}), знік
+translation=Плагін, які стварыў гэту ўкладку ({{type}}), знік.
 
 [interface.release-notes.tab-title]
-original=Release Notes {{version}}
+original=Release notes {{version}}
 translation=Нататкі да выпуску {{version}}
 
 [interface.release-notes.msg-missing-release-notes]
@@ -2646,9 +3066,13 @@ translation=Націсніце {{key}}+C, каб скапіяваць зыход
 original=Find...
 translation=Шукаць...
 
-[interface.menu.replace]
-original=Replace...
-translation=Замяніць...
+[interface.menu.find-in-note]
+original=Find in note
+translation=Знайсці ў нататцы
+
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Капіраваць як Markdown
 
 [interface.menu.edit]
 original=Edit
@@ -2715,16 +3139,24 @@ original=Link with tab...
 translation=Звязаць з укладкай...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
+original=Source
 translation=Зыходны код
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Рэжым чытання
+original=Read
+translation=Чытанне
 
 [interface.menu.add-property]
 original=Add file property
 translation=Дадаць уласцівасць файла
+
+[interface.menu.add-property-short]
+original=Property
+translation=Уласцівасць
+
+[interface.menu.move]
+original=Move
+translation=Перамясціць
 
 [interface.menu.delete]
 original=Delete
@@ -2733,6 +3165,14 @@ translation=Выдаліць
 [interface.menu.delete-file]
 original=Delete file
 translation=Выдаліць файл
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Стварыць копію
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Дубляваць
 
 [interface.menu.create-file]
 original=Create this file
@@ -2754,6 +3194,10 @@ translation=Адкрыць у вобласці справа
 original=Copy URL
 translation=Скапіраваць URL
 
+[interface.menu.copy-link]
+original=Copy link
+translation=Капіраваць спасылку
+
 [interface.menu.copy]
 original=Copy
 translation=Скапіраваць
@@ -2768,7 +3212,7 @@ translation=Уставіць
 
 [interface.menu.copy-path]
 original=Copy path
-translation=Капіяраваць шлях
+translation=Капіраваць шлях
 
 [interface.menu.copy-image]
 original=Copy image
@@ -2784,7 +3228,7 @@ translation=ад каранёвай папкі сістэмы
 
 [interface.menu.copy-vault-path]
 original=from vault folder
-translation=з папкі сховішча
+translation=ад папкі сховішча
 
 [interface.menu.paste-as-plain-text]
 original=Paste as plain text
@@ -2808,7 +3252,7 @@ translation=Перайменаваць ID блока...
 
 [interface.menu.open-in-new-window]
 original=Open in new window
-translation=Акрыць у новым акне
+translation=Адкрыць у новым акне
 
 [interface.menu.move-to-new-window]
 original=Move to new window
@@ -2828,7 +3272,7 @@ translation=Разабраць укладкі
 
 [interface.menu.open-linked-view]
 original=Open linked view
-translation=Адкрыць звязаны выгляд
+translation=Адкрыць звязаны прагляд
 
 [interface.tooltip.click-to-expand]
 original=Click to expand
@@ -2875,7 +3319,7 @@ original=Open vault from Obsidian Sync
 translation=Адкрыць сховішча з Obsidian Sync
 
 [interface.start-screen.option-connect-obsidian-sync-description]
-original=Set up a synced vault with existing remote vault.
+original=Set up a synced vault with an existing remote vault.
 translation=Наладзьце сінхранізацыю з аддаленым сховішчам.
 
 [interface.start-screen.option-new-vault-name]
@@ -2890,13 +3334,25 @@ translation=Абярыце імя новага сховішча.
 original=Location
 translation=Месцазнаходжанне
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Абярыце размяшчэнне новага сховішча.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Налады па змаўчанні
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Ваша новае сховішча будзе размешчана ў: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Налады з іншага сховішча
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Сховішча адкрыецца з наладамі па змаўчанні, без плагінаў і тэм.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Налады, плагіны, тэмы, сніпеты і гарачыя клавішы будуць скапіраваныя. Адкрытыя ўкладкі і закладкі не будуць перанесеныя.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Не ўдалося скапіраваць усе налады з іншага сховішча. Гэта сховішча адкрылася з тымі наладамі, якія ўдалося скапіраваць.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2920,7 +3376,7 @@ translation=Сховішча з такім імем ужо існуе.
 
 [interface.start-screen.msg-error-nested]
 original=Cannot move vault into a subfolder of itself.
-translation=Немагчыма перамясціць сховішча у ягоную ўласную падпапку.
+translation=Немагчыма перамясціць сховішча ў ягоную ўласную падпапку.
 
 [interface.start-screen.msg-error-rename-open]
 original=Can't rename a currently open vault.
@@ -2982,21 +3438,29 @@ translation=Падключыць
 original=Create
 translation=Стварыць
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Стварыць сховішча
+
 [interface.start-screen.button-back]
 original=Back
 translation=Назад
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Імя сховішча не можа быць пустое.
+original=Enter a name for the vault.
+translation=Увядзіце назву сховішча.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Імя сховішча не можа заканчвацца кропкай.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=У гэтым месцы ўжо ёсць папка з такой назвай.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Калі ласка, абярыце існуючую папку.
+original=Choose a folder for the vault.
+translation=Абярыце папку для сховішча.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3015,7 +3479,7 @@ original=Can't remove a currently open vault.
 translation=Нельга выдаліць сховішча, калі яно адкрыта.
 
 [interface.start-screen.option-get-help]
-original=Get Help
+original=Get help
 translation=Атрымаць даведку
 
 [interface.start-screen.option-user-email]
@@ -3035,12 +3499,12 @@ original=Your password...
 translation=Ваш пароль...
 
 [interface.start-screen.button-sign-in]
-original=Sign in
+original=Log in
 translation=Увайсці
 
 [interface.start-screen.button-setup]
-original=Setup
-translation=Налады
+original=Set up
+translation=Наладзіць
 
 [interface.start-screen.option-connect-vault-desc]
 original=Create a synced vault on this device.
@@ -3056,7 +3520,7 @@ translation=Гэта аддаленае сховішча, доступ да як
 
 [interface.start-screen.mobile.label-start-screen]
 original=Your thoughts are yours.
-translation=Твае думкі належаць табе.
+translation=Вашы думкі належаць вам.
 
 [interface.start-screen.mobile.label-synced]
 original=synced
@@ -3076,7 +3540,7 @@ translation=Рэкамендаваныя
 
 [interface.start-screen.mobile.label-start-screen-desc]
 original=Obsidian stores notes on your device, so you can access them quickly and privately, even offline.\nYour data is stored in a secure local folder called a **vault**.
-translation=Obsidian захоўвае нататкі на вашай прыладзе, каб вы маглі хутка і канфідэнцыйна атрымліваць да іх доступ, нават афлайн.\nВашыя дадзеныя захоўваюцца ў бяспечнай лакальнай папцы  пад імем **сховішча**
+translation=Obsidian захоўвае нататкі на вашай прыладзе, каб вы маглі хутка і канфідэнцыйна атрымліваць да іх доступ, нават афлайн.\nВашыя дадзеныя захоўваюцца ў бяспечнай лакальнай папцы пад назвай **сховішча**.
 
 [interface.start-screen.mobile.option-create]
 original=Create a vault
@@ -3120,7 +3584,7 @@ translation=Наладзіць сінхранізацыю
 
 [interface.start-screen.mobile.label-sync-setup-desc]
 original=Create a synced vault on your Obsidian account so you can access your data from other devices.
-translation=Стварыце сінхранізаванае сховішча ў вашым акаўнце Obsidian, каб мець доступ да сваіх дадзеных з іншых прылад.
+translation=Стварыце сінхранізаванае сховішча ў вашым уліковым запісе Obsidian, каб мець доступ да сваіх дадзеных з іншых прылад.
 
 [interface.start-screen.mobile.label-remote-vault-create]
 original=Sync encryption
@@ -3128,7 +3592,7 @@ translation=Шыфраванне сінхранізацыі
 
 [interface.start-screen.mobile.option-encryption-custom]
 original=End-to-end encryption
-translation=End-to-end шыфраванне
+translation=Скразное шыфраванне
 
 [interface.start-screen.mobile.option-encryption-custom-desc]
 original=Offers the strongest security but requires you to safely store your encryption password
@@ -3143,7 +3607,7 @@ original=Uses a key managed by Obsidian to protect your data in transit and on o
 translation=Выкарыстоўвае ключ, якім кіруе Obsidian, для абароны вашых дадзеных падчас перадачы і на нашых серверах.
 
 [interface.start-screen.mobile.label-sync-settings]
-original=Sync Settings
+original=Sync settings
 translation=Налады сінхранізацыі
 
 [interface.start-screen.mobile.label-sync-settings-desc]
@@ -3155,32 +3619,32 @@ original=Start syncing
 translation=Пачаць сінхранізацыю
 
 [interface.start-screen.mobile.label-sign-in-or-sign-up]
-original=Create an Obsidian account or sign in
+original=Create an Obsidian account or log in
 translation=Стварыце ўліковы запіс Obsidian або ўвайдзіце ў яго
 
 [interface.start-screen.mobile.option-sign-up]
 original=Sign up
-translation=Стварыць ўліковы запіс
+translation=Стварыць уліковы запіс
 
 [interface.start-screen.mobile.option-sign-in]
-original=Sign in
+original=Log in
 translation=Увайсці
 
 [interface.start-screen.mobile.button-resend-email]
-original=Re-send email
+original=Resend email
 translation=Адправіць email яшчэ раз
 
 [interface.start-screen.mobile.label-remote-vault-options]
-original=You have existing Sync vaults
-translation=У вас ёсць cінхранізаванае сховішча
+original=You have existing remote vaults
+translation=У вас ужо ёсць аддаленыя сховішчы
 
 [interface.start-screen.mobile.label-remote-vault-options-desc]
-original=Do you want to create a new vault or connect to an existing synced vault?
-translation=Вы хочаце стварыць новае сховішча ці падключыцца да існуючага сінхранізаванага сховішча?
+original=Do you want to create a new vault or connect to an existing remote vault?
+translation=Вы хочаце стварыць новае сховішча ці падключыцца да існуючага аддаленага сховішча?
 
 [interface.start-screen.mobile.option-remote-create]
-original=Create new Sync vault
-translation=Стварыце новае cінхранізаванае сховішча
+original=Create new remote vault
+translation=Стварыць новае аддаленае сховішча
 
 [interface.start-screen.mobile.option-remote-choose]
 original=Choose an existing vault
@@ -3192,7 +3656,7 @@ translation=Выйсці з уліковага запісу
 
 [interface.start-screen.mobile.button-forgot-password]
 original=Forgot password
-translation=Забыўся на пароль
+translation=Забыліся на пароль
 
 [interface.start-screen.mobile.label-vault-name]
 original=Vault name
@@ -3239,8 +3703,8 @@ original=Choose a server region near you to make syncing faster.
 translation=Абярыце рэгіён сервера побач з вамі, каб сінхранізацыя праходзіла хутчэй.
 
 [interface.start-screen.mobile.label-encryption-key]
-original=Encryption key
-translation=Ключ шыфравання
+original=Encryption password
+translation=Пароль шыфравання
 
 [interface.start-screen.mobile.label-encryption-key-help]
 original=This password cannot be changed later. If you forget your password, any remote data on Sync servers will be inaccessible forever.
@@ -3260,15 +3724,15 @@ translation=Выберыце сховішча
 
 [interface.start-screen.mobile.label-remote-vault-selection-desc]
 original=Your account **{{email}}** has existing vaults you can connect to.
-translation=У вашым акаўнце **{{email}}** ёсць сховішчы, да якіх вы можаце падключыцца.
+translation=У вашым уліковым запісе **{{email}}** ёсць сховішчы, да якіх вы можаце падключыцца.
 
 [interface.start-screen.mobile.label-sign-in]
-original=Sign in to your Obsidian account
+original=Log in to your Obsidian account
 translation=Увайдзіце ў свой уліковы запіс Obsidian
 
 [interface.start-screen.mobile.label-forgot-password]
 original=Forgot password
-translation=Забыўся на пароль
+translation=Забыліся на пароль
 
 [interface.start-screen.mobile.button-reset-password]
 original=Reset password
@@ -3292,7 +3756,7 @@ translation=Беспраблемна працуе на любой прыладз
 
 [interface.start-screen.mobile.label-sync-pro2]
 original=Secured with the strongest end-to-end encryption standard.
-translation=Абаронена наймацнейшым стандартам end-to-end шыфравання.
+translation=Абаронена наймацнейшым стандартам скразнога шыфравання.
 
 [interface.start-screen.mobile.label-sync-pro3]
 original=Requires a paid subscription.
@@ -3371,8 +3835,8 @@ original=Other syncing methods
 translation=Іншыя метады сінхранізацыі
 
 [interface.start-screen.mobile.label-sync-other-desc]
-original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced set up.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
-translation=Obsidian афіцыйна падтрымлівае два метады сінхранізацыі: **Obsidian Sync** і **iCloud**.\nАдна2к, паколькі Obsidian дае вам кантроль над вашымі дадзенымі, ёсць і іншыя варыянты сінхранізацыі, якія вы можаце выкарыстоўваць.\nДа гэтых варыянтаў адносяцца плагіны іншых вытворцаў і іншыя інструменты, якія могуць патрабаваць больш пашыранай налады.\nКаб выкарыстоўваць альтэрнатыўны метад сінхранізацыі, **стварыце сховішча** і выконвайце інструкцыі плагіна або старонніх пастаўшчыкоў сінхранізацыі.
+original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced setup.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
+translation=Obsidian афіцыйна падтрымлівае два метады сінхранізацыі: **Obsidian Sync** і **iCloud**.\nАднак, паколькі Obsidian дае вам кантроль над вашымі дадзенымі, ёсць і іншыя варыянты сінхранізацыі, якія вы можаце выкарыстоўваць.\nДа гэтых варыянтаў адносяцца плагіны іншых вытворцаў і іншыя інструменты, якія могуць патрабаваць больш пашыранай налады.\nКаб выкарыстоўваць альтэрнатыўны метад сінхранізацыі, **стварыце сховішча** і выконвайце інструкцыі плагіна або старонніх пастаўшчыкоў сінхранізацыі.
 
 [interface.start-screen.mobile.label-email-entry]
 original=Enter your email
@@ -3380,7 +3844,7 @@ translation=Увядзіце свой email
 
 [interface.start-screen.mobile.label-email-entry-desc]
 original=Your email is required to create an Obsidian account.
-translation=Ваш email патрабуецца да стварэння уліковага запісу Obsidian.
+translation=Ваш email патрабуецца для стварэння ўліковага запісу Obsidian.
 
 [interface.start-screen.mobile.label-signup]
 original=Enter your name and password
@@ -3400,10 +3864,10 @@ translation=Ваша сховішча iCloud не выяўлена. Гэта м�
 
 [interface.start-screen.mobile.icloud-missing-reason1]
 original=Your vault is on a different iCloud account than the one you are currently signed into on this device.
-translation=Ваша сховішча знаходзіцца ў іншым акаўнце iCloud, не ў тым, у які вы зараз увайшлі на гэтай прыладзе.
+translation=Ваша сховішча знаходзіцца ў іншым уліковым запісе iCloud, не ў тым, у які вы зараз увайшлі на гэтай прыладзе.
 
 [interface.start-screen.mobile.icloud-missing-reason2]
-original=Your vault is not stored on the top-level Obsidian folder of your iCloud Drive.
+original=Your vault is not stored in the top-level Obsidian folder of your iCloud Drive.
 translation=Ваша сховішча не захоўваецца ў папцы Obsidian верхняга ўзроўню вашага iCloud Drive.
 
 [interface.start-screen.mobile.i-cloud-unsupported]
@@ -3416,7 +3880,7 @@ translation=Сінхранізацыя з iCloud даступная толькі
 
 [interface.start-screen.mobile.allow-file-access]
 original=Allow file access
-translation=Дазволіць доступ да файла
+translation=Дазволіць доступ да файлаў
 
 [interface.start-screen.mobile.msg-login-pending]
 original=Logging you in...
@@ -3479,7 +3943,7 @@ original=Disabled
 translation=Выключаны
 
 [interface.start-screen.mobile.label-slow-community-plugins]
-original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try restricted mode.
+original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try Restricted mode.
 translation=Мінулым разам загрузка плагінаў супольнасці заняла {{seconds}} с. Калі гэта сховішча адкрываецца павольна, паспрабуйце абмежаваны рэжым.
 
 [interface.start-screen.mobile.label-open-incomplete]
@@ -3487,7 +3951,7 @@ original=This vault didn't finish opening last time.
 translation=Мінулым разам адкрыццё гэтага сховішча не завяршылася.
 
 [interface.start-screen.mobile.label-open-incomplete-try-restricted]
-original=This vault didn't finish opening last time. If it keeps happening, try restricted mode.
+original=This vault didn't finish opening last time. If it keeps happening, try Restricted mode.
 translation=Мінулым разам адкрыццё гэтага сховішча не завяршылася. Калі гэта паўтараецца, паспрабуйце абмежаваны рэжым.
 
 [interface.start-screen.mobile.button-open-vault]
@@ -3495,8 +3959,24 @@ original=Open vault
 translation=Адкрыць сховішча
 
 [interface.start-screen.mobile.button-open-vault-restricted]
-original=Open vault in restricted mode
+original=Open vault in Restricted mode
 translation=Адкрыць сховішча ў абмежаваным рэжыме
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Дзеянне ў чаканні
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Дзеянне ў чаканні для {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Адмяніць дзеянне
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Гэта спасылка вядзе да сховішча «{{vault}}», якога няма на гэтай прыладзе.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -3576,7 +4056,7 @@ translation=Вітаем
 
 [interface.starter-content.welcome-file-content]
 original=This is your new *vault*.\n\nMake a note of something, [[create a link]], or try [the Importer](obsidian://show-plugin?id=obsidian-importer)!\n\nWhen you're ready, delete this note and make the vault your own.
-translation=Гэта ваша новае *сховішча*.\n\nЗапішыце што-небудзь, [[стварыце спасылку]], або паспрабуйце [плагін Імпарта Markdown-файлаў](obsidian://show-plugin?id=obsidian-importer)!\n\nКалі вы будзеце гатовы, выдаліце гэтую нататку і зрабіце сховішча сваім уласным.
+translation=Гэта ваша новае *сховішча*.\n\nЗапішыце што-небудзь, [[стварыце спасылку]], або паспрабуйце [плагін Importer](obsidian://show-plugin?id=obsidian-importer)!\n\nКалі вы будзеце гатовы, выдаліце гэтую нататку і зрабіце сховішча сваім уласным.
 
 [interface.drag-and-drop.insert-link-here]
 original=Insert link here
@@ -3589,14 +4069,6 @@ translation=Уставіць спасылкі
 [interface.drag-and-drop.move-into-folder]
 original=Move into “{{folder}}”
 translation=Перамясціць у "{{folder}}"
-
-[interface.drag-and-drop.star-this-file]
-original=Star this file
-translation=Пазначыць гэты файл
-
-[interface.drag-and-drop.star-these-files]
-original=Star these files
-translation=Пазначыць гэтыя файлы
 
 [interface.drag-and-drop.open-in-this-tab]
 original=Open in this tab
@@ -3635,8 +4107,8 @@ original=Reload app
 translation=Перазагрузіць праграму
 
 [interface.start-up.button-reload-app-in-safe-mode]
-original=Reload app in Restricted Mode
-translation=Перазагрузіць праграму ў бяспечным рэжыме
+original=Reload app in Restricted mode
+translation=Перазагрузіць праграму ў абмежаваным рэжыме
 
 [interface.start-up.button-open-another-vault]
 original=Open another vault
@@ -3647,8 +4119,8 @@ original=Loading plugins...
 translation=Загрузка плагінаў...
 
 [interface.start-up.msg-plugin-hang]
-original=Plugin “{{plugin}}” is taking long to load. 
-translation=Плагін “{{plugin}}” доўга загружаецца.
+original=Plugin “{{plugin}}” is taking a long time to load. 
+translation=Плагін “{{plugin}}” доўга загружаецца. 
 
 [interface.start-up.loading-vault]
 original=Loading vault...
@@ -3670,6 +4142,26 @@ translation=Загрузка кэшу...
 original=Loading workspace...
 translation=Загрузка працоўнай прасторы...
 
+[interface.mobile.new-menu.title]
+original=New
+translation=Стварыць
+
+[interface.mobile.new-menu.note]
+original=Note
+translation=Нататка
+
+[interface.mobile.new-menu.base]
+original=Base
+translation=База
+
+[interface.mobile.new-menu.canvas]
+original=Canvas
+translation=Палатно
+
+[interface.mobile.new-menu.capture]
+original=Capture
+translation=Захоп
+
 [interface.mobile.action-import]
 original=Import into vault
 translation=Імпартаваць у сховішча
@@ -3680,11 +4172,11 @@ translation=Уставіць тэкст у файл:
 
 [interface.mobile.action-choose-file-to-insert]
 original=Choose a file...
-translation=Выберыце файл для ўстаўкі
+translation=Выберыце файл...
 
 [interface.mobile.action-insert-text-into-file]
 original={{filename}}
-translation=Уставіць тэкст у {{filename}}
+translation={{filename}}
 
 [interface.mobile.action-insert-link-into-file]
 original=Insert link into “{{filename}}”
@@ -3699,7 +4191,7 @@ original=Importing...
 translation=Імпарт...
 
 [interface.mobile.msg-import-success]
-original=Import success
+original=Import successful
 translation=Імпарт завершаны
 
 [interface.mobile.msg-failed-to-import-file]
@@ -3724,7 +4216,7 @@ translation=Ацаніце праграму
 
 [interface.mobile.feedback.action-dismiss]
 original=Dismiss
-translation=Звольніць
+translation=Адхіліць
 
 [interface.mobile.icloud-startup.msg-reload-needed]
 original=Configuration files updated from iCloud, reload required
@@ -3796,7 +4288,7 @@ translation=Адкрыць спасылку пад курсорам справа
 
 [commands.open-cursor-link-in-new-window]
 original=Open link under cursor in new window
-translation=Адкрыць спасылку ў новым акне
+translation=Адкрыць спасылку пад курсорам у новым акне
 
 [commands.navigate-tab-above]
 original=Focus on tab group above
@@ -3816,7 +4308,7 @@ translation=Сканцэнтравацца на групе ўкладак спр
 
 [commands.toggle-pin]
 original=Toggle pin
-translation=Уключыць/выключыць замацаваныя вобласці
+translation=Замацаваць/адмацаваць укладку
 
 [commands.split-right]
 original=Split right
@@ -3828,7 +4320,7 @@ translation=Раздзяліць уніз
 
 [commands.toggle-stacked-tabs]
 original=Toggle stacked tabs
-translation=Згарнуць/разгарнуць укладкі
+translation=Злажыць/разабраць укладкі
 
 [commands.toggle-readable-line-length]
 original=Toggle readable line length
@@ -3870,13 +4362,13 @@ translation=Адкрыць файл па-за сховішчам...
 original=Manage vaults
 translation=Кіраваць сховішчамі
 
-[commands.search-current-file]
-original=Search current file
-translation=Пошук у бягучым файле
+[commands.find-in-view]
+original=Find in view
+translation=Знайсці ў бягучай вобласці прагляду
 
 [commands.search-replace-current-file]
-original=Search & replace in current file
-translation=Пошук і замена ў бягучым файле
+original=Find and replace in note
+translation=Знайсці і замяніць у нататцы
 
 [commands.add-property]
 original=Add file property
@@ -3911,8 +4403,8 @@ original=Toggle editing/reading view
 translation=Змяніць рэжым прагляду (рэдагавання/чытання)
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Пераключыцца паміж рэжымамі Дынамічны прагляд/Зыходны код
+original=Toggle source mode
+translation=Пераключыць рэжым зыходнага кода
 
 [commands.delete-current-file]
 original=Delete current file
@@ -3952,7 +4444,7 @@ translation=Закрыць гэту групу ўкладак
 
 [commands.toggle-left-sidebar]
 original=Toggle left sidebar
-translation=Згарнуць/разгарнуць левую панэль
+translation=Згарнуць/разгарнуць левую бакавую панэль
 
 [commands.toggle-ribbon]
 original=Toggle ribbon
@@ -3960,11 +4452,11 @@ translation=Пераключыць стужку
 
 [commands.toggle-right-sidebar]
 original=Toggle right sidebar
-translation=Згарнуць/разгарнуць правую панэль
+translation=Згарнуць/разгарнуць правую бакавую панэль
 
 [commands.toggle-default-new-tab-mode]
-original=Toggle default mode for new tabs
-translation=Уключыць/выключыць прадвызначаны рэжым для ўсіх новых укладак
+original=Toggle default view for new tabs
+translation=Пераключыць прадвызначаны рэжым для новых укладак
 
 [commands.add-cursor-above]
 original=Add cursor above
@@ -3976,7 +4468,7 @@ translation=Дадаць курсор знізу
 
 [commands.focus-editor]
 original=Focus on last note
-translation=Вярнуцца да рэдактару
+translation=Вярнуцца да апошняй нататкі
 
 [commands.toggle-fold-properties]
 original=Toggle fold properties in current file
@@ -3988,11 +4480,11 @@ translation=Згарнуць/разгарнуць бягучы загалова�
 
 [commands.fold-all]
 original=Fold all headings and lists
-translation=Згарнуць усе загалоўкі ды спіскі
+translation=Згарнуць усе загалоўкі і спісы
 
 [commands.unfold-all]
 original=Unfold all headings and lists
-translation=Разгарнуць усе загалоўкі ды спіскі
+translation=Разгарнуць усе загалоўкі і спісы
 
 [commands.fold-more]
 original=Fold more
@@ -4004,11 +4496,11 @@ translation=Згарнуць менш
 
 [commands.swap-line-up]
 original=Move line up
-translation=Памяняць месцамі з верхнім радком
+translation=Перамясціць радок уверх
 
 [commands.swap-line-down]
 original=Move line down
-translation=Памяняць месцамі з ніжнім радком
+translation=Перамясціць радок уніз
 
 [commands.remove-heading]
 original=Remove heading
@@ -4032,7 +4524,7 @@ translation=Уключыць/выключыць вылучэнне колера�
 
 [commands.toggle-highlight-color]
 original=Toggle {{color, lowercase}} highlight
-translation=Пераключыць вылучэнне колерам {{color, lowercase}}
+translation=Уключыць/выключыць вылучэнне колерам ({{color, lowercase}})
 
 [commands.toggle-comments]
 original=Toggle comment
@@ -4044,7 +4536,7 @@ translation=Ачысціць фармат
 
 [commands.insert-link]
 original=Insert Markdown link
-translation=Уставіць спасылку
+translation=Уставіць Markdown-спасылку
 
 [commands.toggle-spellcheck]
 original=Toggle spellcheck
@@ -4092,15 +4584,15 @@ translation=Перайменаваць файл
 
 [commands.copy-path]
 original=Copy current file path from vault folder
-translation=Скапіраваць шлях да файла
+translation=Скапіраваць шлях бягучага файла ад папкі сховішча
 
 [commands.copy-full-path]
 original=Copy current file path from system root
-translation=Капіяраваць шлях бягучага файла ад каранёвай папкі сістэмы
+translation=Скапіраваць шлях бягучага файла ад каранёвай папкі сістэмы
 
 [commands.copy-url]
 original=Copy Obsidian URL for current file
-translation=Скапіраваць Obsidian URL
+translation=Скапіраваць Obsidian URL бягучага файла
 
 [commands.export-pdf]
 original=Export to PDF...
@@ -4152,15 +4644,15 @@ translation=Скінуць маштаб
 
 [commands.toggle-preview]
 original=Toggle reading view
-translation=Пераключыць рэжым прагляду
+translation=Пераключыць рэжым чытання
 
 [commands.move-to-new-window]
 original=Move current tab to new window
-translation=Перамясціць бягучую панэль у новае акно
+translation=Перамясціць бягучую ўкладку ў новае акно
 
 [commands.open-in-new-window]
 original=Open current tab in new window
-translation=Адкрыць бягучую панэль у новым акне
+translation=Адкрыць бягучую ўкладку ў новым акне
 
 [commands.rename-current-file]
 original=Rename current file
@@ -4168,7 +4660,7 @@ translation=Перайменаваць бягучы файл
 
 [commands.go-to-prev-tab]
 original=Go to previous tab
-translation=Да папярэдняй ўкладкі
+translation=Да папярэдняй укладкі
 
 [commands.go-to-next-tab]
 original=Go to next tab
@@ -4188,11 +4680,11 @@ translation=Паказаць нататкі да выпуску
 
 [dialogue.label-link-affected]
 original=This will affect {{links}} in {{files}}.
-translation=Гэта паўплывае на {{links}} у {{files}}.
+translation=Будзе закранута: {{links}} ({{files}}).
 
 [dialogue.msg-updated-links]
 original=Updated {{links}} in {{files}}.
-translation=Абноўлена {{links}} у {{files}}.
+translation=Абноўлена: {{links}} ({{files}}).
 
 [dialogue.label-update-links]
 original=Update links
@@ -4220,11 +4712,11 @@ translation=Вы сапраўды хочаце выдаліць "{{filename}}"?
 
 [dialogue.label-move-to-system-trash]
 original=It will be moved to your system trash.
-translation=Ён будзе перамешчаны ў кошык сістэмы.
+translation=Ён будзе перамешчаны ў сметніцу сістэмы.
 
 [dialogue.label-move-to-vault-trash]
 original=It will be moved to your Obsidian trash, which is located in the “.trash” hidden folder in your vault.
-translation=Будзе перамешчаны ў кошык Obsidian, якая знаходзіцца ў схаванай папцы ".trash" вашага сховішча.
+translation=Будзе перамешчаны ў сметніцу Obsidian, якая знаходзіцца ў схаванай папцы ".trash" вашага сховішча.
 
 [dialogue.label-permanent-delete]
 original=The file will be permanently deleted.
@@ -4372,7 +4864,7 @@ translation=Падрыхтоўка PDF...
 
 [dialogue.label-rename-file]
 original=Note title
-translation=Перайменаваць файл
+translation=Назва нататкі
 
 [dialogue.label-rename-file-generic]
 original=File name
@@ -4416,11 +4908,11 @@ translation=Загаловак «{{heading}}» не знойдзены ў фай
 
 [dialogue.msg-block-id-empty]
 original=Block ID cannot be empty
-translation=ID блока не мажа быць пусты
+translation=ID блока не можа быць пусты
 
 [dialogue.msg-block-id-invalid]
 original=Block ID can only contain alphanumeric characters or dash
-translation=ID блока можа змяшчаць толькі літарна-лічбавыя сімвалы або працяжнік
+translation=ID блока можа змяшчаць толькі літарна-лічбавыя сімвалы або злучок
 
 [dialogue.label-rename-heading]
 original=Rename heading
@@ -4432,15 +4924,15 @@ translation=Перайменаваць ID блока
 
 [dialogue.orphan-attachments-title]
 original=Delete file attachments?
-translation=Выдаліць укладанні файла?
+translation=Выдаліць далучэнні файла?
 
 [dialogue.orphan-attachments-desc]
 original=This attachment is no longer used in any notes. Would you like to delete it?
-translation=Гэта ўкладанне больш не выкарыстоўваецца ні ў адной нататцы. Хочаце выдаліць яго?
+translation=Гэта далучэнне больш не выкарыстоўваецца ні ў адной нататцы. Хочаце выдаліць яго?
 
 [dialogue.orphan-attachments-desc_plural]
 original=These {{count}} attachments are no longer used in any notes. Would you like to delete them?
-translation=Гэтыя {{count}} укладанні больш не выкарыстоўваюцца ні ў адной нататцы. Хочаце выдаліць іх?
+translation=Гэтыя {{count}} далучэнні больш не выкарыстоўваюцца ні ў адной нататцы. Хочаце выдаліць іх?
 
 [dialogue.tooltip-file-tree]
 original=File tree
@@ -4486,10 +4978,6 @@ translation=Закрыць укладку
 original=Close Window
 translation=Закрыць акно
 
-[menu-items.find]
-original=Find
-translation=Знайсці
-
 [menu-items.replace]
 original=Replace
 translation=Замяніць
@@ -4512,7 +5000,7 @@ translation=Загаловак {{level}}
 
 [menu-items.no-heading]
 original=Body
-translation=Без загалоўка
+translation=Тэкст
 
 [menu-items.insert-quote]
 original=Quote
@@ -4520,7 +5008,7 @@ translation=Цытата
 
 [menu-items.export-pdf]
 original=Export To PDF...
-translation=Экспартаваць PDF
+translation=Экспартаваць як PDF...
 
 [menu-items.insert-attachment]
 original=Insert Attachment...
@@ -4542,13 +5030,13 @@ translation=Табліца
 original=Footnote
 translation=Зноска
 
-[menu-items.inline-title]
-original=Inline title
-translation=Убудаваны загаловак
+[menu-items.properties]
+original=Properties
+translation=Уласцівасці
 
-[menu-items.line-numbers]
-original=Line numbers
-translation=Нумары радкоў
+[menu-items.backlinks]
+original=Backlinks
+translation=Зваротныя спасылкі
 
 [menu-items.toggle-bullet-list]
 original=Bullet List
@@ -4584,7 +5072,7 @@ translation=Матэматычныя выразы
 
 [menu-items.toggle-highlight]
 original=Highlight
-translation=Вылучыць
+translation=Вылучэнне
 
 [menu-items.toggle-strikethrough]
 original=Strikethrough
@@ -4615,12 +5103,12 @@ original=Fold Less
 translation=Згарнуць менш
 
 [menu-items.source-mode]
-original=Source Mode
+original=Source
 translation=Зыходны код
 
 [menu-items.reading-view]
-original=Reading View
-translation=Рэжым чытання
+original=Read
+translation=Чытанне
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4644,11 +5132,11 @@ translation=Перайсці наперад
 
 [menu-items.toggle-left-sidebar]
 original=Left Sidebar
-translation=Згарнуць/разгарнуць левую панэль
+translation=Левая бакавая панэль
 
 [menu-items.toggle-right-sidebar]
 original=Right Sidebar
-translation=Згарнуць/разгарнуць правую панэль
+translation=Правая бакавая панэль
 
 [menu-items.toggle-ribbon]
 original=Ribbon
@@ -4668,11 +5156,11 @@ translation=Нататкі да выпуску
 
 [plugins.name]
 original=Plugins
-translation=Плагiны
+translation=Плагіны
 
 [plugins.file-explorer.name]
 original=Files
-translation=Праваднік
+translation=Файлы
 
 [plugins.file-explorer.desc]
 original=Browse the files and folders in your vault.
@@ -4723,20 +5211,20 @@ original=New folder
 translation=Новая папка
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Спосаб сартавання
+original=Sort
+translation=Сартаваць
 
 [plugins.file-explorer.action-reveal-file]
-original=Reveal file in navigation
+original=Reveal file in file explorer
 translation=Паказаць у правадніку
 
 [plugins.file-explorer.action-reveal-active-file]
-original=Reveal current file in navigation
+original=Reveal current file in file explorer
 translation=Паказаць бягучы файл у правадніку
 
 [plugins.file-explorer.command-make-a-copy]
 original=Make a copy of the current file
-translation=Зрабіць копію бягучага файлу
+translation=Зрабіць копію бягучага файла
 
 [plugins.file-explorer.command-make-a-copy-mac]
 original=Duplicate current file
@@ -4744,7 +5232,7 @@ translation=Дубляваць бягучы файл
 
 [plugins.file-explorer.command-move-file]
 original=Move current file to another folder
-translation=Перамясціць файл у іншую папку
+translation=Перамясціць бягучы файл у іншую папку
 
 [plugins.file-explorer.action-new-folder-with-count]
 original=New folder with selection ({{count}} item)
@@ -4817,14 +5305,6 @@ translation=Перайменаваць...
 [plugins.file-explorer.menu-opt-delete]
 original=Delete
 translation=Выдаліць
-
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Зрабіць копію
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Дубляваць
 
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
@@ -4904,11 +5384,7 @@ translation={{count}} вынікаў
 
 [plugins.search.label-toggle-search-settings]
 original=Search settings
-translation=Пошук у наладах
-
-[plugins.search.prompt-start-search]
-original=Search...
-translation=Шукаць...
+translation=Налады пошуку
 
 [plugins.search.label-match-text]
 original=Matches text: 
@@ -5047,12 +5523,12 @@ original=Link style
 translation=Стыль спасылкі
 
 [plugins.search.option-link-style-description]
-original=Optionally turn each file result in to a link.
+original=Optionally turn each file result into a link.
 translation=Афармляць вынікі ў выглядзе спасылак.
 
 [plugins.search.option-choice-link-style-none]
 original=None
-translation=Нiчога
+translation=Нічога
 
 [plugins.search.option-choice-link-style-wikilink]
 original=Wikilink
@@ -5072,7 +5548,7 @@ translation=Дадае прэфікс да кожнага імя файла ў �
 
 [plugins.search.option-choice-list-style-none]
 original=None
-translation=Нiчога
+translation=Нічога
 
 [plugins.search.option-choice-list-style-dash]
 original=Dash (-)
@@ -5160,7 +5636,11 @@ translation=Пераход
 
 [plugins.quick-switcher.action-open]
 original=Open quick switcher
-translation=Меню хуткай навігацыі
+translation=Адкрыць хуткі пераход
+
+[plugins.quick-switcher.action-search-current-file-menu]
+original=Search current file menu
+translation=Пошук у меню бягучага файла
 
 [plugins.quick-switcher.instruction-open-in-new-tab]
 original=to open in new tab
@@ -5173,6 +5653,22 @@ translation=адкрыць у вобласці справа
 [plugins.quick-switcher.instruction-create]
 original=to create
 translation=стварыць
+
+[plugins.quick-switcher.label-search-file-menu]
+original=Search file menu
+translation=Пошук у меню файла
+
+[plugins.quick-switcher.button-files]
+original=Files
+translation=Файлы
+
+[plugins.quick-switcher.instruction-search-menu]
+original=to search menu
+translation=для пошуку ў меню
+
+[plugins.quick-switcher.label-back-to-files]
+original=Back to file results from {{filename}}
+translation=Вярнуцца з меню файла {{filename}} да вынікаў пошуку файлаў
 
 [plugins.quick-switcher.label-no-note-create-new]
 original=No notes found. Enter to create a new one.
@@ -5228,7 +5724,7 @@ translation=Графічнае адлюстраванне сувязей пам�
 
 [plugins.graph-view.action-open]
 original=Open graph view
-translation=Граф
+translation=Адкрыць граф
 
 [plugins.graph-view.action-open-local]
 original=Open local graph
@@ -5248,7 +5744,7 @@ translation=Фільтры
 
 [plugins.graph-view.prompt-filter-nodes]
 original=Search files...
-translation=Шукаць у...
+translation=Шукаць файлы...
 
 [plugins.graph-view.option-depth]
 original=Depth
@@ -5404,7 +5900,7 @@ translation=Зваротныя спасылкі
 
 [plugins.backlinks.desc]
 original=Show links from other files to the current file. Backlinks can be shown in a separate view or at the bottom of the note.
-translation=Паказаць зваротныя спасылкі з іншых файлаў. Спасылкі можна адлюстраваць асобна або ў радку стану.
+translation=Паказаць спасылкі з іншых файлаў на бягучы файл. Зваротныя спасылкі можна адлюстраваць асобна або ўнізе нататкі.
 
 [plugins.backlinks.action-open]
 original=Open backlinks
@@ -5421,10 +5917,6 @@ translation=Адкрыць зваротныя спасылкі для бягуч
 [plugins.backlinks.action-toggle-backlinks-in-document]
 original=Toggle backlinks in document
 translation=Уключыць/выключыць зваротныя спасылкі ў дакуменце
-
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Зваротныя спасылкі ў дакуменце
 
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
@@ -5444,7 +5936,7 @@ translation=Паказаць пошукавы фільтр
 
 [plugins.backlinks.label-link-button-text]
 original=Link
-translation=Спасылка
+translation=Звязаць
 
 [plugins.backlinks.tab-title]
 original=Backlinks for {{displayText}}
@@ -5452,7 +5944,7 @@ translation=Зваротныя спасылкі да {{displayText}}
 
 [plugins.backlinks.label-no-unlinked-mentions]
 original=No unlinked mentions found.
-translation=Не знойдзена не звязаных згадак.
+translation=Згадкі без сувязі не знойдзены.
 
 [plugins.backlinks.ellipsis]
 original=...
@@ -5460,11 +5952,11 @@ translation=...
 
 [plugins.backlinks.option-backlink-in-document]
 original=Show backlinks at the bottom of notes
-translation=Зваротныя спасылкі ў дакуменце
+translation=Паказваць зваротныя спасылкі ўнізе нататак
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Прадвызначана паказваць зваротныя спасылкі пры адкрыцці новых укладак.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Гэта налада паказвае або хавае зваротныя спасылкі ва ўсіх адкрытых укладках з нататкамі і задае паводзіны па змаўчанні для новых укладак.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -5520,7 +6012,7 @@ translation=Тэгі
 
 [plugins.tag-pane.desc]
 original=Show a list of all tags and their number of occurrences.
-translation=Паказаць ўсе тэгі і колькасць іх з'яўленняў.
+translation=Паказаць усе тэгі і колькасць іх з'яўленняў.
 
 [plugins.tag-pane.action-show]
 original=Show tags
@@ -5550,13 +6042,109 @@ translation=Па частаце (рэдка -> часта)
 original=Show nested tags
 translation=Паказваць укладзеныя тэгі
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Згарнуць усё
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Аб’яднаць тэгі
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Разгарнуць усё
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation=Тэг {{newTag}} ужо існуе. Тэг {{oldTag}} будзе аб’яднаны з ім.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Гэтыя ўкладзеныя тэгі таксама будуць аб’яднаныя:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Гэтыя ўкладзеныя тэгі ўжо існуюць і будуць аб’яднаныя:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=і яшчэ {{count}}
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=Будзе зменена {{count}} нататка.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=Колькасць нататак, якія будуць змененыя: {{count}}.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Аб’яднаць
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Перайменаванне тэгаў… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Тэг перайменаваны ў {{count}} нататцы
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Тэг перайменаваны ў {{count}} нататках
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Тэгі аб’яднаны ў {{count}} нататцы
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Тэгі аб’яднаны ў {{count}} нататках
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} укладзены тэг
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation=Укладзеныя тэгі: {{count}}
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Не ўдалося перайменаваць тэг: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Не ўдалося змяніць {{count}} нататку:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Не ўдалося змяніць наступныя нататкі ({{count}}):
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Нельга перамясціць тэг у самога сябе.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Перамясціць у…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Увядзіце тэг, у які трэба перамясціць
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=каб перамясціць у новы тэг
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Верхні ўзровень
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Прыдатных тэгаў не знойдзена.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Перамясціць у {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Перамясціць на верхні ўзровень
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5584,7 +6172,7 @@ translation=Прагляд уласцівасцяў
 
 [plugins.properties.desc]
 original=Show the metadata for your files in the sidebar.
-translation=Паказаць метададзеныя вашых файлаў.
+translation=Паказаць метададзеныя вашых файлаў у бакавой панэлі.
 
 [plugins.properties.name-global]
 original=All properties
@@ -5664,19 +6252,23 @@ translation=Разгарнуць усё
 
 [plugins.properties.action-open-local]
 original=Open file properties
-translation=Ачысціць уласцівасць файлу
+translation=Адкрыць уласцівасці файла
 
 [plugins.properties.action-open-daily-note]
 original=Open daily note
 translation=Адкрыць штодзённую нататку
+
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Паказаць у спісе ўласцівасцей
 
 [plugins.page-preview.name]
 original=Page preview
 translation=Перадпрагляд старонкі
 
 [plugins.page-preview.desc]
-original=Hover an internal link to preview its content. In editor mode, press Ctrl/Cmd while hovering.
-translation=Праглядаць нататку пры навядзенні курсора на ўнутраную спасылку. Навядзенне + Ctrl/Cmd у рэжымя рэдагавання.
+original=Hover an internal link to preview its content. In editing view, press Ctrl/Cmd while hovering.
+translation=Праглядаць нататку пры навядзенні курсора на ўнутраную спасылку. У рэжыме рэдагавання трэба ўтрымліваць Ctrl/Cmd.
 
 [plugins.page-preview.label-empty-attachment]
 original=“{{linktext}}” could not be found.
@@ -5691,12 +6283,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Зноска {{id}} не знойдзена. Націсніце, каб стварыць.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Рэдактар
+original=Edit and Source
+translation=Рэдагаванне і зыходны код
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Перадпрагляд
+original=Read
+translation=Чытанне
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5716,15 +6308,11 @@ translation=Закладкі
 
 [plugins.bookmarks.desc]
 original=Save shortcuts to files, searches, headings, and graphs.
-translation=Стварыце закладкі для часта выкарыстоўваных файлаў і пошукавых запытаў.
+translation=Стварайце закладкі для файлаў, пошукавых запытаў, загалоўкаў і графаў.
 
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Паказаць закладкі
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Згарнуць усё
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -5811,7 +6399,7 @@ original=Untitled group
 translation=Група без назвы
 
 [plugins.bookmarks.label-untitled-graph]
-original=Untitled Graph
+original=Untitled graph
 translation=Граф без назвы
 
 [plugins.bookmarks.menu-opt-edit]
@@ -5848,7 +6436,7 @@ translation=Запыт
 
 [plugins.bookmarks.option-title]
 original=Title
-translation=Загаловак
+translation=Назва
 
 [plugins.bookmarks.option-group]
 original=Bookmark group
@@ -5896,7 +6484,7 @@ translation=Выключыць тэму
 
 [plugins.custom-css.label-install-and-use]
 original=Install and use
-translation=Усталюйце і выкарыстоўвайце
+translation=Усталяваць і выкарыстаць
 
 [plugins.custom-css.label-update]
 original=Update
@@ -5972,7 +6560,7 @@ translation=Устанаўліваецца тэма "{{name}}"...
 
 [plugins.custom-css.label-search-summary]
 original=Showing {{themeCount}}
-translation=Адлюстроўваецца {{themeCount}}:
+translation=Адлюстроўваецца {{themeCount}}
 
 [plugins.custom-css.label-update-available]
 original=Update available
@@ -5980,15 +6568,15 @@ translation=Даступна абнаўленне
 
 [plugins.command-palette.name]
 original=Command palette
-translation=Меню каманд
+translation=Палітра каманд
 
 [plugins.command-palette.desc]
 original=Use Cmd/Ctrl+P and begin typing to invoke a command.
-translation=Увядзіце каманду, якую хочаце запусціць. Дазваляе звяртацца да функцый Obsidian без узаемадзеяння з інтэрфейсам і запамінання спалучэнняў клавіш.
+translation=Націсніце Cmd/Ctrl+P і пачніце ўводзіць назву каманды, каб выканаць яе.
 
 [plugins.command-palette.action-open]
 original=Open command palette
-translation=Адкрыць камандную панэль
+translation=Адкрыць палітру каманд
 
 [plugins.command-palette.label-no-commands]
 original=No commands found.
@@ -6006,17 +6594,33 @@ translation=Выберыце каманду...
 original=Pinned commands
 translation=Замацаваныя каманды
 
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Замацаваць каманду
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Адмацаваць каманду
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Перайсці да гарачых клавіш
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Вярнуцца ад «{{command}}» да вынікаў пошуку каманд
+
 [plugins.markdown-format-importer.name]
 original=Format converter
-translation=Імпарт Markdown-файлаў
+translation=Канвертар фарматаў
 
 [plugins.markdown-format-importer.frontmatter-migration]
 original=Frontmatter migration
-translation=Міграцыя пярэдніх метаданых
+translation=Міграцыя загалоўка YAML
 
 [plugins.markdown-format-importer.frontmatter-migration-description]
 original=Migrate frontmatter tags, aliases, and cssclasses to the strict format required by Obsidian v1.9+
-translation=Перанясіце тэгі, псеўданімы і cssclasses з пярэдніх метаданых у строгі фармат, патрабаваны Obsidian v1.9+
+translation=Перанясіце тэгі, псеўданімы і cssclasses з загалоўка YAML у строгі фармат, патрабаваны Obsidian v1.9+
 
 [plugins.markdown-format-importer.msg-all-files-warning]
 original=Warning: the converter will convert all the files in your vault, not just the current file.
@@ -6092,7 +6696,7 @@ translation=Адкрыць наступную штодзённую нататк�
 
 [plugins.daily-notes.action-insert-text]
 original=Today's daily note
-translation=Уставіць тэкст у штодзённую нататку
+translation=Сённяшняя штодзённая нататка
 
 [plugins.daily-notes.action-insert-link]
 original=Insert link into daily note
@@ -6123,7 +6727,7 @@ original=Date format
 translation=Фармат даты
 
 [plugins.daily-notes.option-date-format-desc]
-original=Choose how daily note are named in your vault.
+original=Choose how daily notes are named in your vault.
 translation=Абярыце, як будуць называцца штодзённыя нататкі ў вашым сховішчы.
 
 [plugins.daily-notes.option-custom-date-format]
@@ -6156,7 +6760,7 @@ translation=Вось як гэта будзе выглядаць:
 
 [plugins.daily-notes.option-new-file-location]
 original=New file location
-translation=Новае размяшчэнне файлу
+translation=Размяшчэнне новага файла
 
 [plugins.daily-notes.option-new-file-location-description]
 original=New daily notes will be placed here.
@@ -6228,7 +6832,7 @@ translation=Не ўдалося стварыць нататку з унікал�
 
 [plugins.unique-note-creator.msg-failed-to-generate]
 original=Failed to generate a unique note with the format “{{format}}”
-translation=Не ўдалося стварыць нататку з унікальным ідэнтыфікатарам. Няправільны фармат "{{format}}
+translation=Не ўдалося стварыць нататку з унікальным ідэнтыфікатарам. Няправільны фармат "{{format}}"
 
 [plugins.random-note.name]
 original=Random note
@@ -6252,7 +6856,7 @@ translation=Структура
 
 [plugins.outline.desc]
 original=Show the table of contents for the current note.
-translation=Паказвае структуру бягучага файла або звязанай панэлі.
+translation=Паказвае структуру бягучай нататкі.
 
 [plugins.outline.action-open]
 original=Open outline
@@ -6292,7 +6896,7 @@ translation=Слайды
 
 [plugins.slides.desc]
 original=Create a presentation by using “---” to separate slides.
-translation=Прыемны сюрпрыз ад Мarkdown. Каб падзяліць слайды, выкарыстоўвайце "---".
+translation=Стварайце прэзентацыі, раздзяляючы слайды з дапамогай "---".
 
 [plugins.slides.action-start]
 original=Start presentation
@@ -6376,11 +6980,11 @@ translation=Уставіць бягучы час
 
 [plugins.templates.option-template-folder-location]
 original=Template folder location
-translation=Шлях да папцы з шаблонамі
+translation=Шлях да папкі з шаблонамі
 
 [plugins.templates.option-template-folder-location-description]
 original=Files in this folder will be available as templates.
-translation=Файлы гэтай папцы будуць даступныя як шаблоны.
+translation=Файлы гэтай папкі будуць даступныя як шаблоны.
 
 [plugins.templates.option-template-date-format]
 original=Date format
@@ -6412,7 +7016,7 @@ translation=Шаблоны не знойдзены
 
 [plugins.templates.msg-fail-invalid-folder]
 original=Failed to list templates. Template folder is invalid.
-translation=Не ўдалося адлюстраваць шаблоны. Недапушчальнае імя папцы шаблонаў.
+translation=Не ўдалося адлюстраваць шаблоны. Недапушчальнае імя папкі шаблонаў.
 
 [plugins.templates.msg-fail-folder-not-found]
 original=Failed to list templates. Folder “{{folderOption}}” not found.
@@ -6448,31 +7052,31 @@ translation=Уключыць выбар каманд у рэдактары пр�
 
 [plugins.editor-status.name]
 original=Show editing mode in status bar
-translation=Рэжым рэдактару
+translation=Паказваць рэжым рэдагавання ў радку стану
 
 [plugins.editor-status.desc]
 original=Show the editing mode toggle in the status bar.
-translation=Дадаць у радок стану элемент, які адлюстроўвае бягучы рэжым рэдактара.
+translation=Паказваць у радку стану пераключальнік рэжыму рэдагавання.
 
 [plugins.editor-status.read]
-original=Reading
+original=Read
 translation=Чытанне
 
 [plugins.editor-status.edit-source]
-original=Source mode
+original=Source
 translation=Зыходны код
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Дынамічны прагляд
+original=Edit
+translation=Рэдагаванне
 
 [plugins.publish.name]
 original=Publish
-translation=Апублікаваць
+translation=Публікацыя
 
 [plugins.publish.desc]
 original=Host your notes online as a website, wiki or documentation.
-translation=Публікуйце свае нататкі з дапамогай Obsidian Publish.
+translation=Размяшчайце свае нататкі ў інтэрнэце як вэб-сайт, вікі або дакументацыю.
 
 [plugins.publish.action-publish-changes]
 original=Publish changes...
@@ -6487,7 +7091,7 @@ original=You need access to the internet to publish changes.
 translation=Для публікацыі змен патрабуецца доступ да інтэрнэту.
 
 [plugins.publish.label-publish-service-description]
-original=Obsidian Publish is an add-on paid service that lets you publish your notes online directly from Obsidian.
+original=Obsidian Publish is a paid add-on service that lets you publish your notes online directly from Obsidian.
 translation=Obsidian Publish гэта дадатковы платны сэрвіс для публікацыі нататак у інтэрнэт напрамую з Obsidian.
 
 [plugins.publish.label-please-login]
@@ -6539,7 +7143,7 @@ original=Site ID
 translation=ID сайта
 
 [plugins.publish.option-site-id-description]
-original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lower case letters, numbers, and dashes are allowed.
+original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lowercase letters, numbers, and dashes are allowed.
 translation=Сайт будзе даступны па адрасе https://publish.obsidian.md/{site id}. Яго можна змяніць пазней. Дапушчаюцца толькі малыя літары, лічбы і працяжнік.
 
 [plugins.publish.option-site-id-placeholder]
@@ -6592,7 +7196,7 @@ translation=Назва сайта
 
 [plugins.publish.option-site-name-description]
 original=Name of your published site. It will show up in the page title of your site.
-translation=Назва публікуемага сайта. Яно будзе паказвацца ў загалоўках старонак.
+translation=Назва апублікаванага сайта. Яна будзе паказвацца ў загалоўках старонак.
 
 [plugins.publish.option-site-name-placeholder]
 original=Name of your site
@@ -6658,10 +7262,6 @@ translation=Паказаць схаванае
 original=Manage
 translation=Кіраваць
 
-[plugins.publish.label-navigation-modal-title]
-original=Navigation
-translation=Навігацыя
-
 [plugins.publish.label-navigation-modal-desc]
 original=Drag and drop to customize the order in which navigation items appear on your Publish site.
 translation=Перацягвайце і парадкуйце элементы навігацыі, каб задаць парадак іх адлюстравання на вашым сайце Publish.
@@ -6708,7 +7308,7 @@ translation=Адлюстраванне радка пошуку
 
 [plugins.publish.option-show-search-description]
 original=Display a search bar that lets the visitors search pages, aliases, and headings on your site.
-translation=Адлюстроўваць радок пошуку над навігацыяй, каб наведвальнікі маглі шукаць па зместу і загалоўках вашага сайта.
+translation=Паказваць радок пошуку, каб наведвальнікі маглі шукаць старонкі, псеўданімы і загалоўкі на вашым сайце.
 
 [plugins.publish.option-show-graph]
 original=Show graph view
@@ -6732,15 +7332,15 @@ translation=Паказаць зваротныя спасылкі
 
 [plugins.publish.option-show-backlinks-description]
 original=Show backlink section at the end of each page.
-translation=Паказаць падзел зваротных спасылак напрыканцы кожнай старонцы.
+translation=Паказаць раздзел зваротных спасылак напрыканцы кожнай старонкі.
 
 [plugins.publish.option-sliding-window-mode]
 original=Stack pages
-translation=Выкарыстанне рассоўных вокнаў
+translation=Складаць старонкі стосам
 
 [plugins.publish.option-sliding-window-mode-description]
 original=Links will open next to the current page in the same window. Scroll horizontally to see stacked pages.
-translation=Адкрываць старонкі ў новых абласцях справа. Дазваляе перасоўвацца па абласцях гарызантальна.
+translation=Спасылкі будуць адкрывацца побач з бягучай старонкай у тым жа акне. Пракручвайце па гарызанталі, каб убачыць складзеныя старонкі.
 
 [plugins.publish.option-hover-preview-file]
 original=Show hover preview
@@ -6836,7 +7436,7 @@ translation=Зменены
 
 [plugins.publish.label-unchanged-files-already-published]
 original=Unchanged (select to unpublish)
-translation=Без змен (вылучыце для выдалення)
+translation=Без змен (вылучыце, каб зняць з публікацыі)
 
 [plugins.publish.label-file-selected]
 original= selected
@@ -6924,11 +7524,11 @@ translation=Ваш сайт даступны па адрасе:
 
 [plugins.publish.msg-something-went-wrong]
 original=Something went wrong.
-translation=Нешта пайшло не так. Падрабязнасці ў кансолі для распрацоўшчыкаў.
+translation=Нешта пайшло не так.
 
 [plugins.publish.msg-network-error]
 original=A network error occurred.
-translation=Адбылася сеткавая памылка. 
+translation=Адбылася сеткавая памылка.
 
 [plugins.publish.label-manage-passwords]
 original=Manage passwords
@@ -6948,7 +7548,7 @@ translation=Ваш сайт не абаронены паролем і бачны
 
 [plugins.publish.label-have-password]
 original=Your site is password protected. If you have multiple passwords, visitors can access your site by entering any of them.
-translation=Ваш сайт абаронены паролем. Калі вы ўстанавілі некалькі пароляў, наведалі могуць атрымаць доступ да сайта з любым з іх.
+translation=Ваш сайт абаронены паролем. Калі вы ўстанавілі некалькі пароляў, наведвальнікі могуць атрымаць доступ да сайта з любым з іх.
 
 [plugins.publish.option-password-name]
 original=Password
@@ -7016,7 +7616,7 @@ translation=Уласны URL
 
 [plugins.publish.option-custom-url-desc]
 original=Enter the URL of your custom site, do not include “www.”
-translation=URL-адрас па якім будзе даступны ваш сайт.
+translation=Увядзіце URL вашага ўласнага сайта без «www.»
 
 [plugins.publish.option-custom-url-redirect]
 original=Redirect to your custom domain
@@ -7036,15 +7636,15 @@ translation=Больш інфармацыі пра налады ўласнага
 
 [plugins.publish.label-custom-domain-link-name]
 original=custom domain setup guide
-translation=дакументацыя Obsidian
+translation=даведцы па наладжванні ўласнага дамена
 
 [plugins.publish.label-site-usage]
 original=You're using {{site}} out of your {{limit}}.
-translation=Вы карыстаецеся {{site}} з {{limit}}.
+translation=Выкарыстана: {{site}} з {{limit}}.
 
 [plugins.publish.button-add-more-sites]
 original=Add more sites
-translation=Купіць яшчэ сайт
+translation=Дадаць яшчэ сайты
 
 [plugins.publish.label-no-sites-bought]
 original=You haven't bought any sites.
@@ -7072,7 +7672,7 @@ translation=Чакаецца
 
 [plugins.publish.tooltip-remove-user]
 original=Remove user
-translation=Выдалены карыстальніка
+translation=Выдаліць карыстальніка
 
 [plugins.publish.option-invite-user]
 original=Invite user
@@ -7123,11 +7723,11 @@ original=Use live version
 translation=Выкарыстоўваць публічную версію
 
 [plugins.publish.label-confirm-override]
-original=Confirm overriding local version
+original=Confirm overwriting local version
 translation=Пацвердзіце перазапіс лакальнай версіі
 
 [plugins.publish.label-confirm-override-1]
-original=Are you sure you want to override the local version?
+original=Are you sure you want to overwrite the local version?
 translation=Вы ўпэўненыя, што жадаеце перазапісаць лакальную версію?
 
 [plugins.publish.label-confirm-override-2]
@@ -7139,7 +7739,7 @@ original=Proceed
 translation=Працягнуць
 
 [plugins.publish.message-successfully-used-live-version]
-original=Successfully used live version to override your local version.
+original=Successfully overwrote your local version with the live version.
 translation=Публічная версія выкарыстана для перазапісу вашай лакальнай версіі.
 
 [plugins.publish.label-open-in-live-site]
@@ -7224,7 +7824,7 @@ translation=Кіраваць прасторамі
 
 [plugins.workspaces.action-save]
 original=Save layout
-translation=Захаваць макет
+translation=Захаваць прастору
 
 [plugins.workspaces.action-save-and-load-layout]
 original=Save and load another layout
@@ -7252,7 +7852,7 @@ translation=Увядзіце імя для новай прасторы.
 
 [plugins.workspaces.msg-save-layout-success]
 original=Successfully saved layout “{{name}}”
-translation=Прастора захавана.
+translation=Прастора «{{name}}» захавана
 
 [plugins.workspaces.label-no-layout-found]
 original=No saved layout found.
@@ -7276,7 +7876,7 @@ translation=Сінхранізуйце файлы з дапамогай Obsidian
 
 [plugins.sync.action-view-version-history]
 original=Open version history for the current file
-translation=Паказаць гісторыю версій
+translation=Адкрыць гісторыю версій бягучага файла
 
 [plugins.sync.action-setup-sync]
 original=Set up Sync
@@ -7328,7 +7928,7 @@ translation=Выдалена праз {{ device }}
 
 [plugins.sync.label-file-renamed-from]
 original=Renamed from “{{from}}”
-translation=Гэты файл быў перайменаваны з "{{filepath}}"
+translation=Перайменавана з «{{from}}»
 
 [plugins.sync.label-file-renamed-from-to]
 original=Renamed from “{{from}}” to “{{to}}”
@@ -7344,11 +7944,11 @@ translation=Перамешчана з “{{from}}” у “{{to}}”
 
 [plugins.sync.label-revision]
 original={{count}} revision
-translation=1 версія
+translation={{count}} версія
 
 [plugins.sync.label-revision_plural]
 original={{count}} revisions
-translation={{revisions}} версій
+translation=Версій: {{count}}
 
 [plugins.sync.label-via-device]
 original=via {{device}}
@@ -7376,11 +7976,11 @@ translation=Выдаленыя файлы
 
 [plugins.sync.label-version-history]
 original=Version history
-translation=Гісторыя змен
+translation=Гісторыя версій
 
 [plugins.sync.label-click-to-see-history]
 original=Click on a file to see its history.
-translation=Націсніце на выдалены файл, каб прагледзець яго гісторыю.
+translation=Націсніце на файл, каб прагледзець яго гісторыю.
 
 [plugins.sync.label-create-remote-vault]
 original=Create remote vault
@@ -7512,11 +8112,11 @@ translation=Пацвердзіць выдаленне сховішча
 
 [plugins.sync.label-confirm-delete-remote-vault-question]
 original=Are you sure you want to delete the remote vault "{{name}}"?
-translation=Вы сапраўды хочаце выдаліць гэтае сховішча з Obsidian Sync?
+translation=Вы ўпэўнены, што хочаце выдаліць аддаленае сховішча "{{name}}"?
 
 [plugins.sync.label-confirm-delete-remote-vault-result]
 original=All data on our server, including version history, will be deleted. Your local files will stay intact.
-translation=Усе дадзеныя на нашым серверы, у тым ліку гісторыя версій. Вашы лакальныя файлы застануцца некранутымі.
+translation=Усе дадзеныя на нашым серверы, у тым ліку гісторыя версій, будуць выдалены. Вашы лакальныя файлы застануцца некранутымі.
 
 [plugins.sync.label-confirm-delete-remote-vault-warning]
 original=This action is permanent and irreversible.
@@ -7528,7 +8128,7 @@ translation={{name}} выдалена.
 
 [plugins.sync.msg-disconnect-from-deleted-vault]
 original=Obsidian Sync: The connected remote vault no longer exists.
-translation=Obsidian Sync: падключанае выдаленае сховішча больш не існуе.
+translation=Obsidian Sync: падключанае аддаленае сховішча больш не існуе.
 
 [plugins.sync.button-connect-to-remote-vault]
 original=Connect
@@ -7565,6 +8165,10 @@ translation=Стварыць новае сховішча
 [plugins.sync.label-sync-log]
 original=Sync log
 translation=Журнал сінхранізацыі
+
+[plugins.sync.label-filter]
+original=Filter
+translation=Фільтр
 
 [plugins.sync.option-event-type-all]
 original=All
@@ -7603,12 +8207,12 @@ original=Conflicting file sync service detected
 translation=Знойдзена канфліктуючая служба сінхранізацыі
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Папярэджанне: Падобна, што ваша сховішча выкарыстоўвае {{service}} у якасці іншай службы сінхранізацыі. Калі вы карыстаецеся Obsidian Sync з гэтым сховішчам, вы можаце сутыкнуцца з канфліктамі, пашкоджаннем файлаў ці стратай дадзеных.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Падобна, што гэтая папка сінхранізуецца праз {{service}}. Калі таксама сінхранізаваць яе праз Obsidian Sync, гэта можа прывесці да канфліктаў ці страты дадзеных.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Калі вы карыстаецеся iCloud Drive, вашыя папкі Дакументы і Працоўны стол могуць быць сінхранізаваныя iCloud. Гэта можа прывесці да канфліктаў з Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive можа сінхранізаваць вашы папкі «Дакументы» і «Працоўны стол», што можа прывесці да канфліктаў з Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -7648,7 +8252,7 @@ translation=Назва прылады
 
 [plugins.sync.option-device-name-desc]
 original=This name will be displayed in the activity log. Leave empty to use the default name.
-translation=Гэтае імя будзе адлюстроўвацца ў журнале сінхранізацыі. Пакіньце пустым для выкарыстання прадвызначанага імя.
+translation=Гэтае імя будзе адлюстроўвацца ў журнале актыўнасці. Пакіньце пустым для выкарыстання прадвызначанага імя.
 
 [plugins.sync.button-resume]
 original=Resume
@@ -7668,7 +8272,7 @@ translation=Прагляд і аднаўленне выдаленых файла
 
 [plugins.sync.option-sync-log]
 original=Activity log
-translation=Сінхранізацыя актыўнасці
+translation=Журнал актыўнасці
 
 [plugins.sync.option-sync-log-desc]
 original=View recent sync activities for debugging.
@@ -7676,7 +8280,7 @@ translation=Прагляд нядаўніх дзеянняў сінхраніз�
 
 [plugins.sync.button-view]
 original=View
-translation=Перагляд
+translation=Праглядзець
 
 [plugins.sync.button-bulk-restore]
 original=Bulk restore
@@ -7704,7 +8308,7 @@ translation=Аднаўленне завершана: {{succeeded}} паспях�
 
 [plugins.sync.option-vault-size]
 original=Storage usage
-translation=Памер сховішча
+translation=Выкарыстанне сховішча
 
 [plugins.sync.option-vault-size-desc]
 original=You are using {{size}} out of {{limit}}
@@ -7732,7 +8336,7 @@ translation=Прагляд найбольшых файлаў
 
 [plugins.sync.msg-largest-files-desc]
 original=These are the remote files that are taking the most space. After deleting attachments, use the purge button to free up remote vault space.
-translation=Гэта файлы, якія займаюць найбольшую колькасць месца. Пасля выдалення ўкладанняў націсніце Ачысціць для вызвалення месца ў звязаных сховішчах.
+translation=Гэта файлы ў аддаленым сховішчы, якія займаюць найбольш месца. Пасля выдалення далучэнняў націсніце «Ачысціць», каб вызваліць месца ў аддаленым сховішчы.
 
 [plugins.sync.button-upgrade-storage]
 original=Upgrade storage
@@ -7748,7 +8352,7 @@ translation=Схаваць мае змены
 
 [plugins.sync.tooltip-purge-remote]
 original=Permanently purge deleted attachments from remote vault to save space.
-translation=Назаўсёды ачысціце выдаленыя ўкладанні з аддаленага сховішча, каб сэканоміць месца.
+translation=Канчаткова ачысціць аддаленае сховішча ад выдаленых далучэнняў, каб вызваліць месца.
 
 [plugins.sync.msg-purge-complete]
 original=Purge complete.
@@ -7788,7 +8392,7 @@ translation=Сінхранізаваць відарысы
 
 [plugins.sync.option-sync-image-desc]
 original=Sync image files with these extensions: {{extensions}}.
-translation=Падтрымліваюцца пашырэння відарысаў: {{extensions}}.
+translation=Падтрымліваюцца пашырэнні відарысаў: {{extensions}}.
 
 [plugins.sync.option-sync-audio]
 original=Sync audio
@@ -7796,7 +8400,7 @@ translation=Сінхранізаваць аўдыё
 
 [plugins.sync.option-sync-audio-desc]
 original=Sync audio files with these extensions: {{extensions}}.
-translation=Падтрымліваюцца пашырэння аўдыё: {{extensions}}.
+translation=Падтрымліваюцца пашырэнні аўдыё: {{extensions}}.
 
 [plugins.sync.option-sync-video]
 original=Sync videos
@@ -7840,7 +8444,7 @@ translation=Асноўныя налады
 
 [plugins.sync.option-sync-app-desc]
 original=Enable to sync editor settings, files & links settings, etc.
-translation=Уключыць сінхранізацыю налад рэдактара, файлаў, гарачых клавіш і г.д.
+translation=Уключыць сінхранізацыю налад рэдактара, файлаў, спасылак і г.д.
 
 [plugins.sync.option-sync-appearance]
 original=Appearance settings
@@ -7896,15 +8500,15 @@ translation=Усталяваныя плагіны супольнасці
 
 [plugins.sync.option-sync-community-plugin-data-desc]
 original=Sync installed community plugins (.js, .css, and manifest.json files) and their settings.
-translation=Сінхранізаваць устаноўленыя плагіны супольнасці (.js, .css, and manifest.json файлы) і іх налады.
+translation=Сінхранізаваць устаноўленыя плагіны супольнасці (файлы .js, .css і manifest.json) і іх налады.
 
 [plugins.sync.label-community-plugin-data-warning-title]
 original=Allow synced plugins to run on this device?
-translation=Дазволіць сінхранізаваным убудовам запускацца на гэтай прыладзе?
+translation=Дазволіць сінхранізаваным плагінам запускацца на гэтай прыладзе?
 
 [plugins.sync.label-community-plugin-data-warning-1]
 original=Obsidian Sync cannot verify the contents of plugins synced to this device, and they may differ from plugins published in the community directory.
-translation=Obsidian Sync не можа праверыць змесціва ўбудоў, сінхранізаваных з гэтай прыладай, і яны могуць адрознівацца ад плагінаў, апублікаваных у каталогу супольнасці.
+translation=Obsidian Sync не можа праверыць змесціва плагінаў, сінхранізаваных з гэтай прыладай, і яны могуць адрознівацца ад плагінаў, апублікаваных у каталогу супольнасці.
 
 [plugins.sync.label-community-plugin-data-warning-2]
 original=Only enable this if the vault and connected devices are trusted.
@@ -7912,7 +8516,7 @@ translation=Уключайце гэта толькі калі сховішча �
 
 [plugins.sync.button-confirm-community-plugin-data-warning]
 original=Yes, turn on plugin sync
-translation=Так, уключыць сінхранізацыю ўбудоў
+translation=Так, уключыць сінхранізацыю плагінаў
 
 [plugins.sync.label-sync-loading]
 original=Sync is still loading, please refresh this page later.
@@ -7948,7 +8552,7 @@ translation=На гэтым тыдні
 
 [plugins.sync.label-older]
 original=Older
-translation=Старэйшы
+translation=Раней
 
 [plugins.sync.label-last-sync]
 original=Last sync
@@ -7956,7 +8560,7 @@ translation=Апошняя сінхр.
 
 [plugins.sync.label-more]
 original={{count}} more
-translation={{count}} больш
+translation=Яшчэ {{count}}
 
 [plugins.sync.button-sign-up]
 original=Sign up
@@ -7987,8 +8591,8 @@ original=Remove from excluded list
 translation=Выдаліць са спісу выключаных
 
 [plugins.sync.label-setup-connection]
-original=Setup connection
-translation=Налады злучэння
+original=Set up connection
+translation=Наладзіць злучэнне
 
 [plugins.sync.label-connecting-to-vault]
 original=Connecting...
@@ -8011,7 +8615,7 @@ original=Start syncing
 translation=Пачаць сінхранізацыю
 
 [plugins.sync.label-confirm-merge-vault]
-original=Confirm Merge Vault
+original=Confirm merge vault
 translation=Пацвердзіць аб'яднанне сховішч
 
 [plugins.sync.msg-vault-has-notes]
@@ -8028,11 +8632,11 @@ translation=Калі ласка, абнавіце гэты параметр і �
 
 [plugins.sync.label-sharing-with-users]
 original=This remote vault is currently shared with the following people:
-translation=Зараз агульны доступ да гэтага знешняга сховішча ёсць у наступных людзей.
+translation=Зараз агульны доступ да гэтага аддаленага сховішча ёсць у наступных людзей.
 
 [plugins.sync.label-not-sharing]
 original=This remote vault is not currently shared with anyone.
-translation=Цяпер ні ў каго няма агульнага доступу да гэтага знешняга сховішча.
+translation=Цяпер ні ў каго няма агульнага доступу да гэтага аддаленага сховішча.
 
 [plugins.sync.label-vaults-shared-with-you]
 original=Vaults shared with you
@@ -8136,7 +8740,7 @@ translation=Пасля завяршэння абнаўлення вам трэб
 
 [plugins.sync.msg-migrate-confirmation]
 original=Migrating your vault may take some time. You will need to keep Obsidian active on this device to re-upload all your notes and attachments. It is best to do this on your primary device.
-translation=Міграцыя сховішча можа заняць некаторы час. Вам трэба будзе трымаць Obsidian актыўным на гэтай прыладзе, каб паўторна запампаваць усе нататкі і ўкладанні. Лепш за ўсё зрабіць гэта на асноўнай прыладзе.
+translation=Міграцыя сховішча можа заняць некаторы час. Вам трэба будзе трымаць Obsidian актыўным на гэтай прыладзе, каб паўторна запампаваць усе нататкі і далучэнні. Лепш за ўсё зрабіць гэта на асноўнай прыладзе.
 
 [plugins.sync.msg-proceed-prompt]
 original=Do you want to proceed?
@@ -8176,19 +8780,19 @@ translation=Дазваляе аднаўляць нядаўнія здымкі ф
 
 [plugins.file-recovery.action-open]
 original=Open local history
-translation=Адкрыць захаваныя здымкі
+translation=Адкрыць лакальную гісторыю
 
 [plugins.file-recovery.option-interval]
 original=Snapshot interval
 translation=Інтэрвал стварэння здымкаў
 
 [plugins.file-recovery.option-interval-description]
-original=Minimal interval in minutes between two snapshots.
+original=Minimum interval in minutes between two snapshots.
 translation=Мінімальны інтэрвал паміж стварэннем здымкаў у хвілінах.
 
 [plugins.file-recovery.option-keep]
 original=History length
-translation=Гісторыя захоўвання здымкаў
+translation=Працягласць гісторыі
 
 [plugins.file-recovery.option-keep-description]
 original=Number of days the snapshots are kept for.
@@ -8223,11 +8827,11 @@ original=Are you sure you want to delete all snapshots? Files inside your vault 
 translation=Вы ўпэўненыя, што жадаеце выдаліць усе здымкі? Звярніце ўвагу, што будуць выдалены толькі здымкі. Файлы ў вашым сховішчы не будуць закрануты.
 
 [plugins.file-recovery.msg-clear-complete]
-original=Local history cleared.
-translation=Здымкі выдалены.
+original=Snapshots cleared.
+translation=Здымкі ачышчаны.
 
 [plugins.file-recovery.label-no-history-found]
-original=Snapshots found.
+original=No snapshots found.
 translation=Здымкі не знойдзены.
 
 [plugins.file-recovery.placeholder-choose-file]
@@ -8236,7 +8840,7 @@ translation=Абраць файл...
 
 [plugins.file-recovery.label-select-file]
 original=Please select a file on the left to view snapshots.
-translation=Калі ласка, абярыце файл здымка злева для прагляду яго змесціва.
+translation=Калі ласка, абярыце файл злева, каб праглядзець здымкі.
 
 [plugins.note-composer.name]
 original=Note composer
@@ -8244,15 +8848,7 @@ translation=Кампаноўшчык нататак
 
 [plugins.note-composer.desc]
 original=Merge two notes or split one into two.
-translation=Аб'ядноўвайце, раздзяляйце і рэфармуйце нататкі.
-
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Пацвердзіць аб'яднанне файлаў
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Спытаць перад аб'яднаннем двух файлаў.
+translation=Аб'яднайце дзве нататкі або падзяліце адну на дзве.
 
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
@@ -8264,15 +8860,15 @@ translation=Што пакінуць на месцы выдзеленага тэ�
 
 [plugins.note-composer.option-choice-split-replacement-text-link]
 original=Link to new file
-translation=Звязаць з новым файлам
+translation=Спасылка на новы файл
 
 [plugins.note-composer.option-choice-split-replacement-text-embed]
 original=Embed new file
-translation=Укладанне новага файла
+translation=Убудаванне новага файла
 
 [plugins.note-composer.option-choice-split-replacement-text-none]
 original=None
-translation=Нiчога
+translation=Нічога
 
 [plugins.note-composer.option-template-file]
 original=Template file location
@@ -8287,8 +8883,8 @@ original=Merge current file with another file...
 translation=Аб'яднаць бягучы файл з іншым файлам...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Аб'яднаць увесь файл з...
+original=Merge file with...
+translation=Аб’яднаць файл з...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8902,65 @@ translation=аб'яднаць зверху
 original=Select file to merge into...
 translation=Абярыце файл для аб'яднання...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Аб'яднаць файл
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Аб’яднаць нататкі ({{count}})
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Вы ўпэўнены, што хочаце аб'яднаць "{{file}}" у "{{destination}}"? "{{file}}" будзе выдалены.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Аб’яднаць нататкі
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=Яшчэ {{count}} элемент будзе прапушчаны.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=Астатнія элементы ({{count}}) будуць прапушчаны.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Аб’яднанне спынілася на файле «{{file}}». У «{{destination}}» дададзена змесціва нататак: {{count}} з {{total}}.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Дадаць змесціва «{{source}}» у «{{destination}}»?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Дадаць у «{{destination}}» змесціва выбраных нататак ({{count}})?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Калі націснуць «Аб’яднаць», зыходная нататка будзе перамешчана ў сістэмную сметніцу.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Калі націснуць «Аб’яднаць», зыходныя нататкі будуць перамешчаны ў сістэмную сметніцу.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Калі націснуць «Аб’яднаць», зыходная нататка будзе перамешчана ў папку «.trash» у вашым сховішчы.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Калі націснуць «Аб’яднаць», зыходныя нататкі будуць перамешчаны ў папку «.trash» у вашым сховішчы.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Калі націснуць «Аб’яднаць», зыходная нататка будзе выдалена назаўсёды.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Калі націснуць «Аб’яднаць», зыходныя нататкі будуць выдалены назаўсёды.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Аб'яднаць
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=У новую нататку
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -8480,7 +9124,7 @@ translation=Ачысціць даныя
 
 [plugins.web-viewer.action-clear-data-cookies]
 original=Cookies
-translation=Cookies
+translation=Файлы cookie
 
 [plugins.web-viewer.action-clear-data-cookies-desc]
 original=May sign you out of websites.
@@ -8508,11 +9152,11 @@ translation=Новы праглядальнік вэб-старонак
 
 [plugins.web-viewer.label-fail-to-load]
 original=Unable to load site.
-translation=Unable to load that site.
+translation=Не ўдалося загрузіць сайт.
 
 [plugins.web-viewer.label-fail-to-load-desc]
 original=Make sure you have the correct address.
-translation=Please make sure you have the correct address.
+translation=Праверце, ці правільны адрас.
 
 [plugins.web-viewer.action-reader-view]
 original=Reader view
@@ -8551,7 +9195,7 @@ original=Saved page folder
 translation=Папка для захаваных старонак
 
 [plugins.web-viewer.option-saved-markdown-desc]
-original=Websites saved as markdown will be placed here.
+original=Websites saved as Markdown will be placed here.
 translation=Вэб-сайты, захаваныя як Markdown, будуць змешчаны сюды.
 
 [plugins.web-viewer.option-search-engine]
@@ -8604,7 +9248,7 @@ translation=Ачысціць даныя праглядальніка вэб-ст
 
 [plugins.web-viewer.msg-error-extracting-content]
 original=Unexpected error extracting content.
-translation=Unexected error extracting content.
+translation=Нечаканая памылка пры атрыманні змесціва.
 
 [plugins.web-viewer.msg-error-finding-content]
 original=Unable to find content to extract.
@@ -8720,15 +9364,15 @@ translation=Выраўнаваць па вертыкалі
 
 [plugins.canvas.action-arrange-horizontally]
 original=Arrange in a row
-translation=Расстаўце ў рад
+translation=Упарадкаваць у рад
 
 [plugins.canvas.action-arrange-vertically]
 original=Arrange in a column
-translation=Размесціце ў калоне
+translation=Упарадкаваць у слупок
 
 [plugins.canvas.action-arrange-grid]
 original=Arrange in a grid
-translation=Упарадкаваньне ў сетцы
+translation=Упарадкаваць па сетцы
 
 [plugins.canvas.action-export-png]
 original=Export as image
@@ -8772,7 +9416,7 @@ translation=Разліковыя памеры відарыса: {{dimensions}}
 
 [plugins.canvas.label-distribute]
 original=Distribute
-translation=Выраўнаваць
+translation=Размеркаваць
 
 [plugins.canvas.label-justify]
 original=Justify
@@ -8800,11 +9444,11 @@ translation=Блок не знойдзены
 
 [plugins.canvas.option-wheel-behavior]
 original=Default mouse wheel behavior
-translation=Прадвызначаны паводзіны колца мышы
+translation=Прадвызначаныя паводзіны колца мышы
 
 [plugins.canvas.option-mod-drag-behavior]
 original=Default {{key}} behavior
-translation=Прадвызначаны паводзіны {{key}}
+translation=Прадвызначаныя паводзіны {{key}}
 
 [plugins.canvas.option-show-menu]
 original=Show menu
@@ -8844,11 +9488,11 @@ translation=Прывязаць да аб'ектаў
 
 [plugins.canvas.option-snap-to-objects-desc]
 original=Snap cards to nearby objects when moving and resizing.
-translation=Прымацоўвае карты да бліжэйшых аб'ектаў пры перамяшчэнні і змене памеру.
+translation=Прымацоўвае карткі да бліжэйшых аб'ектаў пры перамяшчэнні і змене памеру.
 
 [plugins.canvas.option-zoom-breakpoint]
 original=Zoom threshold for hiding card content
-translation=Парог маштабавання для ўтойвання змесціва карты
+translation=Парог маштабавання для ўтойвання змесціва карткі
 
 [plugins.canvas.option-zoom-breakpoint-desc]
 original=Lower values will increase performance but hide card content sooner when zooming out.
@@ -8896,7 +9540,7 @@ translation=Вобласць прагляду
 
 [plugins.canvas.option-background-cover]
 original=Cover
-translation=Расцягнуць
+translation=Запоўніць
 
 [plugins.canvas.option-background-ratio]
 original=Keep aspect ratio
@@ -8909,10 +9553,6 @@ translation=Паўтарэнне
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Новае палатно
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Дубляваць
 
 [plugins.canvas.action-remove]
 original=Remove
@@ -8952,7 +9592,7 @@ translation=Перазагрузіць старонку
 
 [plugins.canvas.action-follow-connection]
 original=Follow connection
-translation=Сачыце за злучэннем
+translation=Перайсці па злучэнні
 
 [plugins.canvas.command-create-new-canvas]
 original=Create new canvas
@@ -8964,7 +9604,7 @@ translation=Канвертаваць у файл...
 
 [plugins.canvas.prompt-to-narrow]
 original=Type to find file, heading, or block
-translation=Увядзіце імя блока
+translation=Увядзіце тэкст для пошуку файла, загалоўка або блока
 
 [plugins.canvas.label-enter-url]
 original=Enter URL
@@ -9004,15 +9644,15 @@ translation=Толькі для чытання
 
 [plugins.canvas.label-disable-readonly]
 original=Disable read-only
-translation=Адключыць толькі для чытання
+translation=Адключыць рэжым «Толькі для чытання»
 
 [plugins.canvas.label-pan]
 original=Pan
-translation=Захоп
+translation=Перасоўванне
 
 [plugins.canvas.label-pan-horizontal]
 original=Pan horizontally
-translation=Захоп гарызантальна
+translation=Перасоўванне па гарызанталі
 
 [plugins.canvas.label-zoom]
 original=Zoom
@@ -9052,19 +9692,19 @@ translation=Націсніце і ўтрымлівайце, каб дадаць 
 
 [plugins.canvas.label-drag-pan]
 original=Drag to pan
-translation=Перацягнуць, каб захапіць
+translation=Перацягванне для перасоўвання
 
 [plugins.canvas.label-pinch-zoom]
 original=Pinch to zoom
-translation=Каб павялічыць, развядзіце пальцамі
+translation=Звядзіце або развядзіце пальцы для маштабавання
 
 [plugins.canvas.label-space-drag-pan]
 original=Space + Drag to pan
-translation=Прабел + перацягванне для пазіцыянавання
+translation=Прабел + перацягванне для перасоўвання
 
 [plugins.canvas.label-scroll-to-zoom]
 original=Scroll to zoom
-translation=Пракруціце, для маштабавання
+translation=Пракруціце для маштабавання
 
 [plugins.canvas.label-untitled-group]
 original=Untitled group
@@ -9104,19 +9744,19 @@ translation=Немагчыма экспартаваць пустое палат�
 
 [plugins.canvas.msg-updating-links]
 original=Canvas detected file renames affecting {{count}} canvas file, updating...
-translation=Canvas выявіў перайменаванні файлаў, якія закранаюць {{count}} файл Canvas, абнаўленне...
+translation=Выяўлены перайменаванні файлаў, якія закранаюць {{count}} файл палатна, абнаўленне...
 
 [plugins.canvas.msg-updating-links_plural]
 original=Canvas detected file renames affecting {{count}} canvas files, updating...
-translation=Canvas выявіў перайменаванні файлаў, якія закранаюць {{count}} файлаў Canvas, абнаўленне...
+translation=Выяўлены перайменаванні файлаў, якія закранаюць {{count}} файлаў палатна, абнаўленне...
 
 [plugins.canvas.msg-updated-links]
 original=Canvas updated {{count}} embed card
-translation=Canvas абнавіў {{count}} убудаваную картку
+translation=На палатне абноўлена {{count}} убудаваная картка
 
 [plugins.canvas.msg-updated-links_plural]
 original=Canvas updated {{count}} embed cards
-translation=Canvas абнавіў {{count}} убудаваных картак
+translation=На палатне абноўлена {{count}} убудаваных картак
 
 [plugins.bases.name]
 original=Bases
@@ -9124,7 +9764,7 @@ translation=Базы
 
 [plugins.bases.desc]
 original=Create custom views that let you edit, sort, and filter files using their properties.
-translation=Create bases by querying note properties.
+translation=Стварайце ўласныя прагляды, у якіх можна рэдагаваць, сартаваць і фільтраваць файлы паводле іх уласцівасцей.
 
 [plugins.bases.action-new-base]
 original=New base
@@ -9132,7 +9772,7 @@ translation=Новая база
 
 [plugins.bases.action-add-property]
 original=Add "{{name}}" property
-translation=Add property
+translation=Дадаць уласцівасць "{{name}}"
 
 [plugins.bases.action-add-summary]
 original=Add "{{name}}" summary
@@ -9188,7 +9828,7 @@ translation=Капіраваць табліцу ў буфер абмену
 
 [plugins.bases.command-change-view]
 original=Switch view...
-translation=Change view
+translation=Пераключыць прагляд...
 
 [plugins.bases.command-add-view]
 original=Add view
@@ -9236,11 +9876,11 @@ translation=Гэты прагляд
 
 [plugins.bases.action-move-to-all-views]
 original=Move to all views
-translation=Перамясціць ва ўсе выгляды
+translation=Перамясціць ва ўсе прагляды
 
 [plugins.bases.action-move-to-this-view]
 original=Move to this view
-translation=Перамясціць у гэты выгляд
+translation=Перамясціць у гэты прагляд
 
 [plugins.bases.placeholder-search-property]
 original=Find or create...
@@ -9380,7 +10020,7 @@ translation=файл
 
 [plugins.bases.label-file-prop-name]
 original=file name
-translation=name
+translation=назва файла
 
 [plugins.bases.label-file-prop-base-name]
 original=file base name
@@ -9392,7 +10032,7 @@ translation=поўная назва файла
 
 [plugins.bases.label-file-prop-path]
 original=file path
-translation=path
+translation=шлях да файла
 
 [plugins.bases.label-file-prop-folder]
 original=folder
@@ -9400,7 +10040,7 @@ translation=папка
 
 [plugins.bases.label-file-prop-ext]
 original=file extension
-translation=extension
+translation=пашырэнне файла
 
 [plugins.bases.label-file-prop-ctime]
 original=created time
@@ -9520,7 +10160,7 @@ translation=Няправільная канфігурацыя ўласцівас
 
 [plugins.bases.msg-error-register-view]
 original=Unable to add new Bases view "{{ viewId }}". A view with this ID already exists.
-translation=Unable to add new Bases view "{{ viewID }}". A view with this ID already exists.
+translation=Не ўдалося дадаць новы прагляд Bases "{{ viewId }}". Прагляд з такім ID ужо існуе.
 
 [plugins.bases.msg-error-unable-to-parse]
 original=Unable to parse your base file:
@@ -9532,7 +10172,7 @@ translation=Прагляд "{{ view }}" не знойдзены
 
 [plugins.bases.msg-error-unknown-view-type]
 original=Unknown view type: {{ viewtype }}
-translation=Base configured with an unknown view type: {{ viewtype }}
+translation=Невядомы тып прагляду: {{ viewtype }}
 
 [plugins.bases.msg-error-unknown-property-type]
 original=Unknown property type: {{ type }}
@@ -9559,7 +10199,7 @@ original="{{ conjunction }}" filter must be an array
 translation=Фільтр "{{ conjunction }}" павінен быць масівам
 
 [plugins.bases.msg-error-filter-allowed-keys]
-original="filters" may only have one of an "and", "or", or "not" keys.
+original="filters" may only have one of the keys "and", "or", or "not".
 translation="filters" можа мець толькі адзін з ключоў: "and", "or" або "not".
 
 [plugins.bases.msg-error-filter-failed-to-evaluate]
@@ -9575,7 +10215,7 @@ original=Failed to compute value of property "{{ key }}": {{ message }}
 translation=Не ўдалося вылічыць значэнне ўласцівасці "{{ key }}": {{ message }}
 
 [plugins.bases.msg-error-invalid-query-format]
-original=Query is an invalid format. It should be a YAML object.
+original=Query has an invalid format. It should be a YAML object.
 translation=Запыт мае некарэктны фармат. Ён павінен быць YAML-аб’ектам.
 
 [plugins.bases.msg-error-view-invalid-format]
@@ -9584,23 +10224,23 @@ translation=Элементы "view" павінны быць YAML-аб’екта
 
 [plugins.bases.msg-error-view-name-invalid]
 original=Missing or invalid "name" in view {{ index }}
-translation=Адсутнічае або некарэктны "name" у view {{ index }}
+translation=Адсутнічае або некарэктны "name" у праглядзе {{ index }}
 
 [plugins.bases.msg-error-view-missing-required-key]
 original="{{ key }}" is required in view "{{ viewName }}"
-translation="{{ key }}" патрабуецца ў view "{{ viewName }}"
+translation="{{ key }}" патрабуецца ў праглядзе "{{ viewName }}"
 
 [plugins.bases.msg-error-view-incorrect-type]
 original="{{ key }}" must be a {{ type }} in view "{{ viewName }}"
-translation="{{ key }}" павінна быць тыпу {{ type }} у view "{{ viewName }}"
+translation="{{ key }}" павінна быць тыпу {{ type }} у праглядзе "{{ viewName }}"
 
 [plugins.bases.msg-error-view-incorrect-value-type]
 original="{{ key }}" values must all be of type {{ type }} in view "{{ viewName }}"
-translation=Усе значэнні "{{ key }}" павінны быць тыпу {{ type }} у view "{{ viewName }}"
+translation=Усе значэнні "{{ key }}" павінны быць тыпу {{ type }} у праглядзе "{{ viewName }}"
 
 [plugins.bases.msg-error-view-parsing-filters]
 original=Unable to parse filters in view "{{ viewName }}": {{ message }}
-translation=Немагчыма разабраць filters у view "{{ viewName }}": {{ message }}
+translation=Немагчыма разабраць фільтры ў праглядзе "{{ viewName }}": {{ message }}
 
 [plugins.bases.msg-error-infinite-loop]
 original=Infinite loop detected in formula
@@ -9832,11 +10472,11 @@ translation=Памылка тыпу ў "{{ function }}", параметр "{{ pa
 
 [formulas.msg-error-invalid-array-access]
 original=Cannot access index "{{ index }}" of non-array value
-translation=Cannot access index {{ index }} of non-array value
+translation=Немагчыма атрымаць элемент з індэксам "{{ index }}" у значэнні, якое не з'яўляецца масівам
 
 [formulas.msg-error-invalid-object-access]
 original=Cannot find "{{ index }}" on type {{ type }}
-translation=Cannot find {{ index }} on type {{ type }}
+translation=Не ўдалося знайсці "{{ index }}" у тыпе {{ type }}
 
 [pdf.action-highlight-all]
 original=Highlight all
@@ -9860,11 +10500,11 @@ translation=Змест
 
 [pdf.action-reveal-in-outline]
 original=Reveal page in table of contents
-translation=Паказваць нумар старонкі ў змесце
+translation=Паказаць старонку ў змесце
 
 [pdf.action-toggle-sidebar]
 original=Toggle sidebar
-translation=Пераключыць бачнасць бакавой паліцы
+translation=Пераключыць бачнасць бакавой панэлі
 
 [pdf.action-previous-page]
 original=Previous page
@@ -9904,7 +10544,7 @@ translation=Скапіяваць спасылку да анатацыі
 
 [pdf.action-copy-section-link]
 original=Copy link to section
-translation=Скапіяваць спасылку да падзелу
+translation=Скапіяваць спасылку да раздзела
 
 [pdf.action-copy-section-link-title]
 original=Copy link to “{{title}}”
@@ -10040,7 +10680,7 @@ translation=Лік
 
 [properties.types.option-checkbox]
 original=Checkbox
-translation=Птушка
+translation=Сцяжок
 
 [properties.value-suggestion.key-link-note]
 original=Type [[
@@ -10092,11 +10732,11 @@ translation=Няправільныя ўласцівасці
 
 [properties.label-show-source]
 original=Show source
-translation=Паказаць крыніцу
+translation=Паказаць зыходны код
 
 [properties.label-invalid-yaml-marker]
 original=Syntax error. Your frontmatter is invalid.
-translation=Памылка ў сінтаксісе ўласцівасцей. Загаловак Yaml няверны.
+translation=Памылка ў сінтаксісе ўласцівасцей. Загаловак YAML няправільны.
 
 [properties.label-add-property-button]
 original=Add property
@@ -10174,6 +10814,10 @@ translation=Выдаліць радок
 original=Delete column
 translation=Выдаліць слупок
 
+[table.action-delete-table]
+original=Delete table
+translation=Выдаліць табліцу
+
 [table.action-align-left]
 original=Align left
 translation=Выраўнаваць па левым краі
@@ -10185,6 +10829,10 @@ translation=Выраўнаваць па цэнтры
 [table.action-align-right]
 original=Align right
 translation=Выраўнаваць па правым краі
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Скінуць выраўноўванне слупка
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10208,15 +10856,19 @@ translation=Табліца: {{command}}
 
 [callout.option-type]
 original=Callout type
-translation=Тып выноснага блока
+translation=Тып вынаскі
+
+[callout.type.note]
+original=Note
+translation=Нататка
+
+[callout.type.summary]
+original=Summary
+translation=Рэзюмэ
 
 [callout.type.info]
 original=Info
 translation=Звесткі
-
-[callout.type.important]
-original=Important
-translation=Важнае
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10885,14 @@ translation=Пытанне
 [callout.type.warning]
 original=Warning
 translation=Папярэджанне
+
+[callout.type.failure]
+original=Failure
+translation=Збой
+
+[callout.type.danger]
+original=Danger
+translation=Небяспека
 
 [callout.type.quote]
 original=Quote
@@ -10252,7 +10912,7 @@ translation=Іншыя...
 
 [callout.option-other-placeholder]
 original=Callout type...
-translation=Увядзіце тып выноснага блока...
+translation=Увядзіце тып вынаскі...
 
 [nouns.count]
 original={{count}}
@@ -10364,11 +11024,11 @@ translation=Актыўных: {{count}}
 
 [nouns.snippet-active-with-count]
 original={{count}} snippet
-translation={{count}} фрагмент
+translation={{count}} сніпет
 
 [nouns.snippet-active-with-count_plural]
 original={{count}} snippets
-translation={{count}} фрагментаў
+translation={{count}} сніпетаў
 
 [nouns.theme-with-count]
 original={{count}} theme
@@ -10391,7 +11051,7 @@ original=Copy
 translation=Капіраваць
 
 [main.button-open-link]
-original=Open Link
+original=Open link
 translation=Адкрыць спасылку
 
 [main.button-open-file]
@@ -10399,7 +11059,7 @@ original=Open this file
 translation=Адкрыць гэты файл
 
 [main.button-run-file]
-original=Run File
+original=Run file
 translation=Запусціць файл
 
 [main.external-link-title]
@@ -10471,7 +11131,7 @@ original=Unable to find a vault for the URL {{url}}
 translation=Не ўдалося знайсці сховішча для URL {{url}}
 
 [main.vault-in-install-folder-message]
-original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates
+original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates.
 translation=Сховішчы нельга захоўваць у папцы ўсталявання Obsidian, бо яна ачышчаецца пры абнаўленні Obsidian
 
 [main.vault-in-install-folder-title]

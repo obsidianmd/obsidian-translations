@@ -30,6 +30,26 @@ translation=esim. kansio/muistiinpano
 original=No file selected
 translation=Tiedostoa ei ole valittu
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Kansiota ei ole valittu
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Luo kansio ”{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Kansiota ”{{path}}” ei voitu luoda.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Kansion nimi ei voi alkaa pisteellä.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Kansion nimessä ei saa olla mitään seuraavista merkeistä: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Tämän asetuksen vaihtaminen vaatii ohjelman uudelleenkäynnistyksen.
@@ -107,7 +127,7 @@ original=Inline title
 translation=Otsikko asiakirjassa
 
 [setting.editor.option-show-inline-title-description]
-original=Display the filename as an editable title inline with the file contents.
+original=Display the file name as an editable title inline with the file contents.
 translation=Näyttää tiedostonimen muokattavana otsikkona tiedoston sisällön yhteydessä.
 
 [setting.editor.option-readable-line-length]
@@ -164,7 +184,7 @@ translation=Parittaa merkit automaattisesti lihavointia, kursivointia, koodia, y
 
 [setting.editor.option-smart-indent-lists]
 original=Smart lists
-translation=Älykkäät sisennykset
+translation=Älykkäät luettelot
 
 [setting.editor.option-smart-indent-lists-description]
 original=Automatically set indentation and place list items correctly.
@@ -195,12 +215,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=Oletusnäkymä, jossa uusi Markdown-välilehti avataan.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Muokkausnäkymä
+original=Edit
+translation=Muokkaus
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Lukunäkymä
+original=Read
+translation=Luku
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Lähdekoodi
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +233,6 @@ translation=Vaihda uusiin välilehtiin aina välittömästi
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Kun avaat linkin uudessa välilehdessä, vaihtaa siihen välittömästi.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Oletusmuokkaustila
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=Oletusmuokkaustila, jossa uusi paneeli aluksi on.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Lähdekooditila
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Visuaalinen muokkaus
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -244,7 +252,7 @@ translation=Näyttää pystysuorat yhteysviivat luettelon sarakkeiden välissä.
 
 [setting.editor.option-use-tabs]
 original=Indent using tabs
-translation=Käytä sarkaimia
+translation=Sisennä sarkaimilla
 
 [setting.editor.option-use-tabs-description]
 original=Use tabs to indent by pressing the “Tab” key. Turn this off to indent using 4 spaces.
@@ -264,15 +272,15 @@ translation=Oikealta vasemmalle (RTL)
 
 [setting.editor.option-rtl-description]
 original=Sets the default text direction of notes to right-to-left.
-translation=Asettaa muistiinpanojen tekstin suunnan näyttämään oikealta vasemmalle.
+translation=Asettaa muistiinpanojen tekstin oletussuunnaksi oikealta vasemmalle.
 
 [setting.editor.option-auto-convert-html]
 original=Convert pasted HTML to Markdown
-translation=Muunna HTML automaattisesti
+translation=Muunna liitetty HTML Markdowniksi
 
 [setting.editor.option-auto-convert-html-description]
-original=Automatically convert HTML to Markdown when pasting and drag-and-drop from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
-translation=Muuntaa HTML:n automaattisesti Markdowniksi, kun liität verkkosivuilta. Pikanäppäin Ctrl/Cmd+Shift+V liittää muuntamatta.
+original=Automatically convert HTML to Markdown when pasting or dragging from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
+translation=Muuntaa HTML:n automaattisesti Markdowniksi, kun liität tai raahaat sisältöä verkkosivuilta. Pikanäppäin Ctrl/Cmd+Shift+V liittää muuntamatta.
 
 [setting.editor.option-vim-key-bindings]
 original=Vim key bindings
@@ -280,7 +288,7 @@ translation=Vim-näppäinyhdistelmät
 
 [setting.editor.option-vim-key-bindings-description]
 original=Use Vim key bindings when editing.
-translation=Sallii Vim-näppäinyhdistelmien käytön lähdekoodimuokkaimessa.
+translation=Sallii Vim-näppäinyhdistelmien käytön muokattaessa.
 
 [setting.editor.option-vim-key-bindings-mobile]
 original=On mobile devices, this setting is per-device and is not synchronized through the config file.
@@ -458,6 +466,18 @@ translation=Kansio, mihin uudet muistiinpanot luodaan
 original=Newly created notes will appear in this folder.
 translation=Luodut muistiinpanot näkyvät tässä kansiossa.
 
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Uusien muistiinpanojen oletusmalline
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Mallinetta käytetään aina, kun luot tyhjän muistiinpanon, esimerkiksi Uusi muistiinpano -komennolla, tiedostoselaimessa, valkotaululla tai avaamalla linkin muistiinpanoon, jota ei vielä ole. Päivän muistiinpanot ja yksilölliset muistiinpanot käyttävät omia mallineitaan.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Mallinetiedostoa ”{{template}}” ei löytynyt.
+
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
 translation=Käytä [[wikilinkkejä]]
@@ -468,10 +488,10 @@ translation=Generoi wikilinkit automaattisesti [[linkeille]] ja ![[kuville]] Mar
 
 [setting.file.option-show-unsupported-files]
 original=Show all file types
-translation=Tunnista kaikki tiedostopäätteet
+translation=Näytä kaikki tiedostotyypit
 
 [setting.file.option-show-unsupported-files-description]
-original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File Explorer and Quick Switcher.
+original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in the file explorer and Quick switcher.
 translation=Näyttää tiedostot millä tahansa päätteellä, vaikka Obsidian ei voisi avata niitä itse. Tämän avulla voit luoda niihin linkkejä sekä nähdä ne tiedostoselaimessa ja pikavaihtimessa.
 
 [setting.file.option-links]
@@ -492,11 +512,11 @@ translation=Lyhyin polku, kun mahdollista
 
 [setting.file.option-choice-relative-path]
 original=Path from current file
-translation=Suhteellinen polku tiedostoon
+translation=Polku nykyisestä tiedostosta
 
 [setting.file.option-choice-absolute-path]
 original=Path from vault folder
-translation=Absoluuttinen polku holvissa
+translation=Polku holvin juurikansiosta
 
 [setting.file.option-new-attachment-location]
 original=Default location for new attachments
@@ -520,7 +540,7 @@ translation=Liitekansion polku
 
 [setting.file.option-attachment-folder-path-description]
 original=Place newly created attachment files, such as images created via drag-and-drop or audio recordings, in this folder.
-translation=Täällä näkyy luodut liitetiedostot, kuten raahaamalla ja pudottamalla luodut kuvat sekä äänitteet.
+translation=Uudet liitetiedostot, kuten raahaamalla ja pudottamalla luodut kuvat sekä äänitteet, sijoitetaan tähän kansioon.
 
 [setting.file.option-attachment-subfolder-path]
 original=Subfolder name
@@ -535,7 +555,7 @@ original=Excluded files
 translation=Pois jätettävät tiedostot
 
 [setting.file.option-excluded-files-desc]
-original=Excluded files will be hidden in Search, Graph View, and Unlinked Mentions, less noticeable in Quick Switcher and link suggestions.
+original=Excluded files will be hidden in Search, Graph view, and Unlinked mentions, and less noticeable in Quick switcher and link suggestions.
 translation=Pois jätettävät tiedostot ovat joko piilotettuja tai vähemmän esillä eri paikoissa, kuten pikavaihtimessa, linkkiehdotuksissa, haussa ja verkkonäkymässä.
 
 [setting.file.label-add-excluded-filter]
@@ -656,7 +676,7 @@ translation=Tasalevyinen kirjasin
 
 [setting.appearance.option-monospace-font-description]
 original=Set font for places like code blocks and frontmatter.
-translation=Aseta kirjasin tasalevyiselle sisällölle, kuten koodilohkoille ja alkulehdille.
+translation=Aseta kirjasin tasalevyiselle sisällölle, kuten koodilohkoille ja metatiedoille.
 
 [setting.appearance.label-font-count]
 original={{count}} font
@@ -749,6 +769,18 @@ translation=Natiivivalikot
 [setting.appearance.option-native-menus-desc]
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Sovelluksen valikot tulevat käyttöjärjestelmältä, jolloin teemat eivät vaikuta niihin.
+
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Natiivi käyttöliittymä
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Käytä iOS:n painikkeita, valikoita ja hakukenttiä. Teema ei vaikuta niiden ulkoasuun.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Käytä Androidin palkkeja, valikoita ja valintaikkunoita teemasi väreillä.
 
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
@@ -848,7 +880,7 @@ translation=Valitse mukautettu kuvake
 
 [setting.appearance.option-configure-ribbon]
 original=Ribbon menu configuration
-translation=Nauhavalikko
+translation=Nauhavalikon asetukset
 
 [setting.appearance.option-configure-ribbon-desc]
 original=Configure what commands appear in the ribbon menu.
@@ -860,7 +892,7 @@ translation=Nauhavalikon pikavalinta
 
 [setting.appearance.option-mobile-quick-ribbon-item-desc]
 original=Choose the behavior of tapping the ribbon button in the navigation menu. By default, this will open a menu showing all your ribbon items.
-translation=Valitse, mitä tapahtuu, kun siirtymisvalikon nauhavalikon nappia painetaan. Oletuksena tämä avaa valikon kaikista nauhavalikon vaihtoehdoista.
+translation=Valitse, mitä tapahtuu, kun navigointivalikon nauhavalikon nappia painetaan. Oletuksena tämä avaa valikon kaikista nauhavalikon vaihtoehdoista.
 
 [setting.appearance.option-mobile-quick-ribbon-default]
 original=Open ribbon menu
@@ -872,7 +904,7 @@ translation=Määritä
 
 [setting.appearance.option-show-ribbon]
 original=Show ribbon
-translation=Näytä valintanauha
+translation=Näytä nauhavalikko
 
 [setting.appearance.option-show-ribbon-desc]
 original=Display vertical toolbar on the side of the window.
@@ -958,9 +990,9 @@ translation=Avaa asetukset omassa ikkunassaan sovellukseen upottamisen sijaan.
 original=Interface
 translation=Käyttöliittymä
 
-[setting.interface.option-mobile]
-original=Mobile
-translation=Mobiili
+[setting.interface.option-controls]
+original=Controls
+translation=Ohjaimet
 
 [setting.interface.option-advanced]
 original=Advanced
@@ -1013,6 +1045,14 @@ translation=Asetettu
 [setting.hotkeys.label-show-user-assigned]
 original=Assigned by me
 translation=Minun asettamani
+
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Suodata
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Suodata pikanäppäimen mukaan
 
 [setting.hotkeys.label-no-results-found]
 original=No results found.
@@ -1124,7 +1164,7 @@ translation=Lisää sala-avain...
 
 [setting.keychain.button-link]
 original=Link...
-translation=Linkki...
+translation=Linkitä...
 
 [setting.keychain.msg-secrets-not-encrypted]
 original=Secrets are stored without encryption because no secret store is available on this system.
@@ -1144,7 +1184,7 @@ translation=Salaus ei käytettävissä
 
 [setting.keychain.msg-encryption-provided-by-o-s]
 original=Encryption is provided by your operating system's secret store. Without a secret store, your secrets will be stored without encryption.
-translation=Salaus tarjotaan käyttöjärjestelmäsi salaisuussäilön kautta. Jos sellaista ei ole saatavilla, salaisuutesi tallennetaan ilman salausta.
+translation=Salaus tarjotaan käyttöjärjestelmäsi salaisuussäilön kautta. Jos sellaista ei ole saatavilla, sala-avaimesi tallennetaan ilman salausta.
 
 [setting.keychain.msg-linux-secret-stores]
 original=On Linux, supported secret stores include:
@@ -1152,15 +1192,11 @@ translation=Linuxissa tuettuja salaisuussäilöjä ovat:
 
 [setting.about.name]
 original=General
-translation=Tietoja
+translation=Yleiset
 
 [setting.about.label-commercial-license]
 original=Commercial license
 translation=Kaupallinen lisenssi
-
-[setting.about.label-license-key]
-original=License key
-translation=Lisenssiavain
 
 [setting.about.license-key-placeholder]
 original=Your license key...
@@ -1196,7 +1232,7 @@ translation=Obsidian tarvitsee merkittävän asennusohjelman päivityksen tukeak
 
 [setting.about.label-new-version-ready]
 original=A new version is ready to be installed. 
-translation=Uusi versio on valmis ladattavaksi. 
+translation=Uusi versio on valmis asennettavaksi. 
 
 [setting.about.label-disabled-updates]
 original=Updates are disabled.
@@ -1236,7 +1272,7 @@ translation=Komentoliittymä
 
 [setting.about.option-cli-description]
 original=Allow interactions with Obsidian from the command line.
-translation=Sallii Obsidian-sovelluksen käyttäminen komentoliittymästä.
+translation=Sallii Obsidian-sovelluksen käyttämisen komentoliittymästä.
 
 [setting.about.option-register-path]
 original=Set up CLI to work in the terminal
@@ -1244,7 +1280,7 @@ translation=Ota komentoliittymä käyttöön päätteessäsi
 
 [setting.about.option-register-path-description]
 original=Register "obsidian" in PATH to enable accessing the "obsidian" command anywhere from your terminal.
-translation=Rekisteröi "obsidian" PATH-muuttujaan, jotta voisit käyttää "obsidian"-komentoa päätteestä koska tahansa.
+translation=Rekisteröi "obsidian" PATH-muuttujaan, jotta voit käyttää "obsidian"-komentoa päätteessä missä tahansa kansiossa.
 
 [setting.about.button-register]
 original=Register
@@ -1269,6 +1305,50 @@ translation=Kieli
 [setting.about.option-language-description]
 original=Change the display language.
 translation=Vaihtaa näyttökieltä.
+
+[setting.about.option-date-format]
+original=Date format
+translation=Päivämäärän muoto
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Valitse, miten päivämäärät näytetään sovelluksessa.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Oletus (alueasetusten mukaan)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Viikon ensimmäinen päivä
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Valitse, mistä päivästä viikko alkaa kalentereissa.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Oletus ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=24 tunnin kello
+
+[setting.about.option-digits]
+original=Digits
+translation=Numeromerkit
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Valitse, mitä numeromerkkejä käytetään päivän muistiinpanojen nimissä, mallineissa ja muissa muotoilluissa päivämäärissä.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Oletus ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Muodot
 
 [setting.about.option-insider-build]
 original=Receive early access versions
@@ -1304,7 +1384,7 @@ translation=Käytä muuta määrityskansiota kuin oletuskansiota. Sen täytyy al
 
 [setting.about.option-config-location-warning]
 original=Config location must be a valid folder name that starts with a dot.
-translation=Määrityksien sijainti tulee olla kelvollinen kansion nimi, joka alkaa pisteellä.
+translation=Määrityksien sijainnin tulee olla kelvollinen kansion nimi, joka alkaa pisteellä.
 
 [setting.about.label-license]
 original=License
@@ -1325,6 +1405,10 @@ translation=Tarkistetaan...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Lisenssi on virheellinen: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Lisenssin vahvistaminen epäonnistui: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1359,7 +1443,7 @@ original=Your account
 translation=Käyttäjätilisi
 
 [setting.account.option-your-account-desc]
-original=You're currently signed in as {{name}} ({{email}}).
+original=You're currently logged in as {{name}} ({{email}}).
 translation=Olet kirjautunut tilille {{name}} ({{email}}).
 
 [setting.account.option-your-account-desc-no-login]
@@ -1442,6 +1526,10 @@ translation=Salasana ei voi olla tyhjä.
 original=Login failed, please double check your email and password.
 translation=Kirjautuminen epäonnistui. Tarkista sähköpostiosoitteesi ja salasanasi.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Kirjaudutaan sisään...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Rekisteröinti epäonnistui
@@ -1466,6 +1554,46 @@ translation=Kaksivaiheisen todennuksen koodissa pitää olla kuusi numeroa.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Kaksivaiheisen todennuksen koodi on väärin. Tarkista todennussovelluksesi uudelleen.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Poistettu käytöstä organisaatiosi käytännön mukaisesti.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Organisaatiosi käytäntö edellyttää tätä.
+
+[setting.policy.label-required]
+original=Required
+translation=Pakollinen
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Estetty
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Organisaatiosi käytäntö ei salli lisäosaa ”{{name}}”.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Lisäosan ”{{name}}” versio {{version}} vaatii uudemman Obsidian-version.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Organisaatiosi käytäntö ei salli tätä.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Lisäosaa ”{{name}}” hallitaan organisaatiosi käytännön mukaisesti.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Lisäosaa ”{{name}}” ei voi ottaa käyttöön, ennen kuin organisaatiosi kopio siitä on saatavilla. Valitse ”Näytä virheenkorjaustiedot”, niin näet lisätietoja.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Organisaatiosi kopiossa tästä lisäosasta on ongelma. Katso lisätietoja kohdasta {{debugInfo}}.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Lisäosalista
@@ -1476,19 +1604,11 @@ translation=Etsi sisäänrakennettuja lisäosia
 
 [setting.core-plugin.option-search-plugin-description]
 original=Filter plugins by name or description.
-translation=Suodata lisäosia nimen tai kuvauksen perustella.
+translation=Suodata lisäosia nimen tai kuvauksen perusteella.
 
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Hae lisäosia...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Poistettu käytöstä organisaatiosi käytännön mukaisesti.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Organisaatiosi käytäntö edellyttää tätä.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1556,7 +1676,7 @@ translation=Avoin lähdekoodi
 
 [setting.third-party-plugin.label-open-source-desc]
 original=Most plugins are open source on GitHub, so you can inspect the code yourself.
-translation=Suurin osa lisäosista ovat avointa lähdekoodia GitHubissa, joten voit tarkastella koodia itsekin.
+translation=Suurin osa lisäosista on avointa lähdekoodia GitHubissa, joten voit tarkastella koodia itsekin.
 
 [setting.third-party-plugin.label-peer-audit]
 original=Peer audit
@@ -1607,7 +1727,7 @@ original=Enabled plugins
 translation=Käytössä olevat lisäosat
 
 [setting.third-party-plugin.desc-enabled-plugins-debug]
-original=These plugins will be enabled when leaving Restricted Mode.
+original=These plugins will be enabled when leaving Restricted mode.
 translation=Nämä lisäosat otetaan käyttöön, kun poistut rajoitetusta tilasta.
 
 [setting.third-party-plugin.label-trust-author]
@@ -1623,7 +1743,7 @@ original=If you obtained this vault from someone else, please note that plugins 
 translation=Jos sait tämän holvin joltain muulta, huomaa että tuntemattomasta lähteestä tulevat lisäosat voivat aiheuttaa tietoturvariskejä.
 
 [setting.third-party-plugin.label-trust-author-description-3]
-original=If you do not fully trust the author of this vault, we recommend staying in Restricted Mode, so the plugins in this vault do not run.
+original=If you do not fully trust the author of this vault, we recommend staying in Restricted mode, so the plugins in this vault do not run.
 translation=Jos et täysin luota tämän holvin tekijään, suosittelemme pysymään rajoitetussa tilassa, jolloin holvin käyttämiä lisäosia ei ajeta.
 
 [setting.third-party-plugin.button-enable-plugins]
@@ -1631,12 +1751,8 @@ original=Trust author and enable plugins
 translation=Luota tekijään ja ota lisäosat käyttöön
 
 [setting.third-party-plugin.button-dont-trust-author]
-original=Browse vault in Restricted Mode
+original=Browse vault in Restricted mode
 translation=Selaa holvia rajoitetussa tilassa
-
-[setting.third-party-plugin.placeholder-community-plugins]
-original=Search community plugins...
-translation=Hae yhteisön lisäosia...
 
 [setting.third-party-plugin.msg-failed-load-plugins]
 original=Failed to load community plugins.
@@ -1734,14 +1850,6 @@ translation=Asennetaan lisäosaa ”{{name}}”...
 original=Failed to install plugin “{{name}}”.
 translation=Lisäosan ”{{name}}” asentaminen epäonnistui.
 
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Organisaatiosi käytäntö ei salli lisäosaa ”{{name}}”.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Organisaatiosi käytäntö ei salli tätä.
-
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
 translation=Lisäosan ”{{name}}” asentaminen onnistui.
@@ -1763,8 +1871,8 @@ original=Reload plugins
 translation=Lataa lisäosat uudelleen
 
 [setting.third-party-plugin.msg-reloaded-third-party-plugins]
-original=Reloaded third-party plugins.
-translation=Kolmannen osapuolen lisäosat ladattiin uudelleen.
+original=Reloaded community plugins.
+translation=Yhteisön lisäosat ladattiin uudelleen.
 
 [setting.third-party-plugin.label-uninstall]
 original=Uninstall
@@ -1838,6 +1946,10 @@ translation=Hae asennetuista lisäosista...
 original=Show installed only
 translation=Näytä vain asennetut
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Suodata
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Lisäosia ei ole asennettu.
@@ -1864,7 +1976,7 @@ translation=Tue tätä lisäosaa:
 
 [setting.third-party-plugin.label-search-summary]
 original=Showing {{pluginCount}}
-translation=Näytetään {{pluginCount}}:
+translation=Näytetään {{pluginCount}}
 
 [setting.third-party-plugin.label-by-popularity]
 original=Most downloaded
@@ -1886,10 +1998,6 @@ translation=Aakkosittain
 original=Updated {{time}}
 translation=Päivitetty {{time}}
 
-[setting.mobile-toolbar.name]
-original=Toolbar
-translation=Työkalupalkki
-
 [setting.mobile-toolbar.option-configure-quick-action]
 original=Configure mobile Quick Action
 translation=Määritä pikavalinta
@@ -1905,10 +2013,6 @@ translation=Ei määritelty
 [setting.mobile-toolbar.button-configure]
 original=Configure
 translation=Määritä
-
-[setting.mobile-toolbar.placeholder-select-quick-action]
-original=Select Quick Action...
-translation=Valitse pikavalinta...
 
 [setting.mobile-toolbar.quick-action-disabled]
 original=None
@@ -2014,6 +2118,70 @@ translation=Siirry viimeiselle riville
 original=Toggle keyboard
 translation=Näytä/piilota näppäimistö
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Muotoilunäppäimistö
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Lohkonäppäimistö
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Järjestelmän näppäimistö
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Rivinvaihto
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Askelpalautin
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Valitse
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Valitse lohko
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Poista kaikki valinnat
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Kopioitu
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Korostusväri
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Koodilohkon kieli
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Teksti ilman muotoilua
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Lisää kieliä
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Lisää {{count}} kuva
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Lisää {{count}} kuvaa
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Kaikki kuvat
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Mukauta työkalupalkkia
@@ -2022,9 +2190,37 @@ translation=Mukauta työkalupalkkia
 original=Added options
 translation=Lisätyt vaihtoehdot
 
-[setting.mobile-toolbar.option-more-toolbar-options]
-original=More toolbar options
-translation=Lisää vaihtoehtoja
+[setting.mobile-toolbar.label-more-commands]
+original=More commands
+translation=Lisää komentoja
+
+[setting.mobile-toolbar.option-configure-navbar-desc]
+original=Choose the buttons along the bottom of the screen.
+translation=Valitse näytön alareunassa näkyvät painikkeet.
+
+[setting.mobile-toolbar.label-defaults]
+original=Defaults
+translation=Oletukset
+
+[setting.mobile-toolbar.option-editor-toolbar]
+original=Editor toolbar
+translation=Muokkaimen työkalupalkki
+
+[setting.mobile-toolbar.option-configure-toolbar-buttons-desc]
+original=Choose the buttons above the keyboard.
+translation=Valitse näppäimistön yläpuolella näkyvät painikkeet.
+
+[setting.mobile-toolbar.option-contextual-options]
+original=Contextual options
+translation=Tilannekohtaiset valinnat
+
+[setting.mobile-toolbar.option-editor-commands]
+original=Editor commands
+translation=Muokkaimen komennot
+
+[setting.mobile-toolbar.option-pull-down-command]
+original=Quick Action
+translation=Pikavalinta
 
 [setting.mobile-toolbar.option-attach]
 original=Insert attachment
@@ -2034,9 +2230,145 @@ translation=Lisää liite
 original=Take photo
 translation=Ota kuva
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Valitse tiedosto
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Kamera
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Kuvat
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Tiedostot
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Piirros
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Skannaa
+
+[setting.mobile-toolbar.option-attach-menu-audio]
+original=Audio
+translation=Ääni
+
+[setting.mobile-toolbar.action-cancel-dictation]
+original=Cancel dictation
+translation=Peruuta sanelu
+
+[setting.mobile-toolbar.option-dictation-keep]
+original=Keep
+translation=Säilytä
+
+[setting.mobile-toolbar.option-dictation-keep-both]
+original=Audio and transcription
+translation=Ääni ja litterointi
+
+[setting.mobile-toolbar.option-dictation-keep-text]
+original=Transcription only
+translation=Vain litterointi
+
+[setting.mobile-toolbar.option-dictation-keep-audio]
+original=Audio only
+translation=Vain ääni
+
+[setting.mobile-toolbar.msg-dictation-quick-capture]
+original=Quick Capture is recording. Stop it to dictate.
+translation=Pikakaappaus äänittää. Lopeta se, niin voit sanella.
+
+[setting.mobile-toolbar.msg-dictation-permission]
+original=Obsidian needs microphone access to dictate.
+translation=Obsidian tarvitsee mikrofonin käyttöoikeuden sanelua varten.
+
+[setting.mobile-toolbar.msg-dictation-failed]
+original=Failed to start dictation.
+translation=Sanelun aloittaminen epäonnistui.
+
+[setting.mobile-toolbar.msg-dictation-stopped]
+original=Dictation stopped.
+translation=Sanelu lopetettiin.
+
+[setting.mobile-toolbar.label-dictating]
+original=Dictating
+translation=Sanellaan
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Kynä
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Tussi
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Pyyhekumi
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Ohut
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Keskipaksu
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Paksu
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Väri
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Musta
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Tallenna PDF-tiedostona
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Piirroksen tallentaminen epäonnistui
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Skannauksen tallentaminen epäonnistui
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Skannerin avaaminen epäonnistui
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Hylätäänkö tämä piirros?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Hylkää
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Tallenna kuvana
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Tallenna kuvina
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Vaihda kameraa
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Kameraa ei ole käytettävissä.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Salli kameran käyttö asetuksissa, jotta voit ottaa kuvan.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2070,6 +2402,14 @@ translation=Korvaa
 original=Replace all
 translation=Korvaa kaikki
 
+[editor.search.label-find-mode]
+original=Find or replace
+translation=Etsi tai korvaa
+
+[editor.search.label-mode-replace]
+original=Find and replace
+translation=Etsi ja korvaa
+
 [editor.link-suggestion.label-link-heading]
 original=to link heading
 translation=linkittääksesi otsikon
@@ -2101,6 +2441,10 @@ translation=Kuvan koko: {{size}}px leveä
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Uusi alaviite...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Alaviite
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2152,7 +2496,7 @@ translation=Vie PDF-tiedosto
 
 [editor.print-modal.caption]
 original=Export “{{filename}}” to PDF with the settings below.
-translation=Vie ”{{filename}}” PDF-tiedostoksi alla määritellyllä asetuksella.
+translation=Vie ”{{filename}}” PDF-tiedostoksi alla määritellyillä asetuksilla.
 
 [editor.print-modal.setting-page-size]
 original=Page size
@@ -2202,6 +2546,10 @@ translation=Avaa linkki
 original=Search tag
 translation=Hae tunnistetta
 
+[interface.find]
+original=Find
+translation=Etsi
+
 [interface.embed-cannot-find]
 original=Cannot find:
 translation=Ei löytynyt:
@@ -2225,6 +2573,22 @@ translation=Laajenna
 [interface.sidebar-collapse]
 original=Collapse
 translation=Kutista
+
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Laajenna vasen sivupalkki
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Kutista vasen sivupalkki
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Laajenna oikea sivupalkki
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Kutista oikea sivupalkki
 
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
@@ -2276,11 +2640,15 @@ translation=Tiedostoa ”{{file}}” on muokattu muualta. Muutokset yhdistetää
 
 [interface.manage-vaults]
 original=Manage vaults...
-translation=Hallitse holveja...
+translation=Hallinnoi holveja...
 
 [interface.help]
 original=Help
 translation=Apua
+
+[interface.navigation]
+original=Navigation
+translation=Navigointi
 
 [interface.settings]
 original=Settings
@@ -2291,15 +2659,19 @@ original=Drag to rearrange
 translation=Järjestele raahaamalla
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Lukunäkymä on nyt oletusnäkymä.
+original=Switched default view for new tabs to Read.
+translation=Lukutila on nyt uusien välilehtien oletusnäkymä.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Muokkausnäkymä on nyt oletusnäkymä.
+original=Switched default view for new tabs to Edit.
+translation=Muokkaustila on nyt uusien välilehtien oletusnäkymä.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Lähdekooditila on nyt uusien välilehtien oletusnäkymä.
 
 [interface.msg-upgrade-installer]
-original=To use this feature, please re-install with latest installer available from our website.
+original=To use this feature, please reinstall using the latest installer available from our website.
 translation=Tämä toiminto vaatii, että asennat asennusohjelman uudelleen verkkosivuiltamme.
 
 [interface.msg-slow-boot]
@@ -2337,6 +2709,10 @@ translation=Leikepöydälle kopiointi epäonnistui
 [interface.prompt-filter]
 original=Filter...
 translation=Suodata...
+
+[interface.prompt-search]
+original=Search...
+translation=Hae...
 
 [interface.msg-codeblock-render-error]
 original=Encountered an error while rendering code block.
@@ -2391,7 +2767,7 @@ original=Enter to create
 translation=Luo Enterillä
 
 [interface.label-update-available]
-original=Update Available
+original=Update available
 translation=Päivitys saatavilla
 
 [interface.label-debug-info]
@@ -2418,9 +2794,25 @@ translation=Hallinnoi
 original=New tab
 translation=Uusi välilehti
 
+[interface.label-menu]
+original=Menu
+translation=Valikko
+
+[interface.label-commands]
+original=Commands
+translation=Komennot
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Valikkokohteita ei löytynyt.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Hae valikosta...
+
 [interface.option-hide-ribbon]
 original=Hide ribbon
-translation=Piilota valintanauha
+translation=Piilota nauhavalikko
 
 [interface.msg-tab-busy]
 original=This tab is currently busy, please try again later
@@ -2554,6 +2946,34 @@ translation=Poista muotoilu
 original=Quote
 translation=Lainaus
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Valitse päivämäärä
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Valitse kellonaika
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Edellinen kuukausi
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Seuraava kuukausi
+
+[interface.date-picker.button-today]
+original=Today
+translation=Tänään
+
+[interface.date-picker.button-now]
+original=Now
+translation=Nyt
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Tyhjennä
+
 [interface.empty-state.empty]
 original=Empty
 translation=Tyhjä
@@ -2587,7 +3007,7 @@ original=The plugin that created this tab ({{type}}) has gone away.
 translation=Tämän välilehden ({{type}}) luonut lisäosa on kadonnut.
 
 [interface.release-notes.tab-title]
-original=Release Notes {{version}}
+original=Release notes {{version}}
 translation=Julkaisutiedot ({{version}})
 
 [interface.release-notes.msg-missing-release-notes]
@@ -2636,7 +3056,7 @@ translation=Lue napsauttamalla
 
 [interface.menu.mod-click-open-new-tab]
 original={{key}}+Click to open to the right
-translation={{key}}+napsautus avaa uudessa välilehdessä
+translation={{key}}+napsautus avaa oikealle
 
 [interface.menu.msg-markdown-copy-instructions]
 original=Press {{key}}+C to copy source
@@ -2646,9 +3066,13 @@ translation={{key}}+C kopioi lähdekoodin
 original=Find...
 translation=Etsi...
 
-[interface.menu.replace]
-original=Replace...
-translation=Korvaa...
+[interface.menu.find-in-note]
+original=Find in note
+translation=Etsi muistiinpanosta
+
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Kopioi Markdown-muodossa
 
 [interface.menu.edit]
 original=Edit
@@ -2715,16 +3139,24 @@ original=Link with tab...
 translation=Kytke vieritys välilehteen...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Lähdekooditila
+original=Source
+translation=Lähdekoodi
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Lukunäkymä
+original=Read
+translation=Luku
 
 [interface.menu.add-property]
 original=Add file property
 translation=Lisää tiedostolle määre
+
+[interface.menu.add-property-short]
+original=Property
+translation=Määre
+
+[interface.menu.move]
+original=Move
+translation=Siirrä
 
 [interface.menu.delete]
 original=Delete
@@ -2733,6 +3165,14 @@ translation=Poista
 [interface.menu.delete-file]
 original=Delete file
 translation=Poista tiedosto
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Luo kopio
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Kahdenna
 
 [interface.menu.create-file]
 original=Create this file
@@ -2753,6 +3193,10 @@ translation=Avaa oikealle
 [interface.menu.copy-url]
 original=Copy URL
 translation=Kopioi osoite
+
+[interface.menu.copy-link]
+original=Copy link
+translation=Kopioi linkki
 
 [interface.menu.copy]
 original=Copy
@@ -2776,7 +3220,7 @@ translation=Kopioi kuva
 
 [interface.menu.copy-obsidian-url]
 original=as Obsidian URL
-translation=Kopioi Obsidian-osoite
+translation=Obsidian-osoitteena
 
 [interface.menu.copy-full-path]
 original=from system root
@@ -2816,7 +3260,7 @@ translation=Siirrä uuteen ikkunaan
 
 [interface.menu.open-in-browser]
 original=Open external link
-translation=Avaa selaimessa
+translation=Avaa ulkoinen linkki
 
 [interface.menu.stack-tabs]
 original=Stack tabs
@@ -2828,7 +3272,7 @@ translation=Irrota välilehdet pinosta
 
 [interface.menu.open-linked-view]
 original=Open linked view
-translation=Avaa linkkinäkymä
+translation=Avaa linkitetty näkymä
 
 [interface.tooltip.click-to-expand]
 original=Click to expand
@@ -2875,7 +3319,7 @@ original=Open vault from Obsidian Sync
 translation=Avaa holvi Obsidian Syncistä
 
 [interface.start-screen.option-connect-obsidian-sync-description]
-original=Set up a synced vault with existing remote vault.
+original=Set up a synced vault with an existing remote vault.
 translation=Ota synkronoitu holvi käyttöön olemassa olevan etäholvin kanssa.
 
 [interface.start-screen.option-new-vault-name]
@@ -2890,13 +3334,25 @@ translation=Valitse mahtavalle holvillesi nimi.
 original=Location
 translation=Sijainti
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Valitse sijainti uudelle holvillesi.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Oletusasetukset
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Uuden holvisi sijainti: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Asetukset toisesta holvista
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Uusi holvi käyttää oletusasetuksia ilman lisäosia tai teemoja.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Kopioi asetukset, lisäosat, teemat, CSS-pätkät ja pikanäppäimet. Avoimia välilehtiä ja kirjanmerkkejä ei kopioida.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Kaikkia asetuksia ei voitu kopioida toisesta holvista. Tämä holvi avattiin niillä asetuksilla, jotka saatiin kopioitua.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3438,29 @@ translation=Yhdistä
 original=Create
 translation=Luo
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Luo holvi
+
 [interface.start-screen.button-back]
 original=Back
 translation=Takaisin
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Holvin nimi ei voi olla tyhjä.
+original=Enter a name for the vault.
+translation=Anna holville nimi.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Holvin nimi ei voi päättyä pisteeseen.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=Tässä sijainnissa on jo samanniminen kansio.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Valitse kelvollinen kansio.
+original=Choose a folder for the vault.
+translation=Valitse holville kansio.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3004,7 +3468,7 @@ translation=Holvin luominen epäonnistui.
 
 [interface.start-screen.msg-failed-to-create-vault-at-location]
 original=Could not create vault at the given location. Please double check the location and permission.
-translation=Holvia ei voitu luoda annettuun sijaintiin. Tarkista sijanti ja käyttöoikeudet.
+translation=Holvia ei voitu luoda annettuun sijaintiin. Tarkista sijainti ja käyttöoikeudet.
 
 [interface.start-screen.msg-error-failed-to-open-vault]
 original=Failed to open.
@@ -3015,7 +3479,7 @@ original=Can't remove a currently open vault.
 translation=Avattua holvia ei voida poistaa.
 
 [interface.start-screen.option-get-help]
-original=Get Help
+original=Get help
 translation=Pyydä apua
 
 [interface.start-screen.option-user-email]
@@ -3035,12 +3499,12 @@ original=Your password...
 translation=Salasanasi...
 
 [interface.start-screen.button-sign-in]
-original=Sign in
+original=Log in
 translation=Kirjaudu
 
 [interface.start-screen.button-setup]
-original=Setup
-translation=Aloita
+original=Set up
+translation=Määritä
 
 [interface.start-screen.option-connect-vault-desc]
 original=Create a synced vault on this device.
@@ -3076,7 +3540,7 @@ translation=Suositeltu
 
 [interface.start-screen.mobile.label-start-screen-desc]
 original=Obsidian stores notes on your device, so you can access them quickly and privately, even offline.\nYour data is stored in a secure local folder called a **vault**.
-translation=Obsidian tallentaa muistipanosi laitteellesi. Näin pääset niihin aina nopeasti myös ilman verkkoyhteyttä - ja ne pysyvät yksityisinä.\nTietosi tallennetaan turvallisesti paikalliseen kansioon, jota kutsutaan **holviksi**.
+translation=Obsidian tallentaa muistiinpanosi laitteellesi. Näin pääset niihin aina nopeasti myös ilman verkkoyhteyttä - ja ne pysyvät yksityisinä.\nTietosi tallennetaan turvallisesti paikalliseen kansioon, jota kutsutaan **holviksi**.
 
 [interface.start-screen.mobile.option-create]
 original=Create a vault
@@ -3143,7 +3607,7 @@ original=Uses a key managed by Obsidian to protect your data in transit and on o
 translation=Obsidian tarjoaa salausavaimen, joka suojaa tietosi matkalla ja palvelimillamme.
 
 [interface.start-screen.mobile.label-sync-settings]
-original=Sync Settings
+original=Sync settings
 translation=Synkronoinnin asetukset
 
 [interface.start-screen.mobile.label-sync-settings-desc]
@@ -3155,7 +3619,7 @@ original=Start syncing
 translation=Aloita synkronointi
 
 [interface.start-screen.mobile.label-sign-in-or-sign-up]
-original=Create an Obsidian account or sign in
+original=Create an Obsidian account or log in
 translation=Luo Obsidian-tili tai kirjaudu
 
 [interface.start-screen.mobile.option-sign-up]
@@ -3163,24 +3627,24 @@ original=Sign up
 translation=Luo tili
 
 [interface.start-screen.mobile.option-sign-in]
-original=Sign in
+original=Log in
 translation=Kirjaudu
 
 [interface.start-screen.mobile.button-resend-email]
-original=Re-send email
+original=Resend email
 translation=Lähetä sähköposti uudelleen
 
 [interface.start-screen.mobile.label-remote-vault-options]
-original=You have existing Sync vaults
-translation=Sinulla on jo synkronoituja holveja
+original=You have existing remote vaults
+translation=Sinulla on jo etäholveja
 
 [interface.start-screen.mobile.label-remote-vault-options-desc]
-original=Do you want to create a new vault or connect to an existing synced vault?
-translation=Haluatko luoda uuden holvin vai yhdistää jo synkronoituun holviin?
+original=Do you want to create a new vault or connect to an existing remote vault?
+translation=Haluatko luoda uuden holvin vai yhdistää olemassa olevaan etäholviin?
 
 [interface.start-screen.mobile.option-remote-create]
-original=Create new Sync vault
-translation=Luo uusi synkronoitu holvi
+original=Create new remote vault
+translation=Luo uusi etäholvi
 
 [interface.start-screen.mobile.option-remote-choose]
 original=Choose an existing vault
@@ -3239,8 +3703,8 @@ original=Choose a server region near you to make syncing faster.
 translation=Valitse synkronointipalvelimen alue.
 
 [interface.start-screen.mobile.label-encryption-key]
-original=Encryption key
-translation=Salausavain
+original=Encryption password
+translation=Salaussalasana
 
 [interface.start-screen.mobile.label-encryption-key-help]
 original=This password cannot be changed later. If you forget your password, any remote data on Sync servers will be inaccessible forever.
@@ -3263,7 +3727,7 @@ original=Your account **{{email}}** has existing vaults you can connect to.
 translation=Tililläsi **{{email}}** on jo holveja, joihin voit yhdistää.
 
 [interface.start-screen.mobile.label-sign-in]
-original=Sign in to your Obsidian account
+original=Log in to your Obsidian account
 translation=Kirjaudu Obsidian-tilillesi
 
 [interface.start-screen.mobile.label-forgot-password]
@@ -3276,7 +3740,7 @@ translation=Nollaa salasana
 
 [interface.start-screen.mobile.msg-password-reset]
 original=We have sent an email to {{email}} to reset your password.
-translation=Lähetimme osoitteeseen {{email}} sähköpostiviestin, jolla voisit nollata salasanasi.
+translation=Lähetimme osoitteeseen {{email}} sähköpostiviestin, jolla voit nollata salasanasi.
 
 [interface.start-screen.mobile.label-sync-method-selection]
 original=Choose how to sync your notes
@@ -3371,7 +3835,7 @@ original=Other syncing methods
 translation=Muut synkronointitavat
 
 [interface.start-screen.mobile.label-sync-other-desc]
-original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced set up.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
+original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced setup.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
 translation=Obsidian tukee kahta virallista synkronointitapaa: **Obsidian Sync** ja **iCloud**.\nObsidian kuitenkin antaa sinun hallinnoida tietojasi niin kuin haluat, joten voit synkronoida ne myös muin tavoin.\nUlkoiset lisäosat ja työkalut voivat auttaa tässä, mutta niiden käyttöönotto vaatii osaamista.\nJos haluat synkronoida tietosi muuten, **luo holvi** ja noudata lisäosasi tai palveluntarjoajasi ohjeita.
 
 [interface.start-screen.mobile.label-email-entry]
@@ -3403,7 +3867,7 @@ original=Your vault is on a different iCloud account than the one you are curren
 translation=Holvisi on eri iCloud-tilillä kuin mikä tässä laitteessa on käytössä.
 
 [interface.start-screen.mobile.icloud-missing-reason2]
-original=Your vault is not stored on the top-level Obsidian folder of your iCloud Drive.
+original=Your vault is not stored in the top-level Obsidian folder of your iCloud Drive.
 translation=Holvisi ei sijaitse iCloudin ylätasolla Obsidian-kansiossa.
 
 [interface.start-screen.mobile.i-cloud-unsupported]
@@ -3440,7 +3904,7 @@ translation=Holvin sijainnin on oltava kansio.
 
 [interface.start-screen.mobile.label-icloud-disabled]
 original=You cannot access or create vaults in iCloud because it's disabled for Obsidian.
-translation=Et voi käyttää tai luoda holveja iCloudissa, koska se on poistettu käytöstä Obsidianilta.
+translation=Et voi käyttää tai luoda holveja iCloudissa, koska iCloud on poistettu käytöstä Obsidian-sovellukselta.
 
 [interface.start-screen.mobile.button-setup-obsidian-sync]
 original=Set up Obsidian Sync
@@ -3448,7 +3912,7 @@ translation=Ota Obsidian Sync käyttöön
 
 [interface.start-screen.mobile.label-vault-in-app-folder]
 original=This vault is located in the Obsidian app folder.
-translation=Tämä holvi sijaitsee Obsidianin sovelluskansiossa.
+translation=Tämä holvi sijaitsee Obsidian-sovelluksen kansiossa.
 
 [interface.start-screen.mobile.label-vault-located-at]
 original=This vault is located at {{path}}
@@ -3479,7 +3943,7 @@ original=Disabled
 translation=Poistettu käytöstä
 
 [interface.start-screen.mobile.label-slow-community-plugins]
-original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try restricted mode.
+original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try Restricted mode.
 translation=Yhteisön lisäosien lataaminen kesti viimeksi {{seconds}} sekuntia. Jos tämä holvi avautuu hitaasti, kokeile rajoitettua tilaa.
 
 [interface.start-screen.mobile.label-open-incomplete]
@@ -3487,7 +3951,7 @@ original=This vault didn't finish opening last time.
 translation=Tämän holvin avaaminen jäi viimeksi kesken.
 
 [interface.start-screen.mobile.label-open-incomplete-try-restricted]
-original=This vault didn't finish opening last time. If it keeps happening, try restricted mode.
+original=This vault didn't finish opening last time. If it keeps happening, try Restricted mode.
 translation=Tämän holvin avaaminen jäi viimeksi kesken. Jos näin käy toistuvasti, kokeile rajoitettua tilaa.
 
 [interface.start-screen.mobile.button-open-vault]
@@ -3495,8 +3959,24 @@ original=Open vault
 translation=Avaa holvi
 
 [interface.start-screen.mobile.button-open-vault-restricted]
-original=Open vault in restricted mode
+original=Open vault in Restricted mode
 translation=Avaa holvi rajoitetussa tilassa
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Odottava toiminto
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Odottava toiminto holville {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Hylkää toiminto
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Tämä linkki viittaa holviin ”{{vault}}”, jota ei ole tällä laitteella.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -3556,7 +4036,7 @@ translation=Holvin nimi ei voi sisältää seuraavia merkkejä:
 
 [interface.start-screen.mobile.msg-no-location-permission]
 original=Obsidian does not have permission to access this location
-translation=Obsidianilla ei ole oikeutta käyttää tätä sijaintia
+translation=Obsidian-sovelluksella ei ole oikeutta käyttää tätä sijaintia
 
 [interface.start-screen.mobile.msg-delete-failed]
 original=Failed to delete vault.
@@ -3568,7 +4048,7 @@ translation=Siirretään sijainnista {{from}} sijaintiin {{to}}
 
 [interface.start-screen.mobile.msg-move-old-copy-not-deleted]
 original=The vault was moved, but the old copy in the Obsidian app folder could not be deleted.
-translation=Holvi siirrettiin, mutta vanhaa kopiota Obsidianin sovelluskansiossa ei voitu poistaa.
+translation=Holvi siirrettiin, mutta vanhaa kopiota Obsidian-sovelluksen kansiossa ei voitu poistaa.
 
 [interface.starter-content.welcome-filename]
 original=Welcome
@@ -3589,14 +4069,6 @@ translation=Lisää linkkejä tänne
 [interface.drag-and-drop.move-into-folder]
 original=Move into “{{folder}}”
 translation=Siirrä kansioon ”{{folder}}”
-
-[interface.drag-and-drop.star-this-file]
-original=Star this file
-translation=Merkitse tiedosto tähdellä
-
-[interface.drag-and-drop.star-these-files]
-original=Star these files
-translation=Merkitse tiedostot tähdellä
 
 [interface.drag-and-drop.open-in-this-tab]
 original=Open in this tab
@@ -3635,7 +4107,7 @@ original=Reload app
 translation=Lataa sovellus uudelleen
 
 [interface.start-up.button-reload-app-in-safe-mode]
-original=Reload app in Restricted Mode
+original=Reload app in Restricted mode
 translation=Lataa sovellus uudelleen rajoitetussa tilassa
 
 [interface.start-up.button-open-another-vault]
@@ -3647,7 +4119,7 @@ original=Loading plugins...
 translation=Ladataan lisäosia...
 
 [interface.start-up.msg-plugin-hang]
-original=Plugin “{{plugin}}” is taking long to load. 
+original=Plugin “{{plugin}}” is taking a long time to load. 
 translation=Lisäosa “{{plugin}}” latautuu liian hitaasti. 
 
 [interface.start-up.loading-vault]
@@ -3669,6 +4141,26 @@ translation=Ladataan välimuistia...
 [interface.start-up.loading-workspace]
 original=Loading workspace...
 translation=Ladataan työtilaa...
+
+[interface.mobile.new-menu.title]
+original=New
+translation=Uusi
+
+[interface.mobile.new-menu.note]
+original=Note
+translation=Muistiinpano
+
+[interface.mobile.new-menu.base]
+original=Base
+translation=Kanta
+
+[interface.mobile.new-menu.canvas]
+original=Canvas
+translation=Valkotaulu
+
+[interface.mobile.new-menu.capture]
+original=Capture
+translation=Tallenna
 
 [interface.mobile.action-import]
 original=Import into vault
@@ -3699,7 +4191,7 @@ original=Importing...
 translation=Tuodaan...
 
 [interface.mobile.msg-import-success]
-original=Import success
+original=Import successful
 translation=Tuonti onnistui
 
 [interface.mobile.msg-failed-to-import-file]
@@ -3708,7 +4200,7 @@ translation=Tiedoston {{filename}} tuominen epäonnistui
 
 [interface.mobile.msg-back-again-to-exit]
 original=Press back again to exit.
-translation=Paina takaisin poistuaksesi.
+translation=Paina takaisin uudelleen poistuaksesi.
 
 [interface.mobile.feedback.label-feedback]
 original=Feedback
@@ -3870,13 +4362,13 @@ translation=Avaa tiedosto holvin ulkopuolelta...
 original=Manage vaults
 translation=Hallinnoi holveja
 
-[commands.search-current-file]
-original=Search current file
-translation=Etsi nykyisestä tiedostosta
+[commands.find-in-view]
+original=Find in view
+translation=Etsi näkymästä
 
 [commands.search-replace-current-file]
-original=Search & replace in current file
-translation=Etsi ja korvaa nykyisessä tiedostossa
+original=Find and replace in note
+translation=Etsi ja korvaa muistiinpanossa
 
 [commands.add-property]
 original=Add file property
@@ -3911,8 +4403,8 @@ original=Toggle editing/reading view
 translation=Vaihda luku- ja muokkaustilan välillä
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Vaihda visuaalisen ja lähdekooditilan välillä
+original=Toggle source mode
+translation=Vaihda lähdekooditilaan tai pois siitä
 
 [commands.delete-current-file]
 original=Delete current file
@@ -3956,15 +4448,15 @@ translation=Näytä tai piilota vasen sivupalkki
 
 [commands.toggle-ribbon]
 original=Toggle ribbon
-translation=Näytä tai piilota valintanauha
+translation=Näytä tai piilota nauhavalikko
 
 [commands.toggle-right-sidebar]
 original=Toggle right sidebar
 translation=Näytä tai piilota oikea sivupalkki
 
 [commands.toggle-default-new-tab-mode]
-original=Toggle default mode for new tabs
-translation=Vaihda uusien välilehtien oletustilaa
+original=Toggle default view for new tabs
+translation=Vaihda uusien välilehtien oletusnäkymää
 
 [commands.add-cursor-above]
 original=Add cursor above
@@ -4092,7 +4584,7 @@ translation=Muuta tiedoston nimeä
 
 [commands.copy-path]
 original=Copy current file path from vault folder
-translation=Kopioi tiedoston polku
+translation=Kopioi nykyisen tiedoston polku holvikansiosta
 
 [commands.copy-full-path]
 original=Copy current file path from system root
@@ -4100,7 +4592,7 @@ translation=Kopioi nykyisen tiedoston polku järjestelmän juuresta
 
 [commands.copy-url]
 original=Copy Obsidian URL for current file
-translation=Kopioi Obsidian-osoite
+translation=Kopioi nykyisen tiedoston Obsidian-osoite
 
 [commands.export-pdf]
 original=Export to PDF...
@@ -4272,7 +4764,7 @@ translation=Lataa liitteet
 
 [dialogue.label-no-attachments]
 original=There are no external attachments in this note.
-translation=Tässä muistiinpanossa ei ole liitteitä.
+translation=Tässä muistiinpanossa ei ole ulkoisia liitteitä.
 
 [dialogue.label-downloaded-attachments]
 original=Downloaded {{count}} attachment.
@@ -4292,11 +4784,11 @@ translation={{count}} tiedostoon tehtiin muutoksia.
 
 [dialogue.msg-files-reverted]
 original=Reverted changes to {{count}} file.
-translation={{count}} tiedoston muutokset palautettiin.
+translation={{count}} tiedoston muutokset kumottiin.
 
 [dialogue.msg-files-reverted_plural]
 original=Reverted changes to {{count}} files.
-translation={{count}} tiedoston muutokset palautettiin.
+translation={{count}} tiedoston muutokset kumottiin.
 
 [dialogue.msg-offline]
 original=No internet connection
@@ -4464,7 +4956,7 @@ translation=Uusi välilehti
 
 [menu-items.new-window]
 original=New Window
-translation=Uusi Ikkuna
+translation=Uusi ikkuna
 
 [menu-items.open-switcher]
 original=Open Quickly...
@@ -4485,10 +4977,6 @@ translation=Sulje välilehti
 [menu-items.close-window]
 original=Close Window
 translation=Sulje ikkuna
-
-[menu-items.find]
-original=Find
-translation=Etsi
 
 [menu-items.replace]
 original=Replace
@@ -4512,7 +5000,7 @@ translation=Otsikko {{level}}
 
 [menu-items.no-heading]
 original=Body
-translation=Ei otsikkoa
+translation=Leipäteksti
 
 [menu-items.insert-quote]
 original=Quote
@@ -4542,13 +5030,13 @@ translation=Taulukko
 original=Footnote
 translation=Alaviite
 
-[menu-items.inline-title]
-original=Inline title
-translation=Otsikko asiakirjassa
+[menu-items.properties]
+original=Properties
+translation=Määreet
 
-[menu-items.line-numbers]
-original=Line numbers
-translation=Rivinumerot
+[menu-items.backlinks]
+original=Backlinks
+translation=Paluulinkit
 
 [menu-items.toggle-bullet-list]
 original=Bullet List
@@ -4615,12 +5103,12 @@ original=Fold Less
 translation=Kutista vähemmän
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Lähdekooditila
+original=Source
+translation=Lähdekoodi
 
 [menu-items.reading-view]
-original=Reading View
-translation=Lukunäkymä
+original=Read
+translation=Luku
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,16 +5211,16 @@ original=New folder
 translation=Uusi kansio
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Vaihda järjestystä
+original=Sort
+translation=Järjestä
 
 [plugins.file-explorer.action-reveal-file]
-original=Reveal file in navigation
-translation=Näytä tiedosto selaimessa
+original=Reveal file in file explorer
+translation=Näytä tiedosto tiedostoselaimessa
 
 [plugins.file-explorer.action-reveal-active-file]
-original=Reveal current file in navigation
-translation=Näytä nykyinen tiedosto selaimessa
+original=Reveal current file in file explorer
+translation=Näytä nykyinen tiedosto tiedostoselaimessa
 
 [plugins.file-explorer.command-make-a-copy]
 original=Make a copy of the current file
@@ -4744,7 +5232,7 @@ translation=Tee kopio nykyisestä tiedostosta
 
 [plugins.file-explorer.command-move-file]
 original=Move current file to another folder
-translation=Siirrä tiedosto toiseen kansioon
+translation=Siirrä nykyinen tiedosto toiseen kansioon
 
 [plugins.file-explorer.action-new-folder-with-count]
 original=New folder with selection ({{count}} item)
@@ -4817,14 +5305,6 @@ translation=Muuta nimeä...
 [plugins.file-explorer.menu-opt-delete]
 original=Delete
 translation=Poista
-
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Tee kopio
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Tee kopio
 
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
@@ -4905,10 +5385,6 @@ translation={{count}} tulosta
 [plugins.search.label-toggle-search-settings]
 original=Search settings
 translation=Hakuasetukset
-
-[plugins.search.prompt-start-search]
-original=Search...
-translation=Hae...
 
 [plugins.search.label-match-text]
 original=Matches text: 
@@ -5047,7 +5523,7 @@ original=Link style
 translation=Linkin tyyli
 
 [plugins.search.option-link-style-description]
-original=Optionally turn each file result in to a link.
+original=Optionally turn each file result into a link.
 translation=Voit tehdä kaikista tiedostotuloksista linkin.
 
 [plugins.search.option-choice-link-style-none]
@@ -5162,6 +5638,10 @@ translation=Vaihdin
 original=Open quick switcher
 translation=Avaa pikavaihdin
 
+[plugins.quick-switcher.action-search-current-file-menu]
+original=Search current file menu
+translation=Hae nykyisen tiedoston valikosta
+
 [plugins.quick-switcher.instruction-open-in-new-tab]
 original=to open in new tab
 translation=avaa uudessa välilehdessä
@@ -5173,6 +5653,22 @@ translation=avaa oikealle
 [plugins.quick-switcher.instruction-create]
 original=to create
 translation=luo
+
+[plugins.quick-switcher.label-search-file-menu]
+original=Search file menu
+translation=Hae tiedoston valikosta
+
+[plugins.quick-switcher.button-files]
+original=Files
+translation=Tiedostot
+
+[plugins.quick-switcher.instruction-search-menu]
+original=to search menu
+translation=hae valikosta
+
+[plugins.quick-switcher.label-back-to-files]
+original=Back to file results from {{filename}}
+translation=Takaisin tiedoston {{filename}} valikosta tiedostohaun tuloksiin
 
 [plugins.quick-switcher.label-no-note-create-new]
 original=No notes found. Enter to create a new one.
@@ -5220,7 +5716,7 @@ translation=Verkkonäkymä
 
 [plugins.graph-view.local-name]
 original=Local graph
-translation=Lähiverkko
+translation=Paikallinen verkkonäkymä
 
 [plugins.graph-view.desc]
 original=Visualize the relationships between your notes.
@@ -5232,7 +5728,7 @@ translation=Avaa verkkonäkymä
 
 [plugins.graph-view.action-open-local]
 original=Open local graph
-translation=Avaa lähiverkko
+translation=Avaa paikallinen verkkonäkymä
 
 [plugins.graph-view.action-copy-screenshot]
 original=Copy screenshot
@@ -5422,10 +5918,6 @@ translation=Avaa nykyisen tiedoston paluulinkit
 original=Toggle backlinks in document
 translation=Näytä tai piilota tiedoston paluulinkit
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Tiedoston paluulinkit
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=Linkilliset maininnat
@@ -5444,7 +5936,7 @@ translation=Näytä hakusuodatin
 
 [plugins.backlinks.label-link-button-text]
 original=Link
-translation=Linkki
+translation=Linkitä
 
 [plugins.backlinks.tab-title]
 original=Backlinks for {{displayText}}
@@ -5462,9 +5954,9 @@ translation=...
 original=Show backlinks at the bottom of notes
 translation=Näytä paluulinkit muistiinpanon alla
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Näyttää paluulinkit oletuksena uusissa välilehdissä.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Tämän asetuksen muuttaminen näyttää tai piilottaa paluulinkit kaikissa avoimissa muistiinpanojen välilehdissä ja määrittää oletuksen uusille välilehdille.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -5550,13 +6042,109 @@ translation=Yleisyys (harvinaisin ensin)
 original=Show nested tags
 translation=Näytä sisäkkäiset tunnisteet
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Kutista kaikki
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Yhdistä tunnisteet
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Laajenna kaikki
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} on jo olemassa. Tunniste {{oldTag}} yhdistetään siihen.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Myös seuraavat alatunnisteet yhdistetään:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Seuraavat alatunnisteet ovat jo olemassa, ja ne yhdistetään:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=ja {{count}} muuta
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation={{count}} muistiinpano muuttuu.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation={{count}} muistiinpanoa muuttuu.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Yhdistä
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Muutetaan tunnisteiden nimiä… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Nimi muutettiin {{count}} muistiinpanossa
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Nimi muutettiin {{count}} muistiinpanossa
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Yhdistettiin {{count}} muistiinpanossa
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Yhdistettiin {{count}} muistiinpanossa
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} alatunniste
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} alatunnistetta
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Tunnisteen nimen muuttaminen epäonnistui: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation={{count}} muistiinpanoa ei voitu muuttaa:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation={{count}} muistiinpanoa ei voitu muuttaa:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Tunnistetta ei voi siirtää itsensä alle.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Siirrä kohteeseen…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Kirjoita tunniste, jonka alle haluat siirtää
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=siirtääksesi uuden tunnisteen alle
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Ylin taso
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Vastaavia tunnisteita ei löytynyt.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Siirrä tunnisteen {{tag}} alle
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Siirrä ylimmälle tasolle
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5670,12 +6258,16 @@ translation=Avaa tiedoston määreet
 original=Open daily note
 translation=Avaa päivän muistiinpanot
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Näytä määreluettelossa
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Sivun esikatselu
 
 [plugins.page-preview.desc]
-original=Hover an internal link to preview its content. In editor mode, press Ctrl/Cmd while hovering.
+original=Hover an internal link to preview its content. In editing view, press Ctrl/Cmd while hovering.
 translation=Kohdista sisäistä linkkiä, niin näet esikatselun. Muokkaustilassa pitää painaa Ctrl/Cmd pohjaan.
 
 [plugins.page-preview.label-empty-attachment]
@@ -5691,12 +6283,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Alaviitettä {{id}} ei löytynyt. Luo napsauttamalla.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Muokkausnäkymä
+original=Edit and Source
+translation=Muokkaus ja lähdekoodi
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Lukunäkymä
+original=Read
+translation=Luku
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5721,10 +6313,6 @@ translation=Tallenna kirjanmerkkejä tiedostoihin, hakuihin, otsikoihin ja verkk
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Näytä kirjanmerkit
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Kutista kaikki
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -5811,7 +6399,7 @@ original=Untitled group
 translation=Nimetön ryhmä
 
 [plugins.bookmarks.label-untitled-graph]
-original=Untitled Graph
+original=Untitled graph
 translation=Nimetön verkko
 
 [plugins.bookmarks.menu-opt-edit]
@@ -5928,7 +6516,7 @@ translation=Teema {{title}} poistettiin.
 
 [plugins.custom-css.msg-updated-theme]
 original=The theme {{title}} has been updated.
-translation=Teemaa {{title}} muutettiin.
+translation=Teema {{title}} päivitettiin.
 
 [plugins.custom-css.label-installed]
 original=Installed
@@ -5972,7 +6560,7 @@ translation=Teemaa ”{{name}}” asennetaan...
 
 [plugins.custom-css.label-search-summary]
 original=Showing {{themeCount}}
-translation=Näytetään {{themeCount}}:
+translation=Näytetään {{themeCount}}
 
 [plugins.custom-css.label-update-available]
 original=Update available
@@ -6006,17 +6594,33 @@ translation=Valitse komento...
 original=Pinned commands
 translation=Kiinnitetyt komennot
 
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Kiinnitä komento
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Poista komennon kiinnitys
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Siirry pikanäppäimiin
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Palaa komennosta {{command}} komentohakutuloksiin
+
 [plugins.markdown-format-importer.name]
 original=Format converter
 translation=Muotoilumuunnin
 
 [plugins.markdown-format-importer.frontmatter-migration]
 original=Frontmatter migration
-translation=Alkulehtien muuntaminen
+translation=Metatietojen muuntaminen
 
 [plugins.markdown-format-importer.frontmatter-migration-description]
 original=Migrate frontmatter tags, aliases, and cssclasses to the strict format required by Obsidian v1.9+
-translation=Muuntaa alkulehtien tunnisteet, aliakset ja CSS-luokat Obsidian-sovelluksen versioiden v1.9+ vaatimaan täsmällisempään muotoon.
+translation=Muuntaa metatietojen tunnisteet, aliakset ja CSS-luokat Obsidian-sovelluksen versioiden v1.9+ vaatimaan täsmällisempään muotoon.
 
 [plugins.markdown-format-importer.msg-all-files-warning]
 original=Warning: the converter will convert all the files in your vault, not just the current file.
@@ -6108,7 +6712,7 @@ translation=Muistiinpanoa ei voitu luoda tälle päivälle. Kansiota ”{{folder
 
 [plugins.daily-notes.msg-fail-template-file]
 original=Failed to create daily note. Template file “{{template}}” not found.
-translation=Muistiinpanoa ei voitu luoda tälle päivälle. Pohjatiedostoa ”{{template}}” ei löytynyt.
+translation=Muistiinpanoa ei voitu luoda tälle päivälle. Mallinetiedostoa ”{{template}}” ei löytynyt.
 
 [plugins.daily-notes.msg-no-previous]
 original=There's no daily note before this one.
@@ -6123,7 +6727,7 @@ original=Date format
 translation=Päiväyksen muoto
 
 [plugins.daily-notes.option-date-format-desc]
-original=Choose how daily note are named in your vault.
+original=Choose how daily notes are named in your vault.
 translation=Valitse päivittäisten muistiinpanojen nimeämisperiaate.
 
 [plugins.daily-notes.option-custom-date-format]
@@ -6152,7 +6756,7 @@ translation=muoto-ohjeesta
 
 [plugins.daily-notes.label-syntax-live-preview]
 original=Your current syntax looks like this: 
-translation=Syntaksin tulos näyttää täältä: 
+translation=Syntaksin tulos näyttää tältä: 
 
 [plugins.daily-notes.option-new-file-location]
 original=New file location
@@ -6164,23 +6768,23 @@ translation=Kansio, johon uudet muistiinpanot luodaan.
 
 [plugins.daily-notes.option-template]
 original=Template file location
-translation=Pohjatiedoston sijainti
+translation=Mallinetiedoston sijainti
 
 [plugins.daily-notes.option-template-description]
 original=Choose the file to use as a template.
-translation=Tiedosto, jota käytetään pohjana uusille muistiinpanoille.
+translation=Tiedosto, jota käytetään uusien muistiinpanojen mallineena.
 
 [plugins.unique-note-creator.name]
 original=Unique note creator
-translation=Uniikkien muistiinpanojen luonti
+translation=Yksilöllisten muistiinpanojen luonti
 
 [plugins.unique-note-creator.desc]
 original=Create notes with unique timestamp prefixes, for workflows like zettelkasten or slip box.
-translation=Luo muistiinpanoja uniikeilla aikaleimaetuliitteillä, kuten zettelkasten- tai slip box -työnkuluille.
+translation=Luo muistiinpanoja yksilöllisillä aikaleimaetuliitteillä, kuten zettelkasten- tai slip box -työnkuluille.
 
 [plugins.unique-note-creator.short-name]
 original=Unique
-translation=Uniikki
+translation=Yksilöllinen
 
 [plugins.unique-note-creator.action-create-note]
 original=Create new unique note
@@ -6192,7 +6796,7 @@ translation=Uusi yksilöllinen muistiinpano
 
 [plugins.unique-note-creator.action-add-link]
 original=Add unique internal link
-translation=Lisää uniikki sisäinen linkki
+translation=Lisää yksilöllinen sisäinen linkki
 
 [plugins.unique-note-creator.option-new-file-location]
 original=New file location
@@ -6200,19 +6804,19 @@ translation=Uuden tiedoston sijainti
 
 [plugins.unique-note-creator.option-new-file-location-description]
 original=The folder path to create the new unique note in.
-translation=Uusien uniikkien muistiinpanojen kansion polku.
+translation=Uusien yksilöllisten muistiinpanojen kansion polku.
 
 [plugins.unique-note-creator.msg-folder-not-found]
 original=Failed to create unique note. Folder “{{folderOption}}” not found.
-translation=Uniikin muistiinpanon luominen epäonnistui. Kansiota ”{{folderOption}}” ei löytynyt.
+translation=Yksilöllisen muistiinpanon luominen epäonnistui. Kansiota ”{{folderOption}}” ei löytynyt.
 
 [plugins.unique-note-creator.option-template-file]
 original=Template file location
-translation=Pohjatiedoston sijainti
+translation=Mallinetiedoston sijainti
 
 [plugins.unique-note-creator.option-template-file-description]
 original=The file path to use as template.
-translation=Tiedostopolku jota käytetään pohjana.
+translation=Mallineena käytettävän tiedoston polku.
 
 [plugins.unique-note-creator.option-template-file-placeholder]
 original=Example: folder1/note
@@ -6220,15 +6824,15 @@ translation=esim. kansio1/muistiinpano
 
 [plugins.unique-note-creator.option-id-format]
 original=Unique prefix format
-translation=Uniikki etuliitemuoto
+translation=Yksilöllisen etuliitteen muoto
 
 [plugins.unique-note-creator.msg-template-file-not-found]
 original=Failed to create unique note. Template file “{{template}}” not found.
-translation=Uniikin muistiinpanon luominen epäonnistui. Pohjatiedostoa ”{{template}}” ei löytynyt.
+translation=Yksilöllisen muistiinpanon luominen epäonnistui. Mallinetiedostoa ”{{template}}” ei löytynyt.
 
 [plugins.unique-note-creator.msg-failed-to-generate]
 original=Failed to generate a unique note with the format “{{format}}”
-translation=Uniikin muistiinpanon luominen muodolla ”{{format}}” epäonnistui
+translation=Yksilöllisen muistiinpanon luominen muodolla ”{{format}}” epäonnistui
 
 [plugins.random-note.name]
 original=Random note
@@ -6284,7 +6888,7 @@ translation=Sanamäärä
 
 [plugins.word-count.desc]
 original=Show word count in the status bar.
-translation=Näyttää sanamäärän tilarivillä.
+translation=Näyttää sanamäärän tilapalkissa.
 
 [plugins.slides.name]
 original=Slides
@@ -6455,16 +7059,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Näyttää muokkaustilan tilapalkissa.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Lukunäkymä
+original=Read
+translation=Luku
 
 [plugins.editor-status.edit-source]
-original=Source mode
+original=Source
 translation=Lähdekoodi
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Visuaalinen
+original=Edit
+translation=Muokkaus
 
 [plugins.publish.name]
 original=Publish
@@ -6487,7 +7091,7 @@ original=You need access to the internet to publish changes.
 translation=Verkkoyhteys vaaditaan julkaisemiseen.
 
 [plugins.publish.label-publish-service-description]
-original=Obsidian Publish is an add-on paid service that lets you publish your notes online directly from Obsidian.
+original=Obsidian Publish is a paid add-on service that lets you publish your notes online directly from Obsidian.
 translation=Obsidian Publish on maksullinen lisäpalvelu, jolla voit julkaista Obsidian-muistiinpanosi verkossa.
 
 [plugins.publish.label-please-login]
@@ -6539,8 +7143,8 @@ original=Site ID
 translation=Sivuston tunnus
 
 [plugins.publish.option-site-id-description]
-original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lower case letters, numbers, and dashes are allowed.
-translation=Sivustosi osoite on https://publish.obsidian.md/{sivuston tunnus}. Voit vaihtaa tätä myöhemmin. Tunnuksessa voi olla vain kirjaimia (A–Z), numeroita ja yhdysviivoja.
+original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lowercase letters, numbers, and dashes are allowed.
+translation=Sivustosi osoite on https://publish.obsidian.md/{sivuston tunnus}. Voit vaihtaa tätä myöhemmin. Tunnuksessa voi olla vain pieniä kirjaimia (a–z), numeroita ja yhdysviivoja.
 
 [plugins.publish.option-site-id-placeholder]
 original=Pick a site ID
@@ -6552,7 +7156,7 @@ translation=Luo
 
 [plugins.publish.msg-invalid-site-id]
 original=Site ID can only contain lowercase letters, numbers, and dashes.
-translation=Sivuston tunnuksessa voi olla vain kirjaimia (A–Z), numeroita ja yhdysviivoja.
+translation=Sivuston tunnuksessa voi olla vain pieniä kirjaimia (a–z), numeroita ja yhdysviivoja.
 
 [plugins.publish.msg-site-id-in-use]
 original=This site ID is in use, please try another one.
@@ -6658,10 +7262,6 @@ translation=Näytä piilotetut
 original=Manage
 translation=Hallinnoi
 
-[plugins.publish.label-navigation-modal-title]
-original=Navigation
-translation=Siirtyminen
-
 [plugins.publish.label-navigation-modal-desc]
 original=Drag and drop to customize the order in which navigation items appear on your Publish site.
 translation=Voit raahata muuttaaksesi järjestystä, jossa kohteet näytetään Publish-sivustolla.
@@ -6692,7 +7292,7 @@ translation=Vaalea/tumma
 
 [plugins.publish.option-show-theme-toggle-description]
 original=Let visitors toggle between light and dark theme on their own.
-translation=Antaa käyttäjien vaihtaa omaa näkymäänsä vaalean ja tumman teeman väliltä.
+translation=Antaa käyttäjien vaihtaa omaa näkymäänsä vaalean ja tumman teeman välillä.
 
 [plugins.publish.option-show-navigation]
 original=Show navigation
@@ -6948,7 +7548,7 @@ translation=Sivustollasi ei ole salasanoja, joten kuka tahansa voi käydä siell
 
 [plugins.publish.label-have-password]
 original=Your site is password protected. If you have multiple passwords, visitors can access your site by entering any of them.
-translation=Sivustosi on suojattu salasanalla. Jos sinulla on monta salasanaa, kävijöiden pitää tietää niistä vain yksi päästäksesi sivustollesi.
+translation=Sivustosi on suojattu salasanalla. Jos sinulla on monta salasanaa, kävijöiden pitää tietää niistä vain yksi päästäkseen sivustollesi.
 
 [plugins.publish.option-password-name]
 original=Password
@@ -7123,11 +7723,11 @@ original=Use live version
 translation=Käytä sivuston versiota
 
 [plugins.publish.label-confirm-override]
-original=Confirm overriding local version
+original=Confirm overwriting local version
 translation=Vahvista paikallisen version korvaaminen
 
 [plugins.publish.label-confirm-override-1]
-original=Are you sure you want to override the local version?
+original=Are you sure you want to overwrite the local version?
 translation=Haluatko varmasti korvata paikallisen version?
 
 [plugins.publish.label-confirm-override-2]
@@ -7139,7 +7739,7 @@ original=Proceed
 translation=Jatka
 
 [plugins.publish.message-successfully-used-live-version]
-original=Successfully used live version to override your local version.
+original=Successfully overwrote your local version with the live version.
 translation=Paikallinen versio korvattiin sivuston versiolla.
 
 [plugins.publish.label-open-in-live-site]
@@ -7252,7 +7852,7 @@ translation=Syötä nimi uudelle asettelulle.
 
 [plugins.workspaces.msg-save-layout-success]
 original=Successfully saved layout “{{name}}”
-translation=Asettelu tallennettiin.
+translation=Asettelu ”{{name}}” tallennettiin.
 
 [plugins.workspaces.label-no-layout-found]
 original=No saved layout found.
@@ -7324,11 +7924,11 @@ translation=Tiedosto poistettiin
 
 [plugins.sync.label-file-deleted-via]
 original=Deleted via {{ device }}
-translation=Poistettiin laitteelta {{ device }}
+translation=Poistettiin laitteella {{ device }}
 
 [plugins.sync.label-file-renamed-from]
 original=Renamed from “{{from}}”
-translation=Nimi muutettiin, ei enää ”{{filepath}}”
+translation=Nimi muutettiin, ei enää ”{{from}}”
 
 [plugins.sync.label-file-renamed-from-to]
 original=Renamed from “{{from}}” to “{{to}}”
@@ -7344,11 +7944,11 @@ translation=Siirrettiin: ”{{from}}” -> ”{{to}}”
 
 [plugins.sync.label-revision]
 original={{count}} revision
-translation=1 versio
+translation={{count}} versio
 
 [plugins.sync.label-revision_plural]
 original={{count}} revisions
-translation={{revisions}} versiota
+translation={{count}} versiota
 
 [plugins.sync.label-via-device]
 original=via {{device}}
@@ -7566,6 +8166,10 @@ translation=Luo uusi holvi
 original=Sync log
 translation=Sync-loki
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Suodatin
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Kaikki
@@ -7596,19 +8200,19 @@ translation=Yritä uudelleen
 
 [plugins.sync.button-purchase-subscription]
 original=Purchase
-translation=Osto
+translation=Osta
 
 [plugins.sync.label-third-party-sync-warning]
 original=Conflicting file sync service detected
 translation=Synkronointipalveluristiriita havaittiin
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Varoitus: holvisi vaikuttaa käyttävän palvelua {{service}} synkronointiin. Obsidian Syncin käyttö yhdessä sen kanssa voi johtaa konflikteihin, tiedostojen vioittumiseen tai tietojen menettämiseen.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Tämä kansio vaikuttaa synkronoituvan palvelun {{service}} kautta. Obsidian Syncin käyttö samassa kansiossa voi johtaa konflikteihin tai tietojen menettämiseen.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Jos käytät iCloud Driveä, Dokumentit- ja Työpöytä-kansiosi saattavat synkronoitua iCloudin kautta. Tämä voi johtaa ongelmiin Obsidian Syncin kanssa.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive saattaa synkronoida Dokumentit- ja Työpöytä-kansiosi, mikä voi aiheuttaa konflikteja Obsidian Syncin kanssa.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -7668,7 +8272,7 @@ translation=Tarkastele ja palauta poistettuja tiedostoja.
 
 [plugins.sync.option-sync-log]
 original=Activity log
-translation=Sisäinen loki
+translation=Synkronointiloki
 
 [plugins.sync.option-sync-log-desc]
 original=View recent sync activities for debugging.
@@ -7904,7 +8508,7 @@ translation=Sallitaanko synkronoitujen lisäosien suorittaminen tällä laitteel
 
 [plugins.sync.label-community-plugin-data-warning-1]
 original=Obsidian Sync cannot verify the contents of plugins synced to this device, and they may differ from plugins published in the community directory.
-translation=Obsidian Sync ei voi vahvistaa tälle laitteelle synkronoitujen lisäosien sisältöä, ja ne voivat poiketa yhteisökirjastolla julkaistuista lisäosista.
+translation=Obsidian Sync ei voi vahvistaa tälle laitteelle synkronoitujen lisäosien sisältöä, ja ne voivat poiketa yhteisökirjastossa julkaistuista lisäosista.
 
 [plugins.sync.label-community-plugin-data-warning-2]
 original=Only enable this if the vault and connected devices are trusted.
@@ -7987,7 +8591,7 @@ original=Remove from excluded list
 translation=Poista pois jätettävistä
 
 [plugins.sync.label-setup-connection]
-original=Setup connection
+original=Set up connection
 translation=Määrittele yhteys
 
 [plugins.sync.label-connecting-to-vault]
@@ -8011,7 +8615,7 @@ original=Start syncing
 translation=Aloita synkronointi
 
 [plugins.sync.label-confirm-merge-vault]
-original=Confirm Merge Vault
+original=Confirm merge vault
 translation=Vahvista holvien yhdistäminen
 
 [plugins.sync.msg-vault-has-notes]
@@ -8136,7 +8740,7 @@ translation=Päivityksen jälkeen sinun pitää yhdistää kaikki laitteesi etä
 
 [plugins.sync.msg-migrate-confirmation]
 original=Migrating your vault may take some time. You will need to keep Obsidian active on this device to re-upload all your notes and attachments. It is best to do this on your primary device.
-translation=Holvin päivitys voi kestää jonkin aikaa. Sinun on pidäettävä Obsidian auki tällä laitteella, jotta tiedostot ja liitteet siirtyvät sinne. Tämä on parasta tehdä pääasialliselta laitteeltasi.
+translation=Holvin päivitys voi kestää jonkin aikaa. Sinun on pidettävä Obsidian auki tällä laitteella, jotta muistiinpanot ja liitteet siirtyvät palvelimelle. Tämä on parasta tehdä pääasialliselta laitteeltasi.
 
 [plugins.sync.msg-proceed-prompt]
 original=Do you want to proceed?
@@ -8183,7 +8787,7 @@ original=Snapshot interval
 translation=Tilannevedosten tallennusväli
 
 [plugins.file-recovery.option-interval-description]
-original=Minimal interval in minutes between two snapshots.
+original=Minimum interval in minutes between two snapshots.
 translation=Vähimmäisväli minuutteina kahden tilannevedoksen välillä.
 
 [plugins.file-recovery.option-keep]
@@ -8223,11 +8827,11 @@ original=Are you sure you want to delete all snapshots? Files inside your vault 
 translation=Haluatko varmasti poistaa kaikki tilannevedokset? Huomaa, että vain tilannevedokset poistetaan. Kaikki holvissa olevat tiedostot säilyvät.
 
 [plugins.file-recovery.msg-clear-complete]
-original=Local history cleared.
-translation=Paikallinen historia tyhjennettiin
+original=Snapshots cleared.
+translation=Tilannevedokset tyhjennettiin
 
 [plugins.file-recovery.label-no-history-found]
-original=Snapshots found.
+original=No snapshots found.
 translation=Ei tilannevedoksia.
 
 [plugins.file-recovery.placeholder-choose-file]
@@ -8245,14 +8849,6 @@ translation=Muistiinpanojen koostin
 [plugins.note-composer.desc]
 original=Merge two notes or split one into two.
 translation=Yhdistää ja pilkkoo muistiinpanoja.
-
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Vahvista tiedostojen yhdistäminen
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Kysyy ennen tiedostojen yhdistämistä.
 
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
@@ -8276,18 +8872,18 @@ translation=Tyhjä
 
 [plugins.note-composer.option-template-file]
 original=Template file location
-translation=Pohjatiedoston sijainti
+translation=Mallinetiedoston sijainti
 
 [plugins.note-composer.option-template-file-description]
 original=Template file to use when merging or extracting. Available variables: {{content}}, {{fromTitle}}, {{newTitle}}, {{date:FORMAT}}, e.g. {{date:YYYY-MM-DD}}.
-translation=Pohjatiedosto jota käytetään yhdistäessä tai eriyttäessä. Käytettävissä olevat muuttujat: {{content}} (sisältö), {{fromTitle}} (vanha otsikko), {{newTitle}} (uusi otsikko), {{date:MUOTO}} (päiväys), esim. {{date:YYYY-MM-DD}}.
+translation=Mallinetiedosto, jota käytetään yhdistäessä tai eriyttäessä. Käytettävissä olevat muuttujat: {{content}} (sisältö), {{fromTitle}} (vanha otsikko), {{newTitle}} (uusi otsikko), {{date:FORMAT}} (päiväys), esim. {{date:YYYY-MM-DD}}.
 
 [plugins.note-composer.command-merge-file]
 original=Merge current file with another file...
 translation=Yhdistä nykyinen tiedosto toiseen tiedostoon...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
+original=Merge file with...
 translation=Yhdistä tiedostoon...
 
 [plugins.note-composer.label-no-files]
@@ -8306,17 +8902,65 @@ translation=yhdistää ylös
 original=Select file to merge into...
 translation=Valitse tiedosto johon yhdistetään...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Yhdistä tiedosto
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Yhdistä {{count}} muistiinpanoa
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Oletko varma että haluat yhdistää tiedoston ”{{file}}” tiedostoon ”{{destination}}”? ”{{file}}” tullaan poistamaan.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Yhdistä muistiinpanot
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation={{count}} muu kohde ohitetaan.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation={{count}} muuta kohdetta ohitetaan.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Yhdistäminen keskeytyi tiedoston ”{{file}}” kohdalla. Kohteeseen ”{{destination}}” yhdistettiin {{count}} muistiinpanoa (yhteensä {{total}}).
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Lisätäänkö muistiinpanon ”{{source}}” sisältö kohteeseen ”{{destination}}”?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Lisätäänkö {{count}} muistiinpanon sisältö kohteeseen ”{{destination}}”?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Valitsemalla Yhdistä siirrät lähdemuistiinpanon järjestelmän roskakoriin.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Valitsemalla Yhdistä siirrät lähdemuistiinpanot järjestelmän roskakoriin.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Valitsemalla Yhdistä siirrät lähdemuistiinpanon holvin ”.trash”-kansioon.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Valitsemalla Yhdistä siirrät lähdemuistiinpanot holvin ”.trash”-kansioon.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Valitsemalla Yhdistä poistat lähdemuistiinpanon pysyvästi.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Valitsemalla Yhdistä poistat lähdemuistiinpanot pysyvästi.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Yhdistä
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=Uuteen muistiinpanoon
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -8332,7 +8976,7 @@ translation=siirtää ylös
 
 [plugins.note-composer.msg-fail-to-fetch-template]
 original=Failed to fetch template file: “{{template}}” not found.
-translation=Mallitiedoston lataaminen epäonnistui: mallitiedostoa ”{{template}}” ei löytynyt.
+translation=Mallinetiedoston lataaminen epäonnistui: mallinetiedostoa ”{{template}}” ei löytynyt.
 
 [plugins.note-composer.msg-fail-to-find-heading]
 original=Failed to find heading
@@ -8396,7 +9040,7 @@ translation=Avaa linkki oletusselaimessa
 
 [plugins.web-viewer.action-open-link-web-viewer]
 original=Open link in web viewer
-translation=Avaa linkki sisäisessa selaimessa
+translation=Avaa linkki sisäisessä selaimessa
 
 [plugins.web-viewer.action-copy-link-address]
 original=Copy link address
@@ -8452,7 +9096,7 @@ translation=Takaisin
 
 [plugins.web-viewer.action-forward]
 original=Forward
-translation=Seuraava
+translation=Eteenpäin
 
 [plugins.web-viewer.action-reload]
 original=Reload
@@ -8484,7 +9128,7 @@ translation=Evästeet
 
 [plugins.web-viewer.action-clear-data-cookies-desc]
 original=May sign you out of websites.
-translation=Saattaa kirjautua ulos verkkosivuilta.
+translation=Saattaa kirjata sinut ulos verkkosivuilta.
 
 [plugins.web-viewer.action-clear-data-cache]
 original=Cached data
@@ -8551,7 +9195,7 @@ original=Saved page folder
 translation=Tallennettujen sivujen kansio
 
 [plugins.web-viewer.option-saved-markdown-desc]
-original=Websites saved as markdown will be placed here.
+original=Websites saved as Markdown will be placed here.
 translation=Markdown-muodossa tallennetut verkkosivut tallennetaan tänne.
 
 [plugins.web-viewer.option-search-engine]
@@ -8660,11 +9304,11 @@ translation=Lisää kortti raahaamalla
 
 [plugins.canvas.action-edit-label]
 original=Edit label
-translation=Muokkaa leimaa
+translation=Muokkaa selitettä
 
 [plugins.canvas.action-remove-label]
 original=Remove label
-translation=Poista leima
+translation=Poista selite
 
 [plugins.canvas.action-search-file]
 original=Search for file
@@ -8840,11 +9484,11 @@ translation=Kiinnittää kortit taustan ruudukkoon siirtäessä tai kokoa muutta
 
 [plugins.canvas.option-snap-to-objects]
 original=Snap to objects
-translation=Kiinnitä muihin esineisiin
+translation=Kiinnitä muihin objekteihin
 
 [plugins.canvas.option-snap-to-objects-desc]
 original=Snap cards to nearby objects when moving and resizing.
-translation=Kiinnittää kortit lähellä oleviin esineisiin siirtäessä tai kokoa muuttaessa.
+translation=Kiinnittää kortit lähellä oleviin objekteihin siirtäessä tai kokoa muuttaessa.
 
 [plugins.canvas.option-zoom-breakpoint]
 original=Zoom threshold for hiding card content
@@ -8909,10 +9553,6 @@ translation=Toista
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Uusi valkotaulu
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Kahdenna
 
 [plugins.canvas.action-remove]
 original=Remove
@@ -9124,7 +9764,7 @@ translation=Kannat
 
 [plugins.bases.desc]
 original=Create custom views that let you edit, sort, and filter files using their properties.
-translation=Luo kantoja eli eräänlaisia tietokantoja muistiinpanojen määreistä.
+translation=Luo mukautettuja näkymiä, joissa voit muokata, järjestää ja suodattaa tiedostoja niiden määreiden avulla.
 
 [plugins.bases.action-new-base]
 original=New base
@@ -9184,7 +9824,7 @@ translation=Lisää uusi kanta
 
 [plugins.bases.command-copy-table]
 original=Copy table to clipboard
-translation=Kopioi taulu leikepöydälle
+translation=Kopioi taulukko leikepöydälle
 
 [plugins.bases.command-change-view]
 original=Switch view...
@@ -9284,15 +9924,15 @@ translation=Yleiset suodattimet
 
 [plugins.bases.label-view-filters]
 original=View filters
-translation=Näytä suodattimet
+translation=Näkymän suodattimet
 
 [plugins.bases.label-view-name]
 original=View name
-translation=Näytä nimi
+translation=Näkymän nimi
 
 [plugins.bases.label-default-view]
 original=View
-translation=Näytä
+translation=Näkymä
 
 [plugins.bases.label-display-name]
 original=Display name
@@ -9336,7 +9976,7 @@ translation=Näytetään {{shown}} / {{total}}
 
 [plugins.bases.label-new-item-template-file]
 original=New item template file
-translation=Uuden kohteen pohjatiedosto
+translation=Uuden kohteen mallinetiedosto
 
 [plugins.bases.label-new-item-folder]
 original=New item folder
@@ -9559,7 +10199,7 @@ original="{{ conjunction }}" filter must be an array
 translation=”{{ conjunction }}” -suodattimen on oltava taulukko
 
 [plugins.bases.msg-error-filter-allowed-keys]
-original="filters" may only have one of an "and", "or", or "not" keys.
+original="filters" may only have one of the keys "and", "or", or "not".
 translation=”filters” saa sisältää vain yhden ”and”-, ”or”- tai ”not”-avaimista.
 
 [plugins.bases.msg-error-filter-failed-to-evaluate]
@@ -9575,7 +10215,7 @@ original=Failed to compute value of property "{{ key }}": {{ message }}
 translation=Johdannaismääreen ”{{ key }}” arvoa ei voitu laskea: {{ message }}
 
 [plugins.bases.msg-error-invalid-query-format]
-original=Query is an invalid format. It should be a YAML object.
+original=Query has an invalid format. It should be a YAML object.
 translation=Kyselyn muoto on virheellinen. Sen on oltava YAML-olio.
 
 [plugins.bases.msg-error-view-invalid-format]
@@ -9600,7 +10240,7 @@ translation=Kaikkien arvojen ”{{ key }}” on oltava tyyppiä {{ type }} näky
 
 [plugins.bases.msg-error-view-parsing-filters]
 original=Unable to parse filters in view "{{ viewName }}": {{ message }}
-translation=Suodattimia ei voitu järjestää näkymässä ”{{ viewName }}”: {{ message }}
+translation=Suodattimia ei voitu jäsentää näkymässä ”{{ viewName }}”: {{ message }}
 
 [plugins.bases.msg-error-infinite-loop]
 original=Infinite loop detected in formula
@@ -9648,7 +10288,7 @@ translation=Merkit
 
 [plugins.bases.list.label-indent-properties]
 original=Indent properties
-translation=Sisennysasetukset
+translation=Sisennä määreet
 
 [plugins.bases.list.label-property-separator]
 original=Property separator
@@ -10040,7 +10680,7 @@ translation=Numero
 
 [properties.types.option-checkbox]
 original=Checkbox
-translation=Tehtäväruutu
+translation=Valintaruutu
 
 [properties.value-suggestion.key-link-note]
 original=Type [[
@@ -10096,7 +10736,7 @@ translation=Näytä lähdekoodi
 
 [properties.label-invalid-yaml-marker]
 original=Syntax error. Your frontmatter is invalid.
-translation=Syntaksivirhe. Alkulehdet ovat virheellisiä.
+translation=Syntaksivirhe. Muistiinpanon metatiedot ovat virheellisiä.
 
 [properties.label-add-property-button]
 original=Add property
@@ -10174,6 +10814,10 @@ translation=Poista rivi
 original=Delete column
 translation=Poista sarake
 
+[table.action-delete-table]
+original=Delete table
+translation=Poista taulukko
+
 [table.action-align-left]
 original=Align left
 translation=Tasaa vasemmalle
@@ -10186,21 +10830,25 @@ translation=Tasaa keskelle
 original=Align right
 translation=Tasaa oikealle
 
+[table.action-align-default]
+original=Reset column alignment
+translation=Palauta sarakkeen oletustasaus
+
 [table.action-delete-selection]
 original=Delete cells
-translation=Poista ruudut
+translation=Poista solut
 
 [table.action-clear-selection]
 original=Clear cells
-translation=Tyhjennä ruudut
+translation=Tyhjennä solut
 
 [table.action-sort-a-z]
 original=Sort by column (A to Z)
-translation=Järjestä sarakeittain (A → Ö)
+translation=Järjestä sarakkeen mukaan (A → Ö)
 
 [table.action-sort-z-a]
 original=Sort by column (Z to A)
-translation=Järjestä sarakeittain (Ö → A)
+translation=Järjestä sarakkeen mukaan (Ö → A)
 
 [table.label-command]
 original=Table: {{command}}
@@ -10210,13 +10858,17 @@ translation=Taulukko: {{command}}
 original=Callout type
 translation=Nostolaatikon tyyppi
 
+[callout.type.note]
+original=Note
+translation=Huomautus
+
+[callout.type.summary]
+original=Summary
+translation=Yhteenveto
+
 [callout.type.info]
 original=Info
 translation=Tietoa
-
-[callout.type.important]
-original=Important
-translation=Tärkeää
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10885,14 @@ translation=Kysymys
 [callout.type.warning]
 original=Warning
 translation=Varoitus
+
+[callout.type.failure]
+original=Failure
+translation=Huono asia
+
+[callout.type.danger]
+original=Danger
+translation=Vaara
 
 [callout.type.quote]
 original=Quote
@@ -10344,11 +11004,11 @@ translation={{count}} määrettä
 
 [nouns.site-with-count]
 original={{count}} site
-translation={{count}} sijainti
+translation={{count}} sivusto
 
 [nouns.site-with-count_plural]
 original={{count}} sites
-translation={{count}} sijaintia
+translation={{count}} sivustoa
 
 [nouns.plugin-with-count]
 original={{count}} plugin
@@ -10391,7 +11051,7 @@ original=Copy
 translation=Kopioi
 
 [main.button-open-link]
-original=Open Link
+original=Open link
 translation=Avaa linkki
 
 [main.button-open-file]
@@ -10399,7 +11059,7 @@ original=Open this file
 translation=Avaa tämä tiedosto
 
 [main.button-run-file]
-original=Run File
+original=Run file
 translation=Suorita tiedosto
 
 [main.external-link-title]
@@ -10460,7 +11120,7 @@ translation=Avataanko tiedosto toisessa sovelluksessa?
 
 [main.unknown-file-message]
 original=This file will open outside of Obsidian. Some file types can run code on your computer. Only proceed if you trust the source of this file.
-translation=Tämä tiedosto avautuu Obsidianin ulkopuolella. Jotkin tiedostotyypit voivat suorittaa koodia tietokoneellasi. Jatka vain, jos luotat tämän tiedoston lähteeseen.
+translation=Tämä tiedosto avautuu Obsidian-sovelluksen ulkopuolella. Jotkin tiedostotyypit voivat suorittaa koodia tietokoneellasi. Jatka vain, jos luotat tämän tiedoston lähteeseen.
 
 [main.vault-not-found-title]
 original=Vault not found.
@@ -10471,16 +11131,16 @@ original=Unable to find a vault for the URL {{url}}
 translation=URL-osoitteelle {{url}} ei löytynyt holvia
 
 [main.vault-in-install-folder-message]
-original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates
-translation=Holveja ei voi tallentaa Obsidianin asennuskansioon, koska se tyhjennetään Obsidianin päivityksen yhteydessä
+original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates.
+translation=Holveja ei voi tallentaa Obsidian-sovelluksen asennuskansioon, koska se tyhjennetään sovelluksen päivityksen yhteydessä
 
 [main.vault-in-install-folder-title]
 original=This vault is inside Obsidian's installation folder
-translation=Tämä holvi sijaitsee Obsidianin asennuskansiossa
+translation=Tämä holvi sijaitsee Obsidian-sovelluksen asennuskansiossa
 
 [main.vault-in-install-folder-detail]
 original=The installer erases this folder when Obsidian updates, and this vault with it. Choose "Manage vaults" to close the vault, then use "Move vault..." on it to move it somewhere else.\n\n{{path}}
-translation=Asennusohjelma tyhjentää tämän kansion Obsidianin päivityksen yhteydessä ja poistaa samalla tämän holvin. Sulje holvi valitsemalla ”Hallinnoi holveja” ja siirrä se sitten muualle valitsemalla sen kohdalla ”Siirrä holvi...”.\n\n{{path}}
+translation=Asennusohjelma tyhjentää tämän kansion Obsidian-sovelluksen päivityksen yhteydessä ja poistaa samalla tämän holvin. Sulje holvi valitsemalla ”Hallinnoi holveja” ja siirrä se sitten muualle valitsemalla sen kohdalla ”Siirrä holvia...”.\n\n{{path}}
 
 [main.button-manage-vaults]
 original=Manage vaults

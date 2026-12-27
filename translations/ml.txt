@@ -30,6 +30,26 @@ translation=ഉദാഹരണം: folder/note
 original=No file selected
 translation=
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=ഈ ഓപ്‌ഷൻ മാറ്റുന്നത് പ്രാബല്യത്തിൽ വരാൻ ഒരു റിസ്റ്റാർട്ട് ച്ചെയേണ്ടതാണ്.
@@ -107,7 +127,7 @@ original=Inline title
 translation=ഇൻലൈൻ തലക്കെട്ട്
 
 [setting.editor.option-show-inline-title-description]
-original=Display the filename as an editable title inline with the file contents.
+original=Display the file name as an editable title inline with the file contents.
 translation=ഫയൽ ഉള്ളടക്കങ്ങൾക്കൊപ്പം എഡിറ്റ് ചെയ്യാവുന്ന തലക്കെട്ടായി ഫയലിന്റെ പേര് പ്രദർശിപ്പിക്കുക.
 
 [setting.editor.option-readable-line-length]
@@ -195,11 +215,15 @@ original=The default view that a new Markdown tab gets opened in.
 translation=
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
+original=Edit
 translation=
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
+original=Read
+translation=
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
 translation=
 
 [setting.editor.option-open-tab-in-foreground]
@@ -208,22 +232,6 @@ translation=
 
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
-translation=
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=The default editing mode a new pane will start with.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
 translation=
 
 [setting.editor.option-show-line-number]
@@ -271,7 +279,7 @@ original=Convert pasted HTML to Markdown
 translation=Auto convert HTML
 
 [setting.editor.option-auto-convert-html-description]
-original=Automatically convert HTML to Markdown when pasting and drag-and-drop from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
+original=Automatically convert HTML to Markdown when pasting or dragging from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
 translation=Automatically convert HTML to Markdown when pasting and drag-and-drop from webpages. Use Ctrl/Cmd+Shift+V to paste without conversion.
 
 [setting.editor.option-vim-key-bindings]
@@ -458,6 +466,18 @@ translation=
 original=Newly created notes will appear in this folder.
 translation=Newly created notes will appear under this folder.
 
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=
+
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
 translation=
@@ -471,7 +491,7 @@ original=Show all file types
 translation=Detect all file extensions
 
 [setting.file.option-show-unsupported-files-description]
-original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File Explorer and Quick Switcher.
+original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in the file explorer and Quick switcher.
 translation=Show files with any extension even if Obsidian can't open them natively, so that you can link to them and see them in File Explorer and Quick Switcher.
 
 [setting.file.option-links]
@@ -535,7 +555,7 @@ original=Excluded files
 translation=
 
 [setting.file.option-excluded-files-desc]
-original=Excluded files will be hidden in Search, Graph View, and Unlinked Mentions, less noticeable in Quick Switcher and link suggestions.
+original=Excluded files will be hidden in Search, Graph view, and Unlinked mentions, and less noticeable in Quick switcher and link suggestions.
 translation=Excluded files will be either hidden or less noticeable in various places, such as Quick Switcher, link suggestion, and Graph View.
 
 [setting.file.label-add-excluded-filter]
@@ -750,6 +770,18 @@ translation=
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=
@@ -958,8 +990,8 @@ translation=
 original=Interface
 translation=
 
-[setting.interface.option-mobile]
-original=Mobile
+[setting.interface.option-controls]
+original=Controls
 translation=
 
 [setting.interface.option-advanced]
@@ -1012,6 +1044,14 @@ translation=
 
 [setting.hotkeys.label-show-user-assigned]
 original=Assigned by me
+translation=
+
+[setting.hotkeys.label-filter]
+original=Filter
+translation=
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
 translation=
 
 [setting.hotkeys.label-no-results-found]
@@ -1158,10 +1198,6 @@ translation=
 original=Commercial license
 translation=
 
-[setting.about.label-license-key]
-original=License key
-translation=
-
 [setting.about.license-key-placeholder]
 original=Your license key...
 translation=
@@ -1270,6 +1306,50 @@ translation=
 original=Change the display language.
 translation=
 
+[setting.about.option-date-format]
+original=Date format
+translation=
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=
+
+[setting.about.option-digits]
+original=Digits
+translation=
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=
+
+[setting.about.option-formats]
+original=Formats
+translation=
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Receive insider builds
@@ -1326,6 +1406,10 @@ translation=
 original=License invalid: 
 translation=
 
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=
+
 [setting.about.button-remove-commercial-license]
 original=Remove
 translation=
@@ -1359,7 +1443,7 @@ original=Your account
 translation=
 
 [setting.account.option-your-account-desc]
-original=You're currently signed in as {{name}} ({{email}}).
+original=You're currently logged in as {{name}} ({{email}}).
 translation=You're currently signed in {{name}} ({{email}}).
 
 [setting.account.option-your-account-desc-no-login]
@@ -1442,6 +1526,10 @@ translation=
 original=Login failed, please double check your email and password.
 translation=
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=
@@ -1466,6 +1554,46 @@ translation=
 original=2FA code is incorrect, please double check your authenticator app.
 translation=
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=
+
+[setting.policy.label-required]
+original=Required
+translation=
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=
@@ -1480,14 +1608,6 @@ translation=
 
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
-translation=
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
 translation=
 
 [setting.third-party-plugin.name]
@@ -1607,7 +1727,7 @@ original=Enabled plugins
 translation=
 
 [setting.third-party-plugin.desc-enabled-plugins-debug]
-original=These plugins will be enabled when leaving Restricted Mode.
+original=These plugins will be enabled when leaving Restricted mode.
 translation=
 
 [setting.third-party-plugin.label-trust-author]
@@ -1623,7 +1743,7 @@ original=If you obtained this vault from someone else, please note that plugins 
 translation=
 
 [setting.third-party-plugin.label-trust-author-description-3]
-original=If you do not fully trust the author of this vault, we recommend staying in Restricted Mode, so the plugins in this vault do not run.
+original=If you do not fully trust the author of this vault, we recommend staying in Restricted mode, so the plugins in this vault do not run.
 translation=
 
 [setting.third-party-plugin.button-enable-plugins]
@@ -1631,11 +1751,7 @@ original=Trust author and enable plugins
 translation=
 
 [setting.third-party-plugin.button-dont-trust-author]
-original=Browse vault in Restricted Mode
-translation=
-
-[setting.third-party-plugin.placeholder-community-plugins]
-original=Search community plugins...
+original=Browse vault in Restricted mode
 translation=
 
 [setting.third-party-plugin.msg-failed-load-plugins]
@@ -1734,14 +1850,6 @@ translation=Installing plugin "{{name}}"...
 original=Failed to install plugin “{{name}}”.
 translation=Failed to install plugin "{{name}}".
 
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=
-
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
 translation=Successfully installed plugin "{{name}}".
@@ -1763,7 +1871,7 @@ original=Reload plugins
 translation=
 
 [setting.third-party-plugin.msg-reloaded-third-party-plugins]
-original=Reloaded third-party plugins.
+original=Reloaded community plugins.
 translation=
 
 [setting.third-party-plugin.label-uninstall]
@@ -1838,6 +1946,10 @@ translation=
 original=Show installed only
 translation=
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=
@@ -1886,10 +1998,6 @@ translation=
 original=Updated {{time}}
 translation=
 
-[setting.mobile-toolbar.name]
-original=Toolbar
-translation=Mobile toolbar
-
 [setting.mobile-toolbar.option-configure-quick-action]
 original=Configure mobile Quick Action
 translation=
@@ -1904,10 +2012,6 @@ translation=
 
 [setting.mobile-toolbar.button-configure]
 original=Configure
-translation=
-
-[setting.mobile-toolbar.placeholder-select-quick-action]
-original=Select Quick Action...
 translation=
 
 [setting.mobile-toolbar.quick-action-disabled]
@@ -2014,6 +2118,70 @@ translation=
 original=Toggle keyboard
 translation=
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=
@@ -2022,8 +2190,36 @@ translation=
 original=Added options
 translation=
 
-[setting.mobile-toolbar.option-more-toolbar-options]
-original=More toolbar options
+[setting.mobile-toolbar.label-more-commands]
+original=More commands
+translation=
+
+[setting.mobile-toolbar.option-configure-navbar-desc]
+original=Choose the buttons along the bottom of the screen.
+translation=
+
+[setting.mobile-toolbar.label-defaults]
+original=Defaults
+translation=
+
+[setting.mobile-toolbar.option-editor-toolbar]
+original=Editor toolbar
+translation=
+
+[setting.mobile-toolbar.option-configure-toolbar-buttons-desc]
+original=Choose the buttons above the keyboard.
+translation=
+
+[setting.mobile-toolbar.option-contextual-options]
+original=Contextual options
+translation=
+
+[setting.mobile-toolbar.option-editor-commands]
+original=Editor commands
+translation=
+
+[setting.mobile-toolbar.option-pull-down-command]
+original=Quick Action
 translation=
 
 [setting.mobile-toolbar.option-attach]
@@ -2034,8 +2230,144 @@ translation=
 original=Take photo
 translation=
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=
+
+[setting.mobile-toolbar.option-attach-menu-audio]
+original=Audio
+translation=
+
+[setting.mobile-toolbar.action-cancel-dictation]
+original=Cancel dictation
+translation=
+
+[setting.mobile-toolbar.option-dictation-keep]
+original=Keep
+translation=
+
+[setting.mobile-toolbar.option-dictation-keep-both]
+original=Audio and transcription
+translation=
+
+[setting.mobile-toolbar.option-dictation-keep-text]
+original=Transcription only
+translation=
+
+[setting.mobile-toolbar.option-dictation-keep-audio]
+original=Audio only
+translation=
+
+[setting.mobile-toolbar.msg-dictation-quick-capture]
+original=Quick Capture is recording. Stop it to dictate.
+translation=
+
+[setting.mobile-toolbar.msg-dictation-permission]
+original=Obsidian needs microphone access to dictate.
+translation=
+
+[setting.mobile-toolbar.msg-dictation-failed]
+original=Failed to start dictation.
+translation=
+
+[setting.mobile-toolbar.msg-dictation-stopped]
+original=Dictation stopped.
+translation=
+
+[setting.mobile-toolbar.label-dictating]
+original=Dictating
+translation=
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
 translation=
 
 [editor.search.placeholder-find]
@@ -2070,6 +2402,14 @@ translation=
 original=Replace all
 translation=
 
+[editor.search.label-find-mode]
+original=Find or replace
+translation=
+
+[editor.search.label-mode-replace]
+original=Find and replace
+translation=
+
 [editor.link-suggestion.label-link-heading]
 original=to link heading
 translation=
@@ -2100,6 +2440,10 @@ translation=
 
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
+translation=
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
 translation=
 
 [editor.spellcheck.no-suggestion]
@@ -2202,6 +2546,10 @@ translation=
 original=Search tag
 translation=
 
+[interface.find]
+original=Find
+translation=
+
 [interface.embed-cannot-find]
 original=Cannot find:
 translation=
@@ -2224,6 +2572,22 @@ translation=
 
 [interface.sidebar-collapse]
 original=Collapse
+translation=
+
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
 translation=
 
 [interface.msg-fail-to-save-file]
@@ -2282,6 +2646,10 @@ translation=
 original=Help
 translation=
 
+[interface.navigation]
+original=Navigation
+translation=
+
 [interface.settings]
 original=Settings
 translation=
@@ -2291,15 +2659,19 @@ original=Drag to rearrange
 translation=
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
+original=Switched default view for new tabs to Read.
 translation=
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Switched default view mode to editor.
+original=Switched default view for new tabs to Edit.
+translation=പുതിയ ടാബുകളുടെ ഡീഫോൾട്ട് കാഴ്ച ‘തിരുത്തുക’ എന്നതിലേക്ക് മാറ്റി.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=
 
 [interface.msg-upgrade-installer]
-original=To use this feature, please re-install with latest installer available from our website.
+original=To use this feature, please reinstall using the latest installer available from our website.
 translation=
 
 [interface.msg-slow-boot]
@@ -2336,6 +2708,10 @@ translation=
 
 [interface.prompt-filter]
 original=Filter...
+translation=
+
+[interface.prompt-search]
+original=Search...
 translation=
 
 [interface.msg-codeblock-render-error]
@@ -2391,7 +2767,7 @@ original=Enter to create
 translation=
 
 [interface.label-update-available]
-original=Update Available
+original=Update available
 translation=
 
 [interface.label-debug-info]
@@ -2416,6 +2792,22 @@ translation=
 
 [interface.label-new-tab]
 original=New tab
+translation=
+
+[interface.label-menu]
+original=Menu
+translation=
+
+[interface.label-commands]
+original=Commands
+translation=
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=
+
+[interface.prompt-search-menu]
+original=Search menu...
 translation=
 
 [interface.option-hide-ribbon]
@@ -2554,6 +2946,34 @@ translation=
 original=Quote
 translation=
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=
+
+[interface.date-picker.button-today]
+original=Today
+translation=
+
+[interface.date-picker.button-now]
+original=Now
+translation=
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=
+
 [interface.empty-state.empty]
 original=Empty
 translation=
@@ -2587,7 +3007,7 @@ original=The plugin that created this tab ({{type}}) has gone away.
 translation=The plugin that created this pane ({{type}}) has gone away
 
 [interface.release-notes.tab-title]
-original=Release Notes {{version}}
+original=Release notes {{version}}
 translation=
 
 [interface.release-notes.msg-missing-release-notes]
@@ -2646,8 +3066,12 @@ translation=
 original=Find...
 translation=
 
-[interface.menu.replace]
-original=Replace...
+[interface.menu.find-in-note]
+original=Find in note
+translation=
+
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
 translation=
 
 [interface.menu.edit]
@@ -2715,15 +3139,23 @@ original=Link with tab...
 translation=
 
 [interface.menu.toggle-source-mode]
-original=Source mode
+original=Source
 translation=
 
 [interface.menu.toggle-reading-view]
-original=Reading view
+original=Read
 translation=
 
 [interface.menu.add-property]
 original=Add file property
+translation=
+
+[interface.menu.add-property-short]
+original=Property
+translation=
+
+[interface.menu.move]
+original=Move
 translation=
 
 [interface.menu.delete]
@@ -2732,6 +3164,14 @@ translation=
 
 [interface.menu.delete-file]
 original=Delete file
+translation=
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=
+
+[interface.menu.duplicate]
+original=Duplicate
 translation=
 
 [interface.menu.create-file]
@@ -2753,6 +3193,10 @@ translation=
 [interface.menu.copy-url]
 original=Copy URL
 translation=Copy url
+
+[interface.menu.copy-link]
+original=Copy link
+translation=
 
 [interface.menu.copy]
 original=Copy
@@ -2875,7 +3319,7 @@ original=Open vault from Obsidian Sync
 translation=Connect to Obsidian Sync
 
 [interface.start-screen.option-connect-obsidian-sync-description]
-original=Set up a synced vault with existing remote vault.
+original=Set up a synced vault with an existing remote vault.
 translation=
 
 [interface.start-screen.option-new-vault-name]
@@ -2890,12 +3334,24 @@ translation=
 original=Location
 translation=
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
 translation=
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
 translation=
 
 [interface.start-screen.option-reveal-vault-in-explorer]
@@ -2982,20 +3438,28 @@ translation=
 original=Create
 translation=
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=
+
 [interface.start-screen.button-back]
 original=Back
 translation=
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
+original=Enter a name for the vault.
 translation=
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
+original=Choose a folder for the vault.
 translation=
 
 [interface.start-screen.msg-failed-to-create-vault]
@@ -3015,7 +3479,7 @@ original=Can't remove a currently open vault.
 translation=
 
 [interface.start-screen.option-get-help]
-original=Get Help
+original=Get help
 translation=
 
 [interface.start-screen.option-user-email]
@@ -3035,11 +3499,11 @@ original=Your password...
 translation=
 
 [interface.start-screen.button-sign-in]
-original=Sign in
+original=Log in
 translation=
 
 [interface.start-screen.button-setup]
-original=Setup
+original=Set up
 translation=
 
 [interface.start-screen.option-connect-vault-desc]
@@ -3143,7 +3607,7 @@ original=Uses a key managed by Obsidian to protect your data in transit and on o
 translation=
 
 [interface.start-screen.mobile.label-sync-settings]
-original=Sync Settings
+original=Sync settings
 translation=
 
 [interface.start-screen.mobile.label-sync-settings-desc]
@@ -3155,7 +3619,7 @@ original=Start syncing
 translation=
 
 [interface.start-screen.mobile.label-sign-in-or-sign-up]
-original=Create an Obsidian account or sign in
+original=Create an Obsidian account or log in
 translation=
 
 [interface.start-screen.mobile.option-sign-up]
@@ -3163,23 +3627,23 @@ original=Sign up
 translation=
 
 [interface.start-screen.mobile.option-sign-in]
-original=Sign in
+original=Log in
 translation=
 
 [interface.start-screen.mobile.button-resend-email]
-original=Re-send email
+original=Resend email
 translation=
 
 [interface.start-screen.mobile.label-remote-vault-options]
-original=You have existing Sync vaults
+original=You have existing remote vaults
 translation=
 
 [interface.start-screen.mobile.label-remote-vault-options-desc]
-original=Do you want to create a new vault or connect to an existing synced vault?
+original=Do you want to create a new vault or connect to an existing remote vault?
 translation=
 
 [interface.start-screen.mobile.option-remote-create]
-original=Create new Sync vault
+original=Create new remote vault
 translation=
 
 [interface.start-screen.mobile.option-remote-choose]
@@ -3239,7 +3703,7 @@ original=Choose a server region near you to make syncing faster.
 translation=
 
 [interface.start-screen.mobile.label-encryption-key]
-original=Encryption key
+original=Encryption password
 translation=
 
 [interface.start-screen.mobile.label-encryption-key-help]
@@ -3263,7 +3727,7 @@ original=Your account **{{email}}** has existing vaults you can connect to.
 translation=
 
 [interface.start-screen.mobile.label-sign-in]
-original=Sign in to your Obsidian account
+original=Log in to your Obsidian account
 translation=
 
 [interface.start-screen.mobile.label-forgot-password]
@@ -3371,7 +3835,7 @@ original=Other syncing methods
 translation=
 
 [interface.start-screen.mobile.label-sync-other-desc]
-original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced set up.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
+original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced setup.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
 translation=
 
 [interface.start-screen.mobile.label-email-entry]
@@ -3403,7 +3867,7 @@ original=Your vault is on a different iCloud account than the one you are curren
 translation=
 
 [interface.start-screen.mobile.icloud-missing-reason2]
-original=Your vault is not stored on the top-level Obsidian folder of your iCloud Drive.
+original=Your vault is not stored in the top-level Obsidian folder of your iCloud Drive.
 translation=
 
 [interface.start-screen.mobile.i-cloud-unsupported]
@@ -3479,7 +3943,7 @@ original=Disabled
 translation=
 
 [interface.start-screen.mobile.label-slow-community-plugins]
-original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try restricted mode.
+original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try Restricted mode.
 translation=
 
 [interface.start-screen.mobile.label-open-incomplete]
@@ -3487,7 +3951,7 @@ original=This vault didn't finish opening last time.
 translation=
 
 [interface.start-screen.mobile.label-open-incomplete-try-restricted]
-original=This vault didn't finish opening last time. If it keeps happening, try restricted mode.
+original=This vault didn't finish opening last time. If it keeps happening, try Restricted mode.
 translation=
 
 [interface.start-screen.mobile.button-open-vault]
@@ -3495,7 +3959,23 @@ original=Open vault
 translation=
 
 [interface.start-screen.mobile.button-open-vault-restricted]
-original=Open vault in restricted mode
+original=Open vault in Restricted mode
+translation=
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
 translation=
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
@@ -3590,14 +4070,6 @@ translation=
 original=Move into “{{folder}}”
 translation=Move into "{{folder}}"
 
-[interface.drag-and-drop.star-this-file]
-original=Star this file
-translation=
-
-[interface.drag-and-drop.star-these-files]
-original=Star these files
-translation=
-
 [interface.drag-and-drop.open-in-this-tab]
 original=Open in this tab
 translation=
@@ -3635,7 +4107,7 @@ original=Reload app
 translation=
 
 [interface.start-up.button-reload-app-in-safe-mode]
-original=Reload app in Restricted Mode
+original=Reload app in Restricted mode
 translation=Reload app in safe mode
 
 [interface.start-up.button-open-another-vault]
@@ -3647,7 +4119,7 @@ original=Loading plugins...
 translation=
 
 [interface.start-up.msg-plugin-hang]
-original=Plugin “{{plugin}}” is taking long to load. 
+original=Plugin “{{plugin}}” is taking a long time to load. 
 translation=
 
 [interface.start-up.loading-vault]
@@ -3668,6 +4140,26 @@ translation=
 
 [interface.start-up.loading-workspace]
 original=Loading workspace...
+translation=
+
+[interface.mobile.new-menu.title]
+original=New
+translation=
+
+[interface.mobile.new-menu.note]
+original=Note
+translation=
+
+[interface.mobile.new-menu.base]
+original=Base
+translation=
+
+[interface.mobile.new-menu.canvas]
+original=Canvas
+translation=
+
+[interface.mobile.new-menu.capture]
+original=Capture
 translation=
 
 [interface.mobile.action-import]
@@ -3699,7 +4191,7 @@ original=Importing...
 translation=
 
 [interface.mobile.msg-import-success]
-original=Import success
+original=Import successful
 translation=
 
 [interface.mobile.msg-failed-to-import-file]
@@ -3870,12 +4362,12 @@ translation=
 original=Manage vaults
 translation=
 
-[commands.search-current-file]
-original=Search current file
+[commands.find-in-view]
+original=Find in view
 translation=
 
 [commands.search-replace-current-file]
-original=Search & replace in current file
+original=Find and replace in note
 translation=
 
 [commands.add-property]
@@ -3911,7 +4403,7 @@ original=Toggle editing/reading view
 translation=
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
+original=Toggle source mode
 translation=
 
 [commands.delete-current-file]
@@ -3963,7 +4455,7 @@ original=Toggle right sidebar
 translation=
 
 [commands.toggle-default-new-tab-mode]
-original=Toggle default mode for new tabs
+original=Toggle default view for new tabs
 translation=
 
 [commands.add-cursor-above]
@@ -4486,10 +4978,6 @@ translation=ടാബ് അടയ്ക്കുക
 original=Close Window
 translation=വിൻഡോ അടയ്ക്കുക
 
-[menu-items.find]
-original=Find
-translation=കണ്ടെത്തുക
-
 [menu-items.replace]
 original=Replace
 translation=മാറ്റിസ്ഥാപിക്കുക
@@ -4542,12 +5030,12 @@ translation=
 original=Footnote
 translation=
 
-[menu-items.inline-title]
-original=Inline title
+[menu-items.properties]
+original=Properties
 translation=
 
-[menu-items.line-numbers]
-original=Line numbers
+[menu-items.backlinks]
+original=Backlinks
 translation=
 
 [menu-items.toggle-bullet-list]
@@ -4615,12 +5103,12 @@ original=Fold Less
 translation=കുറവ് ഫോൽഡ് ചെയ്യുക
 
 [menu-items.source-mode]
-original=Source Mode
-translation=ഉറവിട മോഡ്
+original=Source
+translation=സോഴ്‌സ്
 
 [menu-items.reading-view]
-original=Reading View
-translation=റീഡിങ്ങ് വ്യൂ
+original=Read
+translation=വായിക്കുക
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4723,15 +5211,15 @@ original=New folder
 translation=
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
+original=Sort
 translation=
 
 [plugins.file-explorer.action-reveal-file]
-original=Reveal file in navigation
+original=Reveal file in file explorer
 translation=Reveal file in file explorer
 
 [plugins.file-explorer.action-reveal-active-file]
-original=Reveal current file in navigation
+original=Reveal current file in file explorer
 translation=Reveal active file in file explorer
 
 [plugins.file-explorer.command-make-a-copy]
@@ -4818,14 +5306,6 @@ translation=Rename
 original=Delete
 translation=
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
 translation=File name cannot contain any of the following characters: 
@@ -4905,10 +5385,6 @@ translation=
 [plugins.search.label-toggle-search-settings]
 original=Search settings
 translation=
-
-[plugins.search.prompt-start-search]
-original=Search...
-translation=Type to start search...
 
 [plugins.search.label-match-text]
 original=Matches text: 
@@ -5047,7 +5523,7 @@ original=Link style
 translation=
 
 [plugins.search.option-link-style-description]
-original=Optionally turn each file result in to a link.
+original=Optionally turn each file result into a link.
 translation=
 
 [plugins.search.option-choice-link-style-none]
@@ -5162,6 +5638,10 @@ translation=
 original=Open quick switcher
 translation=
 
+[plugins.quick-switcher.action-search-current-file-menu]
+original=Search current file menu
+translation=
+
 [plugins.quick-switcher.instruction-open-in-new-tab]
 original=to open in new tab
 translation=
@@ -5172,6 +5652,22 @@ translation=
 
 [plugins.quick-switcher.instruction-create]
 original=to create
+translation=
+
+[plugins.quick-switcher.label-search-file-menu]
+original=Search file menu
+translation=
+
+[plugins.quick-switcher.button-files]
+original=Files
+translation=
+
+[plugins.quick-switcher.instruction-search-menu]
+original=to search menu
+translation=
+
+[plugins.quick-switcher.label-back-to-files]
+original=Back to file results from {{filename}}
 translation=
 
 [plugins.quick-switcher.label-no-note-create-new]
@@ -5422,10 +5918,6 @@ translation=Open backlinks for the current file
 original=Toggle backlinks in document
 translation=
 
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=
-
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
 translation=
@@ -5462,9 +5954,9 @@ translation=
 original=Show backlinks at the bottom of notes
 translation=Backlink in document
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Show backlinks in document by default when opening new panes.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -5550,12 +6042,108 @@ translation=
 original=Show nested tags
 translation=
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
 translation=
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation=
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation=
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation=
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
 translation=
 
 [plugins.footnotes-pane.name]
@@ -5670,12 +6258,16 @@ translation=
 original=Open daily note
 translation=
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=
+
 [plugins.page-preview.name]
 original=Page preview
 translation=
 
 [plugins.page-preview.desc]
-original=Hover an internal link to preview its content. In editor mode, press Ctrl/Cmd while hovering.
+original=Hover an internal link to preview its content. In editing view, press Ctrl/Cmd while hovering.
 translation=Preview a note when hovering an internal link. Ctrl/Cmd + hover in editor mode.
 
 [plugins.page-preview.label-empty-attachment]
@@ -5691,12 +6283,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Editor
+original=Edit and Source
+translation=തിരുത്തുക, സോഴ്‌സ്
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Preview
+original=Read
+translation=വായിക്കുക
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5720,10 +6312,6 @@ translation=Bookmark frequently used files and searches.
 
 [plugins.bookmarks.action-show]
 original=Show bookmarks
-translation=
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
 translation=
 
 [plugins.bookmarks.action-new-bookmark]
@@ -5811,7 +6399,7 @@ original=Untitled group
 translation=
 
 [plugins.bookmarks.label-untitled-graph]
-original=Untitled Graph
+original=Untitled graph
 translation=
 
 [plugins.bookmarks.menu-opt-edit]
@@ -6006,6 +6594,22 @@ translation=
 original=Pinned commands
 translation=
 
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=
+
 [plugins.markdown-format-importer.name]
 original=Format converter
 translation=Markdown format importer
@@ -6123,7 +6727,7 @@ original=Date format
 translation=
 
 [plugins.daily-notes.option-date-format-desc]
-original=Choose how daily note are named in your vault.
+original=Choose how daily notes are named in your vault.
 translation=
 
 [plugins.daily-notes.option-custom-date-format]
@@ -6455,15 +7059,15 @@ original=Show the editing mode toggle in the status bar.
 translation=Adds a status bar item to show and change the current editor mode.
 
 [plugins.editor-status.read]
-original=Reading
+original=Read
 translation=
 
 [plugins.editor-status.edit-source]
-original=Source mode
+original=Source
 translation=
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
+original=Edit
 translation=
 
 [plugins.publish.name]
@@ -6487,7 +7091,7 @@ original=You need access to the internet to publish changes.
 translation=
 
 [plugins.publish.label-publish-service-description]
-original=Obsidian Publish is an add-on paid service that lets you publish your notes online directly from Obsidian.
+original=Obsidian Publish is a paid add-on service that lets you publish your notes online directly from Obsidian.
 translation=
 
 [plugins.publish.label-please-login]
@@ -6539,7 +7143,7 @@ original=Site ID
 translation=
 
 [plugins.publish.option-site-id-description]
-original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lower case letters, numbers, and dashes are allowed.
+original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lowercase letters, numbers, and dashes are allowed.
 translation=
 
 [plugins.publish.option-site-id-placeholder]
@@ -6656,10 +7260,6 @@ translation=
 
 [plugins.publish.button-customize-sidebar]
 original=Manage
-translation=
-
-[plugins.publish.label-navigation-modal-title]
-original=Navigation
 translation=
 
 [plugins.publish.label-navigation-modal-desc]
@@ -7123,11 +7723,11 @@ original=Use live version
 translation=
 
 [plugins.publish.label-confirm-override]
-original=Confirm overriding local version
+original=Confirm overwriting local version
 translation=
 
 [plugins.publish.label-confirm-override-1]
-original=Are you sure you want to override the local version?
+original=Are you sure you want to overwrite the local version?
 translation=
 
 [plugins.publish.label-confirm-override-2]
@@ -7139,7 +7739,7 @@ original=Proceed
 translation=
 
 [plugins.publish.message-successfully-used-live-version]
-original=Successfully used live version to override your local version.
+original=Successfully overwrote your local version with the live version.
 translation=
 
 [plugins.publish.label-open-in-live-site]
@@ -7566,6 +8166,10 @@ translation=
 original=Sync log
 translation=
 
+[plugins.sync.label-filter]
+original=Filter
+translation=
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=
@@ -7603,11 +8207,11 @@ original=Conflicting file sync service detected
 translation=
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
 translation=
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
 translation=
 
 [plugins.sync.option-remote-vault]
@@ -7987,7 +8591,7 @@ original=Remove from excluded list
 translation=
 
 [plugins.sync.label-setup-connection]
-original=Setup connection
+original=Set up connection
 translation=
 
 [plugins.sync.label-connecting-to-vault]
@@ -8011,7 +8615,7 @@ original=Start syncing
 translation=
 
 [plugins.sync.label-confirm-merge-vault]
-original=Confirm Merge Vault
+original=Confirm merge vault
 translation=
 
 [plugins.sync.msg-vault-has-notes]
@@ -8183,7 +8787,7 @@ original=Snapshot interval
 translation=
 
 [plugins.file-recovery.option-interval-description]
-original=Minimal interval in minutes between two snapshots.
+original=Minimum interval in minutes between two snapshots.
 translation=
 
 [plugins.file-recovery.option-keep]
@@ -8223,12 +8827,12 @@ original=Are you sure you want to delete all snapshots? Files inside your vault 
 translation=Are you sure you want to delete all snapshots? Note that only snapshots will be removed. All files inside your vault will not be affected.
 
 [plugins.file-recovery.msg-clear-complete]
-original=Local history cleared.
+original=Snapshots cleared.
 translation=Snapshots cleared.
 
 [plugins.file-recovery.label-no-history-found]
-original=Snapshots found.
-translation=No snapshots found.
+original=No snapshots found.
+translation=സ്നാപ്‌ഷോട്ടുകളൊന്നും കണ്ടെത്തിയില്ല.
 
 [plugins.file-recovery.placeholder-choose-file]
 original=Choose a file...
@@ -8245,14 +8849,6 @@ translation=
 [plugins.note-composer.desc]
 original=Merge two notes or split one into two.
 translation=Merge, split, and refactor notes.
-
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=
 
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
@@ -8287,7 +8883,7 @@ original=Merge current file with another file...
 translation=
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
+original=Merge file with...
 translation=
 
 [plugins.note-composer.label-no-files]
@@ -8306,16 +8902,64 @@ translation=
 original=Select file to merge into...
 translation=
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
 translation=
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Are you sure you want to merge "{{file}}" into "{{destination}}"? "{{file}}" will be deleted.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=
 
 [plugins.note-composer.button-merge]
 original=Merge
+translation=
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
 translation=
 
 [plugins.note-composer.command-split-file]
@@ -8551,7 +9195,7 @@ original=Saved page folder
 translation=
 
 [plugins.web-viewer.option-saved-markdown-desc]
-original=Websites saved as markdown will be placed here.
+original=Websites saved as Markdown will be placed here.
 translation=
 
 [plugins.web-viewer.option-search-engine]
@@ -8908,10 +9552,6 @@ translation=
 
 [plugins.canvas.action-new-canvas]
 original=New canvas
-translation=
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
 translation=
 
 [plugins.canvas.action-remove]
@@ -9559,7 +10199,7 @@ original="{{ conjunction }}" filter must be an array
 translation=
 
 [plugins.bases.msg-error-filter-allowed-keys]
-original="filters" may only have one of an "and", "or", or "not" keys.
+original="filters" may only have one of the keys "and", "or", or "not".
 translation=
 
 [plugins.bases.msg-error-filter-failed-to-evaluate]
@@ -9575,7 +10215,7 @@ original=Failed to compute value of property "{{ key }}": {{ message }}
 translation=
 
 [plugins.bases.msg-error-invalid-query-format]
-original=Query is an invalid format. It should be a YAML object.
+original=Query has an invalid format. It should be a YAML object.
 translation=
 
 [plugins.bases.msg-error-view-invalid-format]
@@ -10174,6 +10814,10 @@ translation=
 original=Delete column
 translation=
 
+[table.action-delete-table]
+original=Delete table
+translation=
+
 [table.action-align-left]
 original=Align left
 translation=
@@ -10184,6 +10828,10 @@ translation=
 
 [table.action-align-right]
 original=Align right
+translation=
+
+[table.action-align-default]
+original=Reset column alignment
 translation=
 
 [table.action-delete-selection]
@@ -10210,12 +10858,16 @@ translation=
 original=Callout type
 translation=
 
-[callout.type.info]
-original=Info
+[callout.type.note]
+original=Note
 translation=
 
-[callout.type.important]
-original=Important
+[callout.type.summary]
+original=Summary
+translation=
+
+[callout.type.info]
+original=Info
 translation=
 
 [callout.type.tip]
@@ -10232,6 +10884,14 @@ translation=
 
 [callout.type.warning]
 original=Warning
+translation=
+
+[callout.type.failure]
+original=Failure
+translation=
+
+[callout.type.danger]
+original=Danger
 translation=
 
 [callout.type.quote]
@@ -10391,7 +11051,7 @@ original=Copy
 translation=
 
 [main.button-open-link]
-original=Open Link
+original=Open link
 translation=
 
 [main.button-open-file]
@@ -10399,7 +11059,7 @@ original=Open this file
 translation=
 
 [main.button-run-file]
-original=Run File
+original=Run file
 translation=
 
 [main.external-link-title]
@@ -10471,7 +11131,7 @@ original=Unable to find a vault for the URL {{url}}
 translation=
 
 [main.vault-in-install-folder-message]
-original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates
+original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates.
 translation=
 
 [main.vault-in-install-folder-title]

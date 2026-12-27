@@ -30,9 +30,29 @@ translation=Contoh: folder/nota
 original=No file selected
 translation=Tiada fail dipilih
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Tiada folder dipilih
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Cipta folder “{{path}}”
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Tidak dapat mencipta folder “{{path}}”.
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=Nama folder tidak boleh bermula dengan tanda titik.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=Nama folder tidak boleh mengandungi mana-mana aksara berikut: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
-translation=Menukar pilihan ini memerlukan mulakan semula untuk berkuat kuasa.
+translation=Perubahan pada pilihan ini memerlukan apl dimulakan semula untuk berkuat kuasa.
 
 [setting.msg-invalid-number]
 original=Invalid number
@@ -80,7 +100,7 @@ translation=Semak ejaan
 
 [setting.editor.option-spellcheck-description]
 original=Turn on the spellchecker.
-translation=Pasang penyemak ejaan. Sekarang hanya menyokong bahasa Inggeris (US).
+translation=Hidupkan penyemak ejaan.
 
 [setting.editor.spellcheck-languages]
 original=Spellcheck languages
@@ -107,7 +127,7 @@ original=Inline title
 translation=Tajuk sebaris
 
 [setting.editor.option-show-inline-title-description]
-original=Display the filename as an editable title inline with the file contents.
+original=Display the file name as an editable title inline with the file contents.
 translation=Paparkan nama fail sebagai tajuk boleh edit sebaris dengan kandungan fail.
 
 [setting.editor.option-readable-line-length]
@@ -116,7 +136,7 @@ translation=Panjang baris mudah baca
 
 [setting.editor.option-readable-line-description]
 original=Limit maximum line length. Less content fits onscreen, but long blocks of text are more readable.
-translation=Hadkan panjang baris maksima. Ia mengurangkan jumlah isi pada skrin, tapi perenggan panjang jadi lebih mudah dibaca.
+translation=Hadkan panjang baris maksimum. Ia mengurangkan jumlah isi pada skrin, tapi perenggan panjang jadi lebih mudah dibaca.
 
 [setting.editor.option-strict-line-break]
 original=Strict line breaks
@@ -124,7 +144,7 @@ translation=Pemenggalan baris tegas
 
 [setting.editor.option-strict-line-break-description]
 original=Markdown specs ignore single line breaks in reading view. Turn this off to make single line breaks visible.
-translation=Dalam mod pralihat, abaikan pemenggalan baris tunggal yang menepati spesifikasi Markdown. Padam ciri ini untuk tunjukkan pemenggalan baris tunggal dalam pralihat.
+translation=Spesifikasi Markdown mengabaikan pemenggalan baris tunggal dalam paparan bacaan. Matikan pilihan ini untuk menunjukkan pemenggalan baris tunggal.
 
 [setting.editor.option-properties-in-document]
 original=Properties in document
@@ -132,7 +152,7 @@ translation=Sifat dalam dokumen
 
 [setting.editor.option-properties-in-document-description]
 original=Choose how properties are displayed at the top of notes. Select “source” to show properties as raw YAML.
-translation=Choose how properties are displayed within the editor. Select "source" to have the properties displayed as YAML.
+translation=Pilih cara sifat dipaparkan di bahagian atas nota. Pilih “Sumber” untuk menunjukkan sifat sebagai YAML mentah.
 
 [setting.editor.option-properties-hidden]
 original=Hidden
@@ -160,15 +180,15 @@ translation=Munculkan pasangan sintaksis Markdown
 
 [setting.editor.option-auto-pair-markdown-description]
 original=Pair symbols automatically for bold, italic, code, and more.
-translation=Simbol untuk kata tebal, kata condong, kata tumpu, palang kata, dan kod.
+translation=Pasangkan simbol secara automatik untuk tulisan tebal, tulisan condong, kod dan lain-lain.
 
 [setting.editor.option-smart-indent-lists]
 original=Smart lists
-translation=Inden pintar untuk senarai
+translation=Senarai pintar
 
 [setting.editor.option-smart-indent-lists-description]
 original=Automatically set indentation and place list items correctly.
-translation=Uruskan inden dan penanda senarai secara automatik.
+translation=Tetapkan inden dan letakkan item senarai dengan betul secara automatik.
 
 [setting.editor.option-fold-heading]
 original=Fold heading
@@ -192,15 +212,19 @@ translation=Paparan lalai untuk tab baharu
 
 [setting.editor.option-default-new-tab-view-description]
 original=The default view that a new Markdown tab gets opened in.
-translation=Paparan lalai yang tab Markdown baharu akan dibuka.
+translation=Paparan lalai yang digunakan apabila tab Markdown baharu dibuka.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Paparan penyuntingan
+original=Edit
+translation=Sunting
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Paparan bacaan
+original=Read
+translation=Baca
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Sumber
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +233,6 @@ translation=Sentiasa fokus tab baharu
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Apabila anda membuka pautan dalam tab baharu, tukar kepadanya serta-merta.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Mod penyuntingan lalai
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=Mod penyuntingan lalai yang tab baharu akan bermula dengannya.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Mod sumber
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Pratonton langsung
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -240,23 +248,23 @@ translation=Panduan inden
 
 [setting.editor.option-indentation-guide-description]
 original=Show vertical relationship lines between list items.
-translation=Show vertical relationship lines between bullet points for visual guidance.
+translation=Tunjukkan garisan hubungan menegak antara item senarai.
 
 [setting.editor.option-use-tabs]
 original=Indent using tabs
-translation=Gunakan Tab
+translation=Inden menggunakan tab
 
 [setting.editor.option-use-tabs-description]
 original=Use tabs to indent by pressing the “Tab” key. Turn this off to indent using 4 spaces.
-translation=Menghasilkan inden baris menggunakan kekunci "Tab". Padamkannya jika mahu guna kekunci jarak.
+translation=Gunakan tab untuk membuat inden apabila kekunci “Tab” ditekan. Matikan pilihan ini untuk membuat inden menggunakan 4 ruang.
 
 [setting.editor.option-tab-size]
 original=Indent visual width
-translation=Saiz Tab
+translation=Lebar visual inden
 
 [setting.editor.option-tab-size-description]
 original=Number of spaces a tab character will render as.
-translation=Satu kekunci Tab bersamaan berapa jarak.
+translation=Bilangan ruang yang dipaparkan bagi satu aksara tab.
 
 [setting.editor.option-rtl]
 original=Right-to-left (RTL)
@@ -264,14 +272,14 @@ translation=Kanan ke kiri (RTL)
 
 [setting.editor.option-rtl-description]
 original=Sets the default text direction of notes to right-to-left.
-translation=Sets the text direction of notes to display in right-to-left.
+translation=Menetapkan arah teks lalai nota dari kanan ke kiri.
 
 [setting.editor.option-auto-convert-html]
 original=Convert pasted HTML to Markdown
-translation=Auto tukar dari HTML
+translation=Tukar HTML yang ditampal kepada Markdown
 
 [setting.editor.option-auto-convert-html-description]
-original=Automatically convert HTML to Markdown when pasting and drag-and-drop from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
+original=Automatically convert HTML to Markdown when pasting or dragging from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
 translation=Menukarkan format HTML menjadi Markdown apabila menampal atau ditarik dari laman web. Gunakan Ctrl/Cmd+Shift+V untuk menampal tanpa penukaran.
 
 [setting.editor.option-vim-key-bindings]
@@ -280,7 +288,7 @@ translation=Pemadanan kekunci Vim
 
 [setting.editor.option-vim-key-bindings-description]
 original=Use Vim key bindings when editing.
-translation=Membolehkan anda menggunakan papan kekunci Vim dalam mod suntingan.
+translation=Gunakan pemadanan kekunci Vim semasa menyunting.
 
 [setting.editor.option-vim-key-bindings-mobile]
 original=On mobile devices, this setting is per-device and is not synchronized through the config file.
@@ -324,11 +332,11 @@ translation=Benarkan saya masuk mod Vim
 
 [setting.editor.msg-vim-mode-enabled]
 original=Command is correct. Vim mode now enabled.
-translation=Arahan adalah tepat. Mod Vim telah dipasangkan.
+translation=Arahan adalah tepat. Mod Vim kini didayakan.
 
 [setting.editor.msg-vim-mode-not-enabled]
 original=Command is incorrect. Vim mode remains disabled to protect you.
-translation=Arahan adalah salah. Mod Vim tidak dipasangkan demi maslahat anda.
+translation=Arahan adalah salah. Mod Vim kekal dinyahdayakan demi maslahat anda.
 
 [setting.editor.msg-vim-mode-please-enter-command]
 original=Please enter the command to enable Vim mode
@@ -400,7 +408,7 @@ translation=Pilih fail yang hendak dibuka apabila apl bermula.
 
 [setting.file.option-choice-last-opened]
 original=Last opened
-translation=Kali terakhir dibuka
+translation=Fail terakhir dibuka
 
 [setting.file.option-choice-new-note]
 original=New note
@@ -428,7 +436,7 @@ translation=Sentiasa kemas kini pautan dalaman
 
 [setting.file.option-always-update-links-description]
 original=Turn off to be prompted to update links after renaming a file.
-translation=Pilih sama ada pautan dalaman ingin dikemas kini secara automatik ataupun minta pengesahan setiap kali.
+translation=Matikan pilihan ini untuk ditanya sama ada mahu mengemas kini pautan selepas menamakan semula fail.
 
 [setting.file.option-new-note-location]
 original=Default location for new notes
@@ -436,15 +444,15 @@ translation=Tempat letak nota baharu
 
 [setting.file.option-new-note-location-description]
 original=Where newly created notes are placed.
-translation=Pilih tempat letak nota yang baru dibuat. Tetapan plugin akan ambil alih tetapan ini jika ada.
+translation=Pilih tempat letak nota yang baru dibuat.
 
 [setting.file.option-choice-vault-root]
 original=Vault folder
-translation=Direktori akar peti
+translation=Folder peti nota
 
 [setting.file.option-choice-current-folder]
 original=Same folder as current file
-translation=Folder yang sama dengan nota yang dipaparkan
+translation=Folder yang sama dengan fail semasa
 
 [setting.file.option-choice-specified-folder]
 original=In the folder specified below
@@ -456,7 +464,19 @@ translation=Folder untuk nota-nota baharu
 
 [setting.file.option-new-file-folder-path-description]
 original=Newly created notes will appear in this folder.
-translation=Nota yang baru dibuat akan muncul dalam folder ini. Tetapan plugin akan ambil alih tetapan ini jika ada.
+translation=Nota yang baru dibuat akan muncul dalam folder ini.
+
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Templat lalai untuk nota baharu
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Digunakan setiap kali anda mencipta nota kosong, contohnya melalui arahan Nota baharu, peneroka fail, Canvas atau pautan ke nota yang belum wujud. Nota harian dan Nota unik menggunakan templat masing-masing.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Fail templat “{{template}}” tidak ditemui.
 
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
@@ -464,14 +484,14 @@ translation=Gunakan [[Wikipautan]]
 
 [setting.file.option-use-wiki-links-description]
 original=Auto-generate Wikilinks for [[links]] and ![[images]] instead of Markdown links and images. Disable this option to generate Markdown links instead.
-translation=Menghasilkan pautan gaya wiki untuk [[pautan]] dan ![[gambar]] dan bukan pautan serta gambar gaya piawaian Markdown. Tutup pilihan ini untuk jika mahukan pautan gaya Markdown.
+translation=Menghasilkan pautan gaya wiki untuk [[pautan]] dan ![[gambar]] dan bukan pautan serta gambar gaya piawaian Markdown. Tutup pilihan ini jika mahukan pautan gaya Markdown.
 
 [setting.file.option-show-unsupported-files]
 original=Show all file types
 translation=Tunjuk semua jenis fail
 
 [setting.file.option-show-unsupported-files-description]
-original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File Explorer and Quick Switcher.
+original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in the file explorer and Quick switcher.
 translation=Tunjukkan semua jenis fail walaupun fail tersebut tidak disokong oleh Obsidian teras supaya boleh dipautkan dan boleh dilihat dalam peneroka fail dan penukaran pantas.
 
 [setting.file.option-links]
@@ -492,11 +512,11 @@ translation=Laluan terpendek sekiranya boleh
 
 [setting.file.option-choice-relative-path]
 original=Path from current file
-translation=Laluan relatif kepada fail
+translation=Laluan daripada fail semasa
 
 [setting.file.option-choice-absolute-path]
 original=Path from vault folder
-translation=Laluan mutlak dalam peti
+translation=Laluan daripada folder peti nota
 
 [setting.file.option-new-attachment-location]
 original=Default location for new attachments
@@ -528,14 +548,14 @@ translation=Nama subfolder
 
 [setting.file.option-attachment-subfolder-path-description]
 original=If your file is in “vault/folder”, and you set subfolder name to “attachments”, attachments will be saved to “vault/folder/attachments”.
-translation=Jika fail sekarang ini ialah "akar peti/folder", lalu subfolder ini dinamakan "lampiran", maka lampiran-lampiran akan diletakkan dalam folder "akar peti/folder/lampiran".
+translation=Jika fail anda berada dalam "peti nota/folder", dan anda menetapkan nama subfolder kepada "lampiran", lampiran akan disimpan ke "peti nota/folder/lampiran".
 
 [setting.file.option-excluded-files]
 original=Excluded files
 translation=Fail dikecualikan
 
 [setting.file.option-excluded-files-desc]
-original=Excluded files will be hidden in Search, Graph View, and Unlinked Mentions, less noticeable in Quick Switcher and link suggestions.
+original=Excluded files will be hidden in Search, Graph view, and Unlinked mentions, and less noticeable in Quick switcher and link suggestions.
 translation=Fail dikecualikan akan disembunyikan dalam Carian, Paparan graf dan Sebutan tidak dipaut, serta kurang ketara dalam Penukaran pantas dan cadangan pautan.
 
 [setting.file.label-add-excluded-filter]
@@ -580,11 +600,11 @@ translation=Penampilan
 
 [setting.appearance.option-base-theme]
 original=Base color scheme
-translation=Tema asal
+translation=Skema warna asas
 
 [setting.appearance.option-base-theme-description]
 original=Choose Obsidian's default color scheme.
-translation=Gunakan tema asal Obsidian.
+translation=Pilih skema warna lalai Obsidian.
 
 [setting.appearance.alias-base-theme]
 original=dark light system night mode color scheme
@@ -600,7 +620,7 @@ translation=Pilih warna aksen yang digunakan di seluruh apl.
 
 [setting.appearance.alias-accent-color]
 original=highlight brand primary color
-translation=tumpuan jenama warna utama
+translation=serlahan jenama warna utama
 
 [setting.appearance.dark-theme]
 original=Dark
@@ -616,7 +636,7 @@ translation=Sesuaikan dengan sistem
 
 [setting.appearance.option-font]
 original=Font
-translation=Font
+translation=Fon
 
 [setting.appearance.option-advanced]
 original=Advanced
@@ -628,11 +648,11 @@ translation=Antara muka
 
 [setting.appearance.option-interface-font]
 original=Interface font
-translation=Font antara muka
+translation=Fon antara muka
 
 [setting.appearance.option-interface-font-description]
 original=Set base font for all of Obsidian.
-translation=Tetapkan font asas untuk seluruh Obsidian.
+translation=Tetapkan fon asas untuk seluruh Obsidian.
 
 [setting.appearance.option-zoom-level]
 original=Zoom level
@@ -644,19 +664,19 @@ translation=Mengawal tahap zum keseluruhan apl.
 
 [setting.appearance.option-text-font]
 original=Text font
-translation=Font teks
+translation=Fon teks
 
 [setting.appearance.option-text-font-description]
 original=Set font for editing and reading views.
-translation=Tetapkan font untuk paparan penyuntingan dan bacaan.
+translation=Tetapkan fon untuk paparan penyuntingan dan bacaan.
 
 [setting.appearance.option-monospace-font]
 original=Monospace font
-translation=Font monospace
+translation=Fon monospace
 
 [setting.appearance.option-monospace-font-description]
 original=Set font for places like code blocks and frontmatter.
-translation=Tetapkan font untuk tempat seperti bongkah kod dan frontmatter.
+translation=Tetapkan fon untuk tempat seperti bongkah kod dan frontmatter.
 
 [setting.appearance.label-font-count]
 original={{count}} font
@@ -668,31 +688,31 @@ translation={{count}} fon
 
 [setting.appearance.option-font-placeholder]
 original=Enter font name...
-translation=Masukkan nama font...
+translation=Masukkan nama fon...
 
 [setting.appearance.label-no-custom-font-set]
 original=No custom font is applied right now. Add one below.
-translation=Tiada font tersuai digunakan sekarang. Tambahkan satu di bawah.
+translation=Tiada fon tersuai digunakan sekarang. Tambahkan satu di bawah.
 
 [setting.appearance.label-font-applied]
 original=The first font from this list that is available on your system will be applied.
-translation=Font pertama daripada senarai ini yang tersedia pada sistem anda akan digunakan.
+translation=Fon pertama daripada senarai ini yang tersedia pada sistem anda akan digunakan.
 
 [setting.appearance.msg-font-not-found]
 original=This font is not detected on your system.
-translation=Font ini tidak dikesan pada sistem anda.
+translation=Fon ini tidak dikesan pada sistem anda.
 
 [setting.appearance.msg-font-found]
 original=This font is detected on your system.
-translation=Font ini dikesan pada sistem anda.
+translation=Fon ini dikesan pada sistem anda.
 
 [setting.appearance.label-font-name]
 original=Font name
-translation=Nama font
+translation=Nama fon
 
 [setting.appearance.option-community-themes]
 original=Community themes
-translation=Buka tema-tema komuniti
+translation=Tema komuniti
 
 [setting.appearance.option-community-themes-description]
 original=Preview and use amazing themes created by the community.
@@ -700,7 +720,7 @@ translation=Pralihat dan gunakan tema-tema mengagumkan yang dihasilkan oleh komu
 
 [setting.appearance.button-browse-community-themes]
 original=Browse
-translation=Cari
+translation=Semak imbas
 
 [setting.appearance.option-font-size]
 original=Font size
@@ -708,7 +728,7 @@ translation=Saiz huruf
 
 [setting.appearance.option-font-size-description]
 original=Font size in pixels that affects editing and reading views.
-translation=Saiz huruf dalam ukuran piksel yang akan mempengaruhi mod suntingan dan pralihat.
+translation=Saiz huruf dalam ukuran piksel yang akan mempengaruhi paparan penyuntingan dan bacaan.
 
 [setting.appearance.alias-font-size]
 original=text size zoom
@@ -750,6 +770,18 @@ translation=Menu natif
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Menu di seluruh apl akan sepadan dengan sistem operasi. Ia tidak akan dipengaruhi oleh tema anda.
 
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Antara muka natif
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Gunakan butang, menu dan medan carian iOS. Tema anda tidak akan mempengaruhinya.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Gunakan bar, menu dan kotak dialog Android dengan warna tema anda.
+
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
 translation=Buka folder tema
@@ -764,7 +796,7 @@ translation=Urus koleksi fail CSS anda untuk mengubah suai penampilan apl.
 
 [setting.appearance.label-no-css-snippets-found]
 original=No CSS snippets found.
-translation=Tiada snippet CSS dijumpai dalam folder snippet.
+translation=Tiada snippet CSS dijumpai.
 
 [setting.appearance.label-enabled-snippets-count]
 original={{count}} enabled
@@ -772,7 +804,7 @@ translation={{count}} didayakan
 
 [setting.appearance.no-snippet-description]
 original=CSS snippets let you customize the appearance of Obsidian. Place CSS files in “{{path}}” for them to appear here.
-translation=Petikan CSS membolehkan anda menyesuaikan penampilan Obsidian. Letakkan fail CSS dalam “{{path}}” supaya ia muncul di sini.
+translation=Snippet CSS membolehkan anda menyesuaikan penampilan Obsidian. Letakkan fail CSS dalam “{{path}}” supaya ia muncul di sini.
 
 [setting.appearance.button-reload-snippets]
 original=Reload snippets
@@ -788,7 +820,7 @@ translation=Snippet CSS sudah dimuatkan semula.
 
 [setting.appearance.placeholder-search-snippet]
 original=Search snippets...
-translation=Cari petikan...
+translation=Cari snippet...
 
 [setting.appearance.label-installed-themes]
 original=Installed themes
@@ -820,7 +852,7 @@ translation=Gaya bingkai tetingkap
 
 [setting.appearance.option-frame-description]
 original=Determines the styling of the title bar of Obsidian windows. Requires a full restart to take effect.
-translation=Menentukan penggayaan bar tajuk tetingkap Obsidian. Memerlukan mulakan semula sepenuhnya untuk berkuat kuasa.
+translation=Menentukan penggayaan bar tajuk tetingkap Obsidian. Memerlukan apl dimulakan semula sepenuhnya untuk berkuat kuasa.
 
 [setting.appearance.option-frame-hidden]
 original=Hidden (default)
@@ -848,11 +880,11 @@ translation=Pilih ikon tersuai
 
 [setting.appearance.option-configure-ribbon]
 original=Ribbon menu configuration
-translation=Ribbon menu
+translation=Konfigurasi menu pita
 
 [setting.appearance.option-configure-ribbon-desc]
 original=Configure what commands appear in the ribbon menu.
-translation=Configure what commands appear in the ribbon menu in the navigation bar.
+translation=Konfigurasikan arahan yang dipaparkan dalam menu pita.
 
 [setting.appearance.option-mobile-quick-ribbon-item]
 original=Quick access ribbon item
@@ -860,7 +892,7 @@ translation=Item pita akses pantas
 
 [setting.appearance.option-mobile-quick-ribbon-item-desc]
 original=Choose the behavior of tapping the ribbon button in the navigation menu. By default, this will open a menu showing all your ribbon items.
-translation=Tapping on the ribbon item in the navigation menu will activate this ribbon item. Tap and hold will still show the menu.
+translation=Pilih tindakan apabila butang pita dalam menu navigasi diketik. Secara lalai, menu yang menunjukkan semua item pita anda akan dibuka.
 
 [setting.appearance.option-mobile-quick-ribbon-default]
 original=Open ribbon menu
@@ -884,7 +916,7 @@ translation=Item pita lain
 
 [setting.appearance.label-modal-configuration]
 original=Ribbon menu
-translation=Ribbon Configuration
+translation=Menu pita
 
 [setting.appearance.label-modal-configuration-desc]
 original=Choose what items you want to be active in the ribbon. Drag and drop to change the order.
@@ -958,9 +990,9 @@ translation=Buka tetapan dalam tetingkapnya sendiri dan bukannya dibenamkan dala
 original=Interface
 translation=Antara muka
 
-[setting.interface.option-mobile]
-original=Mobile
-translation=Mudah alih
+[setting.interface.option-controls]
+original=Controls
+translation=Kawalan
 
 [setting.interface.option-advanced]
 original=Advanced
@@ -1000,7 +1032,7 @@ translation=Semua
 
 [setting.hotkeys.label-show-conflicts]
 original=Conflicts
-translation=Konflik ({{count}})
+translation=Konflik
 
 [setting.hotkeys.label-show-unassigned]
 original=Unassigned
@@ -1008,11 +1040,19 @@ translation=Belum ditetapkan
 
 [setting.hotkeys.label-show-assigned]
 original=Assigned
-translation=Ditugaskan
+translation=Sudah ditetapkan
 
 [setting.hotkeys.label-show-user-assigned]
 original=Assigned by me
-translation=Ditugaskan oleh saya
+translation=Ditetapkan oleh saya
+
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Tapis
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Tapis mengikut kekunci pintasan
 
 [setting.hotkeys.label-no-results-found]
 original=No results found.
@@ -1032,7 +1072,7 @@ translation=Kekunci pintasan ini bercanggah dengan "{{command}}"
 
 [setting.hotkeys.tooltip-hotkey-multiple-conflicts]
 original=This hotkey conflicts with {{count}} other commands
-translation=Kekunci pintasan ini bercangan dengan {{count}} arahan lain
+translation=Kekunci pintasan ini bercanggah dengan {{count}} arahan lain
 
 [setting.hotkeys.label-blank-hotkey]
 original=Blank
@@ -1040,7 +1080,7 @@ translation=Kosong
 
 [setting.keychain.name]
 original=Keychain
-translation=Keychain
+translation=Rantai Kunci
 
 [setting.keychain.secrets]
 original=Secrets
@@ -1152,15 +1192,11 @@ translation=Di Linux, stor rahsia yang disokong termasuk:
 
 [setting.about.name]
 original=General
-translation=Perisian
+translation=Umum
 
 [setting.about.label-commercial-license]
 original=Commercial license
 translation=Lesen komersial
-
-[setting.about.label-license-key]
-original=License key
-translation=Kunci lesen
 
 [setting.about.license-key-placeholder]
 original=Your license key...
@@ -1168,11 +1204,11 @@ translation=Kunci lesen anda...
 
 [setting.about.label-activate-license]
 original=Activate license
-translation=Hidupkan lesen
+translation=Aktifkan lesen
 
 [setting.about.button-activate]
 original=Activate
-translation=Hidupkan
+translation=Aktifkan
 
 [setting.about.label-unknown-version]
 original=Unknown
@@ -1196,7 +1232,7 @@ translation=Untuk menyokong ciri terkini dan menerima tampalan keselamatan terba
 
 [setting.about.label-new-version-ready]
 original=A new version is ready to be installed. 
-translation=Versi terbaharu sedia untuk dipasang.
+translation=Versi terbaharu sedia untuk dipasang. 
 
 [setting.about.label-disabled-updates]
 original=Updates are disabled.
@@ -1252,11 +1288,11 @@ translation=Daftar
 
 [setting.about.option-get-help]
 original=Help
-translation=Get help
+translation=Bantuan
 
 [setting.about.option-get-help-description]
 original=Learn how to use Obsidian and get help from the community.
-translation=Get help on using Obsidian.
+translation=Ketahui cara menggunakan Obsidian dan dapatkan bantuan daripada komuniti.
 
 [setting.about.button-open]
 original=Open
@@ -1270,13 +1306,57 @@ translation=Bahasa
 original=Change the display language.
 translation=Tukar bahasa paparan
 
+[setting.about.option-date-format]
+original=Date format
+translation=Format tarikh
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Pilih cara tarikh dipaparkan di seluruh apl.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Lalai (mengikut tetapan wilayah)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Hari pertama minggu
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Pilih hari permulaan minggu dalam kalendar.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Lalai ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=Format masa 24 jam
+
+[setting.about.option-digits]
+original=Digits
+translation=Digit
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Pilih digit yang digunakan dalam nama nota harian, templat dan tarikh lain yang diformatkan.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Lalai ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Format
+
 [setting.about.option-insider-build]
 original=Receive early access versions
-translation=Dapatkan versi ujian insider
+translation=Terima versi akses awal
 
 [setting.about.option-insider-build-description]
 original=Auto-update to the latest early access version. These versions include new features but may be less stable.
-translation=Mendapatkan kemas kini daripada versi insider untuk menguji ciri-ciri baharu. Ambil maklum bahawa versi ini adalah yang paling terkehadapan dan mungkin kurang stabil.
+translation=Kemas kini secara automatik kepada versi akses awal terkini. Versi ini mengandungi ciri baharu tetapi mungkin kurang stabil.
 
 [setting.about.option-advanced]
 original=Advanced
@@ -1312,7 +1392,7 @@ translation=Lesen
 
 [setting.about.label-your-commercial-license-key]
 original=Your commercial license key is “{{key}}”.
-translation=Your commercial license key is "{{key}}".
+translation=Kunci lesen komersial anda ialah “{{key}}”.
 
 [setting.about.label-commercial-license-info]
 original=Registered to “{{company}}” for {{seats}} users. Valid until {{expiry}}.
@@ -1325,6 +1405,10 @@ translation=Mengesahkan...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Lesen tidak sah: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Tidak dapat mengesahkan lesen: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1340,7 +1424,7 @@ translation=Anda kini mempunyai lesen Catalyst {{tier}}. Terima kasih atas sokon
 
 [setting.about.option-catalyst-desc-no-license]
 original=You don't have a Catalyst license. Catalyst is a one-time donation that helps Obsidian remain 100% user-supported and gives you early access to new features.
-translation=You don't have a Catalyst license right now. Catalyst license is a one-time donation to support Obsidian development.
+translation=Anda tidak mempunyai lesen Catalyst. Catalyst ialah derma sekali sahaja yang membantu Obsidian kekal 100% disokong oleh pengguna dan memberi anda akses awal kepada ciri baharu.
 
 [setting.about.label-app]
 original=App
@@ -1348,7 +1432,7 @@ translation=Apl
 
 [setting.about.label-add-own-language]
 original=Learn how to add a new language to Obsidian.
-translation=See how to add your language to Obsidian.
+translation=Ketahui cara menambah bahasa baharu ke dalam Obsidian.
 
 [setting.account.name]
 original=Account
@@ -1359,12 +1443,12 @@ original=Your account
 translation=Akaun anda
 
 [setting.account.option-your-account-desc]
-original=You're currently signed in as {{name}} ({{email}}).
-translation=You're currently signed in {{name}} ({{email}}).
+original=You're currently logged in as {{name}} ({{email}}).
+translation=Anda kini log masuk sebagai {{name}} ({{email}}).
 
 [setting.account.option-your-account-desc-no-login]
 original=You're not logged in right now. An account is only needed for Obsidian Sync, Obsidian Publish, and early access versions.
-translation=You're not logged in right now. An account is only needed for Obsidian Sync, Obsidian Publish, and Catalyst insider builds.
+translation=Anda belum log masuk sekarang. Akaun hanya diperlukan untuk Obsidian Sync, Obsidian Publish dan versi akses awal.
 
 [setting.account.button-upgrade-catalyst]
 original=Upgrade
@@ -1384,11 +1468,11 @@ translation=Beli
 
 [setting.account.button-log-out]
 original=Log out
-translation=Daftar keluar
+translation=Log keluar
 
 [setting.account.label-log-in]
 original=Log in
-translation=Daftar masuk
+translation=Log masuk
 
 [setting.account.title-log-in]
 original=Log in to Obsidian
@@ -1400,11 +1484,11 @@ translation=Daftar
 
 [setting.account.label-email]
 original=Email
-translation=Emel
+translation=E-mel
 
 [setting.account.placeholder-email]
 original=Your email...
-translation=Emel anda...
+translation=E-mel anda...
 
 [setting.account.label-name]
 original=Full name
@@ -1428,11 +1512,11 @@ translation=Log masuk
 
 [setting.account.message-empty-email]
 original=Email cannot be empty.
-translation=Emel tidak boleh dibiarkan kosong.
+translation=E-mel tidak boleh dibiarkan kosong.
 
 [setting.account.message-invalid-email]
 original=Email is not valid.
-translation=Emel yang dimasukkan tidak sah.
+translation=E-mel yang dimasukkan tidak sah.
 
 [setting.account.message-empty-password]
 original=Password cannot be empty.
@@ -1440,7 +1524,11 @@ translation=Kata laluan tidak boleh dibiarkan kosong.
 
 [setting.account.message-login-failed]
 original=Login failed, please double check your email and password.
-translation=Gagal mendaftar masuk, pastikan emel dan kata laluan adalah betul.
+translation=Gagal log masuk, pastikan e-mel dan kata laluan adalah betul.
+
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Sedang log masuk...
 
 [setting.account.message-signup-failed]
 original=Failed to sign up
@@ -1466,6 +1554,46 @@ translation=Kod pengesah 2FA mesti 6 digit.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=Kod 2FA tidak betul, sila semak semula apl pengesah anda.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Dinyahdayakan mengikut dasar organisasi anda.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Diwajibkan oleh dasar organisasi anda.
+
+[setting.policy.label-required]
+original=Required
+translation=Wajib
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Disekat
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=Plugin “{{name}}” tidak dibenarkan mengikut dasar organisasi anda.
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=Plugin “{{name}}” v{{version}} memerlukan versi Obsidian yang lebih baharu.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Tidak dibenarkan mengikut dasar organisasi anda.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=Plugin “{{name}}” diurus mengikut dasar organisasi anda.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Plugin “{{name}}” tidak boleh didayakan sehingga salinan organisasi anda tersedia. Lihat "Tunjukkan maklumat nyahpepijat" untuk butiran.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Terdapat masalah dengan salinan plugin ini milik organisasi anda. Lihat {{debugInfo}} untuk butiran.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Senarai plugin
@@ -1482,17 +1610,9 @@ translation=Tapis plugin mengikut nama atau penerangan.
 original=Search plugins...
 translation=Cari plugin...
 
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Dimatikan oleh dasar organisasi anda.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Diwajibkan oleh dasar organisasi anda.
-
 [setting.third-party-plugin.name]
 original=Community plugins
-translation=Plugin pihak ketiga
+translation=Plugin komuniti
 
 [setting.third-party-plugin.option-restricted-mode]
 original=Restricted mode
@@ -1500,11 +1620,11 @@ translation=Mod terhad
 
 [setting.third-party-plugin.option-restricted-mode-description]
 original=Turn on Restricted mode to use the app without community plugins.
-translation=Hidupkan Mod terhad untuk menggunakan apl tanpa pemalam komuniti.
+translation=Hidupkan Mod terhad untuk menggunakan apl tanpa plugin komuniti.
 
 [setting.third-party-plugin.button-turn-on]
 original=Turn on and reload
-translation=Turn on
+translation=Hidupkan dan muat semula
 
 [setting.third-party-plugin.option-automatic-update-check]
 original=Automatically check for plugin updates
@@ -1520,11 +1640,11 @@ translation=Plugin komuniti
 
 [setting.third-party-plugin.option-browse-community-plugins-description]
 original=Browse and install community plugins made by the community.
-translation=Semak imbas dan pasang pemalam komuniti yang dibuat oleh komuniti.
+translation=Semak imbas dan pasang plugin komuniti yang dibuat oleh komuniti.
 
 [setting.third-party-plugin.button-browse]
 original=Browse
-translation=Gelintar
+translation=Semak imbas
 
 [setting.third-party-plugin.label-exit-restricted-mode]
 original=Exit Restricted mode
@@ -1532,7 +1652,7 @@ translation=Keluar daripada Mod terhad
 
 [setting.third-party-plugin.label-exit-restricted-mode-description-1]
 original=Community plugins, like any other software you install, could potentially cause data integrity and security issues.
-translation=Pemalam komuniti, seperti mana-mana perisian lain yang anda pasang, berpotensi menyebabkan isu integriti data dan keselamatan.
+translation=Plugin komuniti, seperti mana-mana perisian lain yang anda pasang, berpotensi menyebabkan isu integriti data dan keselamatan.
 
 [setting.third-party-plugin.label-exit-restricted-mode-description-2]
 original=Plugin security is important to us. Here's what we do:
@@ -1540,7 +1660,7 @@ translation=Keselamatan plugin penting bagi kami. Inilah yang kami lakukan:
 
 [setting.third-party-plugin.label-exit-restricted-mode-description-3]
 original=Despite our efforts, there is still a small chance that a community plugin might misbehave.
-translation=Walaupun dengan usaha kami, masih ada kemungkinan kecil pemalam komuniti mungkin berkelakuan tidak semestinya.
+translation=Walaupun dengan usaha kami, masih ada kemungkinan kecil plugin komuniti berkelakuan tidak sepatutnya.
 
 [setting.third-party-plugin.label-code-review]
 original=Code review
@@ -1580,7 +1700,7 @@ translation=Ketahui lebih lanjut tentang keselamatan plugin
 
 [setting.third-party-plugin.label-allow-community-plugins]
 original=Allow community plugins
-translation=Benarkan pemalam komuniti
+translation=Benarkan plugin komuniti
 
 [setting.third-party-plugin.label-enable-community-plugins-desc]
 original=Plugins can execute arbitrary code on your device. We recommend backing up your data before enabling them.
@@ -1607,7 +1727,7 @@ original=Enabled plugins
 translation=Plugin didayakan
 
 [setting.third-party-plugin.desc-enabled-plugins-debug]
-original=These plugins will be enabled when leaving Restricted Mode.
+original=These plugins will be enabled when leaving Restricted mode.
 translation=Plugin ini akan didayakan apabila meninggalkan mod terhad.
 
 [setting.third-party-plugin.label-trust-author]
@@ -1623,20 +1743,16 @@ original=If you obtained this vault from someone else, please note that plugins 
 translation=Jika anda memperoleh peti nota ini daripada orang lain, sila ambil perhatian bahawa plugin daripada sumber yang tidak diketahui mungkin menimbulkan risiko keselamatan.
 
 [setting.third-party-plugin.label-trust-author-description-3]
-original=If you do not fully trust the author of this vault, we recommend staying in Restricted Mode, so the plugins in this vault do not run.
-translation=Jika anda tidak benar-benar mempercayai pengarang peti nota ini, kami mengesyorkan kekal dalam Mod Terhad, supaya plugin dalam peti nota ini tidak dijalankan.
+original=If you do not fully trust the author of this vault, we recommend staying in Restricted mode, so the plugins in this vault do not run.
+translation=Jika anda tidak benar-benar mempercayai pengarang peti nota ini, kami mengesyorkan kekal dalam mod terhad, supaya plugin dalam peti nota ini tidak dijalankan.
 
 [setting.third-party-plugin.button-enable-plugins]
 original=Trust author and enable plugins
 translation=Percayai pengarang dan dayakan plugin
 
 [setting.third-party-plugin.button-dont-trust-author]
-original=Browse vault in Restricted Mode
-translation=Layari peti nota dalam Mod Terhad
-
-[setting.third-party-plugin.placeholder-community-plugins]
-original=Search community plugins...
-translation=Cari plugin komuniti...
+original=Browse vault in Restricted mode
+translation=Layari peti nota dalam mod terhad
 
 [setting.third-party-plugin.msg-failed-load-plugins]
 original=Failed to load community plugins.
@@ -1734,14 +1850,6 @@ translation=Memasang plugin "{{name}}"...
 original=Failed to install plugin “{{name}}”.
 translation=Gagal memasang plugin "{{name}}".
 
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=Plugin “{{name}}” tidak dibenarkan oleh dasar organisasi anda.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Tidak dibenarkan oleh dasar organisasi anda.
-
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
 translation=Berjaya memasang plugin "{{name}}".
@@ -1763,8 +1871,8 @@ original=Reload plugins
 translation=Muat semula plugin
 
 [setting.third-party-plugin.msg-reloaded-third-party-plugins]
-original=Reloaded third-party plugins.
-translation=Sudah memuat semula plugin pihak ketiga.
+original=Reloaded community plugins.
+translation=Sudah memuat semula plugin komuniti.
 
 [setting.third-party-plugin.label-uninstall]
 original=Uninstall
@@ -1838,6 +1946,10 @@ translation=Cari plugin yang dipasang...
 original=Show installed only
 translation=Tunjukkan yang dipasang sahaja
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Tapis
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Tiada plugin dipasang.
@@ -1864,7 +1976,7 @@ translation=Sokong plugin ini:
 
 [setting.third-party-plugin.label-search-summary]
 original=Showing {{pluginCount}}
-translation=Terdapat {{pluginCount}} plugin:
+translation=Menunjukkan {{pluginCount}}
 
 [setting.third-party-plugin.label-by-popularity]
 original=Most downloaded
@@ -1886,10 +1998,6 @@ translation=Mengikut abjad
 original=Updated {{time}}
 translation=Dikemas kini {{time}}
 
-[setting.mobile-toolbar.name]
-original=Toolbar
-translation=Jalur alat untuk peranti mudah alih
-
 [setting.mobile-toolbar.option-configure-quick-action]
 original=Configure mobile Quick Action
 translation=Tetapan untuk Tindakan Pantas mudah alih
@@ -1905,10 +2013,6 @@ translation=Tindakan tidak dikonfigurasikan
 [setting.mobile-toolbar.button-configure]
 original=Configure
 translation=Penetapan
-
-[setting.mobile-toolbar.placeholder-select-quick-action]
-original=Select Quick Action...
-translation=Pilih Tindakan Pantas...
 
 [setting.mobile-toolbar.quick-action-disabled]
 original=None
@@ -1932,23 +2036,23 @@ translation=Tambah tag
 
 [setting.mobile-toolbar.option-heading]
 original=Toggle heading
-translation=Jadikan pengepala
+translation=Togol pengepala
 
 [setting.mobile-toolbar.option-strikethrough]
 original=Toggle strikethrough
-translation=Silih ganti tulisan berpalang
+translation=Togol tulisan berpalang
 
 [setting.mobile-toolbar.option-highlight]
 original=Toggle highlight
-translation=Silih ganti tulisan tumpuan
+translation=Togol serlahan
 
 [setting.mobile-toolbar.option-code]
 original=Toggle code
-translation=Silih ganti kod
+translation=Togol kod
 
 [setting.mobile-toolbar.option-blockquote]
 original=Toggle blockquote
-translation=Silih ganti bongkah petua
+translation=Togol blok petikan
 
 [setting.mobile-toolbar.option-inline-math]
 original=Toggle inline math
@@ -1964,11 +2068,11 @@ translation=Tambah pautan gaya Markdown
 
 [setting.mobile-toolbar.option-bullet-list]
 original=Toggle bullet list
-translation=Silih ganti senarai bertitik
+translation=Togol senarai bertitik
 
 [setting.mobile-toolbar.option-numbered-list]
 original=Toggle numbered list
-translation=Silih ganti senarai bernombor
+translation=Togol senarai bernombor
 
 [setting.mobile-toolbar.option-indent-list]
 original=Indent list item
@@ -1980,27 +2084,27 @@ translation=Inden keluar item senarai
 
 [setting.mobile-toolbar.option-undo]
 original=Undo
-translation=Undur kerja
+translation=Buat asal
 
 [setting.mobile-toolbar.option-redo]
 original=Redo
-translation=Maju kerja
+translation=Buat semula
 
 [setting.mobile-toolbar.option-move-caret-up]
 original=Move caret up
-translation=Pindah karet ke atas
+translation=Pindah kursor ke atas
 
 [setting.mobile-toolbar.option-move-caret-down]
 original=Move caret down
-translation=Pindah karet ke bawah
+translation=Pindah kursor ke bawah
 
 [setting.mobile-toolbar.option-move-caret-left]
 original=Move caret left
-translation=Pindah karet ke kiri
+translation=Pindah kursor ke kiri
 
 [setting.mobile-toolbar.option-move-caret-right]
 original=Move caret right
-translation=Pindah karet ke kanan
+translation=Pindah kursor ke kanan
 
 [setting.mobile-toolbar.option-first-line]
 original=Go to first line
@@ -2014,6 +2118,70 @@ translation=Pergi ke baris terakhir
 original=Toggle keyboard
 translation=Buka/Tutup papan kekunci
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Papan kekunci pemformatan
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Papan kekunci blok
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Papan kekunci sistem
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Baris baharu
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Undur
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Pilih
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Pilih blok
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Nyahpilih semua
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Disalin
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Warna serlahan
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Bahasa bongkah kod
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Teks biasa
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Bahasa lain
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Tambah {{count}} foto
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Tambah {{count}} foto
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Semua foto
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Tetapan untuk jalur alat mudah alih
@@ -2022,9 +2190,37 @@ translation=Tetapan untuk jalur alat mudah alih
 original=Added options
 translation=Pilihan yang dimasukkan
 
-[setting.mobile-toolbar.option-more-toolbar-options]
-original=More toolbar options
-translation=Pilihan lanjut untuk jalur alat
+[setting.mobile-toolbar.label-more-commands]
+original=More commands
+translation=Lagi arahan
+
+[setting.mobile-toolbar.option-configure-navbar-desc]
+original=Choose the buttons along the bottom of the screen.
+translation=Pilih butang di bahagian bawah skrin.
+
+[setting.mobile-toolbar.label-defaults]
+original=Defaults
+translation=Tetapan lalai
+
+[setting.mobile-toolbar.option-editor-toolbar]
+original=Editor toolbar
+translation=Jalur alat editor
+
+[setting.mobile-toolbar.option-configure-toolbar-buttons-desc]
+original=Choose the buttons above the keyboard.
+translation=Pilih butang di atas papan kekunci.
+
+[setting.mobile-toolbar.option-contextual-options]
+original=Contextual options
+translation=Pilihan mengikut konteks
+
+[setting.mobile-toolbar.option-editor-commands]
+original=Editor commands
+translation=Arahan editor
+
+[setting.mobile-toolbar.option-pull-down-command]
+original=Quick Action
+translation=Tindakan pantas
 
 [setting.mobile-toolbar.option-attach]
 original=Insert attachment
@@ -2034,17 +2230,153 @@ translation=Masukkan lampiran
 original=Take photo
 translation=Ambil foto
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Pilih fail
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Kamera
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Foto
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Fail
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Lukisan
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Imbas
+
+[setting.mobile-toolbar.option-attach-menu-audio]
+original=Audio
+translation=Audio
+
+[setting.mobile-toolbar.action-cancel-dictation]
+original=Cancel dictation
+translation=Batalkan imlak
+
+[setting.mobile-toolbar.option-dictation-keep]
+original=Keep
+translation=Simpan
+
+[setting.mobile-toolbar.option-dictation-keep-both]
+original=Audio and transcription
+translation=Audio dan transkripsi
+
+[setting.mobile-toolbar.option-dictation-keep-text]
+original=Transcription only
+translation=Transkripsi sahaja
+
+[setting.mobile-toolbar.option-dictation-keep-audio]
+original=Audio only
+translation=Audio sahaja
+
+[setting.mobile-toolbar.msg-dictation-quick-capture]
+original=Quick Capture is recording. Stop it to dictate.
+translation=Tangkapan Pantas sedang merakam. Hentikannya untuk mengimlak.
+
+[setting.mobile-toolbar.msg-dictation-permission]
+original=Obsidian needs microphone access to dictate.
+translation=Obsidian memerlukan akses mikrofon untuk mengimlak.
+
+[setting.mobile-toolbar.msg-dictation-failed]
+original=Failed to start dictation.
+translation=Gagal memulakan imlak.
+
+[setting.mobile-toolbar.msg-dictation-stopped]
+original=Dictation stopped.
+translation=Imlak dihentikan.
+
+[setting.mobile-toolbar.label-dictating]
+original=Dictating
+translation=Mengimlak
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Pen
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Pen penanda
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Pemadam
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Nipis
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Sederhana
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Tebal
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Warna
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Hitam
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Simpan sebagai PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Lukisan tidak dapat disimpan
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Imbasan tidak dapat disimpan
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Pengimbas tidak dapat dibuka
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Buang lukisan ini?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Buang
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Simpan sebagai imej
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Simpan sebagai imej
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Tukar kamera
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Tiada kamera tersedia.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Benarkan akses kepada kamera dalam Tetapan untuk mengambil gambar.
 
 [editor.search.placeholder-find]
 original=Find...
-translation=Find
+translation=Cari...
 
 [editor.search.placeholder-replace]
 original=Replace...
-translation=Replace
+translation=Ganti...
 
 [editor.search.label-exit-search]
 original=Exit search
@@ -2064,11 +2396,19 @@ translation=Cari semua
 
 [editor.search.label-replace]
 original=Replace
-translation=Ganti masuk
+translation=Ganti
 
 [editor.search.label-replace-all]
 original=Replace all
 translation=Ganti semua
+
+[editor.search.label-find-mode]
+original=Find or replace
+translation=Cari atau ganti
+
+[editor.search.label-mode-replace]
+original=Find and replace
+translation=Cari dan ganti
 
 [editor.link-suggestion.label-link-heading]
 original=to link heading
@@ -2076,7 +2416,7 @@ translation=untuk pautkan ke pengepala
 
 [editor.link-suggestion.label-link-block]
 original=to link blocks
-translation=untuk pautkan ke bongkah
+translation=untuk pautkan ke blok
 
 [editor.link-suggestion.label-change-display-text]
 original=to change display text
@@ -2084,7 +2424,7 @@ translation=untuk ubah tulisan yang dipaparkan
 
 [editor.link-suggestion.label-no-alias]
 original=Display text
-translation=Paparkan teks
+translation=Teks paparan
 
 [editor.link-suggestion.label-no-heading]
 original=Heading
@@ -2101,6 +2441,10 @@ translation=Saiz imej: lebar {{size}}px
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Nota kaki baharu...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Nota kaki
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2202,6 +2546,10 @@ translation=Buka pautan
 original=Search tag
 translation=Cari tag
 
+[interface.find]
+original=Find
+translation=Cari
+
 [interface.embed-cannot-find]
 original=Cannot find:
 translation=Tidak dapat mencari:
@@ -2212,11 +2560,11 @@ translation=Tidak dapat mencari “{{subpath}}” dalam {{file}}
 
 [interface.embed-open-in-default-app-tooltip]
 original=Open in default app
-translation=Buka dalam aplikasi default
+translation=Buka dalam aplikasi lalai
 
 [interface.empty-sidebar]
 original=The sidebar is empty, try dragging a tab here.
-translation=Papan sisi adalah kosong, cuba tarik masuk satu tetingkap ke sini.
+translation=Bar sisi adalah kosong, cuba tarik masuk satu tab ke sini.
 
 [interface.sidebar-expand]
 original=Expand
@@ -2226,9 +2574,25 @@ translation=Kembangkan
 original=Collapse
 translation=Tutup
 
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Kembangkan bar sisi kiri
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Lipat bar sisi kiri
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Kembangkan bar sisi kanan
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Lipat bar sisi kanan
+
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
-translation=Gagal menyimpan fail "{{filepath}}". {{message}}.
+translation=Gagal menyimpan fail “{{filepath}}”. {{message}}. Buat sandaran kandungan fail ini sekarang untuk mengelakkan kehilangan data.
 
 [interface.msg-failed-to-load-plugin]
 original=Failed to load plugin “{{plugin}}”
@@ -2282,6 +2646,10 @@ translation=Urus peti nota...
 original=Help
 translation=Bantuan
 
+[interface.navigation]
+original=Navigation
+translation=Navigasi
+
 [interface.settings]
 original=Settings
 translation=Tetapan
@@ -2291,15 +2659,19 @@ original=Drag to rearrange
 translation=Tarik untuk tukar susunan
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=Menukar mod paparan lalai kepada paparan bacaan.
+original=Switched default view for new tabs to Read.
+translation=Paparan lalai untuk tab baharu ditukar kepada Baca.
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=Sudah tetapkan penyuntingan sebagai mod pertama.
+original=Switched default view for new tabs to Edit.
+translation=Paparan lalai untuk tab baharu ditukar kepada Sunting.
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=Paparan lalai untuk tab baharu telah ditukar kepada mod sumber.
 
 [interface.msg-upgrade-installer]
-original=To use this feature, please re-install with latest installer available from our website.
+original=To use this feature, please reinstall using the latest installer available from our website.
 translation=Jika mahu gunakan ciri ini, sila pasang semula aplikasi menggunakan pemasang terkini daripada laman kami.
 
 [interface.msg-slow-boot]
@@ -2338,6 +2710,10 @@ translation=Tidak dapat menyalin ke papan klip anda
 original=Filter...
 translation=Tapis...
 
+[interface.prompt-search]
+original=Search...
+translation=Cari...
+
 [interface.msg-codeblock-render-error]
 original=Encountered an error while rendering code block.
 translation=Ralat berlaku semasa merender bongkah kod.
@@ -2364,7 +2740,7 @@ translation=Hapus
 
 [interface.msg-indexing]
 original=Indexing vault...
-translation=Obsidian sedang mengindeks nota-nota...\nPerkara ini sepatutnya dilakukan sekali sahaja.\nBeberapa fungsi mungkin tidak ada buat seketika sehinggalah pengindeksan selesai.
+translation=Mengindeks peti nota...
 
 [interface.msg-indexing-desc]
 original=Some functionality may not be available until this is complete.
@@ -2376,7 +2752,7 @@ translation=Selesai mengindeks nota.
 
 [interface.msg-sandbox-vault]
 original=This is a sandbox vault.\nChanges you make in this vault will be lost.
-translation=Ini ialah vault sandbox.\nPerubahan yang anda buat dalam peti nota ini akan hilang.
+translation=Ini ialah peti nota sandbox.\nPerubahan yang anda buat dalam peti nota ini akan hilang.
 
 [interface.msg-indexed-db-not-supported]
 original=IndexedDB is required for this feature, but it is currently disabled.
@@ -2391,8 +2767,8 @@ original=Enter to create
 translation=Enter untuk cipta
 
 [interface.label-update-available]
-original=Update Available
-translation=Kemas Kini Tersedia
+original=Update available
+translation=Kemas kini tersedia
 
 [interface.label-debug-info]
 original=Debug info
@@ -2417,6 +2793,22 @@ translation=Urus
 [interface.label-new-tab]
 original=New tab
 translation=Tab baharu
+
+[interface.label-menu]
+original=Menu
+translation=Menu
+
+[interface.label-commands]
+original=Commands
+translation=Arahan
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Tiada item menu ditemui.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Cari dalam menu...
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2512,11 +2904,11 @@ translation=Komen
 
 [interface.formatting.toggle-highlight]
 original=Highlight
-translation=Tulisan tumpuan
+translation=Serlahan
 
 [interface.formatting.toggle-italics]
 original=Italic
-translation=Tulisan miring
+translation=Tulisan condong
 
 [interface.formatting.toggle-strikethrough]
 original=Strikethrough
@@ -2554,6 +2946,34 @@ translation=Kosongkan pemformatan
 original=Quote
 translation=Petikan
 
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Pilih tarikh
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Pilih masa
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Bulan sebelumnya
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Bulan seterusnya
+
+[interface.date-picker.button-today]
+original=Today
+translation=Hari ini
+
+[interface.date-picker.button-now]
+original=Now
+translation=Sekarang
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Kosongkan
+
 [interface.empty-state.empty]
 original=Empty
 translation=Kosong
@@ -2584,11 +3004,11 @@ translation=Plugin tidak lagi aktif
 
 [interface.empty-state.unknown-pane-desc]
 original=The plugin that created this tab ({{type}}) has gone away.
-translation=The plugin that created this view ({{type}}) has gone away
+translation=Plugin yang mencipta tab ini ({{type}}) sudah tiada.
 
 [interface.release-notes.tab-title]
-original=Release Notes {{version}}
-translation=Nota Keluaran {{version}}
+original=Release notes {{version}}
+translation=Nota keluaran {{version}}
 
 [interface.release-notes.msg-missing-release-notes]
 original=No release notes available for {{version}}.
@@ -2608,7 +3028,7 @@ translation=Apa yang baharu dalam {{version}}
 
 [interface.menu.edit-view]
 original=Current view: editing
-translation=Sunting (Ctrl/Cmd+Click untuk sunting di tetingkap baharu)
+translation=Paparan semasa: penyuntingan
 
 [interface.menu.read-view]
 original=Current view: reading
@@ -2636,7 +3056,7 @@ translation=Klik untuk membaca
 
 [interface.menu.mod-click-open-new-tab]
 original={{key}}+Click to open to the right
-translation={{key}}+Click to open in new tab
+translation={{key}}+Klik untuk buka di sebelah kanan
 
 [interface.menu.msg-markdown-copy-instructions]
 original=Press {{key}}+C to copy source
@@ -2646,9 +3066,13 @@ translation=Tekan {{key}}+C untuk menyalin sumber
 original=Find...
 translation=Cari...
 
-[interface.menu.replace]
-original=Replace...
-translation=Ganti...
+[interface.menu.find-in-note]
+original=Find in note
+translation=Cari dalam nota
+
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Salin sebagai Markdown
 
 [interface.menu.edit]
 original=Edit
@@ -2715,16 +3139,24 @@ original=Link with tab...
 translation=Pautkan dengan tab...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Mod sumber
+original=Source
+translation=Sumber
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Paparan bacaan
+original=Read
+translation=Baca
 
 [interface.menu.add-property]
 original=Add file property
 translation=Tambah sifat fail
+
+[interface.menu.add-property-short]
+original=Property
+translation=Sifat
+
+[interface.menu.move]
+original=Move
+translation=Alih
 
 [interface.menu.delete]
 original=Delete
@@ -2733,6 +3165,14 @@ translation=Hapus
 [interface.menu.delete-file]
 original=Delete file
 translation=Hapuskan fail
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Buat salinan
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Gandakan
 
 [interface.menu.create-file]
 original=Create this file
@@ -2752,7 +3192,11 @@ translation=Buka di sebelah kanan
 
 [interface.menu.copy-url]
 original=Copy URL
-translation=Salin url
+translation=Salin URL
+
+[interface.menu.copy-link]
+original=Copy link
+translation=Salin pautan
 
 [interface.menu.copy]
 original=Copy
@@ -2816,15 +3260,15 @@ translation=Alihkan ke tetingkap baharu
 
 [interface.menu.open-in-browser]
 original=Open external link
-translation=Open in browser
+translation=Buka pautan luaran
 
 [interface.menu.stack-tabs]
 original=Stack tabs
-translation=Susun tab bertindih
+translation=Susun tab bertindan
 
 [interface.menu.unstack-tabs]
 original=Unstack tabs
-translation=Nyahsusun tab bertindih
+translation=Nyahsusun tab bertindan
 
 [interface.menu.open-linked-view]
 original=Open linked view
@@ -2875,8 +3319,8 @@ original=Open vault from Obsidian Sync
 translation=Buka peti nota daripada Obsidian Sync
 
 [interface.start-screen.option-connect-obsidian-sync-description]
-original=Set up a synced vault with existing remote vault.
-translation=Sediakan peti awan terselaras dengan peti awan sedia ada.
+original=Set up a synced vault with an existing remote vault.
+translation=Sediakan peti nota yang disegerakkan dengan peti awan sedia ada.
 
 [interface.start-screen.option-new-vault-name]
 original=Vault name
@@ -2890,13 +3334,25 @@ translation=Pilih nama untuk Peti Nota anda yang gempak.
 original=Location
 translation=Tempat
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Pilih tempat untuk meletakkan Peti Nota.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Tetapan lalai
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=Peti nota baharu anda akan diletakkan di: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Tetapan daripada peti nota
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=Bermula dengan tetapan lalai, tanpa plugin atau tema.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Menyalin tetapan, plugin, tema, snippet dan kekunci pintasan. Tab yang terbuka dan penanda buku tidak disalin.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Sesetengah tetapan tidak dapat disalin daripada peti nota lain. Peti nota ini dibuka dengan tetapan yang berjaya disalin.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3438,29 @@ translation=Sambung
 original=Create
 translation=Buat Peti Nota
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Cipta peti nota
+
 [interface.start-screen.button-back]
 original=Back
 translation=Balik
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=Nama Peti Nota tidak boleh kosong.
+original=Enter a name for the vault.
+translation=Masukkan nama untuk peti nota.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=Nama peti nota tidak boleh berakhir dengan titik.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=Folder dengan nama ini sudah wujud di lokasi ini.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Diminta pilih folder yang sah.
+original=Choose a folder for the vault.
+translation=Pilih folder untuk peti nota.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3015,8 +3479,8 @@ original=Can't remove a currently open vault.
 translation=Peti Nota yang sedang digunakan tidak boleh dibuang.
 
 [interface.start-screen.option-get-help]
-original=Get Help
-translation=Dapatkan Bantuan
+original=Get help
+translation=Dapatkan bantuan
 
 [interface.start-screen.option-user-email]
 original=Email
@@ -3035,16 +3499,16 @@ original=Your password...
 translation=Kata laluan anda...
 
 [interface.start-screen.button-sign-in]
-original=Sign in
+original=Log in
 translation=Log masuk
 
 [interface.start-screen.button-setup]
-original=Setup
+original=Set up
 translation=Sediakan
 
 [interface.start-screen.option-connect-vault-desc]
 original=Create a synced vault on this device.
-translation=Cipta peti nota terselaras pada peranti ini.
+translation=Cipta peti nota yang disegerakkan pada peranti ini.
 
 [interface.start-screen.tooltip-own-vault]
 original=This is a remote vault owned by you.
@@ -3060,11 +3524,11 @@ translation=Fikiran anda adalah milik anda.
 
 [interface.start-screen.mobile.label-synced]
 original=synced
-translation=diselaraskan
+translation=disegerakkan
 
 [interface.start-screen.mobile.label-not-synced]
 original=not synced
-translation=tidak diselaraskan
+translation=tidak disegerakkan
 
 [interface.start-screen.mobile.label-none]
 original=None
@@ -3088,19 +3552,19 @@ translation=Guna peti nota sedia ada saya
 
 [interface.start-screen.mobile.label-sync-intro]
 original=To access your notes on other devices you need to set up sync.
-translation=Untuk mengakses nota anda pada peranti lain anda perlu menyediakan sync.
+translation=Untuk mengakses nota anda pada peranti lain anda perlu menyediakan penyegerakan.
 
 [interface.start-screen.mobile.label-sync-intro-desc]
 original=Because Obsidian stores your notes on your devices, you'll need to set up sync if you want to access your notes on another phone or computer.\nYou can set up sync now, or just start writing and set it up later.
-translation=Oleh sebab Obsidian menyimpan nota anda pada peranti anda, anda perlu menyediakan sync jika anda mahu mengakses nota anda pada telefon atau komputer lain.\nAnda boleh menyediakan sync sekarang, atau mula menulis dahulu dan sediakan kemudian.
+translation=Oleh sebab Obsidian menyimpan nota anda pada peranti anda, anda perlu menyediakan penyegerakan jika anda mahu mengakses nota anda pada telefon atau komputer lain.\nAnda boleh menyediakan penyegerakan sekarang, atau mula menulis dahulu dan sediakan kemudian.
 
 [interface.start-screen.mobile.option-setup-sync]
 original=Set up sync
-translation=Sediakan sync
+translation=Sediakan penyegerakan
 
 [interface.start-screen.mobile.option-skip]
 original=Continue without sync
-translation=Skip for now
+translation=Teruskan tanpa penyegerakan
 
 [interface.start-screen.mobile.option-skip-short]
 original=Skip
@@ -3108,7 +3572,7 @@ translation=Langkau
 
 [interface.start-screen.mobile.label-vault-create]
 original=Configure your new vault.
-translation=Choose a name for your vault.
+translation=Konfigurasikan peti nota baharu anda.
 
 [interface.start-screen.mobile.button-create]
 original=Create vault
@@ -3120,7 +3584,7 @@ translation=Penyediaan Sync
 
 [interface.start-screen.mobile.label-sync-setup-desc]
 original=Create a synced vault on your Obsidian account so you can access your data from other devices.
-translation=Create a synced vault on your Obsidian account so that you can access your data from other devices.
+translation=Cipta peti nota yang disegerakkan pada akaun Obsidian anda supaya anda boleh mengakses data anda daripada peranti lain.
 
 [interface.start-screen.mobile.label-remote-vault-create]
 original=Sync encryption
@@ -3143,19 +3607,19 @@ original=Uses a key managed by Obsidian to protect your data in transit and on o
 translation=Menggunakan kunci yang diuruskan oleh Obsidian untuk melindungi data anda semasa penghantaran dan pada pelayan kami.
 
 [interface.start-screen.mobile.label-sync-settings]
-original=Sync Settings
+original=Sync settings
 translation=Tetapan Sync
 
 [interface.start-screen.mobile.label-sync-settings-desc]
 original=Do you want to exclude any folders or files when syncing to this device?
-translation=Adakah anda mahu mengecualikan mana-mana folder atau fail apabila menyelaraskan ke peranti ini?
+translation=Adakah anda mahu mengecualikan mana-mana folder atau fail apabila menyegerakkan ke peranti ini?
 
 [interface.start-screen.mobile.button-start]
 original=Start syncing
-translation=Mula menyelaraskan
+translation=Mula menyegerakkan
 
 [interface.start-screen.mobile.label-sign-in-or-sign-up]
-original=Create an Obsidian account or sign in
+original=Create an Obsidian account or log in
 translation=Cipta akaun Obsidian atau log masuk
 
 [interface.start-screen.mobile.option-sign-up]
@@ -3163,24 +3627,24 @@ original=Sign up
 translation=Daftar
 
 [interface.start-screen.mobile.option-sign-in]
-original=Sign in
+original=Log in
 translation=Log masuk
 
 [interface.start-screen.mobile.button-resend-email]
-original=Re-send email
+original=Resend email
 translation=Hantar semula e-mel
 
 [interface.start-screen.mobile.label-remote-vault-options]
-original=You have existing Sync vaults
-translation=Anda mempunyai peti nota Sync sedia ada
+original=You have existing remote vaults
+translation=Anda mempunyai peti awan sedia ada
 
 [interface.start-screen.mobile.label-remote-vault-options-desc]
-original=Do you want to create a new vault or connect to an existing synced vault?
-translation=Adakah anda mahu mencipta peti nota baharu atau menyambung kepada peti nota terselaras sedia ada?
+original=Do you want to create a new vault or connect to an existing remote vault?
+translation=Adakah anda mahu mencipta peti nota baharu atau menyambung kepada peti awan sedia ada?
 
 [interface.start-screen.mobile.option-remote-create]
-original=Create new Sync vault
-translation=Cipta peti nota Sync baharu
+original=Create new remote vault
+translation=Cipta peti awan baharu
 
 [interface.start-screen.mobile.option-remote-choose]
 original=Choose an existing vault
@@ -3188,7 +3652,7 @@ translation=Pilih peti nota sedia ada
 
 [interface.start-screen.mobile.button-logout]
 original=Log out
-translation=Log Out
+translation=Log keluar
 
 [interface.start-screen.mobile.button-forgot-password]
 original=Forgot password
@@ -3239,8 +3703,8 @@ original=Choose a server region near you to make syncing faster.
 translation=Pilih wilayah pelayan yang berdekatan untuk menjadikan penyegerakan lebih pantas.
 
 [interface.start-screen.mobile.label-encryption-key]
-original=Encryption key
-translation=Kunci penyulitan
+original=Encryption password
+translation=Kata laluan penyulitan
 
 [interface.start-screen.mobile.label-encryption-key-help]
 original=This password cannot be changed later. If you forget your password, any remote data on Sync servers will be inaccessible forever.
@@ -3263,7 +3727,7 @@ original=Your account **{{email}}** has existing vaults you can connect to.
 translation=Akaun anda **{{email}}** mempunyai peti nota sedia ada yang boleh anda sambungkan.
 
 [interface.start-screen.mobile.label-sign-in]
-original=Sign in to your Obsidian account
+original=Log in to your Obsidian account
 translation=Log masuk ke akaun Obsidian anda
 
 [interface.start-screen.mobile.label-forgot-password]
@@ -3324,15 +3788,15 @@ translation=Gunakan iCloud
 
 [interface.start-screen.mobile.opt-use-other]
 original=Use third-party sync
-translation=Use Third-party sync
+translation=Gunakan penyegerakan pihak ketiga
 
 [interface.start-screen.mobile.opt-learn-other-sync]
 original=Other sync methods
-translation=Kaedah sync lain
+translation=Kaedah penyegerakan lain
 
 [interface.start-screen.mobile.opt-use-supported]
 original=Use supported sync methods
-translation=Gunakan kaedah sync yang disokong
+translation=Gunakan kaedah penyegerakan yang disokong
 
 [interface.start-screen.mobile.label-sync-restore]
 original=Where is your vault located?
@@ -3344,7 +3808,7 @@ translation=Lain-lain
 
 [interface.start-screen.mobile.label-other-sync]
 original=Third-party sync
-translation=Sync pihak ketiga
+translation=Penyegerakan pihak ketiga
 
 [interface.start-screen.mobile.label-local-folder]
 original=On this device
@@ -3356,7 +3820,7 @@ translation=Sambung ke iCloud
 
 [interface.start-screen.mobile.option-connect-other]
 original=Connect to other sync service
-translation=Sambung ke perkhidmatan sync lain
+translation=Sambung ke perkhidmatan penyegerakan lain
 
 [interface.start-screen.mobile.option-connect-sync]
 original=Connect to Obsidian Sync
@@ -3368,11 +3832,11 @@ translation=Pilih folder
 
 [interface.start-screen.mobile.label-sync-other]
 original=Other syncing methods
-translation=Kaedah sync lain
+translation=Kaedah penyegerakan lain
 
 [interface.start-screen.mobile.label-sync-other-desc]
-original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced set up.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
-translation=Obsidian secara rasmi menyokong dua kaedah sync: **Obsidian Sync** dan **iCloud**.\nWalau bagaimanapun, kerana Obsidian memberikan anda kawalan ke atas data anda, terdapat pilihan sync lain yang boleh anda gunakan.\nPilihan ini termasuk plugin pihak ketiga dan alat lain yang mungkin memerlukan persediaan yang lebih lanjutan.\nUntuk menggunakan kaedah sync alternatif, **cipta peti nota** dan ikuti arahan yang disediakan oleh plugin atau penyedia sync pihak ketiga.
+original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced setup.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
+translation=Obsidian secara rasmi menyokong dua kaedah penyegerakan: **Obsidian Sync** dan **iCloud**.\nWalau bagaimanapun, kerana Obsidian memberikan anda kawalan ke atas data anda, terdapat pilihan penyegerakan lain yang boleh anda gunakan.\nPilihan ini termasuk plugin pihak ketiga dan alat lain yang mungkin memerlukan persediaan yang lebih lanjutan.\nUntuk menggunakan kaedah penyegerakan alternatif, **cipta peti nota** dan ikuti arahan yang disediakan oleh plugin atau penyedia penyegerakan pihak ketiga.
 
 [interface.start-screen.mobile.label-email-entry]
 original=Enter your email
@@ -3403,7 +3867,7 @@ original=Your vault is on a different iCloud account than the one you are curren
 translation=Peti nota anda berada pada akaun iCloud yang berbeza daripada yang anda sedang log masuk pada peranti ini.
 
 [interface.start-screen.mobile.icloud-missing-reason2]
-original=Your vault is not stored on the top-level Obsidian folder of your iCloud Drive.
+original=Your vault is not stored in the top-level Obsidian folder of your iCloud Drive.
 translation=Peti nota anda tidak disimpan dalam folder Obsidian peringkat teratas pada iCloud Drive anda.
 
 [interface.start-screen.mobile.i-cloud-unsupported]
@@ -3420,7 +3884,7 @@ translation=Benarkan akses fail
 
 [interface.start-screen.mobile.msg-login-pending]
 original=Logging you in...
-translation=Sedang melog masuk...
+translation=Sedang log masuk...
 
 [interface.start-screen.mobile.msg-name-required]
 original=Vault name is required
@@ -3479,15 +3943,15 @@ original=Disabled
 translation=Dinyahdayakan
 
 [interface.start-screen.mobile.label-slow-community-plugins]
-original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try restricted mode.
-translation=Pemalam komuniti mengambil masa {{seconds}} saat untuk dimuatkan pada kali terakhir. Jika peti nota ini lambat dibuka, cuba mod terhad.
+original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try Restricted mode.
+translation=Plugin komuniti mengambil masa {{seconds}} saat untuk dimuatkan pada kali terakhir. Jika peti nota ini lambat dibuka, cuba mod terhad.
 
 [interface.start-screen.mobile.label-open-incomplete]
 original=This vault didn't finish opening last time.
 translation=Peti nota ini tidak selesai dibuka pada kali terakhir.
 
 [interface.start-screen.mobile.label-open-incomplete-try-restricted]
-original=This vault didn't finish opening last time. If it keeps happening, try restricted mode.
+original=This vault didn't finish opening last time. If it keeps happening, try Restricted mode.
 translation=Peti nota ini tidak selesai dibuka pada kali terakhir. Jika masalah ini berulang, cuba mod terhad.
 
 [interface.start-screen.mobile.button-open-vault]
@@ -3495,8 +3959,24 @@ original=Open vault
 translation=Buka peti nota
 
 [interface.start-screen.mobile.button-open-vault-restricted]
-original=Open vault in restricted mode
+original=Open vault in Restricted mode
 translation=Buka peti nota dalam mod terhad
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Tindakan tertunda
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Tindakan tertunda untuk {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Buang tindakan
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Pautan ini merujuk kepada peti nota bernama “{{vault}}”, yang tiada pada peranti ini.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -3590,14 +4070,6 @@ translation=Masukkan pautan di sini
 original=Move into “{{folder}}”
 translation=Pindah ke folder "{{folder}}"
 
-[interface.drag-and-drop.star-this-file]
-original=Star this file
-translation=Bintangkan fail ini
-
-[interface.drag-and-drop.star-these-files]
-original=Star these files
-translation=Bintangkan fail ini
-
 [interface.drag-and-drop.open-in-this-tab]
 original=Open in this tab
 translation=Buka dalam tab ini
@@ -3635,19 +4107,19 @@ original=Reload app
 translation=Muat semula aplikasi
 
 [interface.start-up.button-reload-app-in-safe-mode]
-original=Reload app in Restricted Mode
-translation=Muat semula apl dalam Mod Terhad
+original=Reload app in Restricted mode
+translation=Muat semula apl dalam mod terhad
 
 [interface.start-up.button-open-another-vault]
 original=Open another vault
-translation=Buka Peti Nota baharu
+translation=Buka peti nota lain
 
 [interface.start-up.loading-plugins]
 original=Loading plugins...
 translation=Memuatkan plugin...
 
 [interface.start-up.msg-plugin-hang]
-original=Plugin “{{plugin}}” is taking long to load. 
+original=Plugin “{{plugin}}” is taking a long time to load. 
 translation=Plugin “{{plugin}}” mengambil masa lama untuk dimuatkan. 
 
 [interface.start-up.loading-vault]
@@ -3670,6 +4142,26 @@ translation=Memuatkan cache...
 original=Loading workspace...
 translation=Memuatkan tempat kerja...
 
+[interface.mobile.new-menu.title]
+original=New
+translation=Baharu
+
+[interface.mobile.new-menu.note]
+original=Note
+translation=Nota
+
+[interface.mobile.new-menu.base]
+original=Base
+translation=Asas
+
+[interface.mobile.new-menu.canvas]
+original=Canvas
+translation=Canvas
+
+[interface.mobile.new-menu.capture]
+original=Capture
+translation=Tangkap
+
 [interface.mobile.action-import]
 original=Import into vault
 translation=Import ke dalam peti nota
@@ -3680,15 +4172,15 @@ translation=Tambah teks ke fail:
 
 [interface.mobile.action-choose-file-to-insert]
 original=Choose a file...
-translation=Choose a file to insert
+translation=Pilih fail...
 
 [interface.mobile.action-insert-text-into-file]
 original={{filename}}
-translation=Insert text into {{filename}}
+translation={{filename}}
 
 [interface.mobile.action-insert-link-into-file]
 original=Insert link into “{{filename}}”
-translation=Insert link into {{filename}}
+translation=Masukkan pautan ke dalam “{{filename}}”
 
 [interface.mobile.action-show-switcher]
 original=Show tab overview
@@ -3699,12 +4191,12 @@ original=Importing...
 translation=Mengimport...
 
 [interface.mobile.msg-import-success]
-original=Import success
+original=Import successful
 translation=Import berjaya
 
 [interface.mobile.msg-failed-to-import-file]
 original=Failed to import file “{{filename}}”
-translation=Failed to import file {{filename}}
+translation=Gagal mengimport fail “{{filename}}”
 
 [interface.mobile.msg-back-again-to-exit]
 original=Press back again to exit.
@@ -3768,7 +4260,7 @@ translation=Saling membantu, hantar permintaan ciri, laporkan pepijat, dan adaka
 
 [interface.help-screen.label-sandbox-vault]
 original=Sandbox vault
-translation=vault sandbox
+translation=Peti nota sandbox
 
 [interface.help-screen.label-sandbox-vault-desc]
 original=Play around and experiment with various features. Please note your changes will not be saved.
@@ -3784,7 +4276,7 @@ translation=Muat turun lampiran untuk fail semasa
 
 [commands.follow-cursor-link]
 original=Follow link under cursor
-translation=Ikuti pautan pada penunjuk
+translation=Ikuti pautan di bawah kursor
 
 [commands.open-cursor-link-in-new-tab]
 original=Open link under cursor in new tab
@@ -3870,13 +4362,13 @@ translation=Buka fail dari luar peti nota...
 original=Manage vaults
 translation=Urus peti nota
 
-[commands.search-current-file]
-original=Search current file
-translation=Cari dalam fail
+[commands.find-in-view]
+original=Find in view
+translation=Cari dalam paparan
 
 [commands.search-replace-current-file]
-original=Search & replace in current file
-translation=Cari & ganti dalam fail
+original=Find and replace in note
+translation=Cari dan ganti dalam nota
 
 [commands.add-property]
 original=Add file property
@@ -3911,8 +4403,8 @@ original=Toggle editing/reading view
 translation=Togol mod penyuntingan/paparan bacaan
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Togol pratonton langsung/mod sumber
+original=Toggle source mode
+translation=Togol mod sumber
 
 [commands.delete-current-file]
 original=Delete current file
@@ -3952,7 +4444,7 @@ translation=Tutup kumpulan tab ini
 
 [commands.toggle-left-sidebar]
 original=Toggle left sidebar
-translation=Buka/Tutup papan kiri
+translation=Buka/Tutup bar sisi kiri
 
 [commands.toggle-ribbon]
 original=Toggle ribbon
@@ -3960,11 +4452,11 @@ translation=Togol pita
 
 [commands.toggle-right-sidebar]
 original=Toggle right sidebar
-translation=Buka/Tutup papan kanan
+translation=Buka/Tutup bar sisi kanan
 
 [commands.toggle-default-new-tab-mode]
-original=Toggle default mode for new tabs
-translation=Togol mod lalai untuk tab baharu
+original=Toggle default view for new tabs
+translation=Togol paparan lalai untuk tab baharu
 
 [commands.add-cursor-above]
 original=Add cursor above
@@ -4004,11 +4496,11 @@ translation=Kurangkan lipatan
 
 [commands.swap-line-up]
 original=Move line up
-translation=Pindah ke baris atas
+translation=Alihkan baris ke atas
 
 [commands.swap-line-down]
 original=Move line down
-translation=Pindah ke baris bawah
+translation=Alihkan baris ke bawah
 
 [commands.remove-heading]
 original=Remove heading
@@ -4020,23 +4512,23 @@ translation=Tetapkan sebagai pengepala {{level}}
 
 [commands.toggle-bold]
 original=Toggle bold
-translation=Silih ganti tulisan tebal yang dipilih
+translation=Togol tulisan tebal
 
 [commands.toggle-italics]
 original=Toggle italic
-translation=Silih ganti tulisan miring yang dipilih
+translation=Togol tulisan condong
 
 [commands.toggle-highlight]
 original=Toggle highlight
-translation=Silih ganti tulisan tumpu yang dipilih
+translation=Togol serlahan
 
 [commands.toggle-highlight-color]
 original=Toggle {{color, lowercase}} highlight
-translation=Togol tulisan tumpuan {{color, lowercase}}
+translation=Togol serlahan {{color, lowercase}}
 
 [commands.toggle-comments]
 original=Toggle comment
-translation=Silih ganti format komen yang dipilih
+translation=Togol komen
 
 [commands.clear-formatting]
 original=Clear formatting
@@ -4044,7 +4536,7 @@ translation=Kosongkan pemformatan
 
 [commands.insert-link]
 original=Insert Markdown link
-translation=Masukkan pautan
+translation=Masukkan pautan Markdown
 
 [commands.toggle-spellcheck]
 original=Toggle spellcheck
@@ -4056,7 +4548,7 @@ translation=Padam perenggan
 
 [commands.toggle-checklist]
 original=Toggle checkbox status
-translation=Silih ganti status senarai semak
+translation=Togol status kotak semak
 
 [commands.cycle-list-checklist]
 original=Cycle bullet/checkbox
@@ -4088,11 +4580,11 @@ translation=Sisip nota kaki
 
 [commands.edit-file-title]
 original=Rename file
-translation=Sunting tajuk fail
+translation=Namakan semula fail
 
 [commands.copy-path]
 original=Copy current file path from vault folder
-translation=Salin laluan ke fail
+translation=Salin laluan fail semasa dari folder peti nota
 
 [commands.copy-full-path]
 original=Copy current file path from system root
@@ -4100,7 +4592,7 @@ translation=Salin laluan fail semasa dari akar sistem
 
 [commands.copy-url]
 original=Copy Obsidian URL for current file
-translation=Salin url Obsidian
+translation=Salin URL Obsidian untuk fail semasa
 
 [commands.export-pdf]
 original=Export to PDF...
@@ -4120,11 +4612,11 @@ translation=Tunjukkan menu konteks di bawah kursor
 
 [commands.show-debug-info]
 original=Show debug info
-translation=Tunjukkan info nyahpepijat
+translation=Tunjukkan maklumat nyahpepijat
 
 [commands.open-sandbox-vault]
 original=Open sandbox vault
-translation=Buka vault sandbox
+translation=Buka peti nota sandbox
 
 [commands.always-on-top]
 original=Toggle window always on top
@@ -4152,7 +4644,7 @@ translation=Tetapkan semula zum
 
 [commands.toggle-preview]
 original=Toggle reading view
-translation=Tukar mod sunting/pralihat
+translation=Togol paparan bacaan
 
 [commands.move-to-new-window]
 original=Move current tab to new window
@@ -4232,7 +4724,7 @@ translation=Fail akan dihapuskan secara kekal.
 
 [dialogue.msg-failed-to-move-to-system-trash]
 original=Failed to move {{item}} to the system trash. To delete anyway, change the “Deleted files” setting.
-translation=Gagal mengalihkan {{item}} ke tong sampah sistem. Untuk tetap menghapus, ubah tetapan “Fail yang dihapuskan”.
+translation=Gagal mengalihkan {{item}} ke tong sampah sistem. Untuk tetap menghapus, ubah tetapan “Fail yang telah dihapuskan”.
 
 [dialogue.label-non-empty-folder]
 original=This folder is not empty.
@@ -4372,7 +4864,7 @@ translation=Menyediakan PDF...
 
 [dialogue.label-rename-file]
 original=Note title
-translation=Namakan semula fail
+translation=Tajuk nota
 
 [dialogue.label-rename-file-generic]
 original=File name
@@ -4412,7 +4904,7 @@ translation=Pengepala tidak boleh kosong
 
 [dialogue.msg-heading-not-found]
 original=Heading “{{heading}}” not found in file.
-translation=Pengepala “{{heading}}” tidak ditemukan dalam fail.
+translation=Pengepala “{{heading}}” tidak ditemui dalam fail.
 
 [dialogue.msg-block-id-empty]
 original=Block ID cannot be empty
@@ -4486,10 +4978,6 @@ translation=Tutup Tab
 original=Close Window
 translation=Tutup Tetingkap
 
-[menu-items.find]
-original=Find
-translation=Cari
-
 [menu-items.replace]
 original=Replace
 translation=Ganti
@@ -4512,7 +5000,7 @@ translation=Pengepala {{level}}
 
 [menu-items.no-heading]
 original=Body
-translation=No Heading
+translation=Isi
 
 [menu-items.insert-quote]
 original=Quote
@@ -4542,13 +5030,13 @@ translation=Jadual
 original=Footnote
 translation=Nota kaki
 
-[menu-items.inline-title]
-original=Inline title
-translation=Tajuk sebaris
+[menu-items.properties]
+original=Properties
+translation=Sifat
 
-[menu-items.line-numbers]
-original=Line numbers
-translation=Nombor baris
+[menu-items.backlinks]
+original=Backlinks
+translation=Pautan balik
 
 [menu-items.toggle-bullet-list]
 original=Bullet List
@@ -4576,7 +5064,7 @@ translation=Komen
 
 [menu-items.toggle-italics]
 original=Italics
-translation=Tulisan miring
+translation=Tulisan condong
 
 [menu-items.toggle-inline-math]
 original=Math
@@ -4584,7 +5072,7 @@ translation=Matematik
 
 [menu-items.toggle-highlight]
 original=Highlight
-translation=Tulisan tumpuan
+translation=Serlahan
 
 [menu-items.toggle-strikethrough]
 original=Strikethrough
@@ -4615,12 +5103,12 @@ original=Fold Less
 translation=Lipat kurang
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Mod sumber
+original=Source
+translation=Sumber
 
 [menu-items.reading-view]
-original=Reading View
-translation=Paparan bacaan
+original=Read
+translation=Baca
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4628,7 +5116,7 @@ translation=Tunjukkan maklumat nyahpepijat
 
 [menu-items.open-sandbox]
 original=Open Sandbox Vault
-translation=Buka vault sandbox
+translation=Buka peti nota sandbox
 
 [menu-items.move-to-new-window]
 original=Move To New Window
@@ -4644,11 +5132,11 @@ translation=Navigasi ke hadapan
 
 [menu-items.toggle-left-sidebar]
 original=Left Sidebar
-translation=Toggle Left Sidebar
+translation=Bar sisi kiri
 
 [menu-items.toggle-right-sidebar]
 original=Right Sidebar
-translation=Toggle Right Sidebar
+translation=Bar sisi kanan
 
 [menu-items.toggle-ribbon]
 original=Ribbon
@@ -4672,11 +5160,11 @@ translation=Plugin
 
 [plugins.file-explorer.name]
 original=Files
-translation=Peneroka fail
+translation=Fail
 
 [plugins.file-explorer.desc]
 original=Browse the files and folders in your vault.
-translation=Lihat semua fail dalam peti nota anda.
+translation=Semak imbas fail dan folder dalam peti nota anda.
 
 [plugins.file-explorer.action-open]
 original=Open file explorer
@@ -4723,16 +5211,16 @@ original=New folder
 translation=Folder baharu
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Tukar kaedah pengisihan
+original=Sort
+translation=Isih
 
 [plugins.file-explorer.action-reveal-file]
-original=Reveal file in navigation
-translation=Tunjuk fail dalam peneroka fail
+original=Reveal file in file explorer
+translation=Tunjukkan fail dalam peneroka fail
 
 [plugins.file-explorer.action-reveal-active-file]
-original=Reveal current file in navigation
-translation=Tunjukkan fail terkini di peneroka fail
+original=Reveal current file in file explorer
+translation=Tunjukkan fail semasa dalam peneroka fail
 
 [plugins.file-explorer.command-make-a-copy]
 original=Make a copy of the current file
@@ -4744,7 +5232,7 @@ translation=Gandakan fail semasa
 
 [plugins.file-explorer.command-move-file]
 original=Move current file to another folder
-translation=Pindah fail ke folder lain
+translation=Pindahkan fail semasa ke folder lain
 
 [plugins.file-explorer.action-new-folder-with-count]
 original=New folder with selection ({{count}} item)
@@ -4792,15 +5280,15 @@ translation=Pengisihan mengikut waktu suntingan (baharu ke lama)
 
 [plugins.file-explorer.label-sort-old-to-new]
 original=Modified time (old to new)
-translation=Pengisihan mengikut waktu suntingan (baharu ke lama)
+translation=Pengisihan mengikut waktu suntingan (lama ke baharu)
 
 [plugins.file-explorer.label-sort-created-old-to-new]
 original=Created time (old to new)
-translation=Masa dibuat (baharu ke lama)
+translation=Masa dibuat (lama ke baharu)
 
 [plugins.file-explorer.label-sort-created-new-to-old]
 original=Created time (new to old)
-translation=Masa dibuat (lama ke baharu)
+translation=Masa dibuat (baharu ke lama)
 
 [plugins.file-explorer.menu-opt-new-note]
 original=New note
@@ -4817,14 +5305,6 @@ translation=Tukar nama
 [plugins.file-explorer.menu-opt-delete]
 original=Delete
 translation=Hapus
-
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Buat satu salinan
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Gandakan
 
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
@@ -4888,7 +5368,7 @@ translation=Padankan huruf besar atau kecil dengan tepat
 
 [plugins.search.label-explain-search-term]
 original=Explain search terms
-translation=Jelaskan hasil carian
+translation=Jelaskan istilah carian
 
 [plugins.search.label-more-context]
 original=Show more context
@@ -4906,10 +5386,6 @@ translation={{count}} hasil
 original=Search settings
 translation=Tetapan carian
 
-[plugins.search.prompt-start-search]
-original=Search...
-translation=Taip untuk mulakan carian...
-
 [plugins.search.label-match-text]
 original=Matches text: 
 translation=Memadankan teks: 
@@ -4920,7 +5396,7 @@ translation=Memadankan regex:
 
 [plugins.search.label-match-exact-text]
 original=Contains exact text: 
-translation=Mengandungi teks sebiji-sebiji: 
+translation=Mengandungi teks tepat: 
 
 [plugins.search.label-match-greater-than]
 original=Greater than: 
@@ -4952,7 +5428,7 @@ translation=Memadankan semua:
 
 [plugins.search.label-match-any]
 original=Match any of: 
-translation=Memadankan sebahagian: 
+translation=Memadankan mana-mana: 
 
 [plugins.search.label-excluding]
 original=Excluding: 
@@ -4968,7 +5444,7 @@ translation=Mengabaikan ketepatan huruf besar atau kecil
 
 [plugins.search.label-match-file-path]
 original=Match file path: 
-translation=Memadankan laluan folder: 
+translation=Memadankan laluan fail: 
 
 [plugins.search.label-match-file-name]
 original=Match file name: 
@@ -4992,7 +5468,7 @@ translation=Memadankan tugasan (siap):
 
 [plugins.search.label-match-line]
 original=Match line: 
-translation=Memadankan barisan: 
+translation=Memadankan baris: 
 
 [plugins.search.label-match-block]
 original=Match block: 
@@ -5047,7 +5523,7 @@ original=Link style
 translation=Gaya pautan
 
 [plugins.search.option-link-style-description]
-original=Optionally turn each file result in to a link.
+original=Optionally turn each file result into a link.
 translation=Pilih sama ada mahu menukarkan setiap hasil fail menjadi pautan.
 
 [plugins.search.option-choice-link-style-none]
@@ -5128,7 +5604,7 @@ translation=cari tag
 
 [plugins.search.label-line-option-description]
 original=search keywords on same line
-translation=cari kata kunci dalam barisan yang sama
+translation=cari kata kunci dalam baris yang sama
 
 [plugins.search.label-section-option-description]
 original=search keywords under same heading
@@ -5140,7 +5616,7 @@ translation=padankan sifat
 
 [plugins.search.menu-opt-search-for]
 original=Search for “{{keyword}}”
-translation=Search for "{{keyword}}"
+translation=Cari “{{keyword}}”
 
 [plugins.search.menu-opt-search-in-folder]
 original=Search in folder
@@ -5152,7 +5628,7 @@ translation=Penukaran pantas
 
 [plugins.quick-switcher.desc]
 original=Jump to other files with your keyboard.
-translation=Tukar ke fail lain tanpa meninggalkan papan kekunci. Gunakan Ctrl/Cmd+O untuk aktifkan.
+translation=Tukar ke fail lain menggunakan papan kekunci anda.
 
 [plugins.quick-switcher.short-name]
 original=Switcher
@@ -5161,6 +5637,10 @@ translation=Penukar fail
 [plugins.quick-switcher.action-open]
 original=Open quick switcher
 translation=Aktifkan penukaran pantas
+
+[plugins.quick-switcher.action-search-current-file-menu]
+original=Search current file menu
+translation=Cari dalam menu fail semasa
 
 [plugins.quick-switcher.instruction-open-in-new-tab]
 original=to open in new tab
@@ -5174,13 +5654,29 @@ translation=untuk buka di sebelah kanan
 original=to create
 translation=untuk wujudkan
 
+[plugins.quick-switcher.label-search-file-menu]
+original=Search file menu
+translation=Cari dalam menu fail
+
+[plugins.quick-switcher.button-files]
+original=Files
+translation=Fail
+
+[plugins.quick-switcher.instruction-search-menu]
+original=to search menu
+translation=untuk mencari dalam menu
+
+[plugins.quick-switcher.label-back-to-files]
+original=Back to file results from {{filename}}
+translation=Kembali ke hasil carian fail daripada {{filename}}
+
 [plugins.quick-switcher.label-no-note-create-new]
 original=No notes found. Enter to create a new one.
 translation=Tiada nota dijumpai. Tekan Enter untuk wujudkan yang baharu.
 
 [plugins.quick-switcher.prompt-type-file-name]
 original=Find or create a note...
-translation=Taip fail yang ingin dibuka atau diwujudkan...
+translation=Cari atau cipta nota...
 
 [plugins.quick-switcher.label-enter-to-create]
 original=Enter to create
@@ -5232,7 +5728,7 @@ translation=Buka paparan graf
 
 [plugins.graph-view.action-open-local]
 original=Open local graph
-translation=Buka graf tempatan
+translation=Buka graf setempat
 
 [plugins.graph-view.action-copy-screenshot]
 original=Copy screenshot
@@ -5388,7 +5884,7 @@ translation=Tekan untuk ubah warna\nTarik untuk ubah susunan
 
 [plugins.graph-view.action-timelapse]
 original=Start graph timelapse animation
-translation=Mulakan animasi susur masa perkembangan peti
+translation=Mulakan animasi susur masa graf
 
 [plugins.graph-view.tooltip-start-timelapse-animation]
 original=Start timelapse animation
@@ -5404,7 +5900,7 @@ translation=Pautan balik
 
 [plugins.backlinks.desc]
 original=Show links from other files to the current file. Backlinks can be shown in a separate view or at the bottom of the note.
-translation=Tunjukkan jumlah pautan balik dalam jalur status.
+translation=Tunjukkan pautan daripada fail lain ke fail semasa. Pautan balik boleh dipaparkan dalam paparan berasingan atau di bahagian bawah nota.
 
 [plugins.backlinks.action-open]
 original=Open backlinks
@@ -5412,7 +5908,7 @@ translation=Buka pautan balik
 
 [plugins.backlinks.action-show]
 original=Show backlinks
-translation=Buka tetingkap pautan balik
+translation=Tunjukkan pautan balik
 
 [plugins.backlinks.action-open-for-current]
 original=Open backlinks for the current note
@@ -5420,11 +5916,7 @@ translation=Buka pautan balik untuk fail ini
 
 [plugins.backlinks.action-toggle-backlinks-in-document]
 original=Toggle backlinks in document
-translation=Letak/Buang pautan balik dalam dokuman
-
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Pautan balik dalam dokumen
+translation=Togol pautan balik dalam dokumen
 
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
@@ -5444,7 +5936,7 @@ translation=Tunjukkan tapisan carian
 
 [plugins.backlinks.label-link-button-text]
 original=Link
-translation=Pautan
+translation=Pautkan
 
 [plugins.backlinks.tab-title]
 original=Backlinks for {{displayText}}
@@ -5460,15 +5952,15 @@ translation=...
 
 [plugins.backlinks.option-backlink-in-document]
 original=Show backlinks at the bottom of notes
-translation=Backlink in document
+translation=Tunjukkan pautan balik di bahagian bawah nota
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Show backlinks in document by default when opening new tabs.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Tetapan ini menentukan sama ada pautan balik ditunjukkan atau disembunyikan dalam semua tab nota yang terbuka dan menjadi tetapan lalai untuk tab baharu.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
-translation=Outgoing Links
+translation=Pautan keluar
 
 [plugins.outgoing-links.desc]
 original=Show outgoing links and detect unlinked mentions of other notes in the current note.
@@ -5512,7 +6004,7 @@ translation=Belum dicipta
 
 [plugins.tag-pane.name]
 original=Tags view
-translation=Tetingkap Tag
+translation=Paparan tag
 
 [plugins.tag-pane.short-name]
 original=Tags
@@ -5520,11 +6012,11 @@ translation=Tag
 
 [plugins.tag-pane.desc]
 original=Show a list of all tags and their number of occurrences.
-translation=Tunjukkan semua tag yang ada serta jumpa kemunculannya.
+translation=Tunjukkan senarai semua tag serta jumlah kemunculannya.
 
 [plugins.tag-pane.action-show]
 original=Show tags
-translation=Tunjukkan tetingkap tag
+translation=Tunjukkan tag
 
 [plugins.tag-pane.label-no-tags]
 original=No tags found.
@@ -5548,15 +6040,111 @@ translation=Kekerapan (jarang ke selalu)
 
 [plugins.tag-pane.action-show-nested-tags]
 original=Show nested tags
-translation=Tunjukkan tag bertingkat
+translation=Tunjukkan tag bersarang
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Lipat semua
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Gabungkan tag
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Kembangkan semua
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} sudah wujud. {{oldTag}} akan digabungkan ke dalam {{newTag}}.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Tag bersarang berikut juga akan digabungkan:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Tag bersarang berikut sudah wujud dan akan digabungkan:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=dan {{count}} lagi
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation={{count}} nota akan berubah.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation={{count}} nota akan berubah.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Gabungkan
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Sedang menamakan semula tag... {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Dinamakan semula dalam {{count}} nota
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Dinamakan semula dalam {{count}} nota
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Digabungkan dalam {{count}} nota
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Digabungkan dalam {{count}} nota
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} tag bersarang
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} tag bersarang
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Gagal menamakan semula tag: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Tidak dapat mengubah {{count}} nota:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Tidak dapat mengubah {{count}} nota:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Tag tidak boleh dialihkan ke dalam tag itu sendiri.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Alihkan ke...
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Taip tag destinasi
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=untuk mengalihkan tag ke dalam tag baharu
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Aras teratas
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Tiada tag yang sepadan.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Alihkan ke dalam {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Alihkan ke aras teratas
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5584,7 +6172,7 @@ translation=Paparan sifat
 
 [plugins.properties.desc]
 original=Show the metadata for your files in the sidebar.
-translation=Show the metadata for your files.
+translation=Tunjukkan metadata fail anda dalam bar sisi.
 
 [plugins.properties.name-global]
 original=All properties
@@ -5670,12 +6258,16 @@ translation=Buka sifat fail
 original=Open daily note
 translation=Buka nota harian
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Tunjukkan dalam senarai sifat
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Pratonton pautan
 
 [plugins.page-preview.desc]
-original=Hover an internal link to preview its content. In editor mode, press Ctrl/Cmd while hovering.
+original=Hover an internal link to preview its content. In editing view, press Ctrl/Cmd while hovering.
 translation=Tunjukkan nota yang dipautkan apabila penunjuk dihalakan atas pautan. Kalau dalam mod suntingan, Ctrl/Cmd + halakan penunjuk.
 
 [plugins.page-preview.label-empty-attachment]
@@ -5691,12 +6283,12 @@ original=Footnote {{id}} not found. Click to create.
 translation=Nota kaki {{id}} tidak ditemui. Klik untuk cipta.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Suntingan
+original=Edit and Source
+translation=Sunting dan Sumber
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Pratontonan
+original=Read
+translation=Baca
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
@@ -5716,15 +6308,11 @@ translation=Penanda buku
 
 [plugins.bookmarks.desc]
 original=Save shortcuts to files, searches, headings, and graphs.
-translation=Bookmark frequently used files and searches.
+translation=Simpan pintasan ke fail, carian, pengepala dan graf.
 
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Tunjukkan penanda buku
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Lipat semua
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -5732,7 +6320,7 @@ translation=Tanda buku tab aktif...
 
 [plugins.bookmarks.action-new-group]
 original=New group
-translation=New bookmark group
+translation=Kumpulan baharu
 
 [plugins.bookmarks.action-bookmark]
 original=Bookmark...
@@ -5760,7 +6348,7 @@ translation=Tanda buku carian semasa...
 
 [plugins.bookmarks.action-remove-bookmark]
 original=Remove bookmark for the current file
-translation=Remove bookmark for current file
+translation=Buang penanda buku untuk fail semasa
 
 [plugins.bookmarks.action-bookmark-tab-group]
 original=Bookmark {{count}} tab...
@@ -5811,8 +6399,8 @@ original=Untitled group
 translation=Kumpulan tanpa tajuk
 
 [plugins.bookmarks.label-untitled-graph]
-original=Untitled Graph
-translation=Graf Tanpa Tajuk
+original=Untitled graph
+translation=Graf tanpa tajuk
 
 [plugins.bookmarks.menu-opt-edit]
 original=Edit...
@@ -5888,7 +6476,7 @@ translation=Tema terang sahaja
 
 [plugins.custom-css.label-use]
 original=Use this theme
-translation=Guna
+translation=Guna tema ini
 
 [plugins.custom-css.label-stop-use]
 original=Stop using this theme
@@ -5960,19 +6548,19 @@ translation=Menemui {{count}} tema untuk dikemas kini.
 
 [plugins.custom-css.msg-failed-to-install-theme]
 original=Failed to install theme “{{name}}”.
-translation=Failed to install theme "{{name}}".
+translation=Gagal memasang tema “{{name}}”.
 
 [plugins.custom-css.msg-successfully-installed-theme]
 original=Successfully installed theme “{{name}}”.
-translation=Successfully installed theme "{{name}}".
+translation=Berjaya memasang tema “{{name}}”.
 
 [plugins.custom-css.msg-installing-theme]
 original=Installing theme “{{name}}”...
-translation=Installing theme "{{name}}"...
+translation=Memasang tema “{{name}}”...
 
 [plugins.custom-css.label-search-summary]
 original=Showing {{themeCount}}
-translation=Showing {{themeCount}}:
+translation=Menunjukkan {{themeCount}}
 
 [plugins.custom-css.label-update-available]
 original=Update available
@@ -5984,7 +6572,7 @@ translation=Palet arahan
 
 [plugins.command-palette.desc]
 original=Use Cmd/Ctrl+P and begin typing to invoke a command.
-translation=Taipkan arahan untuk laksanakannya dengan pantas tanpa mengingati pintasan.
+translation=Gunakan Cmd/Ctrl+P dan mula menaip untuk melaksanakan arahan.
 
 [plugins.command-palette.action-open]
 original=Open command palette
@@ -6006,9 +6594,25 @@ translation=Pilih arahan...
 original=Pinned commands
 translation=Arahan tersemat
 
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Semat arahan
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Nyahsemat arahan
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Pergi ke kekunci pintasan
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Kembali ke hasil carian arahan untuk {{command}}
+
 [plugins.markdown-format-importer.name]
 original=Format converter
-translation=Pengimport format Markdown
+translation=Penukar format
 
 [plugins.markdown-format-importer.frontmatter-migration]
 original=Frontmatter migration
@@ -6020,11 +6624,11 @@ translation=Migrasikan tag frontmatter, alias, dan cssclasses kepada format keta
 
 [plugins.markdown-format-importer.msg-all-files-warning]
 original=Warning: the converter will convert all the files in your vault, not just the current file.
-translation=Peringatan: Pengimport akan mengubah format semua fail dalam peti anda, bukan untuk fail yang terbuka sahaja.
+translation=Peringatan: Penukar ini akan mengubah format semua fail dalam peti nota anda, bukan fail semasa sahaja.
 
 [plugins.markdown-format-importer.msg-override-files-warning]
 original=Your files will be overwritten. Back up all your files before attempting conversion.
-translation=Fail-fail anda akan dipaksa ubah. Dinasihatkan agar semua fail disandarkan sebelum cuba mengubah format.
+translation=Fail-fail anda akan ditulis ganti. Dinasihatkan agar semua fail disandarkan sebelum cuba mengubah format.
 
 [plugins.markdown-format-importer.label-start-conversion]
 original=Start conversion
@@ -6072,7 +6676,7 @@ translation=Nota harian
 
 [plugins.daily-notes.desc]
 original=Create or open today's daily note.
-translation=Buka hari ini punya nota harian, atau wujudkan kalau tiada.
+translation=Cipta atau buka nota harian hari ini.
 
 [plugins.daily-notes.short-name]
 original=Today
@@ -6080,7 +6684,7 @@ translation=Hari ini
 
 [plugins.daily-notes.action-open]
 original=Open today's daily note
-translation=Buka nota hari ini
+translation=Buka nota harian hari ini
 
 [plugins.daily-notes.action-open-previous]
 original=Open previous daily note
@@ -6092,7 +6696,7 @@ translation=Buka nota hari seterusnya
 
 [plugins.daily-notes.action-insert-text]
 original=Today's daily note
-translation=Insert text into daily note
+translation=Nota harian hari ini
 
 [plugins.daily-notes.action-insert-link]
 original=Insert link into daily note
@@ -6123,7 +6727,7 @@ original=Date format
 translation=Format tarikh
 
 [plugins.daily-notes.option-date-format-desc]
-original=Choose how daily note are named in your vault.
+original=Choose how daily notes are named in your vault.
 translation=Pilih cara nota harian dinamakan dalam peti nota anda.
 
 [plugins.daily-notes.option-custom-date-format]
@@ -6200,11 +6804,11 @@ translation=Lokasi fail baharu
 
 [plugins.unique-note-creator.option-new-file-location-description]
 original=The folder path to create the new unique note in.
-translation=The folder path to create the new unique note.
+translation=Laluan folder untuk mencipta nota unik baharu.
 
 [plugins.unique-note-creator.msg-folder-not-found]
 original=Failed to create unique note. Folder “{{folderOption}}” not found.
-translation=Failed to create unique note. Folder "{{folderOption}}" not found.
+translation=Gagal mencipta nota unik. Folder “{{folderOption}}” tidak ditemui.
 
 [plugins.unique-note-creator.option-template-file]
 original=Template file location
@@ -6224,11 +6828,11 @@ translation=Format awalan unik
 
 [plugins.unique-note-creator.msg-template-file-not-found]
 original=Failed to create unique note. Template file “{{template}}” not found.
-translation=Failed to create unique note. Template file "{{template}}" not found.
+translation=Gagal mencipta nota unik. Fail templat “{{template}}” tidak ditemui.
 
 [plugins.unique-note-creator.msg-failed-to-generate]
 original=Failed to generate a unique note with the format “{{format}}”
-translation=Failed to generate a unique note with the format "{{format}}
+translation=Gagal menjana nota unik dengan format “{{format}}”
 
 [plugins.random-note.name]
 original=Random note
@@ -6252,7 +6856,7 @@ translation=Kerangka
 
 [plugins.outline.desc]
 original=Show the table of contents for the current note.
-translation=Tunjukkan setiap pengepala sebagai kerangka untuk nota ini atau nota yang terpaut.
+translation=Tunjukkan senarai kandungan untuk nota semasa.
 
 [plugins.outline.action-open]
 original=Open outline
@@ -6260,7 +6864,7 @@ translation=Buka kerangka
 
 [plugins.outline.action-show]
 original=Show outline
-translation=Buka tetingkap kerangka
+translation=Tunjukkan kerangka
 
 [plugins.outline.action-open-for-current]
 original=Open outline of the current file
@@ -6320,7 +6924,7 @@ translation=Mula/Henti rakaman
 
 [plugins.audio-recorder.msg-access-denied]
 original=Microphone access was denied, please enable it from the preference pane.
-translation=Akses ke mikrofon dinafikan, tolong berikan akses melalui preference pane.
+translation=Akses ke mikrofon dinafikan, tolong berikan akses melalui tetapan sistem.
 
 [plugins.audio-recorder.msg-pending-grant]
 original=Please grant microphone permission to start recording.
@@ -6348,7 +6952,7 @@ translation=Kongsi
 
 [plugins.open-with-default-app.action-show-in-folder]
 original=Show in system explorer
-translation=Tunjuk dalam folder
+translation=Tunjukkan dalam peneroka sistem
 
 [plugins.open-with-default-app.action-show-in-folder-mac]
 original=Reveal in Finder
@@ -6376,7 +6980,7 @@ translation=Sisipkan masa semasa
 
 [plugins.templates.option-template-folder-location]
 original=Template folder location
-translation=Templat letak folder templat
+translation=Tempat letak folder templat
 
 [plugins.templates.option-template-folder-location-description]
 original=Files in this folder will be available as templates.
@@ -6392,7 +6996,7 @@ translation={{date}} dalam templat akan digantikan dengan nilai ini.
 
 [plugins.templates.option-template-date-format-description2]
 original=You can also use {{date:YYYY-MM-DD}} to override the format once.
-translation=Anda juga boleh guna {{date:YYYY-MM-DD}} untuk memaksa format untuk templat terpilih.
+translation=Anda juga boleh guna {{date:YYYY-MM-DD}} untuk mengubah format sekali sahaja.
 
 [plugins.templates.option-template-time-format]
 original=Time format
@@ -6404,7 +7008,7 @@ translation={{time}} dalam templat akan digantikan dengan nilai ini.
 
 [plugins.templates.option-template-time-format-description2]
 original=You can also use {{time:HH:mm}} to override the format once.
-translation=Anda juga boleh guna {{time:HH:mm}} untuk memaksa format untuk templat terpilih.
+translation=Anda juga boleh guna {{time:HH:mm}} untuk mengubah format sekali sahaja.
 
 [plugins.templates.msg-no-templates-found]
 original=No templates found
@@ -6444,27 +7048,27 @@ translation=Arahan slash
 
 [plugins.slash-command.desc]
 original=Trigger commands in the editor by using the forward slash key.
-translation=Enable the ability to trigger slash commands in the editor by typing the forward slash.
+translation=Cetuskan arahan dalam editor menggunakan kekunci garis miring ke hadapan (/).
 
 [plugins.editor-status.name]
 original=Show editing mode in status bar
-translation=Editor status
+translation=Tunjukkan mod penyuntingan dalam jalur status
 
 [plugins.editor-status.desc]
 original=Show the editing mode toggle in the status bar.
-translation=Display and change the current editor mode in the status bar.
+translation=Tunjukkan togol mod penyuntingan dalam jalur status.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Bacaan
+original=Read
+translation=Baca
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Mod sumber
+original=Source
+translation=Sumber
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Pratonton langsung
+original=Edit
+translation=Sunting
 
 [plugins.publish.name]
 original=Publish
@@ -6472,7 +7076,7 @@ translation=Publish
 
 [plugins.publish.desc]
 original=Host your notes online as a website, wiki or documentation.
-translation=Terbitkan nota-nota melalui Obsidian Publish.
+translation=Hoskan nota anda dalam talian sebagai laman web, wiki atau dokumentasi.
 
 [plugins.publish.action-publish-changes]
 original=Publish changes...
@@ -6487,12 +7091,12 @@ original=You need access to the internet to publish changes.
 translation=Anda perlu capaian internet untuk menerbitkan perubahan.
 
 [plugins.publish.label-publish-service-description]
-original=Obsidian Publish is an add-on paid service that lets you publish your notes online directly from Obsidian.
+original=Obsidian Publish is a paid add-on service that lets you publish your notes online directly from Obsidian.
 translation=Obsidian Publish ialah perkhidmatan tambahan berbayar yang membolehkan anda menerbitkan nota dalam talian melalui Obsidian.
 
 [plugins.publish.label-please-login]
 original=To start publishing, please log in or create a new Obsidian account.
-translation=Untuk mula menerbit, diminta daftar masuk atau buat akaun Obsidian baharu.
+translation=Untuk mula menerbit, sila log masuk atau buat akaun Obsidian baharu.
 
 [plugins.publish.label-no-publish-subscription]
 original=You do not have an Obsidian Publish subscription yet.
@@ -6539,7 +7143,7 @@ original=Site ID
 translation=ID laman
 
 [plugins.publish.option-site-id-description]
-original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lower case letters, numbers, and dashes are allowed.
+original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lowercase letters, numbers, and dashes are allowed.
 translation=Laman anda akan disiarkan di https://publish.obsidian.md/{site id}. Anda boleh mengubahnya kemudian. Hanya huruf kecil, nombor, dan sengkang sahaja dibenarkan.
 
 [plugins.publish.option-site-id-placeholder]
@@ -6560,7 +7164,7 @@ translation=ID laman ini sedang digunakan orang lain. Pilih ID yang lain.
 
 [plugins.publish.msg-create-site-issue]
 original=There was an issue when creating your site.
-translation=Ada masalah membuat laman anda.
+translation=Ada masalah semasa membuat laman anda.
 
 [plugins.publish.label-site-options]
 original=Site options
@@ -6620,15 +7224,15 @@ translation=Pilih fail gambar yang akan dijadikan logo laman anda.
 
 [plugins.publish.option-logo-placeholder]
 original=Any uploaded image in your vault...
-translation=Mana-mana gambar yang dimuat naik dari peti...
+translation=Mana-mana gambar yang dimuat naik dalam peti nota anda...
 
 [plugins.publish.option-site-collaboration]
 original=Site collaboration
-translation=Kolaborasi tapak
+translation=Kolaborasi laman
 
 [plugins.publish.option-site-collaboration-desc]
 original=Manage collaborators for this site.
-translation=Urus kolaborator untuk tapak ini.
+translation=Urus kolaborator untuk laman ini.
 
 [plugins.publish.option-customize-navigation]
 original=Customize navigation
@@ -6648,7 +7252,7 @@ translation=Sembunyikan halaman atau folder daripada navigasi
 
 [plugins.publish.option-hide-items-in-navigation-desc]
 original=Right click and select “Hide” to prevent specific pages from appearing in the site navigation. The pages will still be accessible via links or accessing the URL directly.
-translation=Right click and select "Hide" to prevent specific pages from appearing in the site navigation. The pages will still be accessible via links or accessing the URL directly.
+translation=Klik kanan dan pilih “Sembunyikan” untuk menghalang halaman tertentu daripada muncul dalam navigasi laman. Halaman tersebut masih boleh diakses melalui pautan atau dengan mengakses URL secara terus.
 
 [plugins.publish.option-show-hidden-items]
 original=Show hidden
@@ -6658,13 +7262,9 @@ translation=Tunjukkan yang tersembunyi
 original=Manage
 translation=Urus
 
-[plugins.publish.label-navigation-modal-title]
-original=Navigation
-translation=Navigasi
-
 [plugins.publish.label-navigation-modal-desc]
 original=Drag and drop to customize the order in which navigation items appear on your Publish site.
-translation=Seret dan lepas untuk menyesuaikan susunan item navigasi yang dipaparkan di tapak Publish anda.
+translation=Seret dan lepas untuk menyesuaikan susunan item navigasi yang dipaparkan di laman Publish anda.
 
 [plugins.publish.option-hide-in-navigation]
 original=Hide in navigation
@@ -6692,7 +7292,7 @@ translation=Togol cerah/gelap
 
 [plugins.publish.option-show-theme-toggle-description]
 original=Let visitors toggle between light and dark theme on their own.
-translation=Let the visitor toggle between light and dark theme on their own.
+translation=Benarkan pelawat menukar antara tema cerah dan gelap sendiri.
 
 [plugins.publish.option-show-navigation]
 original=Show navigation
@@ -6708,7 +7308,7 @@ translation=Tunjukkan jalur carian
 
 [plugins.publish.option-show-search-description]
 original=Display a search bar that lets the visitors search pages, aliases, and headings on your site.
-translation=Tunjukkan jalur carian di bahagian atas navigasi yang membolehkan halaman dan pengepala-pengepalanya dicari oleh pelawat.
+translation=Tunjukkan jalur carian yang membolehkan pelawat mencari halaman, alias dan pengepala di laman anda.
 
 [plugins.publish.option-show-graph]
 original=Show graph view
@@ -6716,7 +7316,7 @@ translation=Tunjukkan paparan graf
 
 [plugins.publish.option-show-graph-description]
 original=Display a small local graph on each page.
-translation=Tunjukkan graf tempatan yang kecil di setiap halaman.
+translation=Tunjukkan graf setempat yang kecil di setiap halaman.
 
 [plugins.publish.option-show-outline]
 original=Show table of contents
@@ -6736,11 +7336,11 @@ translation=Tunjukkan bahagian pautan balik di hujung setiap halaman.
 
 [plugins.publish.option-sliding-window-mode]
 original=Stack pages
-translation=Guna tetingkap boleh gelungsur
+translation=Tindankan halaman
 
 [plugins.publish.option-sliding-window-mode-description]
 original=Links will open next to the current page in the same window. Scroll horizontally to see stacked pages.
-translation=Buka halaman baharu di hujung belah kanan dan boleh menggelungsur tetingkap ke kiri dan ke kanan.
+translation=Pautan akan dibuka di sebelah halaman semasa dalam tetingkap yang sama. Tatal secara mendatar untuk melihat halaman yang bertindan.
 
 [plugins.publish.option-hover-preview-file]
 original=Show hover preview
@@ -6800,7 +7400,7 @@ translation=Balik
 
 [plugins.publish.label-publishing-to]
 original=Publishing to
-translation=Diterbit ke
+translation=Menerbitkan ke
 
 [plugins.publish.tooltip-switch-site]
 original=Switch site
@@ -6832,11 +7432,11 @@ translation=Tiada perubahan yang ditemui.
 
 [plugins.publish.label-changed-files-to-be-published]
 original=Changed
-translation=Perubahan
+translation=Diubah
 
 [plugins.publish.label-unchanged-files-already-published]
 original=Unchanged (select to unpublish)
-translation=Tiada perubahan (pilih untuk buang)
+translation=Tidak diubah (pilih untuk nyahterbit)
 
 [plugins.publish.label-file-selected]
 original= selected
@@ -6860,7 +7460,7 @@ translation=Baharu
 
 [plugins.publish.button-publish]
 original=Publish
-translation=Terbit
+translation=Terbitkan
 
 [plugins.publish.msg-no-permission-to-publish-to-site]
 original=You do not have permissions to publish to the current site.
@@ -6924,11 +7524,11 @@ translation=Laman anda boleh dilawati di sini:
 
 [plugins.publish.msg-something-went-wrong]
 original=Something went wrong.
-translation=Ada masalah timbul. Lihat konsol untuk maklumat lanjut.
+translation=Ada masalah timbul.
 
 [plugins.publish.msg-network-error]
 original=A network error occurred.
-translation=Ralat mencapai internet. 
+translation=Ralat rangkaian berlaku.
 
 [plugins.publish.label-manage-passwords]
 original=Manage passwords
@@ -6988,7 +7588,7 @@ translation=Kata laluan baharu selesai dibuat.
 
 [plugins.publish.option-custom-domain]
 original=Custom domain
-translation=Domain kustom
+translation=Domain tersuai
 
 [plugins.publish.option-custom-domain-desc]
 original=Use your own domain rather than the https://publish.obsidian.md/{site id} URL.
@@ -7008,19 +7608,19 @@ translation=Tetapkan
 
 [plugins.publish.label-configure-custom-domain]
 original=Configure custom domain
-translation=Tetapkan domain kustom
+translation=Tetapkan domain tersuai
 
 [plugins.publish.option-custom-url-name]
 original=Custom URL
-translation=URL kustom
+translation=URL tersuai
 
 [plugins.publish.option-custom-url-desc]
 original=Enter the URL of your custom site, do not include “www.”
-translation=URL tempat letak laman anda.
+translation=Masukkan URL laman tersuai anda, jangan sertakan “www.”
 
 [plugins.publish.option-custom-url-redirect]
 original=Redirect to your custom domain
-translation=Halakan pelawat ke domain kustom
+translation=Halakan pelawat ke domain tersuai anda
 
 [plugins.publish.option-custom-url-redirect-desc]
 original=Redirect visitors on publish.obsidian.md/id to your custom domain.
@@ -7032,39 +7632,39 @@ translation=Kemas kini tetapan domain
 
 [plugins.publish.label-custom-domain-instructions]
 original=Please refer to our {{link}} on our help site for more information.
-translation=Sila rujuk pautan bantuan kami di {{link}} untuk maklumat lanjut.
+translation=Sila rujuk {{link}} di laman bantuan kami untuk maklumat lanjut.
 
 [plugins.publish.label-custom-domain-link-name]
 original=custom domain setup guide
-translation=panduan pengurusan domain kustom
+translation=panduan penyediaan domain tersuai
 
 [plugins.publish.label-site-usage]
 original=You're using {{site}} out of your {{limit}}.
-translation=Anda sedang gunakan {{site}} daripada {{limit}} laman.
+translation=Anda sedang menggunakan {{site}} daripada {{limit}}.
 
 [plugins.publish.button-add-more-sites]
 original=Add more sites
-translation=Bila laman lagi
+translation=Tambah laman lagi
 
 [plugins.publish.label-no-sites-bought]
 original=You haven't bought any sites.
-translation=Anda belum membeli sebarang tapak.
+translation=Anda belum membeli sebarang laman.
 
 [plugins.publish.button-get-site]
 original=Get a site
-translation=Dapatkan tapak
+translation=Dapatkan laman
 
 [plugins.publish.label-manage-sharing]
 original=Manage sharing for “{{name}}”
-translation=Manage sharing for "{{name}}"
+translation=Urus perkongsian untuk “{{name}}”
 
 [plugins.publish.label-sharing-with-users]
 original=This site is currently shared with the following people:
-translation=This site is currently shared with the following people.
+translation=Laman ini kini dikongsi dengan orang berikut:
 
 [plugins.publish.label-not-sharing]
 original=This site is not currently shared with anyone.
-translation=Tapak ini buat masa ini tidak dikongsi dengan sesiapa.
+translation=Laman ini buat masa ini tidak dikongsi dengan sesiapa.
 
 [plugins.publish.label-invite-pending]
 original=Pending
@@ -7088,27 +7688,27 @@ translation=Sila masukkan e-mel yang sah untuk menjemput seseorang.
 
 [plugins.publish.label-your-sites]
 original=Your sites
-translation=Tapak anda
+translation=Laman anda
 
 [plugins.publish.label-sites-shared-with-you]
 original=Sites shared with you
-translation=Tapak yang dikongsi dengan anda
+translation=Laman yang dikongsi dengan anda
 
 [plugins.publish.tooltip-leave-site-sharing]
 original=Stop collaborating on this site
-translation=Hentikan kolaborasi pada tapak ini
+translation=Hentikan kolaborasi pada laman ini
 
 [plugins.publish.label-leave-site-confirmation]
 original=Confirm stop site collaboration
-translation=Sahkan hentikan kolaborasi tapak
+translation=Sahkan hentikan kolaborasi laman
 
 [plugins.publish.label-leave-site-confirmation-details]
 original=This will remove this site from the list of sites shared with you. This action cannot be reverted.
-translation=Ini akan mengalih keluar tapak ini daripada senarai tapak yang dikongsi dengan anda. Tindakan ini tidak boleh dibatalkan.
+translation=Ini akan mengalih keluar laman ini daripada senarai laman yang dikongsi dengan anda. Tindakan ini tidak boleh dibatalkan.
 
 [plugins.publish.label-leave-site-confirmation-details-2]
 original=Please contact the owner of the site if you wish to collaborate on this site again.
-translation=Sila hubungi pemilik tapak jika anda ingin berkolaborasi pada tapak ini lagi.
+translation=Sila hubungi pemilik laman jika anda ingin berkolaborasi pada laman ini lagi.
 
 [plugins.publish.button-leave]
 original=Leave
@@ -7123,11 +7723,11 @@ original=Use live version
 translation=Guna versi langsung
 
 [plugins.publish.label-confirm-override]
-original=Confirm overriding local version
+original=Confirm overwriting local version
 translation=Sahkan tulis ganti versi setempat
 
 [plugins.publish.label-confirm-override-1]
-original=Are you sure you want to override the local version?
+original=Are you sure you want to overwrite the local version?
 translation=Adakah anda pasti mahu menulis ganti versi setempat?
 
 [plugins.publish.label-confirm-override-2]
@@ -7139,12 +7739,12 @@ original=Proceed
 translation=Teruskan
 
 [plugins.publish.message-successfully-used-live-version]
-original=Successfully used live version to override your local version.
+original=Successfully overwrote your local version with the live version.
 translation=Berjaya menggunakan versi langsung untuk menulis ganti versi setempat anda.
 
 [plugins.publish.label-open-in-live-site]
 original=Open in live site
-translation=Buka dalam tapak langsung
+translation=Buka dalam laman langsung
 
 [plugins.publish.label-open-file]
 original=Open file
@@ -7164,7 +7764,7 @@ translation=Fail di bawah folder ini akan dipilih secara automatik apabila anda 
 
 [plugins.publish.option-currently-included-folders]
 original= These folders are currently included:
-translation=Folder-folder ini kini disertakan:
+translation= Folder-folder ini kini disertakan:
 
 [plugins.publish.option-excluded-folders]
 original=Excluded folders
@@ -7240,7 +7840,7 @@ translation=Simpan
 
 [plugins.workspaces.button-load]
 original=Load
-translation=Muat susun
+translation=Muatkan
 
 [plugins.workspaces.tooltip-delete-layout]
 original=Delete layout
@@ -7252,7 +7852,7 @@ translation=Sila masukkan nama untuk susun atur baharu.
 
 [plugins.workspaces.msg-save-layout-success]
 original=Successfully saved layout “{{name}}”
-translation=Successfully saved layout.
+translation=Berjaya menyimpan susun atur “{{name}}”
 
 [plugins.workspaces.label-no-layout-found]
 original=No saved layout found.
@@ -7276,7 +7876,7 @@ translation=Segerakkan fail-fail anda melalui Obsidian Sync.
 
 [plugins.sync.action-view-version-history]
 original=Open version history for the current file
-translation=Lihat sejarah versi
+translation=Buka sejarah versi untuk fail semasa
 
 [plugins.sync.action-setup-sync]
 original=Set up Sync
@@ -7300,7 +7900,7 @@ translation=Papar lagi
 
 [plugins.sync.label-show-diff]
 original=Show changes
-translation=Show diff
+translation=Tunjukkan perubahan
 
 [plugins.sync.label-copy-to-clipboard]
 original=Copy to clipboard
@@ -7328,11 +7928,11 @@ translation=Dihapus melalui {{ device }}
 
 [plugins.sync.label-file-renamed-from]
 original=Renamed from “{{from}}”
-translation=This file was renamed from "{{filepath}}"
+translation=Dinamakan semula daripada “{{from}}”
 
 [plugins.sync.label-file-renamed-from-to]
 original=Renamed from “{{from}}” to “{{to}}”
-translation=Dinamakankan semula daripada “{{from}}” kepada “{{to}}”
+translation=Dinamakan semula daripada “{{from}}” kepada “{{to}}”
 
 [plugins.sync.label-file-moved-from]
 original=Moved from “{{from}}”
@@ -7344,11 +7944,11 @@ translation=Dialihkan daripada “{{from}}” kepada “{{to}}”
 
 [plugins.sync.label-revision]
 original={{count}} revision
-translation=1 revision
+translation={{count}} semakan
 
 [plugins.sync.label-revision_plural]
 original={{count}} revisions
-translation={{revisions}} revisions
+translation={{count}} semakan
 
 [plugins.sync.label-via-device]
 original=via {{device}}
@@ -7356,7 +7956,7 @@ translation=melalui {{device}}
 
 [plugins.sync.label-no-history]
 original=No sync history for this file.
-translation=Tiada sejarah sync untuk fail ini.
+translation=Tiada sejarah penyegerakan untuk fail ini.
 
 [plugins.sync.label-empty-file]
 original=Empty content
@@ -7380,11 +7980,11 @@ translation=Sejarah versi
 
 [plugins.sync.label-click-to-see-history]
 original=Click on a file to see its history.
-translation=Tekan pada fail terhapus untuk lihat sejarahnya.
+translation=Tekan pada fail untuk lihat sejarahnya.
 
 [plugins.sync.label-create-remote-vault]
 original=Create remote vault
-translation=Wujudkan peti dalam awan
+translation=Wujudkan peti awan
 
 [plugins.sync.msg-please-enter-password]
 original=Please enter a password.
@@ -7392,7 +7992,7 @@ translation=Sila letak kata laluan.
 
 [plugins.sync.msg-vault-name-cannot-be-empty]
 original=Vault name cannot be empty.
-translation=Nama peti tidak boleh kosong.
+translation=Nama peti nota tidak boleh kosong.
 
 [plugins.sync.msg-successfully-created-vault]
 original=Successfully created remote vault “{{name}}”.
@@ -7400,15 +8000,15 @@ translation=Berjaya mewujudkan peti awan bernama "{{name}}".
 
 [plugins.sync.label-remote-vault-explanation]
 original=Remote vaults securely synchronize your vault between devices.
-translation=Peti awan menyegerakkan peti-peti dari peranti berbeza secara selamat.
+translation=Peti awan menyegerakkan peti nota anda antara peranti secara selamat.
 
 [plugins.sync.option-vault-name]
 original=Vault name
-translation=Nama peti
+translation=Nama peti nota
 
 [plugins.sync.option-vault-name-desc]
 original=Helps you remember what this vault is for.
-translation=Bantu anda mengingati tujuan peti ini dibuat.
+translation=Bantu anda mengingati tujuan peti nota ini dibuat.
 
 [plugins.sync.option-vault-region]
 original=Region
@@ -7424,7 +8024,7 @@ translation=Pilih wilayah pelayan yang paling hampir dengan anda untuk menyimpan
 
 [plugins.sync.option-vault-name-placeholder]
 original=My awesome vault
-translation=Peti gempak saya
+translation=Peti nota gempak saya
 
 [plugins.sync.option-encryption]
 original=Encryption
@@ -7476,7 +8076,7 @@ translation=Buka kunci peti awan anda
 
 [plugins.sync.button-unlock-vault]
 original=Unlock vault
-translation=Buka kunci peti
+translation=Buka kunci peti nota
 
 [plugins.sync.label-remote-vaults]
 original=Your remote vaults
@@ -7496,7 +8096,7 @@ translation=Namakan semula
 
 [plugins.sync.label-rename-remote-vault]
 original=Rename remote vault “{{name}}”
-translation=Rename remote vault "{{name}}"
+translation=Namakan semula peti awan “{{name}}”
 
 [plugins.sync.label-rename-remote-vault-desc]
 original=Enter a new name for this remote vault.
@@ -7508,11 +8108,11 @@ translation=Urus perkongsian
 
 [plugins.sync.label-confirm-delete-remote-vault]
 original=Confirm delete vault
-translation=Sah hapus peti
+translation=Sahkan penghapusan peti nota
 
 [plugins.sync.label-confirm-delete-remote-vault-question]
 original=Are you sure you want to delete the remote vault "{{name}}"?
-translation=Anda yakin anda ingin menghapuskan peti awan ini?
+translation=Anda yakin anda ingin menghapuskan peti awan "{{name}}"?
 
 [plugins.sync.label-confirm-delete-remote-vault-result]
 original=All data on our server, including version history, will be deleted. Your local files will stay intact.
@@ -7566,6 +8166,10 @@ translation=Wujudkan peti awan baharu
 original=Sync log
 translation=Log penyegerakan
 
+[plugins.sync.label-filter]
+original=Filter
+translation=Tapis
+
 [plugins.sync.option-event-type-all]
 original=All
 translation=Semua
@@ -7600,15 +8204,15 @@ translation=Beli
 
 [plugins.sync.label-third-party-sync-warning]
 original=Conflicting file sync service detected
-translation=Perkhidmatan sync fail bercanggah dikesan
+translation=Perkhidmatan penyegerakan fail yang bercanggah dikesan
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Amaran: Peti nota anda nampaknya menggunakan {{service}} sebagai perkhidmatan sync pihak ketiga. Jika anda menggunakan Obsidian Sync dengan peti nota ini, anda mungkin menghadapi konflik, kerosakan fail, atau kehilangan data.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Folder ini nampaknya disegerakkan oleh {{service}}. Menggunakan Obsidian Sync untuk folder ini juga boleh menyebabkan konflik atau kehilangan data.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Jika anda menggunakan iCloud Drive, folder Documents dan Desktop anda mungkin disegerakkan oleh iCloud. Ini boleh menyebabkan konflik dengan Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive mungkin menyegerakkan folder Documents dan Desktop anda. Ini boleh menyebabkan konflik dengan Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -7624,7 +8228,7 @@ translation=Urus
 
 [plugins.sync.option-remote-vault-desc-connected]
 original=Currently connected to the “{{name}}” remote vault.
-translation=Currently connected to the "{{name}}" remote vault.
+translation=Kini disambungkan ke peti awan “{{name}}”.
 
 [plugins.sync.option-remote-vault-desc-not-connected]
 original=Currently not connected to any remote vault.
@@ -7640,7 +8244,7 @@ translation=Obsidian Sync sedang jeda.
 
 [plugins.sync.option-sync-status-desc-running]
 original=Obsidian Sync is currently running.
-translation=Obsidian Sync sedang bergerak.
+translation=Obsidian Sync sedang berjalan.
 
 [plugins.sync.option-device-name]
 original=Device name
@@ -7648,7 +8252,7 @@ translation=Nama peranti
 
 [plugins.sync.option-device-name-desc]
 original=This name will be displayed in the activity log. Leave empty to use the default name.
-translation=Nama ini akan ditunjukkan dalam log penyegerakan. Biarkan kosong untuk nama default.
+translation=Nama ini akan ditunjukkan dalam log aktiviti. Biarkan kosong untuk menggunakan nama lalai.
 
 [plugins.sync.button-resume]
 original=Resume
@@ -7668,7 +8272,7 @@ translation=Lihat dan pulihkan fail terhapus.
 
 [plugins.sync.option-sync-log]
 original=Activity log
-translation=Aktiviti Sync
+translation=Log aktiviti
 
 [plugins.sync.option-sync-log-desc]
 original=View recent sync activities for debugging.
@@ -7704,7 +8308,7 @@ translation=Pemulihan selesai: {{succeeded}} berjaya dan {{failed}} gagal.
 
 [plugins.sync.option-vault-size]
 original=Storage usage
-translation=Vault size
+translation=Penggunaan storan
 
 [plugins.sync.option-vault-size-desc]
 original=You are using {{size}} out of {{limit}}
@@ -7720,7 +8324,7 @@ translation=Sedang mendapatkan saiz peti nota anda...
 
 [plugins.sync.option-over-size]
 original=Vault size over limit
-translation=Saiz peti melebihi had
+translation=Saiz peti nota melebihi had
 
 [plugins.sync.option-almost-over-size]
 original=Vault size approaching limit
@@ -7784,11 +8388,11 @@ translation=Uruskan
 
 [plugins.sync.option-sync-image]
 original=Sync images
-translation=Sync imej
+translation=Segerakkan imej
 
 [plugins.sync.option-sync-image-desc]
 original=Sync image files with these extensions: {{extensions}}.
-translation=Segerakkan fail-fail gambar dengan ekstension berikut: {{extensions}}.
+translation=Segerakkan fail-fail gambar dengan sambungan berikut: {{extensions}}.
 
 [plugins.sync.option-sync-audio]
 original=Sync audio
@@ -7796,7 +8400,7 @@ translation=Segerakkan audio
 
 [plugins.sync.option-sync-audio-desc]
 original=Sync audio files with these extensions: {{extensions}}.
-translation=Segerakkan fail-fail audio dengan ekstension berikut: {{extensions}}.
+translation=Segerakkan fail-fail audio dengan sambungan berikut: {{extensions}}.
 
 [plugins.sync.option-sync-video]
 original=Sync videos
@@ -7804,7 +8408,7 @@ translation=Segerakkan video
 
 [plugins.sync.option-sync-video-desc]
 original=Sync video files with these extensions: {{extensions}}.
-translation=Segerakkan fail-fail video dengan ekstension berikut: {{extensions}}.
+translation=Segerakkan fail-fail video dengan sambungan berikut: {{extensions}}.
 
 [plugins.sync.option-sync-pdf]
 original=Sync PDFs
@@ -7816,15 +8420,15 @@ translation=Segerakkan fail-fail PDF.
 
 [plugins.sync.option-sync-unsupported]
 original=Sync all other types
-translation=Sync semua jenis lain
+translation=Segerakkan semua jenis lain
 
 [plugins.sync.option-sync-unsupported-desc]
 original=Sync unsupported file types.
-translation=Sync jenis fail yang tidak disokong.
+translation=Segerakkan jenis fail yang tidak disokong.
 
 [plugins.sync.option-vault-config-sync]
 original=Vault configuration sync
-translation=Sync konfigurasi peti nota
+translation=Penyegerakan konfigurasi peti nota
 
 [plugins.sync.option-view-config-files]
 original=Settings version history
@@ -7840,7 +8444,7 @@ translation=Tetapan utama
 
 [plugins.sync.option-sync-app-desc]
 original=Enable to sync editor settings, files & links settings, etc.
-translation=Dayakan untuk sync tetapan editor, tetapan fail & pautan, dan lain-lain.
+translation=Dayakan untuk menyegerakkan tetapan editor, tetapan fail & pautan, dan lain-lain.
 
 [plugins.sync.option-sync-appearance]
 original=Appearance settings
@@ -7848,15 +8452,15 @@ translation=Tetapan penampilan
 
 [plugins.sync.option-sync-appearance-desc]
 original=Sync appearance settings like dark mode, active theme, and enabled snippets.
-translation=Sync tetapan penampilan seperti mod gelap, tema aktif, dan petikan yang didayakan.
+translation=Segerakkan tetapan penampilan seperti mod gelap, tema aktif, dan snippet yang didayakan.
 
 [plugins.sync.option-sync-appearance-data]
 original=Themes and snippets
-translation=Tema dan petikan
+translation=Tema dan snippet
 
 [plugins.sync.option-sync-appearance-data-desc]
 original=Sync downloaded themes and snippets. Whether they are enabled depends on the previous setting.
-translation=Sync tema dan petikan yang dimuat turun. Sama ada ia didayakan bergantung pada tetapan sebelumnya.
+translation=Segerakkan tema dan snippet yang dimuat turun. Sama ada ia didayakan bergantung pada tetapan sebelumnya.
 
 [plugins.sync.option-sync-hotkey]
 original=Hotkeys
@@ -7864,7 +8468,7 @@ translation=Kekunci pintasan
 
 [plugins.sync.option-sync-hotkey-desc]
 original=Sync custom hotkeys.
-translation=Sync kekunci pintasan tersuai.
+translation=Segerakkan kekunci pintasan tersuai.
 
 [plugins.sync.option-sync-core-plugin]
 original=Active core plugin list
@@ -7872,7 +8476,7 @@ translation=Senarai plugin teras aktif
 
 [plugins.sync.option-sync-core-plugin-desc]
 original=Sync which core plugins are enabled.
-translation=Sync plugin teras yang didayakan.
+translation=Segerakkan senarai plugin teras yang didayakan.
 
 [plugins.sync.option-sync-core-plugin-data]
 original=Core plugin settings
@@ -7880,23 +8484,23 @@ translation=Tetapan plugin teras
 
 [plugins.sync.option-sync-core-plugin-data-desc]
 original=Sync core plugin settings.
-translation=Sync tetapan plugin teras.
+translation=Segerakkan tetapan plugin teras.
 
 [plugins.sync.option-sync-community-plugin]
 original=Active community plugin list
-translation=Senarai pemalam komuniti aktif
+translation=Senarai plugin komuniti aktif
 
 [plugins.sync.option-sync-community-plugin-desc]
 original=Sync which community plugins are enabled.
-translation=Sync pemalam komuniti yang didayakan.
+translation=Segerakkan senarai plugin komuniti yang didayakan.
 
 [plugins.sync.option-sync-community-plugin-data]
 original=Installed community plugins
-translation=Pemalam komuniti dipasang
+translation=Plugin komuniti yang dipasang
 
 [plugins.sync.option-sync-community-plugin-data-desc]
 original=Sync installed community plugins (.js, .css, and manifest.json files) and their settings.
-translation=Sync pemalam komuniti yang dipasang (fail .js, .css, dan manifest.json) serta tetapan mereka.
+translation=Segerakkan plugin komuniti yang dipasang (fail .js, .css, dan manifest.json) serta tetapannya.
 
 [plugins.sync.label-community-plugin-data-warning-title]
 original=Allow synced plugins to run on this device?
@@ -7920,11 +8524,11 @@ translation=Sync masih sedang dimuatkan, sila segar semula halaman ini kemudian.
 
 [plugins.sync.label-sync-introduction]
 original=Obsidian Sync is Obsidian's add-on sync service with end-to-end encryption and version history.
-translation=Obsidian Sync ialah perkhidmatan tambahan berbayar untuk penyegrakan berserta penyulitan hujung-ke-hujung dan sejarah versi.
+translation=Obsidian Sync ialah perkhidmatan tambahan berbayar untuk penyegerakan berserta penyulitan hujung ke hujung dan sejarah versi.
 
 [plugins.sync.label-account-required]
 original=To start syncing, please log in or create a new Obsidian account.
-translation=Untuk mula menyegerak, sila daftar masuk atau buat akaun Obsidian baharu.
+translation=Untuk mula menyegerak, sila log masuk atau buat akaun Obsidian baharu.
 
 [plugins.sync.label-current-file]
 original=Current file
@@ -7952,7 +8556,7 @@ translation=Lebih lama
 
 [plugins.sync.label-last-sync]
 original=Last sync
-translation=Segerakan terakhir
+translation=Penyegerakan terakhir
 
 [plugins.sync.label-more]
 original={{count}} more
@@ -7964,7 +8568,7 @@ translation=Daftar akaun
 
 [plugins.sync.button-log-in]
 original=Log in
-translation=Daftar masuk
+translation=Log masuk
 
 [plugins.sync.label-manage-excluded-folders]
 original=Manage excluded folders
@@ -7987,8 +8591,8 @@ original=Remove from excluded list
 translation=Alih keluar daripada senarai yang dikecualikan
 
 [plugins.sync.label-setup-connection]
-original=Setup connection
-translation=Capai sambungan
+original=Set up connection
+translation=Sediakan sambungan
 
 [plugins.sync.label-connecting-to-vault]
 original=Connecting...
@@ -8011,7 +8615,7 @@ original=Start syncing
 translation=Mula penyegerakan
 
 [plugins.sync.label-confirm-merge-vault]
-original=Confirm Merge Vault
+original=Confirm merge vault
 translation=Sahkan gabungkan peti nota
 
 [plugins.sync.msg-vault-has-notes]
@@ -8020,7 +8624,7 @@ translation=Peti nota setempat anda sudah mengandungi beberapa nota.
 
 [plugins.sync.msg-vault-merge-warning]
 original=If you connect to the remote vault “{{name}}”, notes in your local vault will be merged with notes from your remote vault. In case of conflicts, the most recent version of the note will be preserved.
-translation=If you connect to the remote vault "{{name}}", notes in your local vault will be merged with notes from your remote vault. In case of conflicts, the most recent version of the note will be preserved.
+translation=Jika anda menyambung ke peti awan “{{name}}”, nota dalam peti nota setempat anda akan digabungkan dengan nota daripada peti awan anda. Sekiranya berlaku konflik, versi terkini nota tersebut akan dikekalkan.
 
 [plugins.sync.tooltip-update-setting-on-all-devices]
 original=Please update this option and restart app on all the devices where you want it to take effect.
@@ -8028,7 +8632,7 @@ translation=Sila kemas kini pilihan ini dan mulakan semula apl pada semua perant
 
 [plugins.sync.label-sharing-with-users]
 original=This remote vault is currently shared with the following people:
-translation=This remote vault is currently shared with the following people.
+translation=Peti awan ini kini dikongsi dengan orang berikut:
 
 [plugins.sync.label-not-sharing]
 original=This remote vault is not currently shared with anyone.
@@ -8176,14 +8780,14 @@ translation=Membolehkan anda mengembalikan snapshot-snapshot paling baharu untuk
 
 [plugins.file-recovery.action-open]
 original=Open local history
-translation=Buka simpanan snapshot
+translation=Buka sejarah setempat
 
 [plugins.file-recovery.option-interval]
 original=Snapshot interval
 translation=Sela masa snapshot
 
 [plugins.file-recovery.option-interval-description]
-original=Minimal interval in minutes between two snapshots.
+original=Minimum interval in minutes between two snapshots.
 translation=Sela masa paling pendek antara dua snapshot dalam minit.
 
 [plugins.file-recovery.option-keep]
@@ -8220,14 +8824,14 @@ translation=Buang
 
 [plugins.file-recovery.label-clear-warning]
 original=Are you sure you want to delete all snapshots? Files inside your vault will not be affected.
-translation=Anda yakin ingin menghapuskan semua snapshot? Ambil maklum hanya snapshot sahaja yang akan dipadam. Semua fail dalam peti tidak disentuh.
+translation=Anda yakin ingin menghapuskan semua snapshot? Fail dalam peti nota anda tidak akan terjejas.
 
 [plugins.file-recovery.msg-clear-complete]
-original=Local history cleared.
-translation=Snapshot dihapuskan.
+original=Snapshots cleared.
+translation=Snapshot telah dibuang.
 
 [plugins.file-recovery.label-no-history-found]
-original=Snapshots found.
+original=No snapshots found.
 translation=Tiada snapshot ditemui.
 
 [plugins.file-recovery.placeholder-choose-file]
@@ -8244,15 +8848,7 @@ translation=Penggubah nota
 
 [plugins.note-composer.desc]
 original=Merge two notes or split one into two.
-translation=Merge, split, and refactor notes.
-
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Sahkan gabungan fail
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Paparkan gesaan sebelum menggabungkan dua fail.
+translation=Gabungkan dua nota atau pisahkan satu nota menjadi dua.
 
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
@@ -8264,7 +8860,7 @@ translation=Apa yang hendak dipaparkan menggantikan teks yang dipilih selepas me
 
 [plugins.note-composer.option-choice-split-replacement-text-link]
 original=Link to new file
-translation=Pautkan ke fail baharu
+translation=Pautan ke fail baharu
 
 [plugins.note-composer.option-choice-split-replacement-text-embed]
 original=Embed new file
@@ -8287,8 +8883,8 @@ original=Merge current file with another file...
 translation=Gabungkan fail semasa dengan fail lain...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Gabungkan keseluruhan fail dengan...
+original=Merge file with...
+translation=Gabungkan fail dengan...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8306,17 +8902,65 @@ translation=untuk gabungkan di bahagian atas
 original=Select file to merge into...
 translation=Pilih fail untuk digabungkan ke dalam...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Gabungkan fail
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Gabungkan {{count}} nota
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Are you sure you want to merge "{{file}}" into "{{destination}}"? "{{file}}" will be deleted.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Gabungkan nota
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation={{count}} item lain akan dilangkau.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation={{count}} item lain akan dilangkau.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=Penggabungan terhenti pada “{{file}}”. {{count}} daripada {{total}} nota telah digabungkan ke dalam “{{destination}}”.
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Tambahkan kandungan “{{source}}” ke dalam “{{destination}}”?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Tambahkan kandungan {{count}} nota ke dalam “{{destination}}”?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Jika anda memilih Gabungkan, nota sumber akan dialihkan ke tong sampah sistem anda.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Jika anda memilih Gabungkan, nota sumber akan dialihkan ke tong sampah sistem anda.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Jika anda memilih Gabungkan, nota sumber akan dialihkan ke folder “.trash” dalam peti nota anda.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Jika anda memilih Gabungkan, nota sumber akan dialihkan ke folder “.trash” dalam peti nota anda.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Jika anda memilih Gabungkan, nota sumber akan dihapus secara kekal.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Jika anda memilih Gabungkan, nota sumber akan dihapus secara kekal.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Gabungkan
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=Ke dalam nota baharu
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -8332,7 +8976,7 @@ translation=untuk alihkan ke atas
 
 [plugins.note-composer.msg-fail-to-fetch-template]
 original=Failed to fetch template file: “{{template}}” not found.
-translation=Failed to fetch template file: "{{template}}" not found.
+translation=Gagal mendapatkan fail templat: “{{template}}” tidak ditemui.
 
 [plugins.note-composer.msg-fail-to-find-heading]
 original=Failed to find heading
@@ -8404,7 +9048,7 @@ translation=Salin alamat pautan
 
 [plugins.web-viewer.action-bookmark-link]
 original=Bookmark link
-translation=Penanda buku pautan
+translation=Tanda buku pautan
 
 [plugins.web-viewer.action-search-for-query]
 original=Search for “{{query}}”
@@ -8484,7 +9128,7 @@ translation=Kuki
 
 [plugins.web-viewer.action-clear-data-cookies-desc]
 original=May sign you out of websites.
-translation=Mungkin log keluar anda daripada laman web.
+translation=Anda mungkin dilog keluar daripada laman web.
 
 [plugins.web-viewer.action-clear-data-cache]
 original=Cached data
@@ -8508,11 +9152,11 @@ translation=Pemapar web baharu
 
 [plugins.web-viewer.label-fail-to-load]
 original=Unable to load site.
-translation=Unable to load that site.
+translation=Tidak dapat memuatkan laman.
 
 [plugins.web-viewer.label-fail-to-load-desc]
 original=Make sure you have the correct address.
-translation=Please make sure you have the correct address.
+translation=Pastikan alamat anda betul.
 
 [plugins.web-viewer.action-reader-view]
 original=Reader view
@@ -8551,7 +9195,7 @@ original=Saved page folder
 translation=Folder halaman tersimpan
 
 [plugins.web-viewer.option-saved-markdown-desc]
-original=Websites saved as markdown will be placed here.
+original=Websites saved as Markdown will be placed here.
 translation=Laman web yang disimpan sebagai Markdown akan diletakkan di sini.
 
 [plugins.web-viewer.option-search-engine]
@@ -8604,7 +9248,7 @@ translation=Kosongkan data pemapar web
 
 [plugins.web-viewer.msg-error-extracting-content]
 original=Unexpected error extracting content.
-translation=Unexected error extracting content.
+translation=Ralat tidak dijangka semasa mengekstrak kandungan.
 
 [plugins.web-viewer.msg-error-finding-content]
 original=Unable to find content to extract.
@@ -8696,7 +9340,7 @@ translation=Jajar atas
 
 [plugins.canvas.action-align-middle]
 original=Align middle
-translation=Jajar tengah
+translation=Jajar tengah menegak
 
 [plugins.canvas.action-align-bottom]
 original=Align bottom
@@ -8764,7 +9408,7 @@ translation=Tiada media ditemui.
 
 [plugins.canvas.label-export-png-desc]
 original=Export “{{title}}” as a PNG file with the settings below.
-translation=Export "{{title}}" as a PNG file with the settings below.
+translation=Eksport “{{title}}” sebagai fail PNG dengan tetapan di bawah.
 
 [plugins.canvas.label-export-png-dimensions]
 original=Estimated image dimensions: {{dimensions}}
@@ -8788,7 +9432,7 @@ translation=Sentiasa
 
 [plugins.canvas.label-hover]
 original=On hover
-translation=Semasa apung
+translation=Semasa penunjuk dihalakan
 
 [plugins.canvas.label-never]
 original=Never
@@ -8828,7 +9472,7 @@ translation=Fail Canvas yang baru dicipta akan muncul di bawah folder ini.
 
 [plugins.canvas.option-node-label]
 original=Show card names
-translation=Display card label
+translation=Tunjukkan nama kad
 
 [plugins.canvas.option-snap-to-grid]
 original=Snap to grid
@@ -8896,7 +9540,7 @@ translation=Viewport sahaja
 
 [plugins.canvas.option-background-cover]
 original=Cover
-translation=Tutup
+translation=Penuhi
 
 [plugins.canvas.option-background-ratio]
 original=Keep aspect ratio
@@ -8909,10 +9553,6 @@ translation=Ulang
 [plugins.canvas.action-new-canvas]
 original=New canvas
 translation=Canvas baharu
-
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Gandakan
 
 [plugins.canvas.action-remove]
 original=Remove
@@ -8972,7 +9612,7 @@ translation=Masukkan URL
 
 [plugins.canvas.label-empty-embed]
 original=“{{linktext}}” could not be found.
-translation="{{linktext}}" could not be found.
+translation=“{{linktext}}” tidak dapat ditemui.
 
 [plugins.canvas.prompt-add-text]
 original=Add text...
@@ -9124,7 +9764,7 @@ translation=Bases
 
 [plugins.bases.desc]
 original=Create custom views that let you edit, sort, and filter files using their properties.
-translation=Create bases by querying note properties.
+translation=Cipta paparan tersuai yang membolehkan anda menyunting, mengisih dan menapis fail menggunakan sifatnya.
 
 [plugins.bases.action-new-base]
 original=New base
@@ -9132,7 +9772,7 @@ translation=Asas baharu
 
 [plugins.bases.action-add-property]
 original=Add "{{name}}" property
-translation=Add property
+translation=Tambah sifat "{{name}}"
 
 [plugins.bases.action-add-summary]
 original=Add "{{name}}" summary
@@ -9188,7 +9828,7 @@ translation=Salin jadual ke papan klip
 
 [plugins.bases.command-change-view]
 original=Switch view...
-translation=Change view
+translation=Tukar paparan...
 
 [plugins.bases.command-add-view]
 original=Add view
@@ -9204,11 +9844,11 @@ translation=Tambah paparan
 
 [plugins.bases.button-add-filter]
 original=Add filter
-translation=Tambah tapis
+translation=Tambah penapis
 
 [plugins.bases.button-add-filter-group]
 original=Add filter group
-translation=Tambah kumpulan tapis
+translation=Tambah kumpulan penapis
 
 [plugins.bases.button-show-all]
 original=Show all
@@ -9296,7 +9936,7 @@ translation=Paparan
 
 [plugins.bases.label-display-name]
 original=Display name
-translation=Nama paparan
+translation=Nama yang dipaparkan
 
 [plugins.bases.label-summary-name]
 original=Summary name
@@ -9380,7 +10020,7 @@ translation=fail
 
 [plugins.bases.label-file-prop-name]
 original=file name
-translation=name
+translation=nama fail
 
 [plugins.bases.label-file-prop-base-name]
 original=file base name
@@ -9392,7 +10032,7 @@ translation=nama penuh fail
 
 [plugins.bases.label-file-prop-path]
 original=file path
-translation=path
+translation=laluan fail
 
 [plugins.bases.label-file-prop-folder]
 original=folder
@@ -9400,7 +10040,7 @@ translation=folder
 
 [plugins.bases.label-file-prop-ext]
 original=file extension
-translation=extension
+translation=sambungan fail
 
 [plugins.bases.label-file-prop-ctime]
 original=created time
@@ -9432,7 +10072,7 @@ translation=tag fail
 
 [plugins.bases.label-add-sort]
 original=Add sort
-translation=Tambah isih
+translation=Tambah isihan
 
 [plugins.bases.label-group-by]
 original=Group by
@@ -9520,7 +10160,7 @@ translation=Konfigurasi sifat tidak sah untuk "{{ name }}".
 
 [plugins.bases.msg-error-register-view]
 original=Unable to add new Bases view "{{ viewId }}". A view with this ID already exists.
-translation=Unable to add new Bases view "{{ viewID }}". A view with this ID already exists.
+translation=Tidak dapat menambah paparan Bases baharu "{{ viewId }}". Paparan dengan ID ini sudah wujud.
 
 [plugins.bases.msg-error-unable-to-parse]
 original=Unable to parse your base file:
@@ -9532,7 +10172,7 @@ translation=Paparan "{{ view }}" tidak ditemui
 
 [plugins.bases.msg-error-unknown-view-type]
 original=Unknown view type: {{ viewtype }}
-translation=Base configured with an unknown view type: {{ viewtype }}
+translation=Jenis paparan tidak diketahui: {{ viewtype }}
 
 [plugins.bases.msg-error-unknown-property-type]
 original=Unknown property type: {{ type }}
@@ -9559,8 +10199,8 @@ original="{{ conjunction }}" filter must be an array
 translation=Penapis "{{ conjunction }}" mestilah sebuah tatasusunan
 
 [plugins.bases.msg-error-filter-allowed-keys]
-original="filters" may only have one of an "and", "or", or "not" keys.
-translation="filters" hanya boleh mempunyai salah satu kekunci "and", "or", atau "not".
+original="filters" may only have one of the keys "and", "or", or "not".
+translation="filters" hanya boleh mempunyai salah satu kunci "and", "or", atau "not".
 
 [plugins.bases.msg-error-filter-failed-to-evaluate]
 original=Failed to evaluate a filter: {{ message }}
@@ -9575,8 +10215,8 @@ original=Failed to compute value of property "{{ key }}": {{ message }}
 translation=Gagal mengira nilai bagi sifat "{{ key }}": {{ message }}
 
 [plugins.bases.msg-error-invalid-query-format]
-original=Query is an invalid format. It should be a YAML object.
-translation=Kueri ialah format yang tidak sah. Ia sepatutnya sebuah objek YAML.
+original=Query has an invalid format. It should be a YAML object.
+translation=Format pertanyaan tidak sah. Ia sepatutnya sebuah objek YAML.
 
 [plugins.bases.msg-error-view-invalid-format]
 original="view" items must be a YAML object, however item {{ index }} is not
@@ -9684,7 +10324,7 @@ translation=Kesesuaian imej
 
 [plugins.bases.cards.option-image-fit-cover]
 original=Cover
-translation=Tutup
+translation=Penuhi
 
 [plugins.bases.cards.option-image-fit-contain]
 original=Contain
@@ -9832,15 +10472,15 @@ translation=Ralat jenis dalam "{{ function }}", parameter "{{ parameter }}". Dij
 
 [formulas.msg-error-invalid-array-access]
 original=Cannot access index "{{ index }}" of non-array value
-translation=Cannot access index {{ index }} of non-array value
+translation=Tidak dapat mengakses indeks "{{ index }}" bagi nilai yang bukan tatasusunan
 
 [formulas.msg-error-invalid-object-access]
 original=Cannot find "{{ index }}" on type {{ type }}
-translation=Cannot find {{ index }} on type {{ type }}
+translation=Tidak dapat mencari "{{ index }}" pada jenis {{ type }}
 
 [pdf.action-highlight-all]
 original=Highlight all
-translation=Tumpukan semua
+translation=Serlahkan semua
 
 [pdf.action-match-diacritics]
 original=Match diacritics
@@ -9952,11 +10592,11 @@ translation=Halaman tunggal
 
 [pdf.label-spread-odd]
 original=Two-page (odd)
-translation=Two page (odd)
+translation=Dua halaman (ganjil)
 
 [pdf.label-spread-even]
 original=Two-page (even)
-translation=Two page (even)
+translation=Dua halaman (genap)
 
 [pdf.tooltip-sidebar-options]
 original=Sidebar options
@@ -10080,7 +10720,7 @@ translation=Gagal membaca sifat.
 
 [properties.label-no-value]
 original=Empty
-translation=No value
+translation=Kosong
 
 [properties.label-heading]
 original=Properties
@@ -10128,15 +10768,15 @@ translation=Baris
 
 [table.action-row-after]
 original=Add row below
-translation=Add row after
+translation=Tambah baris di bawah
 
 [table.action-column-after]
 original=Add column to the right
-translation=Add column after
+translation=Tambah lajur di sebelah kanan
 
 [table.action-row-before]
 original=Add row above
-translation=Add row before
+translation=Tambah baris di atas
 
 [table.action-row-up]
 original=Move row up
@@ -10148,7 +10788,7 @@ translation=Alihkan baris ke bawah
 
 [table.action-column-before]
 original=Add column to the left
-translation=Add column before
+translation=Tambah lajur di sebelah kiri
 
 [table.action-column-left]
 original=Move column left
@@ -10174,6 +10814,10 @@ translation=Hapus baris
 original=Delete column
 translation=Hapus lajur
 
+[table.action-delete-table]
+original=Delete table
+translation=Hapus jadual
+
 [table.action-align-left]
 original=Align left
 translation=Jajarkan ke kiri
@@ -10185,6 +10829,10 @@ translation=Jajarkan ke tengah
 [table.action-align-right]
 original=Align right
 translation=Jajarkan ke kanan
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Tetapkan semula penjajaran lajur
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10210,13 +10858,17 @@ translation=Jadual: {{command}}
 original=Callout type
 translation=Jenis callout
 
+[callout.type.note]
+original=Note
+translation=Nota
+
+[callout.type.summary]
+original=Summary
+translation=Ringkasan
+
 [callout.type.info]
 original=Info
 translation=Info
-
-[callout.type.important]
-original=Important
-translation=Penting
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10885,14 @@ translation=Soalan
 [callout.type.warning]
 original=Warning
 translation=Amaran
+
+[callout.type.failure]
+original=Failure
+translation=Kegagalan
+
+[callout.type.danger]
+original=Danger
+translation=Bahaya
 
 [callout.type.quote]
 original=Quote
@@ -10364,11 +11024,11 @@ translation={{count}} aktif
 
 [nouns.snippet-active-with-count]
 original={{count}} snippet
-translation={{count}} petikan
+translation={{count}} snippet
 
 [nouns.snippet-active-with-count_plural]
 original={{count}} snippets
-translation={{count}} petikan
+translation={{count}} snippet
 
 [nouns.theme-with-count]
 original={{count}} theme
@@ -10391,7 +11051,7 @@ original=Copy
 translation=Salin
 
 [main.button-open-link]
-original=Open Link
+original=Open link
 translation=Buka pautan
 
 [main.button-open-file]
@@ -10399,7 +11059,7 @@ original=Open this file
 translation=Buka fail ini
 
 [main.button-run-file]
-original=Run File
+original=Run file
 translation=Jalankan fail
 
 [main.external-link-title]
@@ -10471,7 +11131,7 @@ original=Unable to find a vault for the URL {{url}}
 translation=Tidak dapat mencari peti nota untuk URL {{url}}
 
 [main.vault-in-install-folder-message]
-original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates
+original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates.
 translation=Peti nota tidak boleh disimpan dalam folder pemasangan Obsidian kerana folder itu dipadamkan apabila Obsidian dikemas kini
 
 [main.vault-in-install-folder-title]
@@ -10480,7 +11140,7 @@ translation=Peti nota ini berada dalam folder pemasangan Obsidian
 
 [main.vault-in-install-folder-detail]
 original=The installer erases this folder when Obsidian updates, and this vault with it. Choose "Manage vaults" to close the vault, then use "Move vault..." on it to move it somewhere else.\n\n{{path}}
-translation=Pemasang memadamkan folder ini apabila Obsidian dikemas kini, berserta peti nota ini. Pilih "Urus peti nota" untuk menutup peti nota, kemudian gunakan "Alihkan peti nota..." padanya untuk mengalihkannya ke lokasi lain.\n\n{{path}}
+translation=Pemasang memadamkan folder ini apabila Obsidian dikemas kini, berserta peti nota ini. Pilih "Urus peti nota" untuk menutup peti nota, kemudian gunakan "Pindahkan peti nota..." padanya untuk mengalihkannya ke lokasi lain.\n\n{{path}}
 
 [main.button-manage-vaults]
 original=Manage vaults

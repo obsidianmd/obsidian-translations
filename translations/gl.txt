@@ -30,6 +30,26 @@ translation=Exemplo: cartafol/nota
 original=No file selected
 translation=Non hai ningún ficheiro seleccionado
 
+[setting.no-folder-placeholder]
+original=No folder selected
+translation=Non se seleccionou ningún cartafol
+
+[setting.action-create-folder]
+original=Create folder “{{path}}”
+translation=Crear o cartafol «{{path}}»
+
+[setting.msg-failed-to-create-folder]
+original=Could not create folder “{{path}}”.
+translation=Non se puido crear o cartafol «{{path}}».
+
+[setting.msg-folder-name-starts-with-dot]
+original=Folder name cannot start with a dot.
+translation=O nome do cartafol non pode comezar cun punto.
+
+[setting.msg-folder-name-invalid-characters]
+original=Folder name cannot contain any of these characters: 
+translation=O nome do cartafol non pode conter ningún destes caracteres: 
+
 [setting.msg-restart-required]
 original=Changing this option requires a restart to take effect.
 translation=Cambiar esta opción require un reinicio para ter efecto.
@@ -107,7 +127,7 @@ original=Inline title
 translation=Título en liña
 
 [setting.editor.option-show-inline-title-description]
-original=Display the filename as an editable title inline with the file contents.
+original=Display the file name as an editable title inline with the file contents.
 translation=Amosa o nome do ficheiro como un título editable en liña co contido do ficheiro.
 
 [setting.editor.option-readable-line-length]
@@ -124,7 +144,7 @@ translation=Saltos de liña estritos
 
 [setting.editor.option-strict-line-break-description]
 original=Markdown specs ignore single line breaks in reading view. Turn this off to make single line breaks visible.
-translation=En modo lectura, ignora os saltos de liña simples segundo as especificacións de Markdown. Desactiva isto para que os saltos de liña simples sexan visibles en previsualización.
+translation=As especificacións de Markdown ignoran os saltos de liña simples na vista de lectura. Desactiva isto para que os saltos de liña simples sexan visibles.
 
 [setting.editor.option-properties-in-document]
 original=Properties in document
@@ -172,19 +192,19 @@ translation=Establece automaticamente a sangría e coloca os elementos de lista 
 
 [setting.editor.option-fold-heading]
 original=Fold heading
-translation=Contraer cabeceira
+translation=Pregar cabeceira
 
 [setting.editor.option-fold-heading-description]
 original=Lets you fold all content under a heading.
-translation=Permíteche contraer todo o contido baixo unha cabeceira.
+translation=Permíteche pregar todo o contido baixo unha cabeceira.
 
 [setting.editor.option-fold-indent]
 original=Fold indent
-translation=Contraer sangría
+translation=Pregar sangría
 
 [setting.editor.option-fold-indent-description]
 original=Lets you fold part of an indentation, such as lists.
-translation=Permíteche contraer parte dunha sangría, como as listas.
+translation=Permíteche pregar parte dunha sangría, como as listas.
 
 [setting.editor.option-default-new-tab-view]
 original=Default view for new tabs
@@ -195,12 +215,16 @@ original=The default view that a new Markdown tab gets opened in.
 translation=A vista predeterminada na que se abre unha nova lapela de Markdown.
 
 [setting.editor.option-default-new-tab-view-editing]
-original=Editing view
-translation=Vista de edición
+original=Edit
+translation=Editar
 
 [setting.editor.option-default-new-tab-view-reading]
-original=Reading view
-translation=Vista de lectura
+original=Read
+translation=Ler
+
+[setting.editor.option-default-new-tab-view-source]
+original=Source
+translation=Fonte
 
 [setting.editor.option-open-tab-in-foreground]
 original=Always focus new tabs
@@ -209,22 +233,6 @@ translation=Enfocar sempre as novas lapelas
 [setting.editor.option-open-tab-in-foreground-description]
 original=When you open a link in a new tab, switch to it immediately.
 translation=Cando abres unha ligazón nunha nova lapela, cambia a ela de inmediato.
-
-[setting.editor.option-default-editing-mode]
-original=Default editing mode
-translation=Modo de edición predeterminado
-
-[setting.editor.option-default-editing-mode-description]
-original=The default editing mode a new tab will start with.
-translation=O modo de edición predeterminado co que se abrirá unha nova lapela.
-
-[setting.editor.option-default-editing-mode-source]
-original=Source mode
-translation=Modo fonte
-
-[setting.editor.option-default-editing-mode-live-preview]
-original=Live Preview
-translation=Vista previa en directo
 
 [setting.editor.option-show-line-number]
 original=Line numbers
@@ -256,7 +264,7 @@ translation=Ancho visual de sangría
 
 [setting.editor.option-tab-size-description]
 original=Number of spaces a tab character will render as.
-translation=Número de espazos que equivale un carácter de tabulación.
+translation=Número de espazos aos que equivale un carácter de tabulación.
 
 [setting.editor.option-rtl]
 original=Right-to-left (RTL)
@@ -271,7 +279,7 @@ original=Convert pasted HTML to Markdown
 translation=Converter o HTML pegado a Markdown
 
 [setting.editor.option-auto-convert-html-description]
-original=Automatically convert HTML to Markdown when pasting and drag-and-drop from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
+original=Automatically convert HTML to Markdown when pasting or dragging from web pages. Use Ctrl/Cmd+Shift+V to paste HTML without converting.
 translation=Converte automaticamente HTML a Markdown ao pegar e arrastrar e soltar desde páxinas web. Usa Ctrl/Cmd+Shift+V para pegar HTML sen converter.
 
 [setting.editor.option-vim-key-bindings]
@@ -328,7 +336,7 @@ translation=O comando é correcto. O modo Vim está agora activado.
 
 [setting.editor.msg-vim-mode-not-enabled]
 original=Command is incorrect. Vim mode remains disabled to protect you.
-translation=O comando é incorrecto. O modo Vim permánece desactivado para protexerte.
+translation=O comando é incorrecto. O modo Vim permanece desactivado para protexerte.
 
 [setting.editor.msg-vim-mode-please-enter-command]
 original=Please enter the command to enable Vim mode
@@ -458,6 +466,18 @@ translation=Cartafol para crear novas notas
 original=Newly created notes will appear in this folder.
 translation=As notas novas aparecerán neste cartafol.
 
+[setting.file.option-new-file-template]
+original=Default template for new notes
+translation=Modelo predeterminado para notas novas
+
+[setting.file.option-new-file-template-description]
+original=Used whenever you create a blank note, such as with New note, the file explorer, Canvas and links to notes that don’t exist yet. Daily notes and Unique notes use their own templates.
+translation=Este modelo úsase cada vez que creas unha nota en branco, xa sexa co comando «Nova nota», desde o explorador de ficheiros, no lenzo ou mediante ligazóns a notas que aínda non existen. As notas diarias e as notas únicas usan os seus propios modelos.
+
+[setting.file.msg-new-file-template-not-found]
+original=Template file “{{template}}” not found.
+translation=Non se atopou o ficheiro de modelo «{{template}}».
+
 [setting.file.option-use-wiki-links]
 original=Use [[Wikilinks]]
 translation=Usar [[Wikilinks]]
@@ -471,8 +491,8 @@ original=Show all file types
 translation=Mostrar todos os tipos de ficheiro
 
 [setting.file.option-show-unsupported-files-description]
-original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in File Explorer and Quick Switcher.
-translation=Amosa ficheiros con calquera extensión aínda que Obsidian non poida abrilos de forma nativa, para que poidas ligar a eles e velos no Explorador de ficheiros e no Selector rápido.
+original=Show files with any extension even if Obsidian can't open them natively, so you can link to them and see them in the file explorer and Quick switcher.
+translation=Amosa ficheiros con calquera extensión aínda que Obsidian non poida abrilos de forma nativa, para que poidas ligar a eles e velos no explorador de ficheiros e no Selector rápido.
 
 [setting.file.option-links]
 original=Links
@@ -520,7 +540,7 @@ translation=Ruta do cartafol de anexos
 
 [setting.file.option-attachment-folder-path-description]
 original=Place newly created attachment files, such as images created via drag-and-drop or audio recordings, in this folder.
-translation=Os ficheiros de anexo novos aparecerán aquí. Inclúe imaxes creadas mediante arrastrar e soltar ou pegar, e gravacións de audio.
+translation=Coloca neste cartafol os ficheiros de anexo novos, como as imaxes creadas ao arrastrar e soltar ou as gravacións de audio.
 
 [setting.file.option-attachment-subfolder-path]
 original=Subfolder name
@@ -535,7 +555,7 @@ original=Excluded files
 translation=Ficheiros excluídos
 
 [setting.file.option-excluded-files-desc]
-original=Excluded files will be hidden in Search, Graph View, and Unlinked Mentions, less noticeable in Quick Switcher and link suggestions.
+original=Excluded files will be hidden in Search, Graph view, and Unlinked mentions, and less noticeable in Quick switcher and link suggestions.
 translation=Os ficheiros excluídos estarán ocultos na Busca, Vista de grafo e Mencións sen enlazar; menos aparentes no Selector rápido e suxestións de ligazón.
 
 [setting.file.label-add-excluded-filter]
@@ -656,15 +676,15 @@ translation=Tipo de letra monoespazado
 
 [setting.appearance.option-monospace-font-description]
 original=Set font for places like code blocks and frontmatter.
-translation=Establece o tipo de letra para lugares como bloques de código e materia previa.
+translation=Establece o tipo de letra para lugares como bloques de código e metadatos iniciais.
 
 [setting.appearance.label-font-count]
 original={{count}} font
-translation={{count}} fonte
+translation={{count}} tipo de letra
 
 [setting.appearance.label-font-count_plural]
 original={{count}} fonts
-translation={{count}} fontes
+translation={{count}} tipos de letra
 
 [setting.appearance.option-font-placeholder]
 original=Enter font name...
@@ -696,7 +716,7 @@ translation=Temas da comunidade
 
 [setting.appearance.option-community-themes-description]
 original=Preview and use amazing themes created by the community.
-translation=Previsualiza e usa temas incríbles creados pola comunidade.
+translation=Previsualiza e usa temas incribles creados pola comunidade.
 
 [setting.appearance.button-browse-community-themes]
 original=Browse
@@ -720,7 +740,7 @@ translation=Axuste rápido do tamaño do tipo de letra
 
 [setting.appearance.option-font-size-action-description]
 original=Adjust the font size using Ctrl + Scroll, or using the trackpad pinch-zoom gesture.
-translation=Axusta o tamaño do tipo de letra usando Ctrl + Desprazar, ou o xesto de pellizco no panel táctil.
+translation=Axusta o tamaño do tipo de letra usando Ctrl + Desprazar, ou o xesto de beliscar no panel táctil.
 
 [setting.appearance.option-themes]
 original=Themes
@@ -749,6 +769,18 @@ translation=Menús nativos
 [setting.appearance.option-native-menus-desc]
 original=Menus throughout the app will match the operating system. They will not be affected by your theme.
 translation=Os menús de toda a aplicación coincidirán co sistema operativo. Non se verán afectados polo teu tema.
+
+[setting.appearance.option-native-interface]
+original=Native interface
+translation=Interface nativa
+
+[setting.appearance.option-native-interface-desc]
+original=Use iOS buttons, menus, and search fields. They will not be affected by your theme.
+translation=Usa os botóns, os menús e os campos de busca de iOS. O teu tema non lles afectará.
+
+[setting.appearance.option-native-interface-android-desc]
+original=Use Android's bars, menus and dialogs, in your theme's colors.
+translation=Usa as barras, os menús e os cadros de diálogo de Android coas cores do teu tema.
 
 [setting.appearance.button-open-themes-folder]
 original=Open themes folder
@@ -816,11 +848,11 @@ translation=Activo
 
 [setting.appearance.option-frame-style]
 original=Window frame style
-translation=Estilo do marco da fiestra
+translation=Estilo do marco da xanela
 
 [setting.appearance.option-frame-description]
 original=Determines the styling of the title bar of Obsidian windows. Requires a full restart to take effect.
-translation=Determina o estilo da barra de título das fiestras de Obsidian. Require un reinicio completo para ter efecto.
+translation=Determina o estilo da barra de título das xanelas de Obsidian. Require un reinicio completo para ter efecto.
 
 [setting.appearance.option-frame-hidden]
 original=Hidden (default)
@@ -860,7 +892,7 @@ translation=Elemento de acceso rápido da cinta
 
 [setting.appearance.option-mobile-quick-ribbon-item-desc]
 original=Choose the behavior of tapping the ribbon button in the navigation menu. By default, this will open a menu showing all your ribbon items.
-translation=Ao tocar o elemento da cinta no menú de navegación activarase este elemento de cinta. Manter premido aínda amosará o menú.
+translation=Escolle o comportamento ao tocar o botón da cinta no menú de navegación. De forma predeterminada, abrirase un menú con todos os elementos da cinta.
 
 [setting.appearance.option-mobile-quick-ribbon-default]
 original=Open ribbon menu
@@ -876,7 +908,7 @@ translation=Mostrar cinta
 
 [setting.appearance.option-show-ribbon-desc]
 original=Display vertical toolbar on the side of the window.
-translation=Mostra a barra de ferramentas vertical na lateral da fiestra.
+translation=Mostra a barra de ferramentas vertical na lateral da xanela.
 
 [setting.appearance.label-additional-ribbon-items]
 original=Other ribbon items
@@ -884,7 +916,7 @@ translation=Outros elementos da cinta
 
 [setting.appearance.label-modal-configuration]
 original=Ribbon menu
-translation=Configuración do menú da cinta
+translation=Menú da cinta
 
 [setting.appearance.label-modal-configuration-desc]
 original=Choose what items you want to be active in the ribbon. Drag and drop to change the order.
@@ -958,9 +990,9 @@ translation=Abrir os axustes na súa propia xanela en lugar de integralos na apl
 original=Interface
 translation=Interface
 
-[setting.interface.option-mobile]
-original=Mobile
-translation=Móbil
+[setting.interface.option-controls]
+original=Controls
+translation=Controis
 
 [setting.interface.option-advanced]
 original=Advanced
@@ -1013,6 +1045,14 @@ translation=Asignados
 [setting.hotkeys.label-show-user-assigned]
 original=Assigned by me
 translation=Asignados por min
+
+[setting.hotkeys.label-filter]
+original=Filter
+translation=Filtro
+
+[setting.hotkeys.label-filter-by-hotkey]
+original=Filter by hotkey
+translation=Filtrar por atallo de teclado
 
 [setting.hotkeys.label-no-results-found]
 original=No results found.
@@ -1148,7 +1188,7 @@ translation=O cifrado é proporcionado polo almacén de segredos do teu sistema 
 
 [setting.keychain.msg-linux-secret-stores]
 original=On Linux, supported secret stores include:
-translation=En Linux, os almacéns de segredos compatíbles inclúen:
+translation=En Linux, os almacéns de segredos compatibles inclúen:
 
 [setting.about.name]
 original=General
@@ -1157,10 +1197,6 @@ translation=Xeral
 [setting.about.label-commercial-license]
 original=Commercial license
 translation=Licenza comercial
-
-[setting.about.label-license-key]
-original=License key
-translation=Clave de licenza
 
 [setting.about.license-key-placeholder]
 original=Your license key...
@@ -1270,6 +1306,50 @@ translation=Idioma
 original=Change the display language.
 translation=Cambia o idioma de visualización.
 
+[setting.about.option-date-format]
+original=Date format
+translation=Formato de data
+
+[setting.about.option-date-format-description]
+original=Choose how dates are displayed throughout the app.
+translation=Escolle como se amosan as datas en toda a aplicación.
+
+[setting.about.option-date-format-default]
+original=Default (based on locale)
+translation=Predeterminado (segundo a configuración rexional)
+
+[setting.about.option-first-day-of-week]
+original=First day of week
+translation=Primeiro día da semana
+
+[setting.about.option-first-day-of-week-description]
+original=Choose which day weeks start on in calendars.
+translation=Escolle en que día comeza a semana nos calendarios.
+
+[setting.about.option-first-day-of-week-default]
+original=Default ({{day}})
+translation=Predeterminado ({{day}})
+
+[setting.about.option24-hour-time]
+original=24-hour time
+translation=Formato de 24 horas
+
+[setting.about.option-digits]
+original=Digits
+translation=Díxitos
+
+[setting.about.option-digits-description]
+original=Choose the digits used in daily note names, templates and other formatted dates.
+translation=Escolle os díxitos que se usan nos nomes das notas diarias, nos modelos e noutras datas con formato.
+
+[setting.about.option-digits-default]
+original=Default ({{digits}})
+translation=Predeterminado ({{digits}})
+
+[setting.about.option-formats]
+original=Formats
+translation=Formatos
+
 [setting.about.option-insider-build]
 original=Receive early access versions
 translation=Recibir versións de acceso anticipado
@@ -1316,7 +1396,7 @@ translation=A túa clave de licenza comercial é "{{key}}".
 
 [setting.about.label-commercial-license-info]
 original=Registered to “{{company}}” for {{seats}} users. Valid until {{expiry}}.
-translation=Rexistrado por "{{company}}" para {{seats}} usuarios. Válido ata {{expiry}}.
+translation=Rexistrada a nome de "{{company}}" para {{seats}} usuarios. Válida ata {{expiry}}.
 
 [setting.about.label-validating-commercial-license]
 original=Validating...
@@ -1325,6 +1405,10 @@ translation=Validando...
 [setting.about.label-invalid-commercial-license]
 original=License invalid: 
 translation=Licenza non válida: 
+
+[setting.about.label-commercial-license-check-failed]
+original=Unable to verify license: 
+translation=Non se puido verificar a licenza: 
 
 [setting.about.button-remove-commercial-license]
 original=Remove
@@ -1359,7 +1443,7 @@ original=Your account
 translation=A túa conta
 
 [setting.account.option-your-account-desc]
-original=You're currently signed in as {{name}} ({{email}}).
+original=You're currently logged in as {{name}} ({{email}}).
 translation=Actualmente tes a sesión iniciada como {{name}} ({{email}}).
 
 [setting.account.option-your-account-desc-no-login]
@@ -1442,6 +1526,10 @@ translation=O contrasinal non pode estar baleiro.
 original=Login failed, please double check your email and password.
 translation=Erro ao iniciar sesión. Por favor, comproba o teu correo electrónico e contrasinal.
 
+[setting.account.message-logging-in]
+original=Logging in...
+translation=Iniciando sesión...
+
 [setting.account.message-signup-failed]
 original=Failed to sign up
 translation=Non se puido rexistrar
@@ -1466,13 +1554,53 @@ translation=O código do autenticador 2FA debe ter 6 díxitos.
 original=2FA code is incorrect, please double check your authenticator app.
 translation=O código 2FA é incorrecto, por favor comproba a túa aplicación de autenticación.
 
+[setting.policy.tooltip-turned-off-by-policy]
+original=Turned off by your organization's policy.
+translation=Desactivado pola política da túa organización.
+
+[setting.policy.tooltip-required-by-policy]
+original=Required by your organization's policy.
+translation=Obrigatorio segundo a política da túa organización.
+
+[setting.policy.label-required]
+original=Required
+translation=Obrigatorio
+
+[setting.policy.label-blocked]
+original=Blocked
+translation=Bloqueado
+
+[setting.policy.msg-plugin-not-permitted]
+original=Plugin “{{name}}” is not permitted by your organization's policy.
+translation=A política da túa organización non permite o complemento «{{name}}».
+
+[setting.policy.msg-plugin-needs-newer-app]
+original=Plugin “{{name}}” v{{version}} needs a newer version of Obsidian.
+translation=O complemento «{{name}}» v{{version}} require unha versión máis recente de Obsidian.
+
+[setting.policy.tooltip-not-permitted-by-policy]
+original=Not permitted by your organization's policy.
+translation=Non permitido pola política da túa organización.
+
+[setting.policy.msg-plugin-managed-by-policy]
+original=Plugin “{{name}}” is managed by your organization's policy.
+translation=O complemento «{{name}}» xestiónase segundo a política da túa organización.
+
+[setting.policy.msg-managed-plugin-unavailable]
+original=Plugin “{{name}}” can't be enabled until your organization's copy is available. See "Show debug info" for details.
+translation=Non se pode activar o complemento «{{name}}» ata que estea dispoñible a copia da túa organización. Consulta «Mostrar información de depuración» para obter máis detalles.
+
+[setting.policy.msg-managed-plugin-problem]
+original=There's a problem with your organization's copy of this plugin. See {{debugInfo}} for details.
+translation=Hai un problema coa copia deste complemento da túa organización. Consulta {{debugInfo}} para obter máis detalles.
+
 [setting.core-plugin.plugin-list]
 original=Plugin list
 translation=Lista de complementos
 
 [setting.core-plugin.option-search-plugin]
 original=Search core plugins
-translation=Buscar complementos principais
+translation=Buscar complementos básicos
 
 [setting.core-plugin.option-search-plugin-description]
 original=Filter plugins by name or description.
@@ -1481,14 +1609,6 @@ translation=Filtra complementos por nome ou descrición.
 [setting.core-plugin.placeholder-search-plugin]
 original=Search plugins...
 translation=Buscar complementos...
-
-[setting.core-plugin.tooltip-turned-off-by-policy]
-original=Turned off by your organization's policy.
-translation=Desactivado pola política da túa organización.
-
-[setting.core-plugin.tooltip-required-by-policy]
-original=Required by your organization's policy.
-translation=Obrigatorio pola política da túa organización.
 
 [setting.third-party-plugin.name]
 original=Community plugins
@@ -1500,7 +1620,7 @@ translation=Modo restrinxido
 
 [setting.third-party-plugin.option-restricted-mode-description]
 original=Turn on Restricted mode to use the app without community plugins.
-translation=Activa o modo restrinxido para usar a aplicación sen plugins da comunidade.
+translation=Activa o modo restrinxido para usar a aplicación sen complementos da comunidade.
 
 [setting.third-party-plugin.button-turn-on]
 original=Turn on and reload
@@ -1508,11 +1628,11 @@ translation=Activar e recargar
 
 [setting.third-party-plugin.option-automatic-update-check]
 original=Automatically check for plugin updates
-translation=Comprobar automáticamente actualizacións de complementos
+translation=Comprobar automaticamente actualizacións de complementos
 
 [setting.third-party-plugin.option-automatic-update-check-desc]
 original=Periodically check for plugin updates.
-translation=Comproba periódicamente as actualizacións dos complementos.
+translation=Comproba periodicamente as actualizacións dos complementos.
 
 [setting.third-party-plugin.option-browse-community-plugins]
 original=Community plugins
@@ -1520,7 +1640,7 @@ translation=Complementos da comunidade
 
 [setting.third-party-plugin.option-browse-community-plugins-description]
 original=Browse and install community plugins made by the community.
-translation=Explora e instala plugins da comunidade creados pola comunidade.
+translation=Explora e instala complementos da comunidade creados pola comunidade.
 
 [setting.third-party-plugin.button-browse]
 original=Browse
@@ -1548,7 +1668,7 @@ translation=Revisión do código
 
 [setting.third-party-plugin.label-code-review-desc]
 original=Plugins in the official community directory are automatically reviewed after every update.
-translation=Os plugins do directorio oficial da comunidade revísanse automaticamente despois de cada actualización.
+translation=Os complementos do directorio oficial da comunidade revísanse automaticamente despois de cada actualización.
 
 [setting.third-party-plugin.label-open-source]
 original=Open source
@@ -1607,7 +1727,7 @@ original=Enabled plugins
 translation=Complementos activados
 
 [setting.third-party-plugin.desc-enabled-plugins-debug]
-original=These plugins will be enabled when leaving Restricted Mode.
+original=These plugins will be enabled when leaving Restricted mode.
 translation=Os complementos serán activados ao abandonar o modo restrinxido.
 
 [setting.third-party-plugin.label-trust-author]
@@ -1623,7 +1743,7 @@ original=If you obtained this vault from someone else, please note that plugins 
 translation=Se obtiveches este almacén doutra persoa, ten en conta que os complementos de orixe descoñecida poden representar riscos de seguridade.
 
 [setting.third-party-plugin.label-trust-author-description-3]
-original=If you do not fully trust the author of this vault, we recommend staying in Restricted Mode, so the plugins in this vault do not run.
+original=If you do not fully trust the author of this vault, we recommend staying in Restricted mode, so the plugins in this vault do not run.
 translation=Se non confías completamente no autor deste almacén, recomendamos permanecer no modo restrinxido, para que os complementos deste almacén non se executen.
 
 [setting.third-party-plugin.button-enable-plugins]
@@ -1631,12 +1751,8 @@ original=Trust author and enable plugins
 translation=Confiar no autor e activar complementos
 
 [setting.third-party-plugin.button-dont-trust-author]
-original=Browse vault in Restricted Mode
+original=Browse vault in Restricted mode
 translation=Explorar o almacén no modo restrinxido
-
-[setting.third-party-plugin.placeholder-community-plugins]
-original=Search community plugins...
-translation=Buscar complementos da comunidade...
 
 [setting.third-party-plugin.msg-failed-load-plugins]
 original=Failed to load community plugins.
@@ -1704,7 +1820,7 @@ translation=Por
 
 [setting.third-party-plugin.label-repository]
 original=Repository: 
-translation=Almacén: 
+translation=Repositorio: 
 
 [setting.third-party-plugin.label-last-update]
 original=Last update: 
@@ -1716,7 +1832,7 @@ translation=Ver a última actualización
 
 [setting.third-party-plugin.label-unsupported]
 original=This plugin does not support your device.
-translation=Este complemento non é compatíble co teu dispositivo.
+translation=Este complemento non é compatible co teu dispositivo.
 
 [setting.third-party-plugin.button-update]
 original=Update
@@ -1733,14 +1849,6 @@ translation=Instalando o complemento "{{name}}"...
 [setting.third-party-plugin.msg-failed-to-install-plugin]
 original=Failed to install plugin “{{name}}”.
 translation=Non se puido instalar o complemento "{{name}}".
-
-[setting.third-party-plugin.msg-plugin-not-permitted]
-original=Plugin “{{name}}” is not permitted by your organization's policy.
-translation=O complemento “{{name}}” non está permitido pola política da túa organización.
-
-[setting.third-party-plugin.tooltip-not-permitted-by-policy]
-original=Not permitted by your organization's policy.
-translation=Non permitido pola política da túa organización.
 
 [setting.third-party-plugin.msg-successfully-installed-plugin]
 original=Successfully installed plugin “{{name}}”.
@@ -1763,8 +1871,8 @@ original=Reload plugins
 translation=Recargar complementos
 
 [setting.third-party-plugin.msg-reloaded-third-party-plugins]
-original=Reloaded third-party plugins.
-translation=Recargáronse os complementos de terceiros.
+original=Reloaded community plugins.
+translation=Recargáronse os complementos da comunidade.
 
 [setting.third-party-plugin.label-uninstall]
 original=Uninstall
@@ -1838,6 +1946,10 @@ translation=Buscar complementos instalados...
 original=Show installed only
 translation=Mostrar só os instalados
 
+[setting.third-party-plugin.label-filter]
+original=Filter
+translation=Filtro
+
 [setting.third-party-plugin.label-no-installed-plugins]
 original=No plugins installed.
 translation=Non hai complementos instalados.
@@ -1886,10 +1998,6 @@ translation=Alfabético
 original=Updated {{time}}
 translation=Actualizado {{time}}
 
-[setting.mobile-toolbar.name]
-original=Toolbar
-translation=Barra de ferramentas
-
 [setting.mobile-toolbar.option-configure-quick-action]
 original=Configure mobile Quick Action
 translation=Configurar a acción rápida móbil
@@ -1905,10 +2013,6 @@ translation=Acción non configurada
 [setting.mobile-toolbar.button-configure]
 original=Configure
 translation=Configurar
-
-[setting.mobile-toolbar.placeholder-select-quick-action]
-original=Select Quick Action...
-translation=Seleccionar acción rápida...
 
 [setting.mobile-toolbar.quick-action-disabled]
 original=None
@@ -1964,7 +2068,7 @@ translation=Engadir ligazón Markdown
 
 [setting.mobile-toolbar.option-bullet-list]
 original=Toggle bullet list
-translation=Alternar lista de puntos
+translation=Alternar lista con viñetas
 
 [setting.mobile-toolbar.option-numbered-list]
 original=Toggle numbered list
@@ -2014,6 +2118,70 @@ translation=Ir á última liña
 original=Toggle keyboard
 translation=Alternar teclado
 
+[setting.mobile-toolbar.option-formatting-keyboard]
+original=Formatting keyboard
+translation=Teclado de formato
+
+[setting.mobile-toolbar.option-block-keyboard]
+original=Block keyboard
+translation=Teclado de bloques
+
+[setting.mobile-toolbar.option-system-keyboard]
+original=System keyboard
+translation=Teclado do sistema
+
+[setting.mobile-toolbar.key-return]
+original=Return
+translation=Intro
+
+[setting.mobile-toolbar.key-backspace]
+original=Backspace
+translation=Retroceso
+
+[setting.mobile-toolbar.key-select]
+original=Select
+translation=Seleccionar
+
+[setting.mobile-toolbar.key-select-block]
+original=Select block
+translation=Seleccionar o bloque
+
+[setting.mobile-toolbar.key-deselect-all]
+original=Deselect all
+translation=Anular toda a selección
+
+[setting.mobile-toolbar.key-copied]
+original=Copied
+translation=Copiado
+
+[setting.mobile-toolbar.key-highlight-color]
+original=Highlight color
+translation=Cor do realzado
+
+[setting.mobile-toolbar.key-code-language]
+original=Code block language
+translation=Linguaxe do bloque de código
+
+[setting.mobile-toolbar.option-plain-text]
+original=Plain text
+translation=Texto sen formato
+
+[setting.mobile-toolbar.option-more-languages]
+original=More languages
+translation=Máis linguaxes
+
+[setting.mobile-toolbar.action-add-photos]
+original=Add {{count}} photo
+translation=Engadir {{count}} foto
+
+[setting.mobile-toolbar.action-add-photos_plural]
+original=Add {{count}} photos
+translation=Engadir {{count}} fotos
+
+[setting.mobile-toolbar.action-all-photos]
+original=All photos
+translation=Todas as fotos
+
 [setting.mobile-toolbar.option-configure-toolbar]
 original=Configure mobile toolbar
 translation=Configurar a barra de ferramentas móbil
@@ -2022,9 +2190,37 @@ translation=Configurar a barra de ferramentas móbil
 original=Added options
 translation=Opcións engadidas
 
-[setting.mobile-toolbar.option-more-toolbar-options]
-original=More toolbar options
-translation=Máis opcións da barra de ferramentas
+[setting.mobile-toolbar.label-more-commands]
+original=More commands
+translation=Máis comandos
+
+[setting.mobile-toolbar.option-configure-navbar-desc]
+original=Choose the buttons along the bottom of the screen.
+translation=Escolle os botóns da parte inferior da pantalla.
+
+[setting.mobile-toolbar.label-defaults]
+original=Defaults
+translation=Valores predeterminados
+
+[setting.mobile-toolbar.option-editor-toolbar]
+original=Editor toolbar
+translation=Barra de ferramentas do editor
+
+[setting.mobile-toolbar.option-configure-toolbar-buttons-desc]
+original=Choose the buttons above the keyboard.
+translation=Escolle os botóns que aparecen enriba do teclado.
+
+[setting.mobile-toolbar.option-contextual-options]
+original=Contextual options
+translation=Opcións contextuais
+
+[setting.mobile-toolbar.option-editor-commands]
+original=Editor commands
+translation=Comandos do editor
+
+[setting.mobile-toolbar.option-pull-down-command]
+original=Quick Action
+translation=Acción rápida
 
 [setting.mobile-toolbar.option-attach]
 original=Insert attachment
@@ -2034,9 +2230,145 @@ translation=Inserir anexo
 original=Take photo
 translation=Sacar unha foto
 
-[setting.mobile-toolbar.option-attach-file]
-original=Choose file
-translation=Escoller un ficheiro
+[setting.mobile-toolbar.option-attach-menu-camera]
+original=Camera
+translation=Cámara
+
+[setting.mobile-toolbar.option-attach-menu-photos]
+original=Photos
+translation=Fotos
+
+[setting.mobile-toolbar.option-attach-menu-files]
+original=Files
+translation=Ficheiros
+
+[setting.mobile-toolbar.option-attach-menu-drawing]
+original=Drawing
+translation=Debuxo
+
+[setting.mobile-toolbar.option-attach-menu-scan]
+original=Scan
+translation=Escanear
+
+[setting.mobile-toolbar.option-attach-menu-audio]
+original=Audio
+translation=Audio
+
+[setting.mobile-toolbar.action-cancel-dictation]
+original=Cancel dictation
+translation=Cancelar o ditado
+
+[setting.mobile-toolbar.option-dictation-keep]
+original=Keep
+translation=Conservar
+
+[setting.mobile-toolbar.option-dictation-keep-both]
+original=Audio and transcription
+translation=Audio e transcrición
+
+[setting.mobile-toolbar.option-dictation-keep-text]
+original=Transcription only
+translation=Só a transcrición
+
+[setting.mobile-toolbar.option-dictation-keep-audio]
+original=Audio only
+translation=Só o audio
+
+[setting.mobile-toolbar.msg-dictation-quick-capture]
+original=Quick Capture is recording. Stop it to dictate.
+translation=A captura rápida está a gravar. Detena para ditar.
+
+[setting.mobile-toolbar.msg-dictation-permission]
+original=Obsidian needs microphone access to dictate.
+translation=Obsidian precisa acceso ao micrófono para ditar.
+
+[setting.mobile-toolbar.msg-dictation-failed]
+original=Failed to start dictation.
+translation=Non se puido iniciar o ditado.
+
+[setting.mobile-toolbar.msg-dictation-stopped]
+original=Dictation stopped.
+translation=Detívose o ditado.
+
+[setting.mobile-toolbar.label-dictating]
+original=Dictating
+translation=Ditando
+
+[setting.mobile-toolbar.option-drawing-pen]
+original=Pen
+translation=Bolígrafo
+
+[setting.mobile-toolbar.option-drawing-marker]
+original=Marker
+translation=Rotulador
+
+[setting.mobile-toolbar.option-drawing-eraser]
+original=Eraser
+translation=Goma de borrar
+
+[setting.mobile-toolbar.option-drawing-thin]
+original=Thin
+translation=Fino
+
+[setting.mobile-toolbar.option-drawing-medium]
+original=Medium
+translation=Medio
+
+[setting.mobile-toolbar.option-drawing-thick]
+original=Thick
+translation=Groso
+
+[setting.mobile-toolbar.label-drawing-color]
+original=Color
+translation=Cor
+
+[setting.mobile-toolbar.option-drawing-black]
+original=Black
+translation=Negro
+
+[setting.mobile-toolbar.action-save-scan-as-pdf]
+original=Save as PDF
+translation=Gardar como PDF
+
+[setting.mobile-toolbar.msg-drawing-save-failed]
+original=Couldn't save the drawing
+translation=Non se puido gardar o debuxo
+
+[setting.mobile-toolbar.msg-scan-save-failed]
+original=Couldn't save the scan
+translation=Non se puido gardar o escaneado
+
+[setting.mobile-toolbar.msg-scanner-unavailable]
+original=Couldn't open the scanner
+translation=Non se puido abrir o escáner
+
+[setting.mobile-toolbar.msg-discard-drawing]
+original=Discard this drawing?
+translation=Queres desbotar este debuxo?
+
+[setting.mobile-toolbar.action-discard-drawing]
+original=Discard
+translation=Desbotar
+
+[setting.mobile-toolbar.action-save-scan-as-images]
+original=Save as image
+translation=Gardar como imaxe
+
+[setting.mobile-toolbar.action-save-scan-as-images_plural]
+original=Save as images
+translation=Gardar como imaxes
+
+[setting.mobile-toolbar.action-switch-camera]
+original=Switch camera
+translation=Cambiar de cámara
+
+[setting.mobile-toolbar.label-camera-unavailable]
+original=No camera is available.
+translation=Non hai ningunha cámara dispoñible.
+
+[setting.mobile-toolbar.label-camera-denied]
+original=Allow camera access in Settings to take a photo.
+translation=Permite o acceso á cámara nos Axustes para facer unha foto.
 
 [editor.search.placeholder-find]
 original=Find...
@@ -2070,6 +2402,14 @@ translation=Substituír
 original=Replace all
 translation=Substituír todo
 
+[editor.search.label-find-mode]
+original=Find or replace
+translation=Buscar ou substituír
+
+[editor.search.label-mode-replace]
+original=Find and replace
+translation=Buscar e substituír
+
 [editor.link-suggestion.label-link-heading]
 original=to link heading
 translation=para ligar cabeceira
@@ -2101,6 +2441,10 @@ translation=Tamaño da imaxe: {{size}}px de ancho
 [editor.link-suggestion.label-new-footnote]
 original=New footnote...
 translation=Nova nota ao pé...
+
+[editor.link-suggestion.placeholder-footnote]
+original=Footnote
+translation=Nota ao pé
 
 [editor.spellcheck.no-suggestion]
 original=No suggestions...
@@ -2144,7 +2488,7 @@ translation=Sen cabeceira
 
 [editor.heading-suggestion.label-heading-level]
 original=Heading {{level}}
-translation=Título {{level}}
+translation=Cabeceira {{level}}
 
 [editor.print-modal.title]
 original=Export to PDF
@@ -2164,7 +2508,7 @@ translation=Incluír nome do ficheiro como título
 
 [editor.print-modal.setting-landscape]
 original=Landscape
-translation=Paisaxe
+translation=Orientación horizontal
 
 [editor.print-modal.setting-margin]
 original=Margin
@@ -2172,15 +2516,15 @@ translation=Marxe
 
 [editor.print-modal.setting-margin-default]
 original=Default
-translation=Predeterminado
+translation=Predeterminada
 
 [editor.print-modal.setting-margin-minimal]
 original=Minimal
-translation=Mínimo
+translation=Mínima
 
 [editor.print-modal.setting-margin-none]
 original=None
-translation=Ningún
+translation=Ningunha
 
 [editor.print-modal.setting-downscale-percent]
 original=Downscale percent
@@ -2201,6 +2545,10 @@ translation=Abrir ligazón
 [editor.link-popover.tooltip-search-tag]
 original=Search tag
 translation=Buscar etiqueta
+
+[interface.find]
+original=Find
+translation=Buscar
 
 [interface.embed-cannot-find]
 original=Cannot find:
@@ -2225,6 +2573,22 @@ translation=Expandir
 [interface.sidebar-collapse]
 original=Collapse
 translation=Contraer
+
+[interface.sidebar-expand-left]
+original=Expand left sidebar
+translation=Despregar a barra lateral esquerda
+
+[interface.sidebar-collapse-left]
+original=Collapse left sidebar
+translation=Contraer a barra lateral esquerda
+
+[interface.sidebar-expand-right]
+original=Expand right sidebar
+translation=Despregar a barra lateral dereita
+
+[interface.sidebar-collapse-right]
+original=Collapse right sidebar
+translation=Contraer a barra lateral dereita
 
 [interface.msg-fail-to-save-file]
 original=Failed to save file “{{filepath}}”. {{message}}. Make a backup of the contents of this file now to avoid losing data.
@@ -2272,7 +2636,7 @@ translation=Sen ficheiro
 
 [interface.msg-file-changed]
 original=“{{file}}” has been modified externally, merging changes automatically.
-translation=“{{file}}” foi modificado externamente; combinando os cambios automaticamente.
+translation=“{{file}}” foi modificado externamente; fusionando os cambios automaticamente.
 
 [interface.manage-vaults]
 original=Manage vaults...
@@ -2281,6 +2645,10 @@ translation=Xestionar almacéns...
 [interface.help]
 original=Help
 translation=Axuda
+
+[interface.navigation]
+original=Navigation
+translation=Navegación
 
 [interface.settings]
 original=Settings
@@ -2291,15 +2659,19 @@ original=Drag to rearrange
 translation=Arrastrar para reorganizar
 
 [interface.msg-switched-to-read]
-original=Switched default view mode to reading view.
-translation=O modo de visualización por defecto cambiou á vista de lectura.
+original=Switched default view for new tabs to Read.
+translation=A vista predeterminada das novas lapelas cambiou a «Ler».
 
 [interface.msg-switched-to-edit]
-original=Switched default view mode to editing view.
-translation=O modo de visualización por defecto cambiou á vista de edición.
+original=Switched default view for new tabs to Edit.
+translation=A vista predeterminada das novas lapelas cambiou a «Editar».
+
+[interface.msg-switched-to-source]
+original=Switched default view for new tabs to Source.
+translation=O modo fonte é agora a vista predeterminada das novas lapelas.
 
 [interface.msg-upgrade-installer]
-original=To use this feature, please re-install with latest installer available from our website.
+original=To use this feature, please reinstall using the latest installer available from our website.
 translation=Para usar esta función, por favor reinstala coa última versión do instalador dispoñible na nosa web.
 
 [interface.msg-slow-boot]
@@ -2337,6 +2709,10 @@ translation=Non foi posible copiar ao portapapeis
 [interface.prompt-filter]
 original=Filter...
 translation=Filtrar...
+
+[interface.prompt-search]
+original=Search...
+translation=Buscar...
 
 [interface.msg-codeblock-render-error]
 original=Encountered an error while rendering code block.
@@ -2391,7 +2767,7 @@ original=Enter to create
 translation=Intro para crear
 
 [interface.label-update-available]
-original=Update Available
+original=Update available
 translation=Actualización dispoñible
 
 [interface.label-debug-info]
@@ -2417,6 +2793,22 @@ translation=Xestionar
 [interface.label-new-tab]
 original=New tab
 translation=Nova lapela
+
+[interface.label-menu]
+original=Menu
+translation=Menú
+
+[interface.label-commands]
+original=Commands
+translation=Comandos
+
+[interface.label-no-menu-items]
+original=No menu items found.
+translation=Non se atoparon opcións no menú.
+
+[interface.prompt-search-menu]
+original=Search menu...
+translation=Buscar no menú...
 
 [interface.option-hide-ribbon]
 original=Hide ribbon
@@ -2476,11 +2868,11 @@ translation=Engadir ligazón externa
 
 [interface.formatting.insert-callout]
 original=Callout
-translation=Aviso
+translation=Bloque destacado
 
 [interface.formatting.insert-horizontal-rule]
 original=Horizontal rule
-translation=Regra horizontal
+translation=Liña horizontal
 
 [interface.formatting.insert-code-block]
 original=Code block
@@ -2540,7 +2932,7 @@ translation=Lista numerada
 
 [interface.formatting.set-heading]
 original=Heading {{level}}
-translation=Título {{level}}
+translation=Cabeceira {{level}}
 
 [interface.formatting.no-heading]
 original=Body
@@ -2553,6 +2945,34 @@ translation=Limpar o formato
 [interface.formatting.toggle-quote]
 original=Quote
 translation=Cita
+
+[interface.date-picker.label-calendar]
+original=Choose date
+translation=Escoller data
+
+[interface.date-picker.label-time]
+original=Choose time
+translation=Escoller hora
+
+[interface.date-picker.button-previous-month]
+original=Previous month
+translation=Mes anterior
+
+[interface.date-picker.button-next-month]
+original=Next month
+translation=Mes seguinte
+
+[interface.date-picker.button-today]
+original=Today
+translation=Hoxe
+
+[interface.date-picker.button-now]
+original=Now
+translation=Agora
+
+[interface.date-picker.button-clear]
+original=Clear
+translation=Limpar
 
 [interface.empty-state.empty]
 original=Empty
@@ -2587,7 +3007,7 @@ original=The plugin that created this tab ({{type}}) has gone away.
 translation=O complemento que creou esta lapela ({{type}}) desapareceu.
 
 [interface.release-notes.tab-title]
-original=Release Notes {{version}}
+original=Release notes {{version}}
 translation=Notas de lanzamento {{version}}
 
 [interface.release-notes.msg-missing-release-notes]
@@ -2646,9 +3066,13 @@ translation=Preme {{key}}+C para copiar a fonte
 original=Find...
 translation=Buscar...
 
-[interface.menu.replace]
-original=Replace...
-translation=Substituír...
+[interface.menu.find-in-note]
+original=Find in note
+translation=Buscar na nota
+
+[interface.menu.copy-as-markdown]
+original=Copy as Markdown
+translation=Copiar como Markdown
 
 [interface.menu.edit]
 original=Edit
@@ -2692,11 +3116,11 @@ translation=Pechar {{count}} lapelas
 
 [interface.menu.close-others]
 original=Close others
-translation=Pechar as demáis
+translation=Pechar as demais
 
 [interface.menu.close-after]
 original=Close tabs after
-translation=Pechar lapelas despois
+translation=Pechar as lapelas seguintes
 
 [interface.menu.pin]
 original=Pin
@@ -2704,7 +3128,7 @@ translation=Fixar
 
 [interface.menu.unpin]
 original=Unpin
-translation=Desafixar
+translation=Desfixar
 
 [interface.menu.unlink-tab]
 original=Unlink tab
@@ -2715,16 +3139,24 @@ original=Link with tab...
 translation=Ligar con lapela...
 
 [interface.menu.toggle-source-mode]
-original=Source mode
-translation=Modo fonte
+original=Source
+translation=Fonte
 
 [interface.menu.toggle-reading-view]
-original=Reading view
-translation=Vista de lectura
+original=Read
+translation=Ler
 
 [interface.menu.add-property]
 original=Add file property
 translation=Engadir propiedade do ficheiro
+
+[interface.menu.add-property-short]
+original=Property
+translation=Propiedade
+
+[interface.menu.move]
+original=Move
+translation=Mover
 
 [interface.menu.delete]
 original=Delete
@@ -2733,6 +3165,14 @@ translation=Eliminar
 [interface.menu.delete-file]
 original=Delete file
 translation=Eliminar ficheiro
+
+[interface.menu.make-copy]
+original=Make a copy
+translation=Facer unha copia
+
+[interface.menu.duplicate]
+original=Duplicate
+translation=Duplicar
 
 [interface.menu.create-file]
 original=Create this file
@@ -2753,6 +3193,10 @@ translation=Abrir á dereita
 [interface.menu.copy-url]
 original=Copy URL
 translation=Copiar URL
+
+[interface.menu.copy-link]
+original=Copy link
+translation=Copiar ligazón
 
 [interface.menu.copy]
 original=Copy
@@ -2788,7 +3232,7 @@ translation=dende o cartafol do almacén
 
 [interface.menu.paste-as-plain-text]
 original=Paste as plain text
-translation=Pegar como texto plano
+translation=Pegar como texto sen formato
 
 [interface.menu.lookup-selection]
 original=Look up “{{selection}}”
@@ -2800,7 +3244,7 @@ translation=Seleccionar todo
 
 [interface.menu.rename-heading]
 original=Rename this heading...
-translation=Renomear este título...
+translation=Renomear esta cabeceira...
 
 [interface.menu.rename-blockid]
 original=Rename this block ID...
@@ -2812,7 +3256,7 @@ translation=Abrir nunha nova xanela
 
 [interface.menu.move-to-new-window]
 original=Move to new window
-translation=Mover a nova xanela
+translation=Mover a unha nova xanela
 
 [interface.menu.open-in-browser]
 original=Open external link
@@ -2860,7 +3304,7 @@ translation=Abrir cartafol como almacén
 
 [interface.start-screen.option-open-folder-as-vault-description]
 original=Choose an existing folder of Markdown files.
-translation=Escolla un cartafol existente de ficheiros Markdown.
+translation=Escolle un cartafol existente de ficheiros Markdown.
 
 [interface.start-screen.option-create-vault]
 original=Create new vault
@@ -2875,8 +3319,8 @@ original=Open vault from Obsidian Sync
 translation=Abrir almacén dende Obsidian Sync
 
 [interface.start-screen.option-connect-obsidian-sync-description]
-original=Set up a synced vault with existing remote vault.
-translation=Configura un almacén sincronizo cun almacén remoto existente.
+original=Set up a synced vault with an existing remote vault.
+translation=Configura un almacén sincronizado cun almacén remoto existente.
 
 [interface.start-screen.option-new-vault-name]
 original=Vault name
@@ -2884,19 +3328,31 @@ translation=Nome do almacén
 
 [interface.start-screen.option-new-vault-name-description]
 original=Pick a name for your awesome vault.
-translation=Escolla un nome para o teu incrible almacén.
+translation=Escolle un nome para o teu incrible almacén.
 
 [interface.start-screen.option-new-vault-location]
 original=Location
 translation=Localización
 
-[interface.start-screen.option-new-vault-location-description]
-original=Pick a place to put your new vault.
-translation=Escolla un lugar para poñer o teu novo almacén.
+[interface.start-screen.option-new-vault-settings-empty]
+original=Default settings
+translation=Axustes predeterminados
 
-[interface.start-screen.label-new-vault-location-preview]
-original=Your new vault will be placed in: 
-translation=O teu novo almacén crearase en: 
+[interface.start-screen.option-new-vault-settings-copy]
+original=Settings from a vault
+translation=Axustes doutro almacén
+
+[interface.start-screen.label-new-vault-settings-empty-hint]
+original=Starts with default settings, with no plugins or themes.
+translation=O almacén comeza cos axustes predeterminados, sen complementos nin temas.
+
+[interface.start-screen.label-new-vault-settings-copy-hint]
+original=Copies settings, plugins, themes, snippets and hotkeys. Open tabs and bookmarks stay behind.
+translation=Copia os axustes, os complementos, os temas, os fragmentos e os atallos de teclado. Non se copian as lapelas abertas nin os marcadores.
+
+[interface.start-screen.msg-settings-copy-failed]
+original=Some settings could not be copied from the other vault. This vault opened with the settings that could be copied.
+translation=Non se puideron copiar todos os axustes do outro almacén. Este almacén abriuse cos axustes que se puideron copiar.
 
 [interface.start-screen.option-reveal-vault-in-explorer]
 original=Reveal vault in system explorer
@@ -2982,21 +3438,29 @@ translation=Conectar
 original=Create
 translation=Crear
 
+[interface.start-screen.button-create-vault-confirm]
+original=Create vault
+translation=Crear almacén
+
 [interface.start-screen.button-back]
 original=Back
 translation=Atrás
 
 [interface.start-screen.msg-empty-vault-name]
-original=Vault name cannot be empty.
-translation=O nome do almacén non pode estar baleiro.
+original=Enter a name for the vault.
+translation=Introduce un nome para o almacén.
 
 [interface.start-screen.msg-trailing-dot-vault-name]
 original=Vault name cannot end with a dot.
 translation=O nome do almacén non pode rematar cun punto.
 
+[interface.start-screen.msg-vault-folder-exists]
+original=A folder with this name already exists in this location.
+translation=Xa existe un cartafol con este nome nesta localización.
+
 [interface.start-screen.msg-invalid-folder]
-original=Please pick a valid folder.
-translation=Por favor, escolle un cartafol válido.
+original=Choose a folder for the vault.
+translation=Escolle un cartafol para o almacén.
 
 [interface.start-screen.msg-failed-to-create-vault]
 original=Failed to create vault.
@@ -3015,7 +3479,7 @@ original=Can't remove a currently open vault.
 translation=Non se pode eliminar o almacén actualmente aberto.
 
 [interface.start-screen.option-get-help]
-original=Get Help
+original=Get help
 translation=Obter axuda
 
 [interface.start-screen.option-user-email]
@@ -3035,11 +3499,11 @@ original=Your password...
 translation=O teu contrasinal...
 
 [interface.start-screen.button-sign-in]
-original=Sign in
+original=Log in
 translation=Iniciar sesión
 
 [interface.start-screen.button-setup]
-original=Setup
+original=Set up
 translation=Configurar
 
 [interface.start-screen.option-connect-vault-desc]
@@ -3048,11 +3512,11 @@ translation=Crea un almacén sincronizado neste dispositivo.
 
 [interface.start-screen.tooltip-own-vault]
 original=This is a remote vault owned by you.
-translation=Esta é un almacén remoto da túa propiedade.
+translation=Este é un almacén remoto da túa propiedade.
 
 [interface.start-screen.tooltip-shared-vault]
 original=This is a remote vault shared with you.
-translation=Esta é un almacén remoto compartida contigo.
+translation=Este é un almacén remoto compartido contigo.
 
 [interface.start-screen.mobile.label-start-screen]
 original=Your thoughts are yours.
@@ -3108,7 +3572,7 @@ translation=Omitir
 
 [interface.start-screen.mobile.label-vault-create]
 original=Configure your new vault.
-translation=Escolle un nome para o teu novo almacén.
+translation=Configura o teu novo almacén.
 
 [interface.start-screen.mobile.button-create]
 original=Create vault
@@ -3143,7 +3607,7 @@ original=Uses a key managed by Obsidian to protect your data in transit and on o
 translation=Usa unha chave xestionada por Obsidian para protexer os teus datos en tránsito e nos nosos servidores.
 
 [interface.start-screen.mobile.label-sync-settings]
-original=Sync Settings
+original=Sync settings
 translation=Axustes de sincronización
 
 [interface.start-screen.mobile.label-sync-settings-desc]
@@ -3155,7 +3619,7 @@ original=Start syncing
 translation=Iniciar a sincronización
 
 [interface.start-screen.mobile.label-sign-in-or-sign-up]
-original=Create an Obsidian account or sign in
+original=Create an Obsidian account or log in
 translation=Crea unha conta de Obsidian ou inicia sesión
 
 [interface.start-screen.mobile.option-sign-up]
@@ -3163,24 +3627,24 @@ original=Sign up
 translation=Rexistrarse
 
 [interface.start-screen.mobile.option-sign-in]
-original=Sign in
+original=Log in
 translation=Iniciar sesión
 
 [interface.start-screen.mobile.button-resend-email]
-original=Re-send email
+original=Resend email
 translation=Reenviar correo electrónico
 
 [interface.start-screen.mobile.label-remote-vault-options]
-original=You have existing Sync vaults
-translation=Tes almacéns de sincronización existentes
+original=You have existing remote vaults
+translation=Tes almacéns remotos existentes
 
 [interface.start-screen.mobile.label-remote-vault-options-desc]
-original=Do you want to create a new vault or connect to an existing synced vault?
-translation=Queres crear un novo almacén ou conectarte a un almacén sincronizada existente?
+original=Do you want to create a new vault or connect to an existing remote vault?
+translation=Queres crear un novo almacén ou conectarte a un almacén remoto existente?
 
 [interface.start-screen.mobile.option-remote-create]
-original=Create new Sync vault
-translation=Crear novo almacén de Sync
+original=Create new remote vault
+translation=Crear novo almacén remoto
 
 [interface.start-screen.mobile.option-remote-choose]
 original=Choose an existing vault
@@ -3228,7 +3692,7 @@ translation=Android eliminará os teus datos se desinstalas Obsidian.
 
 [interface.start-screen.mobile.label-vault-location-desc]
 original=Your new vault will be placed in {{vaultLocation}}
-translation=A túa novo almacén crearase en {{vaultLocation}}
+translation=O teu novo almacén crearase en {{vaultLocation}}
 
 [interface.start-screen.mobile.label-region-selection]
 original=Region
@@ -3239,8 +3703,8 @@ original=Choose a server region near you to make syncing faster.
 translation=Escolle unha rexión de servidor cerca de ti para que a sincronización sexa máis rápida.
 
 [interface.start-screen.mobile.label-encryption-key]
-original=Encryption key
-translation=Chave de cifrado
+original=Encryption password
+translation=Contrasinal de cifrado
 
 [interface.start-screen.mobile.label-encryption-key-help]
 original=This password cannot be changed later. If you forget your password, any remote data on Sync servers will be inaccessible forever.
@@ -3260,10 +3724,10 @@ translation=Escoller o almacén
 
 [interface.start-screen.mobile.label-remote-vault-selection-desc]
 original=Your account **{{email}}** has existing vaults you can connect to.
-translation=A túa conta **{{email}}** ten almacéns existentes ás que podes conectarte.
+translation=A túa conta **{{email}}** ten almacéns existentes aos que podes conectarte.
 
 [interface.start-screen.mobile.label-sign-in]
-original=Sign in to your Obsidian account
+original=Log in to your Obsidian account
 translation=Inicia sesión na túa conta de Obsidian
 
 [interface.start-screen.mobile.label-forgot-password]
@@ -3371,7 +3835,7 @@ original=Other syncing methods
 translation=Outros métodos de sincronización
 
 [interface.start-screen.mobile.label-sync-other-desc]
-original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced set up.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
+original=Obsidian officially supports two syncing methods: **Obsidian Sync** and **iCloud**.\nHowever, because Obsidian gives you control over your data there are other sync options you can use.\nThese options include third-party plugins and other tools which may require more advanced setup.\nTo use an alternate syncing method, **create a vault** and follow the instructions provided by the plugin or third-party sync provider.
 translation=Obsidian admite oficialmente dous métodos de sincronización: **Obsidian Sync** e **iCloud**.\nPorén, dado que Obsidian che dá control sobre os teus datos, hai outras opcións de sincronización que podes usar.\nEstas opcións inclúen complementos de terceiros e outras ferramentas que poden requirir unha configuración máis avanzada.\nPara usar un método de sincronización alternativo, **crea un almacén** e segue as instrucións proporcionadas polo complemento ou provedor de sincronización de terceiros.
 
 [interface.start-screen.mobile.label-email-entry]
@@ -3392,19 +3856,19 @@ translation=Conectar a Obsidian Sync
 
 [interface.start-screen.mobile.email-verification-desc]
 original=You should receive an email shortly to **{{email}}** with instructions to connect to Obsidian Sync.
-translation=En breve recibirás un correo electrónico en **{{email}}** con instrucions para conectarte a Obsidian Sync.
+translation=En breve recibirás un correo electrónico en **{{email}}** con instrucións para conectarte a Obsidian Sync.
 
 [interface.start-screen.mobile.icloud-missing-desc]
 original=Your iCloud vault was not detected. This could be due to any of the following reasons:
-translation=Non se detectou o teu almacén de iCloud. Isto poderia deberse a algunha das seguintes razóns:
+translation=Non se detectou o teu almacén de iCloud. Isto podería deberse a algunha das seguintes razóns:
 
 [interface.start-screen.mobile.icloud-missing-reason1]
 original=Your vault is on a different iCloud account than the one you are currently signed into on this device.
 translation=O teu almacén está nunha conta de iCloud diferente á que estás actualmente conectado neste dispositivo.
 
 [interface.start-screen.mobile.icloud-missing-reason2]
-original=Your vault is not stored on the top-level Obsidian folder of your iCloud Drive.
-translation=O teu almacén non está almacenada no cartafol Obsidian de nivel superior do teu iCloud Drive.
+original=Your vault is not stored in the top-level Obsidian folder of your iCloud Drive.
+translation=O teu almacén non está almacenado no cartafol Obsidian de nivel superior do teu iCloud Drive.
 
 [interface.start-screen.mobile.i-cloud-unsupported]
 original=iCloud not supported
@@ -3479,7 +3943,7 @@ original=Disabled
 translation=Desactivados
 
 [interface.start-screen.mobile.label-slow-community-plugins]
-original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try restricted mode.
+original=Community plugins took {{seconds}} seconds to load last time. If this vault is slow to open, try Restricted mode.
 translation=Os complementos da comunidade tardaron {{seconds}} segundos en cargar a última vez. Se este almacén tarda en abrirse, proba o modo restrinxido.
 
 [interface.start-screen.mobile.label-open-incomplete]
@@ -3487,7 +3951,7 @@ original=This vault didn't finish opening last time.
 translation=Este almacén non rematou de abrirse a última vez.
 
 [interface.start-screen.mobile.label-open-incomplete-try-restricted]
-original=This vault didn't finish opening last time. If it keeps happening, try restricted mode.
+original=This vault didn't finish opening last time. If it keeps happening, try Restricted mode.
 translation=Este almacén non rematou de abrirse a última vez. Se segue a ocorrer, proba o modo restrinxido.
 
 [interface.start-screen.mobile.button-open-vault]
@@ -3495,8 +3959,24 @@ original=Open vault
 translation=Abrir almacén
 
 [interface.start-screen.mobile.button-open-vault-restricted]
-original=Open vault in restricted mode
+original=Open vault in Restricted mode
 translation=Abrir almacén en modo restrinxido
+
+[interface.start-screen.mobile.label-pending-action]
+original=Pending action
+translation=Acción pendente
+
+[interface.start-screen.mobile.label-pending-action-for-vault]
+original=Pending action for {{vault}}
+translation=Acción pendente para {{vault}}
+
+[interface.start-screen.mobile.button-discard-action]
+original=Discard action
+translation=Desbotar a acción
+
+[interface.start-screen.mobile.msg-link-vault-not-found]
+original=This link is for a vault named “{{vault}}”, which isn't on this device.
+translation=Esta ligazón apunta a un almacén chamado «{{vault}}» que non está neste dispositivo.
 
 [interface.start-screen.mobile.menu-opt-rename-vault]
 original=Rename vault...
@@ -3590,14 +4070,6 @@ translation=Inserir ligazóns aquí
 original=Move into “{{folder}}”
 translation=Mover ó cartafol "{{folder}}"
 
-[interface.drag-and-drop.star-this-file]
-original=Star this file
-translation=Destacar este ficheiro
-
-[interface.drag-and-drop.star-these-files]
-original=Star these files
-translation=Destacar estes ficheiros
-
 [interface.drag-and-drop.open-in-this-tab]
 original=Open in this tab
 translation=Abrir nesta lapela
@@ -3635,7 +4107,7 @@ original=Reload app
 translation=Recargar a aplicación
 
 [interface.start-up.button-reload-app-in-safe-mode]
-original=Reload app in Restricted Mode
+original=Reload app in Restricted mode
 translation=Recargar a aplicación en modo restrinxido
 
 [interface.start-up.button-open-another-vault]
@@ -3647,8 +4119,8 @@ original=Loading plugins...
 translation=Cargando complementos...
 
 [interface.start-up.msg-plugin-hang]
-original=Plugin “{{plugin}}” is taking long to load. 
-translation=O complemento “{{plugin}}” está tardando moito en cargar.
+original=Plugin “{{plugin}}” is taking a long time to load. 
+translation=O complemento “{{plugin}}” está tardando moito en cargar. 
 
 [interface.start-up.loading-vault]
 original=Loading vault...
@@ -3670,9 +4142,29 @@ translation=Cargando a caché...
 original=Loading workspace...
 translation=Cargando o espazo de traballo...
 
+[interface.mobile.new-menu.title]
+original=New
+translation=Crear
+
+[interface.mobile.new-menu.note]
+original=Note
+translation=Nota
+
+[interface.mobile.new-menu.base]
+original=Base
+translation=Base
+
+[interface.mobile.new-menu.canvas]
+original=Canvas
+translation=Lenzo
+
+[interface.mobile.new-menu.capture]
+original=Capture
+translation=Capturar
+
 [interface.mobile.action-import]
 original=Import into vault
-translation=Importar o almacén
+translation=Importar ao almacén
 
 [interface.mobile.action-insert-text-desc]
 original=Add text to file:
@@ -3699,7 +4191,7 @@ original=Importing...
 translation=Importando...
 
 [interface.mobile.msg-import-success]
-original=Import success
+original=Import successful
 translation=Importación correcta
 
 [interface.mobile.msg-failed-to-import-file]
@@ -3870,13 +4362,13 @@ translation=Abrir un ficheiro de fóra do almacén...
 original=Manage vaults
 translation=Xestionar almacéns
 
-[commands.search-current-file]
-original=Search current file
-translation=Buscar no ficheiro actual
+[commands.find-in-view]
+original=Find in view
+translation=Buscar na vista
 
 [commands.search-replace-current-file]
-original=Search & replace in current file
-translation=Buscar e substituír no ficheiro actual
+original=Find and replace in note
+translation=Buscar e substituír na nota
 
 [commands.add-property]
 original=Add file property
@@ -3911,8 +4403,8 @@ original=Toggle editing/reading view
 translation=Alternar entre vista de edición/lectura
 
 [commands.toggle-source-mode]
-original=Toggle Live Preview/Source mode
-translation=Alternar entre vista previa en directo/modo fonte
+original=Toggle source mode
+translation=Alternar o modo fonte
 
 [commands.delete-current-file]
 original=Delete current file
@@ -3928,7 +4420,7 @@ translation=Nova xanela
 
 [commands.show-trash]
 original=Show trash
-translation=Mostrar a papeleira
+translation=Mostrar o lixo
 
 [commands.close-all-tabs]
 original=Close all tabs
@@ -3940,11 +4432,11 @@ translation=Pechar a lapela actual
 
 [commands.close-others-in-tab-group]
 original=Close others in tab group
-translation=Pechar as demáis no grupo de lapelas
+translation=Pechar as demais no grupo de lapelas
 
 [commands.close-other-tabs]
 original=Close all other tabs
-translation=Pechar todas as demáis lapelas
+translation=Pechar todas as demais lapelas
 
 [commands.close-tab-group]
 original=Close this tab group
@@ -3963,8 +4455,8 @@ original=Toggle right sidebar
 translation=Activar/desactivar a barra lateral dereita
 
 [commands.toggle-default-new-tab-mode]
-original=Toggle default mode for new tabs
-translation=Alternar o modo por defecto para novas lapelas
+original=Toggle default view for new tabs
+translation=Alternar a vista predeterminada para novas lapelas
 
 [commands.add-cursor-above]
 original=Add cursor above
@@ -3980,7 +4472,7 @@ translation=Enfocar na última nota
 
 [commands.toggle-fold-properties]
 original=Toggle fold properties in current file
-translation=Activar/desactivar as propiedades de pregado no ficheiro actual
+translation=Pregar/despregar as propiedades do ficheiro actual
 
 [commands.toggle-fold]
 original=Toggle fold on the current line
@@ -3988,11 +4480,11 @@ translation=Activar/desactivar o pregado na liña actual
 
 [commands.fold-all]
 original=Fold all headings and lists
-translation=Pregar todos os títulos e listas
+translation=Pregar todas as cabeceiras e listas
 
 [commands.unfold-all]
 original=Unfold all headings and lists
-translation=Despregar todos os títulos e listas
+translation=Despregar todas as cabeceiras e listas
 
 [commands.fold-more]
 original=Fold more
@@ -4012,11 +4504,11 @@ translation=Mover liña abaixo
 
 [commands.remove-heading]
 original=Remove heading
-translation=Eliminar título
+translation=Eliminar cabeceira
 
 [commands.toggle-heading]
 original=Set as heading {{level}}
-translation=Establecer como título {{level}}
+translation=Establecer como cabeceira {{level}}
 
 [commands.toggle-bold]
 original=Toggle bold
@@ -4056,7 +4548,7 @@ translation=Eliminar parágrafo
 
 [commands.toggle-checklist]
 original=Toggle checkbox status
-translation=Toggle checklist status
+translation=Alternar o estado da caixa de verificación
 
 [commands.cycle-list-checklist]
 original=Cycle bullet/checkbox
@@ -4064,7 +4556,7 @@ translation=Alternar viñeta/caixa de verificación
 
 [commands.insert-callout]
 original=Insert callout
-translation=Inserir aviso
+translation=Inserir bloque destacado
 
 [commands.insert-code-block]
 original=Insert code block
@@ -4076,7 +4568,7 @@ translation=Inserir bloque matemático
 
 [commands.insert-horizontal-rule]
 original=Insert horizontal rule
-translation=Inserir regra horizontal
+translation=Inserir liña horizontal
 
 [commands.insert-table]
 original=Insert table
@@ -4220,11 +4712,11 @@ translation=Seguro que desexas eliminar "{{filename}}"?
 
 [dialogue.label-move-to-system-trash]
 original=It will be moved to your system trash.
-translation=Moverase á papeleira do sistema.
+translation=Moverase ao lixo do sistema.
 
 [dialogue.label-move-to-vault-trash]
 original=It will be moved to your Obsidian trash, which is located in the “.trash” hidden folder in your vault.
-translation=Moverase ao teu lixo de Obsidian, que está na cartafol oculta ".trash" do teu almacén.
+translation=Moverase ao teu lixo de Obsidian, que está no cartafol oculto ".trash" do teu almacén.
 
 [dialogue.label-permanent-delete]
 original=The file will be permanently deleted.
@@ -4240,7 +4732,7 @@ translation=Este cartafol non está baleiro.
 
 [dialogue.label-delete-folder-warning]
 original=If you continue, all files inside this folder will be deleted.
-translation=Se contínuas, todos os ficheiros dentro deste cartafol serán eliminados.
+translation=Se continúas, todos os ficheiros dentro deste cartafol serán eliminados.
 
 [dialogue.label-delete-folder]
 original=Delete folder
@@ -4396,7 +4888,7 @@ translation=O ficheiro renomeouse correctamente.
 
 [dialogue.msg-merge-failed]
 original=Failed to merge notes: {{message}}
-translation=Erro ao combinar as notas: {{message}}
+translation=Erro ao fusionar as notas: {{message}}
 
 [dialogue.msg-file-or-folder-not-found]
 original=The file or folder “{{path}}” does not exist.
@@ -4408,7 +4900,7 @@ translation=Obsidian non pode abrir ficheiros «.{{extension}}».
 
 [dialogue.msg-heading-empty]
 original=Heading cannot be empty
-translation=O encabezado non pode estar baleiro
+translation=A cabeceira non pode estar baleira
 
 [dialogue.msg-heading-not-found]
 original=Heading “{{heading}}” not found in file.
@@ -4424,7 +4916,7 @@ translation=O ID de bloque só pode conter caracteres alfanuméricos ou guión
 
 [dialogue.label-rename-heading]
 original=Rename heading
-translation=Renomear título
+translation=Renomear cabeceira
 
 [dialogue.label-rename-blockid]
 original=Rename block ID
@@ -4452,7 +4944,7 @@ translation=Galería
 
 [menu-items.new-file]
 original=New Note
-translation=Create Note
+translation=Nova nota
 
 [menu-items.new-file-to-the-right]
 original=New Note to the Right
@@ -4486,17 +4978,13 @@ translation=Pechar lapela
 original=Close Window
 translation=Pechar xanela
 
-[menu-items.find]
-original=Find
-translation=Buscar
-
 [menu-items.replace]
 original=Replace
 translation=Substituír
 
 [menu-items.insert-callout]
 original=Callout
-translation=Aviso
+translation=Bloque destacado
 
 [menu-items.insert-markdown-link]
 original=Markdown Link
@@ -4508,7 +4996,7 @@ translation=Ligazón
 
 [menu-items.set-heading]
 original=Heading {{level}}
-translation=Encabezado {{level}}
+translation=Cabeceira {{level}}
 
 [menu-items.no-heading]
 original=Body
@@ -4542,13 +5030,13 @@ translation=Táboa
 original=Footnote
 translation=Nota ao pé
 
-[menu-items.inline-title]
-original=Inline title
-translation=Título en liña
+[menu-items.properties]
+original=Properties
+translation=Propiedades
 
-[menu-items.line-numbers]
-original=Line numbers
-translation=Números de liña
+[menu-items.backlinks]
+original=Backlinks
+translation=Ligazóns entrantes
 
 [menu-items.toggle-bullet-list]
 original=Bullet List
@@ -4615,12 +5103,12 @@ original=Fold Less
 translation=Pregar menos
 
 [menu-items.source-mode]
-original=Source Mode
-translation=Modo fonte
+original=Source
+translation=Fonte
 
 [menu-items.reading-view]
-original=Reading View
-translation=Vista de lectura
+original=Read
+translation=Ler
 
 [menu-items.show-debug-info]
 original=Show Debug Info
@@ -4632,7 +5120,7 @@ translation=Abrir o almacén de probas
 
 [menu-items.move-to-new-window]
 original=Move To New Window
-translation=Mover a nova xanela
+translation=Mover a unha nova xanela
 
 [menu-items.navigate-back]
 original=Navigate Back
@@ -4723,16 +5211,16 @@ original=New folder
 translation=Novo cartafol
 
 [plugins.file-explorer.action-change-sort]
-original=Change sort order
-translation=Cambiar a orde de clasificación
+original=Sort
+translation=Ordenar
 
 [plugins.file-explorer.action-reveal-file]
-original=Reveal file in navigation
-translation=Mostrar ficheiro no navegador
+original=Reveal file in file explorer
+translation=Mostrar ficheiro no explorador de ficheiros
 
 [plugins.file-explorer.action-reveal-active-file]
-original=Reveal current file in navigation
-translation=Mostrar o ficheiro actual no navegador
+original=Reveal current file in file explorer
+translation=Mostrar o ficheiro actual no explorador de ficheiros
 
 [plugins.file-explorer.command-make-a-copy]
 original=Make a copy of the current file
@@ -4772,7 +5260,7 @@ translation=Escribe un cartafol
 
 [plugins.file-explorer.label-no-folders]
 original=No existing folders found.
-translation=Non se atoparon cartafois existentes.
+translation=Non se atoparon cartafoles existentes.
 
 [plugins.file-explorer.instruction-create]
 original=to create
@@ -4788,19 +5276,19 @@ translation=Nome de ficheiro (Z a A)
 
 [plugins.file-explorer.label-sort-new-to-old]
 original=Modified time (new to old)
-translation=Data de modificación (novo a vello)
+translation=Data de modificación (novo a antigo)
 
 [plugins.file-explorer.label-sort-old-to-new]
 original=Modified time (old to new)
-translation=Data de modificación (vello a novo)
+translation=Data de modificación (antigo a novo)
 
 [plugins.file-explorer.label-sort-created-old-to-new]
 original=Created time (old to new)
-translation=Hora de creación (antigo a novo)
+translation=Data de creación (antigo a novo)
 
 [plugins.file-explorer.label-sort-created-new-to-old]
 original=Created time (new to old)
-translation=Hora de creación (novo a antigo)
+translation=Data de creación (novo a antigo)
 
 [plugins.file-explorer.menu-opt-new-note]
 original=New note
@@ -4818,21 +5306,13 @@ translation=Renomear...
 original=Delete
 translation=Eliminar
 
-[plugins.file-explorer.menu-opt-make-copy]
-original=Make a copy
-translation=Facer unha copia
-
-[plugins.file-explorer.menu-opt-make-copy-mac]
-original=Duplicate
-translation=Duplicar
-
 [plugins.file-explorer.msg-invalid-characters]
 original=File name cannot contain any of these characters: 
-translation=O nome do ficheiro non pode conter ningún dos seguintes caracteres:
+translation=O nome do ficheiro non pode conter ningún dos seguintes caracteres: 
 
 [plugins.file-explorer.msg-unsafe-characters]
 original=Links will not work with file names containing any of these characters: 
-translation=As ligazóns non funcionarán con nomes de ficheiro que conteñan algures destes caracteres: 
+translation=As ligazóns non funcionarán con nomes de ficheiro que conteñan algún destes caracteres: 
 
 [plugins.file-explorer.msg-file-already-exists]
 original=There's already a file with the same name
@@ -4848,11 +5328,11 @@ translation=O nome do ficheiro non debe comezar cun punto.
 
 [plugins.file-explorer.tooltip-modified-time]
 original=Last modified at {{time}}
-translation=Última modificación ás {{time}}
+translation=Última modificación: {{time}}
 
 [plugins.file-explorer.tooltip-created-time]
 original=Created at {{time}}
-translation=Creado ás {{time}}
+translation=Creado: {{time}}
 
 [plugins.file-explorer.label-untitled-file]
 original=Untitled
@@ -4864,7 +5344,7 @@ translation=Sen título
 
 [plugins.file-explorer.msg-set-attachment-folder]
 original=Attachments will be saved to “{{path}}” from now on.
-translation=Os anexos salvaranse en "{{path}}" dende agora.
+translation=Os anexos gardaranse en "{{path}}" dende agora.
 
 [plugins.search.name]
 original=Search
@@ -4888,7 +5368,7 @@ translation=Distinguir maiúsculas e minúsculas
 
 [plugins.search.label-explain-search-term]
 original=Explain search terms
-translation=Explicar termo de busca
+translation=Explicar os termos de busca
 
 [plugins.search.label-more-context]
 original=Show more context
@@ -4905,10 +5385,6 @@ translation={{count}} resultados
 [plugins.search.label-toggle-search-settings]
 original=Search settings
 translation=Axustes de busca
-
-[plugins.search.prompt-start-search]
-original=Search...
-translation=Buscar...
 
 [plugins.search.label-match-text]
 original=Matches text: 
@@ -4952,7 +5428,7 @@ translation=Coincidir con todo:
 
 [plugins.search.label-match-any]
 original=Match any of: 
-translation=Coincidir con algure: 
+translation=Coincidir con calquera de: 
 
 [plugins.search.label-excluding]
 original=Excluding: 
@@ -5047,7 +5523,7 @@ original=Link style
 translation=Estilo de ligazón
 
 [plugins.search.option-link-style-description]
-original=Optionally turn each file result in to a link.
+original=Optionally turn each file result into a link.
 translation=Opcionalmente converte cada resultado de ficheiro nunha ligazón.
 
 [plugins.search.option-choice-link-style-none]
@@ -5060,7 +5536,7 @@ translation=Wikilink
 
 [plugins.search.option-choice-link-style-markdown-link]
 original=Markdown link
-translation=ligazón Markdown
+translation=Ligazón Markdown
 
 [plugins.search.option-list-prefix]
 original=List prefix
@@ -5132,7 +5608,7 @@ translation=buscar palabras clave na mesma liña
 
 [plugins.search.label-section-option-description]
 original=search keywords under same heading
-translation=buscar palabras clave baixo o mesmo título
+translation=buscar palabras clave baixo a mesma cabeceira
 
 [plugins.search.label-property-option-description]
 original=match property
@@ -5162,6 +5638,10 @@ translation=Selector
 original=Open quick switcher
 translation=Abrir o selector rápido
 
+[plugins.quick-switcher.action-search-current-file-menu]
+original=Search current file menu
+translation=Buscar no menú do ficheiro actual
+
 [plugins.quick-switcher.instruction-open-in-new-tab]
 original=to open in new tab
 translation=para abrir nunha nova lapela
@@ -5173,6 +5653,22 @@ translation=para abrir á dereita
 [plugins.quick-switcher.instruction-create]
 original=to create
 translation=para crear
+
+[plugins.quick-switcher.label-search-file-menu]
+original=Search file menu
+translation=Buscar no menú do ficheiro
+
+[plugins.quick-switcher.button-files]
+original=Files
+translation=Ficheiros
+
+[plugins.quick-switcher.instruction-search-menu]
+original=to search menu
+translation=para buscar no menú
+
+[plugins.quick-switcher.label-back-to-files]
+original=Back to file results from {{filename}}
+translation=Volver aos resultados da busca de ficheiros desde {{filename}}
 
 [plugins.quick-switcher.label-no-note-create-new]
 original=No notes found. Enter to create a new one.
@@ -5216,11 +5712,11 @@ translation=Mostra tódolos ficheiros incluídos os que Obsidian non pode abrir.
 
 [plugins.graph-view.name]
 original=Graph view
-translation=Vista de gráfico
+translation=Vista de grafo
 
 [plugins.graph-view.local-name]
 original=Local graph
-translation=Gráfico local
+translation=Grafo local
 
 [plugins.graph-view.desc]
 original=Visualize the relationships between your notes.
@@ -5240,7 +5736,7 @@ translation=Copiar captura de pantalla
 
 [plugins.graph-view.tab-title]
 original=Graph of {{displayText}}
-translation=Gráfico de {{displayText}}
+translation=Grafo de {{displayText}}
 
 [plugins.graph-view.label-filters]
 original=Filters
@@ -5268,7 +5764,7 @@ translation=Amosa as ligazóns entre veciños
 
 [plugins.graph-view.option-forelinks]
 original=Outgoing links
-translation=Ligazóns de saída
+translation=Ligazóns saíntes
 
 [plugins.graph-view.option-forelinks-description]
 original=Show links to other files
@@ -5276,7 +5772,7 @@ translation=Mostrar ligazóns a outros ficheiros
 
 [plugins.graph-view.option-backlinks]
 original=Incoming links
-translation=Ligazóns de entrada
+translation=Ligazóns entrantes
 
 [plugins.graph-view.option-backlinks-description]
 original=Show links from other files
@@ -5336,7 +5832,7 @@ translation=Tamaño do nodo
 
 [plugins.graph-view.option-link-thickness]
 original=Link thickness
-translation=Grosor do enlace
+translation=Grosor da ligazón
 
 [plugins.graph-view.label-forces]
 original=Forces
@@ -5352,7 +5848,7 @@ translation=Forza de ligazón
 
 [plugins.graph-view.option-link-distance]
 original=Link distance
-translation=Distancia de enlace
+translation=Distancia de ligazón
 
 [plugins.graph-view.option-repel-force]
 original=Repel force
@@ -5400,31 +5896,27 @@ translation=Animar
 
 [plugins.backlinks.name]
 original=Backlinks
-translation=Ligazóns cara atrás
+translation=Ligazóns entrantes
 
 [plugins.backlinks.desc]
 original=Show links from other files to the current file. Backlinks can be shown in a separate view or at the bottom of the note.
-translation=Amosa as ligazóns desde outros ficheiros ao ficheiro actual. As ligazóns cara atrás pódense amosar nunha lapela separada ou inseridos no documento.
+translation=Amosa as ligazóns desde outros ficheiros ao ficheiro actual. As ligazóns entrantes pódense amosar nunha vista separada ou na parte inferior da nota.
 
 [plugins.backlinks.action-open]
 original=Open backlinks
-translation=Abrir ligazóns cara atrás
+translation=Abrir ligazóns entrantes
 
 [plugins.backlinks.action-show]
 original=Show backlinks
-translation=Mostrar ligazóns cara atrás
+translation=Mostrar ligazóns entrantes
 
 [plugins.backlinks.action-open-for-current]
 original=Open backlinks for the current note
-translation=Mostrar ligazóns cara atrás para a nota actual
+translation=Abrir as ligazóns entrantes da nota actual
 
 [plugins.backlinks.action-toggle-backlinks-in-document]
 original=Toggle backlinks in document
-translation=Alternar ligazóns cara atrás no documento
-
-[plugins.backlinks.menu-opt-backlinks-in-document]
-original=Backlinks in document
-translation=Ligazóns cara atrás no documento
+translation=Alternar ligazóns entrantes no documento
 
 [plugins.backlinks.label-linked-mentions]
 original=Linked mentions
@@ -5432,7 +5924,7 @@ translation=Mencións enlazadas
 
 [plugins.backlinks.label-no-backlinks]
 original=No backlinks found.
-translation=Non se atoparon ligazóns cara atrás.
+translation=Non se atoparon ligazóns entrantes.
 
 [plugins.backlinks.label-unlinked-mentions]
 original=Unlinked mentions
@@ -5444,11 +5936,11 @@ translation=Mostrar filtro de busca
 
 [plugins.backlinks.label-link-button-text]
 original=Link
-translation=Ligazón
+translation=Ligar
 
 [plugins.backlinks.tab-title]
 original=Backlinks for {{displayText}}
-translation=Ligazóns cara atrás para {{displayText}}
+translation=Ligazóns entrantes para {{displayText}}
 
 [plugins.backlinks.label-no-unlinked-mentions]
 original=No unlinked mentions found.
@@ -5460,11 +5952,11 @@ translation=...
 
 [plugins.backlinks.option-backlink-in-document]
 original=Show backlinks at the bottom of notes
-translation=Mostrar ligazóns cara atrás baixo as notas
+translation=Mostrar ligazóns entrantes baixo as notas
 
-[plugins.backlinks.option-backlink-in-document-desc]
-original=Make backlinks visible in new tabs by default.
-translation=Amosa as ligazóns cara atrás no documento de forma predeterminada ao abrir novas lapelas.
+[plugins.backlinks.option-backlink-in-document-all-tabs-desc]
+original=Changing this setting shows or hides backlinks in all open note tabs and sets the default for new tabs.
+translation=Ao cambiar este axuste, móstranse ou ocúltanse as ligazóns entrantes en todas as lapelas de notas abertas e establécese o valor predeterminado para as novas lapelas.
 
 [plugins.outgoing-links.name]
 original=Outgoing links
@@ -5548,15 +6040,111 @@ translation=Frecuencia (de menor a maior)
 
 [plugins.tag-pane.action-show-nested-tags]
 original=Show nested tags
-translation=Mostrar etiquetas anidadas
+translation=Mostrar etiquetas aniñadas
 
-[plugins.tag-pane.action-collapse-all]
-original=Collapse all
-translation=Contraer todo
+[plugins.tag-pane.label-merge-tags]
+original=Merge tags
+translation=Fusionar etiquetas
 
-[plugins.tag-pane.action-expand-all]
-original=Expand all
-translation=Expandir todo
+[plugins.tag-pane.msg-merge-existing]
+original={{newTag}} already exists. {{oldTag}} will be merged into it.
+translation={{newTag}} xa existe. A etiqueta {{oldTag}} fusionarase con ela.
+
+[plugins.tag-pane.msg-merge-nested]
+original=These nested tags will also be merged:
+translation=Tamén se fusionarán estas etiquetas aniñadas:
+
+[plugins.tag-pane.msg-merge-nested-only]
+original=These nested tags already exist and will be merged:
+translation=Estas etiquetas aniñadas xa existen e fusionaranse:
+
+[plugins.tag-pane.label-and-more]
+original=and {{count}} more
+translation=e {{count}} máis
+
+[plugins.tag-pane.msg-notes-will-change]
+original={{count}} note will change.
+translation=Modificarase {{count}} nota.
+
+[plugins.tag-pane.msg-notes-will-change_plural]
+original={{count}} notes will change.
+translation=Modificaranse {{count}} notas.
+
+[plugins.tag-pane.button-merge]
+original=Merge
+translation=Fusionar
+
+[plugins.tag-pane.msg-renaming]
+original=Renaming tags... {{done}}/{{total}}
+translation=Renomeando etiquetas… {{done}}/{{total}}
+
+[plugins.tag-pane.msg-renamed-in-notes]
+original=Renamed in {{count}} note
+translation=Renomeouse en {{count}} nota
+
+[plugins.tag-pane.msg-renamed-in-notes_plural]
+original=Renamed in {{count}} notes
+translation=Renomeouse en {{count}} notas
+
+[plugins.tag-pane.msg-merged-in-notes]
+original=Merged in {{count}} note
+translation=Fusionouse en {{count}} nota
+
+[plugins.tag-pane.msg-merged-in-notes_plural]
+original=Merged in {{count}} notes
+translation=Fusionouse en {{count}} notas
+
+[plugins.tag-pane.label-nested-tags]
+original={{count}} nested tag
+translation={{count}} etiqueta aniñada
+
+[plugins.tag-pane.label-nested-tags_plural]
+original={{count}} nested tags
+translation={{count}} etiquetas aniñadas
+
+[plugins.tag-pane.msg-rename-failed]
+original=Failed to rename tag: {{message}}
+translation=Non se puido renomear a etiqueta: {{message}}
+
+[plugins.tag-pane.msg-notes-not-changed]
+original=Couldn't change {{count}} note:
+translation=Non se puido modificar {{count}} nota:
+
+[plugins.tag-pane.msg-notes-not-changed_plural]
+original=Couldn't change {{count}} notes:
+translation=Non se puideron modificar {{count}} notas:
+
+[plugins.tag-pane.msg-rename-into-subtree]
+original=A tag can't be moved inside itself.
+translation=Non se pode mover unha etiqueta dentro de si mesma.
+
+[plugins.tag-pane.action-move-to]
+original=Move to...
+translation=Mover a…
+
+[plugins.tag-pane.prompt-type-tag]
+original=Type a tag to move into
+translation=Escribe a etiqueta de destino
+
+[plugins.tag-pane.instruction-move-to-new]
+original=to move into a new tag
+translation=para mover a unha etiqueta nova
+
+[plugins.tag-pane.label-top-level]
+original=Top level
+translation=Nivel superior
+
+[plugins.tag-pane.label-no-tags-to-move-to]
+original=No matching tags.
+translation=Non hai etiquetas que coincidan.
+
+[plugins.tag-pane.label-drag-move-into]
+original=Move into {{tag}}
+translation=Mover dentro de {{tag}}
+
+[plugins.tag-pane.label-drag-move-to-top-level]
+original=Move to the top level
+translation=Mover ao nivel superior
 
 [plugins.footnotes-pane.name]
 original=Footnotes view
@@ -5648,11 +6236,11 @@ translation=Frecuencia (de menor a maior)
 
 [plugins.properties.msg-merge-properties-warning]
 original=Merge property “{{oldKey}}” with “{{newKey}}”?
-translation=Combinar propiedade “{{oldKey}}” con “{{newKey}}”?
+translation=Fusionar a propiedade “{{oldKey}}” con “{{newKey}}”?
 
 [plugins.properties.msg-merge-properties-warning-desc]
 original=In case of conflicts, the values will be merged or the value from “{{oldKey}}” will be used.
-translation=En caso de conflitos, os valores combinaránse ou usarase o valor de “{{oldKey}}”.
+translation=En caso de conflitos, os valores fusionaranse ou usarase o valor de “{{oldKey}}”.
 
 [plugins.properties.action-collapse-all]
 original=Collapse all
@@ -5670,13 +6258,17 @@ translation=Abrir propiedades do ficheiro
 original=Open daily note
 translation=Abrir nota diaria
 
+[plugins.properties.action-reveal-property]
+original=Reveal in property list
+translation=Amosar na lista de propiedades
+
 [plugins.page-preview.name]
 original=Page preview
 translation=Vista previa da páxina
 
 [plugins.page-preview.desc]
-original=Hover an internal link to preview its content. In editor mode, press Ctrl/Cmd while hovering.
-translation=Mantente enriba dunha ligazón interna para previsualizar o seu contido. No modo de edicion, presiona Ctrl/Cmd namentres.
+original=Hover an internal link to preview its content. In editing view, press Ctrl/Cmd while hovering.
+translation=Pasa o rato sobre unha ligazón interna para previsualizar o seu contido. No modo de edición, preme Ctrl/Cmd ao pasar o rato.
 
 [plugins.page-preview.label-empty-attachment]
 original=“{{linktext}}” could not be found.
@@ -5691,16 +6283,16 @@ original=Footnote {{id}} not found. Click to create.
 translation=Nota ao pé {{id}} non atopada. Fai clic para crear.
 
 [plugins.page-preview.label-source-editor]
-original=Editing view
-translation=Vista de edición
+original=Edit and Source
+translation=Editar e Fonte
 
 [plugins.page-preview.label-source-preview]
-original=Reading view
-translation=Vista de lectura
+original=Read
+translation=Ler
 
 [plugins.page-preview.label-source-search]
 original=Search, Backlinks, and Outgoing links
-translation=Busca, ligazóns cara atrás e ligazóns saíntes
+translation=Busca, ligazóns entrantes e ligazóns saíntes
 
 [plugins.page-preview.label-source-tab-header]
 original=Tab header
@@ -5716,15 +6308,11 @@ translation=Marcadores
 
 [plugins.bookmarks.desc]
 original=Save shortcuts to files, searches, headings, and graphs.
-translation=Salva atallos a ficheiros, buscas, encabezados e grafos.
+translation=Garda atallos a ficheiros, buscas, cabeceiras e grafos.
 
 [plugins.bookmarks.action-show]
 original=Show bookmarks
 translation=Mostrar marcadores
-
-[plugins.bookmarks.action-collapse-all]
-original=Collapse all
-translation=Contraer todo
 
 [plugins.bookmarks.action-new-bookmark]
 original=Bookmark the active tab...
@@ -5736,7 +6324,7 @@ translation=Novo grupo
 
 [plugins.bookmarks.action-bookmark]
 original=Bookmark...
-translation=Marcador...
+translation=Marcar...
 
 [plugins.bookmarks.action-add-bookmark]
 original=Add bookmark
@@ -5760,7 +6348,7 @@ translation=Marcar busca actual...
 
 [plugins.bookmarks.action-remove-bookmark]
 original=Remove bookmark for the current file
-translation=Eliminar marcador ó ficheiro actual
+translation=Eliminar o marcador do ficheiro actual
 
 [plugins.bookmarks.action-bookmark-tab-group]
 original=Bookmark {{count}} tab...
@@ -5811,7 +6399,7 @@ original=Untitled group
 translation=Grupo sen título
 
 [plugins.bookmarks.label-untitled-graph]
-original=Untitled Graph
+original=Untitled graph
 translation=Grafo sen título
 
 [plugins.bookmarks.menu-opt-edit]
@@ -6006,6 +6594,22 @@ translation=Selecciona un comando...
 original=Pinned commands
 translation=Comandos fixados
 
+[plugins.command-palette.label-pin-command]
+original=Pin command
+translation=Fixar comando
+
+[plugins.command-palette.label-unpin-command]
+original=Unpin command
+translation=Desfixar comando
+
+[plugins.command-palette.action-go-to-hotkeys]
+original=Go to hotkeys
+translation=Ir aos atallos de teclado
+
+[plugins.command-palette.label-back-to-commands]
+original=Back to command results from {{command}}
+translation=Volver aos resultados de comandos desde {{command}}
+
 [plugins.markdown-format-importer.name]
 original=Format converter
 translation=Conversor de formato
@@ -6020,7 +6624,7 @@ translation=Migrar etiquetas, alias e clases CSS dos metadatos iniciais ao forma
 
 [plugins.markdown-format-importer.msg-all-files-warning]
 original=Warning: the converter will convert all the files in your vault, not just the current file.
-translation=Aviso: o conversor convertirá todos os ficheiros do almacén, non só o actual. Recoméndase facer unha copia de seguridade primeiro.
+translation=Aviso: o conversor converterá todos os ficheiros do almacén, non só o actual.
 
 [plugins.markdown-format-importer.msg-override-files-warning]
 original=Your files will be overwritten. Back up all your files before attempting conversion.
@@ -6080,7 +6684,7 @@ translation=Hoxe
 
 [plugins.daily-notes.action-open]
 original=Open today's daily note
-translation=Open today's note
+translation=Abrir a nota diaria de hoxe
 
 [plugins.daily-notes.action-open-previous]
 original=Open previous daily note
@@ -6123,8 +6727,8 @@ original=Date format
 translation=Formato de data
 
 [plugins.daily-notes.option-date-format-desc]
-original=Choose how daily note are named in your vault.
-translation=Escolle como se nomean as notas diarias no teu vault.
+original=Choose how daily notes are named in your vault.
+translation=Escolle como se nomean as notas diarias no teu almacén.
 
 [plugins.daily-notes.option-custom-date-format]
 original=Custom format
@@ -6152,7 +6756,7 @@ translation=referencia de formato
 
 [plugins.daily-notes.label-syntax-live-preview]
 original=Your current syntax looks like this: 
-translation=A túa sintaxe actual ten este aspecto:
+translation=A túa sintaxe actual ten este aspecto: 
 
 [plugins.daily-notes.option-new-file-location]
 original=New file location
@@ -6336,7 +6940,7 @@ translation=Abrir na aplicación predeterminada
 
 [plugins.open-with-default-app.desc]
 original=Add a button to open the current file in its default app.
-translation=Add button to open current file in the default app.
+translation=Engade un botón para abrir o ficheiro actual na súa aplicación predeterminada.
 
 [plugins.open-with-default-app.action-open-file]
 original=Open in default app
@@ -6455,16 +7059,16 @@ original=Show the editing mode toggle in the status bar.
 translation=Amosa o botón de cambio de modo de edición na barra de estado.
 
 [plugins.editor-status.read]
-original=Reading
-translation=Lendo
+original=Read
+translation=Ler
 
 [plugins.editor-status.edit-source]
-original=Source mode
-translation=Modo fonte
+original=Source
+translation=Fonte
 
 [plugins.editor-status.edit-live-preview]
-original=Live Preview
-translation=Vista previa en vivo
+original=Edit
+translation=Editar
 
 [plugins.publish.name]
 original=Publish
@@ -6472,7 +7076,7 @@ translation=Publicar
 
 [plugins.publish.desc]
 original=Host your notes online as a website, wiki or documentation.
-translation=Hospeda as túas notas online como un sitio web, wiki ou documentación.
+translation=Hospeda as túas notas en liña como un sitio web, wiki ou documentación.
 
 [plugins.publish.action-publish-changes]
 original=Publish changes...
@@ -6487,7 +7091,7 @@ original=You need access to the internet to publish changes.
 translation=Necesitas acceso a internet para publicar cambios.
 
 [plugins.publish.label-publish-service-description]
-original=Obsidian Publish is an add-on paid service that lets you publish your notes online directly from Obsidian.
+original=Obsidian Publish is a paid add-on service that lets you publish your notes online directly from Obsidian.
 translation=Obsidian Publish é un servizo de pago que che permite publicar as túas notas en liña directamente desde Obsidian.
 
 [plugins.publish.label-please-login]
@@ -6532,15 +7136,15 @@ translation=Isto eliminará o teu sitio de forma inmediata e permanente.
 
 [plugins.publish.label-confirm-delete-site]
 original=Confirm delete site “{{site}}”
-translation=Confirm delete site "{{site}}"
+translation=Confirmar a eliminación do sitio "{{site}}"
 
 [plugins.publish.option-site-id]
 original=Site ID
 translation=ID do sitio
 
 [plugins.publish.option-site-id-description]
-original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lower case letters, numbers, and dashes are allowed.
-translation=O teu sitio estará en https://publish.obsidian.md/{site id}. Podes cambialo en calquera momento.
+original=Your site will be at https://publish.obsidian.md/{site id}. You can change this later. Only lowercase letters, numbers, and dashes are allowed.
+translation=O teu sitio estará en https://publish.obsidian.md/{site id}. Podes cambialo máis tarde. Só se permiten letras minúsculas, números e guións.
 
 [plugins.publish.option-site-id-placeholder]
 original=Pick a site ID
@@ -6620,7 +7224,7 @@ translation=Escolle un ficheiro de imaxe como logotipo do teu sitio.
 
 [plugins.publish.option-logo-placeholder]
 original=Any uploaded image in your vault...
-translation=Calquera imaxe subida o teu almacén...
+translation=Calquera imaxe subida ao teu almacén...
 
 [plugins.publish.option-site-collaboration]
 original=Site collaboration
@@ -6648,7 +7252,7 @@ translation=Ocultar páxinas ou cartafoles da navegación
 
 [plugins.publish.option-hide-items-in-navigation-desc]
 original=Right click and select “Hide” to prevent specific pages from appearing in the site navigation. The pages will still be accessible via links or accessing the URL directly.
-translation=Fai clic dereito e selecciona "Agochar" para evitar que páxinas específicas aparezan na barra lateral do sitio. As páxinas seguirán sendo accesibles a través de ligazóns ou accedendo directamnte á URL.
+translation=Fai clic dereito e selecciona "Ocultar" para evitar que páxinas específicas aparezan na navegación do sitio. As páxinas seguirán sendo accesibles a través de ligazóns ou accedendo directamente á URL.
 
 [plugins.publish.option-show-hidden-items]
 original=Show hidden
@@ -6657,10 +7261,6 @@ translation=Mostrar ocultos
 [plugins.publish.button-customize-sidebar]
 original=Manage
 translation=Xestionar
-
-[plugins.publish.label-navigation-modal-title]
-original=Navigation
-translation=Navegación
 
 [plugins.publish.label-navigation-modal-desc]
 original=Drag and drop to customize the order in which navigation items appear on your Publish site.
@@ -6692,7 +7292,7 @@ translation=Alternar claro/escuro
 
 [plugins.publish.option-show-theme-toggle-description]
 original=Let visitors toggle between light and dark theme on their own.
-translation=Permite que os visitantes alteren entre o tema claro e escuro á súa vontade.
+translation=Permite que os visitantes alternen entre o tema claro e escuro á súa vontade.
 
 [plugins.publish.option-show-navigation]
 original=Show navigation
@@ -6728,11 +7328,11 @@ translation=Mostra o esquema de cabeceiras en cada páxina.
 
 [plugins.publish.option-show-backlinks]
 original=Show backlinks
-translation=Mostrar ligazóns cara atrás
+translation=Mostrar ligazóns entrantes
 
 [plugins.publish.option-show-backlinks-description]
 original=Show backlink section at the end of each page.
-translation=Mostra a sección de ligazóns cara atrás ao final de cada páxina.
+translation=Mostra a sección de ligazóns entrantes ao final de cada páxina.
 
 [plugins.publish.option-sliding-window-mode]
 original=Stack pages
@@ -6740,7 +7340,7 @@ translation=Apilar páxinas
 
 [plugins.publish.option-sliding-window-mode-description]
 original=Links will open next to the current page in the same window. Scroll horizontally to see stacked pages.
-translation=As ligazóns abren a carón da páxina actual na mesma xanela. Permite o desprazamento horizontal polas páxinas.
+translation=As ligazóns abriranse a carón da páxina actual na mesma xanela. Desprázate horizontalmente para ver as páxinas apiladas.
 
 [plugins.publish.option-hover-preview-file]
 original=Show hover preview
@@ -6756,7 +7356,7 @@ translation=Ocultar título da páxina
 
 [plugins.publish.option-hide-title-description]
 original=Hide the page title heading. Useful when you have your own headings at the beginning of each page.
-translation=Oculta o encabezado do título da páxina. Útil cando tes as túas propias cabeceiras ao comezo de cada páxina.
+translation=Oculta a cabeceira do título da páxina. Útil cando tes as túas propias cabeceiras ao comezo de cada páxina.
 
 [plugins.publish.option-readable-line-length]
 original=Readable line length
@@ -6832,7 +7432,7 @@ translation=Non se detectaron cambios.
 
 [plugins.publish.label-changed-files-to-be-published]
 original=Changed
-translation=Changes
+translation=Modificados
 
 [plugins.publish.label-unchanged-files-already-published]
 original=Unchanged (select to unpublish)
@@ -6856,7 +7456,7 @@ translation=Deseleccionar todo
 
 [plugins.publish.label-new-files-to-be-published]
 original=New
-translation=Novo
+translation=Novos
 
 [plugins.publish.button-publish]
 original=Publish
@@ -6992,7 +7592,7 @@ translation=Dominio personalizado
 
 [plugins.publish.option-custom-domain-desc]
 original=Use your own domain rather than the https://publish.obsidian.md/{site id} URL.
-translation=Usa o teu propio dominio en lugar da URL https://publish.obsidian.md/{id do sitio}.
+translation=Usa o teu propio dominio en lugar da URL https://publish.obsidian.md/{site id}.
 
 [plugins.publish.option-noindex]
 original=Disallow search engine indexing
@@ -7048,7 +7648,7 @@ translation=Engade máis sitios
 
 [plugins.publish.label-no-sites-bought]
 original=You haven't bought any sites.
-translation=Non mercastes ningún sitio.
+translation=Non mercaches ningún sitio.
 
 [plugins.publish.button-get-site]
 original=Get a site
@@ -7064,7 +7664,7 @@ translation=Este sitio está compartido actualmente coas seguintes persoas:
 
 [plugins.publish.label-not-sharing]
 original=This site is not currently shared with anyone.
-translation=Este sitio non está compartido actualmente con ningún.
+translation=Este sitio non está compartido actualmente con ninguén.
 
 [plugins.publish.label-invite-pending]
 original=Pending
@@ -7123,11 +7723,11 @@ original=Use live version
 translation=Usar versión en vivo
 
 [plugins.publish.label-confirm-override]
-original=Confirm overriding local version
+original=Confirm overwriting local version
 translation=Confirmar sobrescrición da versión local
 
 [plugins.publish.label-confirm-override-1]
-original=Are you sure you want to override the local version?
+original=Are you sure you want to overwrite the local version?
 translation=Tes a certeza de que queres sobrescribir a versión local?
 
 [plugins.publish.label-confirm-override-2]
@@ -7139,7 +7739,7 @@ original=Proceed
 translation=Continuar
 
 [plugins.publish.message-successfully-used-live-version]
-original=Successfully used live version to override your local version.
+original=Successfully overwrote your local version with the live version.
 translation=Empregouse con éxito a versión en vivo para sobrescribir a versión local.
 
 [plugins.publish.label-open-in-live-site]
@@ -7252,7 +7852,7 @@ translation=Por favor, introduce un nome para a nova disposición.
 
 [plugins.workspaces.msg-save-layout-success]
 original=Successfully saved layout “{{name}}”
-translation=Espazo de traballo "{{name}}" gardado correctamente.
+translation=Disposición "{{name}}" gardada correctamente.
 
 [plugins.workspaces.label-no-layout-found]
 original=No saved layout found.
@@ -7384,7 +7984,7 @@ translation=Fai clic nun ficheiro para ver o seu historial.
 
 [plugins.sync.label-create-remote-vault]
 original=Create remote vault
-translation=Crear almacén remota¡o
+translation=Crear almacén remoto
 
 [plugins.sync.msg-please-enter-password]
 original=Please enter a password.
@@ -7432,7 +8032,7 @@ translation=Cifrado
 
 [plugins.sync.option-encryption-desc]
 original=End-to-end encryption offers the strongest security but requires you to safely store your encryption password. Standard encryption uses a key managed by Obsidian to protect your data in transit and on our servers.
-translation=O cifrado de extremo a extremo ofrece a máxima seguridade, pero require que gardes de forma segura o teu contrasinal de cifrado. O cifrado estándar usa unha clave xestionada por Obsidian para protexer os teus datos en tránsito e nos nosos servidores.
+translation=O cifrado de extremo a extremo ofrece a máxima seguridade, pero require que gardes de forma segura o teu contrasinal de cifrado. O cifrado estándar usa unha chave xestionada por Obsidian para protexer os teus datos en tránsito e nos nosos servidores.
 
 [plugins.sync.option-encryption-warning]
 original=This option cannot be changed later.
@@ -7512,7 +8112,7 @@ translation=Confirmar a eliminación do almacén
 
 [plugins.sync.label-confirm-delete-remote-vault-question]
 original=Are you sure you want to delete the remote vault "{{name}}"?
-translation=Tes a certeza de que queres eliminar o almacén "{{name}}"?
+translation=Tes a certeza de que queres eliminar o almacén remoto "{{name}}"?
 
 [plugins.sync.label-confirm-delete-remote-vault-result]
 original=All data on our server, including version history, will be deleted. Your local files will stay intact.
@@ -7524,11 +8124,11 @@ translation=Esta acción é permanente e irreversible.
 
 [plugins.sync.msg-remote-vault-deleted]
 original={{name}} has been deleted.
-translation={{name}} foi eliminada.
+translation={{name}} foi eliminado.
 
 [plugins.sync.msg-disconnect-from-deleted-vault]
 original=Obsidian Sync: The connected remote vault no longer exists.
-translation=Obsidian Sync: O almacén remoto conectada xa non existe.
+translation=Obsidian Sync: O almacén remoto conectado xa non existe.
 
 [plugins.sync.button-connect-to-remote-vault]
 original=Connect
@@ -7556,7 +8156,7 @@ translation=Por favor, visita
 
 [plugins.sync.label-preview-unsupported-file-type]
 original=Unable to preview {{type}} files.
-translation=Non se pode previsualizar ficheiros {{type}}.
+translation=Non se poden previsualizar ficheiros {{type}}.
 
 [plugins.sync.button-create-new-remote-vault]
 original=Create new vault
@@ -7565,6 +8165,10 @@ translation=Crear novo almacén
 [plugins.sync.label-sync-log]
 original=Sync log
 translation=Rexistro de sincronización
+
+[plugins.sync.label-filter]
+original=Filter
+translation=Filtro
 
 [plugins.sync.option-event-type-all]
 original=All
@@ -7580,7 +8184,7 @@ translation=Omitidos
 
 [plugins.sync.option-event-type-merge-conflicts]
 original=Merge conflicts
-translation=Conflitos de combinación
+translation=Conflitos de fusión
 
 [plugins.sync.button-copy-sync-log]
 original=Copy sync log
@@ -7603,12 +8207,12 @@ original=Conflicting file sync service detected
 translation=Detectouse un servizo de sincronización de ficheiros en conflito
 
 [plugins.sync.label-third-party-sync-warning-desc]
-original=Warning: Your vault seems to be using {{service}} as a third party sync service. If you use Obsidian Sync with this vault, you may run into conflicts, file corruption, or data loss.
-translation=Aviso: o teu almacén parece estar usando {{service}} como servizo de sincronización de terceiros. Se usas Obsidian Sync con este almacén, podes atopar conflitos, corrupción de ficheiros ou perda de datos.
+original=This folder seems to be synced by {{service}}. Using Obsidian Sync with it too can cause conflicts or data loss.
+translation=Parece que {{service}} sincroniza este cartafol. Se tamén usas Obsidian Sync con este cartafol, pode haber conflitos ou perda de datos.
 
 [plugins.sync.label-icloud-drive-warning]
-original=If you are using iCloud Drive, your Documents and Desktop folders might be synced by iCloud. This could cause conflicts with Obsidian Sync.
-translation=Se estás usando iCloud Drive, os teus cartafoles Documentos e Escritorio poderían estar sincronizados por iCloud. Isto podería causar conflitos con Obsidian Sync.
+original=iCloud Drive may sync your Documents and Desktop folders, which can conflict with Obsidian Sync.
+translation=iCloud Drive pode sincronizar os teus cartafoles Documentos e Escritorio, o que pode causar conflitos con Obsidian Sync.
 
 [plugins.sync.option-remote-vault]
 original=Remote vault
@@ -7616,7 +8220,7 @@ translation=Almacén remoto
 
 [plugins.sync.button-choose-remote-vault]
 original=Choose
-translation=Escolla
+translation=Escoller
 
 [plugins.sync.button-manage-remote-vault]
 original=Manage
@@ -7624,7 +8228,7 @@ translation=Xestionar
 
 [plugins.sync.option-remote-vault-desc-connected]
 original=Currently connected to the “{{name}}” remote vault.
-translation=Actualmente conectado ao almacén remota "{{name}}".
+translation=Actualmente conectado ao almacén remoto "{{name}}".
 
 [plugins.sync.option-remote-vault-desc-not-connected]
 original=Currently not connected to any remote vault.
@@ -7720,7 +8324,7 @@ translation=Recuperando o tamaño do teu almacén...
 
 [plugins.sync.option-over-size]
 original=Vault size over limit
-translation=Tamaño do almacén superado
+translation=Límite de tamaño do almacén superado
 
 [plugins.sync.option-almost-over-size]
 original=Vault size approaching limit
@@ -7740,7 +8344,7 @@ translation=Ampliar almacenamento
 
 [plugins.sync.button-purge-remote]
 original=Purge
-translation=Limpiar
+translation=Limpar
 
 [plugins.sync.button-hide-my-changes]
 original=Hide my changes
@@ -7872,7 +8476,7 @@ translation=Lista de complementos básicos activos
 
 [plugins.sync.option-sync-core-plugin-desc]
 original=Sync which core plugins are enabled.
-translation=Sincroniza cales complementos básicos están activados.
+translation=Sincroniza que complementos básicos están activados.
 
 [plugins.sync.option-sync-core-plugin-data]
 original=Core plugin settings
@@ -7888,7 +8492,7 @@ translation=Lista de complementos da comunidade activos
 
 [plugins.sync.option-sync-community-plugin-desc]
 original=Sync which community plugins are enabled.
-translation=Sincroniza cales complementos da comunidade están activados.
+translation=Sincroniza que complementos da comunidade están activados.
 
 [plugins.sync.option-sync-community-plugin-data]
 original=Installed community plugins
@@ -7987,7 +8591,7 @@ original=Remove from excluded list
 translation=Eliminar da lista de excluídos
 
 [plugins.sync.label-setup-connection]
-original=Setup connection
+original=Set up connection
 translation=Configurar conexión
 
 [plugins.sync.label-connecting-to-vault]
@@ -8011,7 +8615,7 @@ original=Start syncing
 translation=Comezar a sincronizar
 
 [plugins.sync.label-confirm-merge-vault]
-original=Confirm Merge Vault
+original=Confirm merge vault
 translation=Confirmar fusión do almacén
 
 [plugins.sync.msg-vault-has-notes]
@@ -8100,7 +8704,7 @@ translation=Actualizar o cifrado do almacén
 
 [plugins.sync.label-upgrade-vault-encryption-desc]
 original=There is a new encryption version available for remote vaults.
-translation=Hai unha nova versión de cifrado dispoñible para os almcéns remotos.
+translation=Hai unha nova versión de cifrado dispoñible para os almacéns remotos.
 
 [plugins.sync.label-migrate-remote-vault]
 original=Migrate remote vault
@@ -8116,7 +8720,7 @@ translation=Migrar
 
 [plugins.sync.msg-recreate-remote-vault]
 original=This will delete your remote vault and recreate it with the latest encryption. Local files will not be affected, however your version history will be lost.
-translation=Isto eliminará o teu almacén remoto e recrearalo co último cifrado. Os ficheiros locais non se verán afectados, pero o historial de versións perderase.
+translation=Isto eliminará o teu almacén remoto e recrearao co último cifrado. Os ficheiros locais non se verán afectados, pero o historial de versións perderase.
 
 [plugins.sync.label-confirm-migrate]
 original=Confirm vault migration
@@ -8160,7 +8764,7 @@ translation=Escolle como se resolven os conflitos cando unha nota é modificada 
 
 [plugins.sync.option-automatic-merge]
 original=Automatically merge
-translation=Combinar automaticamente
+translation=Fusionar automaticamente
 
 [plugins.sync.option-conflict-file]
 original=Create conflict file
@@ -8172,18 +8776,18 @@ translation=Recuperación de ficheiros
 
 [plugins.file-recovery.desc]
 original=Restore recent snapshots to recover from accidental data loss. Snapshots are only saved for Markdown files.
-translation=Resatura instantáneas recentes para recuperarse dunha perda de datos accidental. As instantáneas só se guardan para ficheiros Markdown.
+translation=Restaura instantáneas recentes para recuperarse dunha perda de datos accidental. As instantáneas só se gardan para ficheiros Markdown.
 
 [plugins.file-recovery.action-open]
 original=Open local history
-translation=Abrir histórico local
+translation=Abrir historial local
 
 [plugins.file-recovery.option-interval]
 original=Snapshot interval
 translation=Intervalo de instantáneas
 
 [plugins.file-recovery.option-interval-description]
-original=Minimal interval in minutes between two snapshots.
+original=Minimum interval in minutes between two snapshots.
 translation=Intervalo mínimo en minutos entre dúas instantáneas.
 
 [plugins.file-recovery.option-keep]
@@ -8223,11 +8827,11 @@ original=Are you sure you want to delete all snapshots? Files inside your vault 
 translation=Tes a certeza de que queres eliminar tódalas instantáneas? Os ficheiros do almacén non se verán afectados.
 
 [plugins.file-recovery.msg-clear-complete]
-original=Local history cleared.
-translation=Historial local eliminado.
+original=Snapshots cleared.
+translation=Instantáneas eliminadas.
 
 [plugins.file-recovery.label-no-history-found]
-original=Snapshots found.
+original=No snapshots found.
 translation=Non se atoparon instantáneas.
 
 [plugins.file-recovery.placeholder-choose-file]
@@ -8246,14 +8850,6 @@ translation=Compositor de notas
 original=Merge two notes or split one into two.
 translation=Fusiona dúas notas ou divide unha en dúas.
 
-[plugins.note-composer.option-confirm-file-merge]
-original=Confirm file merge
-translation=Confirmar fusión de ficheiros
-
-[plugins.note-composer.option-confirm-file-merge-description]
-original=Prompt before merge two files.
-translation=Preguntar antes de fusionar dous ficheiros.
-
 [plugins.note-composer.option-split-replacement-text]
 original=Text after extraction
 translation=Texto despois da extracción
@@ -8268,7 +8864,7 @@ translation=Ligazón ao novo ficheiro
 
 [plugins.note-composer.option-choice-split-replacement-text-embed]
 original=Embed new file
-translation=Inserir novo ficheiro
+translation=Incrustar o novo ficheiro
 
 [plugins.note-composer.option-choice-split-replacement-text-none]
 original=None
@@ -8276,7 +8872,7 @@ translation=Ningún
 
 [plugins.note-composer.option-template-file]
 original=Template file location
-translation=Ubicación do ficheiro de modelo
+translation=Localización do ficheiro de modelo
 
 [plugins.note-composer.option-template-file-description]
 original=Template file to use when merging or extracting. Available variables: {{content}}, {{fromTitle}}, {{newTitle}}, {{date:FORMAT}}, e.g. {{date:YYYY-MM-DD}}.
@@ -8287,8 +8883,8 @@ original=Merge current file with another file...
 translation=Fusionar o ficheiro actual con outro ficheiro...
 
 [plugins.note-composer.action-merge-file]
-original=Merge entire file with...
-translation=Fusionar todo o ficheiro con...
+original=Merge file with...
+translation=Fusionar o ficheiro con...
 
 [plugins.note-composer.label-no-files]
 original=No files found.
@@ -8304,19 +8900,67 @@ translation=para fusionar na parte superior
 
 [plugins.note-composer.prompt-select-file-to-merge]
 original=Select file to merge into...
-translation=Selecciona o ficheiro ao que fusionar...
+translation=Selecciona o ficheiro co que fusionar...
 
-[plugins.note-composer.label-merge-file]
-original=Merge file
-translation=Fusionar ficheiro
+[plugins.note-composer.action-merge-notes]
+original=Merge {{count}} notes
+translation=Fusionar {{count}} notas
 
-[plugins.note-composer.label-confirm-file-merge]
-original=Are you sure you want to merge “{{file}}” into “{{destination}}”? “{{file}}” will be deleted.
-translation=Tes a certeza de que queres fusionar "{{file}}" con "{{destination}}"? "{{file}}" será eliminado.
+[plugins.note-composer.label-merge-notes]
+original=Merge notes
+translation=Fusionar notas
+
+[plugins.note-composer.label-skipped-items]
+original={{count}} other item will be skipped.
+translation=Omitirase {{count}} elemento máis.
+
+[plugins.note-composer.label-skipped-items_plural]
+original={{count}} other items will be skipped.
+translation=Omitiranse {{count}} elementos máis.
+
+[plugins.note-composer.msg-merge-stopped]
+original=Stopped merging at “{{file}}”. Merged {{count}} of {{total}} notes into “{{destination}}”.
+translation=A fusión detívose en «{{file}}». Fusionáronse {{count}} de {{total}} notas en «{{destination}}».
+
+[plugins.note-composer.label-merge-contents]
+original=Add the contents of “{{source}}” to “{{destination}}”?
+translation=Engadir o contido de «{{source}}» a «{{destination}}»?
+
+[plugins.note-composer.label-merge-contents_plural]
+original=Add the contents of {{count}} notes to “{{destination}}”?
+translation=Engadir o contido de {{count}} notas a «{{destination}}»?
+
+[plugins.note-composer.label-merge-system-trash]
+original=Choosing Merge will move the source note to your system trash.
+translation=Se escolles «Fusionar», a nota de orixe moverase ao lixo do sistema.
+
+[plugins.note-composer.label-merge-system-trash_plural]
+original=Choosing Merge will move the source notes to your system trash.
+translation=Se escolles «Fusionar», as notas de orixe moveranse ao lixo do sistema.
+
+[plugins.note-composer.label-merge-vault-trash]
+original=Choosing Merge will move the source note to the “.trash” folder in your vault.
+translation=Se escolles «Fusionar», a nota de orixe moverase ao cartafol «.trash» do almacén.
+
+[plugins.note-composer.label-merge-vault-trash_plural]
+original=Choosing Merge will move the source notes to the “.trash” folder in your vault.
+translation=Se escolles «Fusionar», as notas de orixe moveranse ao cartafol «.trash» do almacén.
+
+[plugins.note-composer.label-merge-permanent-delete]
+original=Choosing Merge will permanently delete the source note.
+translation=Se escolles «Fusionar», a nota de orixe eliminarase de forma permanente.
+
+[plugins.note-composer.label-merge-permanent-delete_plural]
+original=Choosing Merge will permanently delete the source notes.
+translation=Se escolles «Fusionar», as notas de orixe eliminaranse de forma permanente.
 
 [plugins.note-composer.button-merge]
 original=Merge
 translation=Fusionar
+
+[plugins.note-composer.button-into-new-note]
+original=Into new note
+translation=Nunha nota nova
 
 [plugins.note-composer.command-split-file]
 original=Extract current selection...
@@ -8332,7 +8976,7 @@ translation=para mover ao inicio
 
 [plugins.note-composer.msg-fail-to-fetch-template]
 original=Failed to fetch template file: “{{template}}” not found.
-translation=Non se puido obter o fichero de modelo: "{{template}}" non atopado.
+translation=Non se puido obter o ficheiro de modelo: "{{template}}" non atopado.
 
 [plugins.note-composer.msg-fail-to-find-heading]
 original=Failed to find heading
@@ -8412,7 +9056,7 @@ translation=Buscar "{{query}}"
 
 [plugins.web-viewer.action-extract-selection]
 original=Extract selection to new note
-translation=Extraer selección a nova nota
+translation=Extraer selección a unha nova nota
 
 [plugins.web-viewer.action-copy-selection]
 original=Copy
@@ -8551,7 +9195,7 @@ original=Saved page folder
 translation=Cartafol de páxinas gardadas
 
 [plugins.web-viewer.option-saved-markdown-desc]
-original=Websites saved as markdown will be placed here.
+original=Websites saved as Markdown will be placed here.
 translation=Os sitios web gardados como markdown colocaranse aquí.
 
 [plugins.web-viewer.option-search-engine]
@@ -8764,7 +9408,7 @@ translation=Non se atoparon elementos multimedia.
 
 [plugins.canvas.label-export-png-desc]
 original=Export “{{title}}” as a PNG file with the settings below.
-translation=Exportar "{{title}}" coma un ficheiro PNG coa configuración seguinte.
+translation=Exportar "{{title}}" como un ficheiro PNG coa configuración seguinte.
 
 [plugins.canvas.label-export-png-dimensions]
 original=Estimated image dimensions: {{dimensions}}
@@ -8812,7 +9456,7 @@ translation=Mostrar menú
 
 [plugins.canvas.option-new-canvas-location]
 original=Default location for new canvas files
-translation=Ubicación predeterminada para novos ficheiros de lenzo
+translation=Localización predeterminada para novos ficheiros de lenzo
 
 [plugins.canvas.option-new-canvas-location-description]
 original=Where newly created canvas files are placed.
@@ -8828,7 +9472,7 @@ translation=Os novos ficheiros de lenzo aparecerán neste cartafol.
 
 [plugins.canvas.option-node-label]
 original=Show card names
-translation=Display card label
+translation=Mostrar os nomes das tarxetas
 
 [plugins.canvas.option-snap-to-grid]
 original=Snap to grid
@@ -8852,7 +9496,7 @@ translation=Limiar de zoom para ocultar o contido da tarxeta
 
 [plugins.canvas.option-zoom-breakpoint-desc]
 original=Lower values will increase performance but hide card content sooner when zooming out.
-translation=Os valores máis baixos aumentan o rendemento pero ocultan o contido da tarxeta antes ao alejar o zoom.
+translation=Os valores máis baixos aumentan o rendemento pero ocultan o contido da tarxeta antes ao afastar o zoom.
 
 [plugins.canvas.option-export-png-show-logo]
 original=Show logo
@@ -8910,21 +9554,17 @@ translation=Repetir
 original=New canvas
 translation=Novo lenzo
 
-[plugins.canvas.action-duplicate]
-original=Duplicate
-translation=Duplicar
-
 [plugins.canvas.action-remove]
 original=Remove
 translation=Eliminar
 
 [plugins.canvas.action-narrow-heading]
 original=Narrow to heading...
-translation=Axustar á cabeceira...
+translation=Limitar á cabeceira...
 
 [plugins.canvas.action-narrow-block]
 original=Narrow to block...
-translation=Axustar ao bloque...
+translation=Limitar ao bloque...
 
 [plugins.canvas.action-narrow-bases-view]
 original=Pin view...
@@ -9048,7 +9688,7 @@ translation=Arrastrar desde abaixo ou premer dúas veces
 
 [plugins.canvas.label-longpress]
 original=Touch and hold to add / move / select
-translation=Toca e manten para engadir / mover / seleccionar
+translation=Toca e mantén para engadir / mover / seleccionar
 
 [plugins.canvas.label-drag-pan]
 original=Drag to pan
@@ -9056,7 +9696,7 @@ translation=Arrastrar para desprazar
 
 [plugins.canvas.label-pinch-zoom]
 original=Pinch to zoom
-translation=Pellizcar para ampliar
+translation=Beliscar para ampliar
 
 [plugins.canvas.label-space-drag-pan]
 original=Space + Drag to pan
@@ -9124,7 +9764,7 @@ translation=Bases
 
 [plugins.bases.desc]
 original=Create custom views that let you edit, sort, and filter files using their properties.
-translation=Crear vistas personalizads que permiten editar, ordear e filtrar ficheiros polas súas propiedades.
+translation=Crea vistas personalizadas que permiten editar, ordenar e filtrar ficheiros polas súas propiedades.
 
 [plugins.bases.action-new-base]
 original=New base
@@ -9404,11 +10044,11 @@ translation=extensión do ficheiro
 
 [plugins.bases.label-file-prop-ctime]
 original=created time
-translation=hora de creación
+translation=data de creación
 
 [plugins.bases.label-file-prop-mtime]
 original=modified time
-translation=hora de modificación
+translation=data de modificación
 
 [plugins.bases.label-file-prop-size]
 original=file size
@@ -9416,7 +10056,7 @@ translation=tamaño do ficheiro
 
 [plugins.bases.label-file-prop-backlinks]
 original=file backlinks
-translation=ligazóns cara atrás do ficheiro
+translation=ligazóns entrantes do ficheiro
 
 [plugins.bases.label-file-prop-links]
 original=file links
@@ -9504,11 +10144,11 @@ translation=O nome da vista non pode estar baleiro.
 
 [plugins.bases.msg-filter-simple-unavailable]
 original=This filter cannot be represented by the simple filter builder.
-translation=Este filtro non pode ser representado polo constructor de filtros simple.
+translation=Este filtro non pode ser representado polo construtor de filtros simple.
 
 [plugins.bases.msg-filter-cannot-parse]
 original=Filter cannot be parsed. Basic filter builder cannot be used.
-translation=O filtro non se pode analizar. Non se pode usar o constructor de filtros básico.
+translation=O filtro non se pode analizar. Non se pode usar o construtor de filtros básico.
 
 [plugins.bases.msg-error-invalid-properties-section]
 original=Invalid properties configuration.
@@ -9552,15 +10192,15 @@ translation="{{ key }}" debe ser un {{ type }}
 
 [plugins.bases.msg-error-filter-type]
 original="filters" must be a string or an object
-translation="filtros" debe ser unha cadea ou un obxecto
+translation="filters" debe ser unha cadea ou un obxecto
 
 [plugins.bases.msg-error-filter-must-be-array]
 original="{{ conjunction }}" filter must be an array
 translation=O filtro "{{ conjunction }}" debe ser un array
 
 [plugins.bases.msg-error-filter-allowed-keys]
-original="filters" may only have one of an "and", "or", or "not" keys.
-translation="filtros" só pode ter unha das claves "e", "ou" ou "non".
+original="filters" may only have one of the keys "and", "or", or "not".
+translation="filters" só pode ter unha das claves "and", "or" ou "not".
 
 [plugins.bases.msg-error-filter-failed-to-evaluate]
 original=Failed to evaluate a filter: {{ message }}
@@ -9575,7 +10215,7 @@ original=Failed to compute value of property "{{ key }}": {{ message }}
 translation=Non se puido calcular o valor da propiedade "{{ key }}": {{ message }}
 
 [plugins.bases.msg-error-invalid-query-format]
-original=Query is an invalid format. It should be a YAML object.
+original=Query has an invalid format. It should be a YAML object.
 translation=A consulta ten un formato non válido. Debe ser un obxecto YAML.
 
 [plugins.bases.msg-error-view-invalid-format]
@@ -9704,7 +10344,7 @@ translation=Editar grupos...
 
 [plugins.bases.kanban.action-hide-column]
 original=Hide column
-translation=Agochar columna
+translation=Ocultar columna
 
 [plugins.bases.kanban.label-column-width]
 original=Column width
@@ -9832,11 +10472,11 @@ translation=Erro de tipo en "{{ function }}", parámetro "{{ parameter }}". Espe
 
 [formulas.msg-error-invalid-array-access]
 original=Cannot access index "{{ index }}" of non-array value
-translation=Non se pode acceder o índice {{ index }} do valor non-array
+translation=Non se pode acceder ao índice "{{ index }}" dun valor que non é un array
 
 [formulas.msg-error-invalid-object-access]
 original=Cannot find "{{ index }}" on type {{ type }}
-translation=Cannot find {{ index }} on type {{ type }}
+translation=Non se pode atopar "{{ index }}" no tipo {{ type }}
 
 [pdf.action-highlight-all]
 original=Highlight all
@@ -10096,7 +10736,7 @@ translation=Mostrar fonte
 
 [properties.label-invalid-yaml-marker]
 original=Syntax error. Your frontmatter is invalid.
-translation=Erro de sintaxe. O teu frontmatter non é válido.
+translation=Erro de sintaxe. Os teus metadatos iniciais non son válidos.
 
 [properties.label-add-property-button]
 original=Add property
@@ -10174,6 +10814,10 @@ translation=Eliminar fila
 original=Delete column
 translation=Eliminar columna
 
+[table.action-delete-table]
+original=Delete table
+translation=Eliminar a táboa
+
 [table.action-align-left]
 original=Align left
 translation=Aliñar á esquerda
@@ -10185,6 +10829,10 @@ translation=Aliñar ao centro
 [table.action-align-right]
 original=Align right
 translation=Aliñar á dereita
+
+[table.action-align-default]
+original=Reset column alignment
+translation=Restablecer o aliñamento da columna
 
 [table.action-delete-selection]
 original=Delete cells
@@ -10208,15 +10856,19 @@ translation=Táboa: {{command}}
 
 [callout.option-type]
 original=Callout type
-translation=Tipo de aviso
+translation=Tipo de bloque destacado
+
+[callout.type.note]
+original=Note
+translation=Nota
+
+[callout.type.summary]
+original=Summary
+translation=Resumo
 
 [callout.type.info]
 original=Info
 translation=Información
-
-[callout.type.important]
-original=Important
-translation=Importante
 
 [callout.type.tip]
 original=Tip
@@ -10233,6 +10885,14 @@ translation=Pregunta
 [callout.type.warning]
 original=Warning
 translation=Aviso
+
+[callout.type.failure]
+original=Failure
+translation=Fallo
+
+[callout.type.danger]
+original=Danger
+translation=Perigo
 
 [callout.type.quote]
 original=Quote
@@ -10252,7 +10912,7 @@ translation=Outro...
 
 [callout.option-other-placeholder]
 original=Callout type...
-translation=Tipo de aviso...
+translation=Tipo de bloque destacado...
 
 [nouns.count]
 original={{count}}
@@ -10320,11 +10980,11 @@ translation={{count}} elementos
 
 [nouns.backlink-with-count]
 original={{count}} backlink
-translation={{count}} ligazón cara atrás
+translation={{count}} ligazón entrante
 
 [nouns.backlink-with-count_plural]
 original={{count}} backlinks
-translation={{count}} ligazóns cara atrás
+translation={{count}} ligazóns entrantes
 
 [nouns.tabs-with-count]
 original={{count}} tab
@@ -10391,7 +11051,7 @@ original=Copy
 translation=Copiar
 
 [main.button-open-link]
-original=Open Link
+original=Open link
 translation=Abrir ligazón
 
 [main.button-open-file]
@@ -10399,7 +11059,7 @@ original=Open this file
 translation=Abrir este ficheiro
 
 [main.button-run-file]
-original=Run File
+original=Run file
 translation=Executar ficheiro
 
 [main.external-link-title]
@@ -10408,7 +11068,7 @@ translation=Abrir ligazón externa?
 
 [main.external-link-message]
 original=This link will open an external application outside of Obsidian. Only proceed if you trust the source of this link.
-translation=Esta ligazón abriráse nunha aplicación externa fora de Obsidian. Procede soamente se confías na orixe desta ligazón.
+translation=Esta ligazón abrirá unha aplicación externa fóra de Obsidian. Continúa só se confías na orixe desta ligazón.
 
 [main.external-link-always-open]
 original=Always open {{scheme}}:// links
@@ -10420,11 +11080,11 @@ translation=Aviso de ficheiro remoto
 
 [main.remote-file-message]
 original=This file is located on a remote server, and may be dangerous.\nAre you sure you want to open it?
-translation=Este ficheiro está localizado nun servidor remoto e podo ser perigoso.\nSeguro que queres abrilo?
+translation=Este ficheiro está localizado nun servidor remoto e pode ser perigoso.\nSeguro que queres abrilo?
 
 [main.remote-file-location]
 original=Location: {{location}}
-translation=Ubicación: {{location}}
+translation=Localización: {{location}}
 
 [main.network-drive-title]
 original=Network drive access
@@ -10432,7 +11092,7 @@ translation=Acceso a disco de rede.
 
 [main.network-drive-message]
 original=This content is requesting data from a network drive. Allowing this may expose your login credentials or other sensitive information to the remote host.
-translation=Este contido está solicitando datos dun disco de rede. Permitilo pode exponer as túas credenciais de login e outra información sensible ao servidor remoto.
+translation=Este contido está solicitando datos dun disco de rede. Permitilo pode expoñer as túas credenciais de inicio de sesión e outra información sensible ao servidor remoto.
 
 [main.network-drive-host]
 original=Host: {{host}}
@@ -10471,7 +11131,7 @@ original=Unable to find a vault for the URL {{url}}
 translation=Non se puido atopar o almacén para a URL {{url}}
 
 [main.vault-in-install-folder-message]
-original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates
+original=Vaults can't be stored in Obsidian's installation folder because it's erased when Obsidian updates.
 translation=Os almacéns non se poden gardar no cartafol de instalación de Obsidian porque se borra cando Obsidian se actualiza
 
 [main.vault-in-install-folder-title]
