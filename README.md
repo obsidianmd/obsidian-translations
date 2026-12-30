@@ -128,7 +128,7 @@ Here is a table of language code to language name, in alphabetical order. The "A
 | `fr` | French | français | ✅ | ✅ | ✅ |
 | `ga` | Irish | Gaeilge | ✅ | | |
 | `gl` | Galician  | Galego | ✅ | | |
-| `he` | Hebrew  | עברית 🇮🇱 | ✅ | | ✅ |
+| `he` | Hebrew  | עברית | ✅ | | ✅ |
 | `hi` | Hindi | हिन्दी | 🚧 | | |
 | `hr` | Croatian | ? | 🚧 | | |
 | `hu` | Hungarian | Magyar | ✅ | | ✅ |
