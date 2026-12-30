@@ -161,7 +161,7 @@ Here is a table of language code to language name, in alphabetical order. The "A
 | `sa` | Sanskrit | संस्कृतम् | ✅ | | |
 | `si` | Sinhalese | සිංහල | ✅ | | |
 | `sk` | Slovak | Slovenčina | ✅ | | ✅ |
-| `sl` | Slovenian | ? | 🚧 | | |
+| `sl` | Slovenian | Slovenščina | ✅ | | |
 | `sq` | Albanian | Shqip | ✅ | | |
 | `sr` | Serbian | српски језик | ✅ | | |
 | `sv` | Swedish | Svenska | ✅ | ✅ | ✅ |
