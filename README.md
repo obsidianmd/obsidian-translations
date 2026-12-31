@@ -55,6 +55,26 @@ translation=Bienvenue, {{name}} !
 
 leave the `{{name}}` part alone and DO NOT translate it. "name" is not part of the text and will be replaced by the appropriate value when the app runs.
 
+### Plural forms
+
+Some languages use a different word form depending on the number. If yours is one of them, a text with a number has one block for each form. `numbers=` lists the numbers that the form is used for. For example, in Russian:
+
+```
+[nouns.file-with-count_0]
+original={{count}} file
+numbers=1, 21, 31, ...
+translation={{count}} файл
+
+[nouns.file-with-count_1]
+original={{count}} files
+numbers=2-4, 22-24, 32-34, ...
+translation={{count}} файла
+```
+
+Write each translation so that it is right for all of its numbers, and keep `{{count}}` in it. `2-4` means 2, 3 and 4, `5+` means 5 and above, `...` means that the list goes on in the same way, and `any` means every number. Don't change the `numbers=` line.
+
+In other languages, there is one block for the singular, and one that ends in `_plural`.
+
 ### Translating an update
 
 From time to time, we'll add new strings to all the language files. The new strings will be in English and ready to be translated to your language of choice.
